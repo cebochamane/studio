@@ -16,19 +16,21 @@ export const user = {
   xp: 450,
   xpToNextLevel: 1000,
   streak: 15,
+  country: 'South Africa',
+  province: 'Gauteng',
 };
 
 export const leaderboardData = [
-  { rank: 1, name: 'Sophia', xp: 25800, level: 25 },
-  { rank: 2, name: 'Liam', xp: 24100, level: 24 },
-  { rank: 3, name: 'Olivia', xp: 22500, level: 23 },
-  { rank: 4, name: 'Noah', xp: 20300, level: 21 },
-  { rank: 5, name: 'Emma', xp: 19800, level: 20 },
-  { rank: 6, name: 'Alex', xp: 18050, level: 8 }, // a bit of logic to show current user
-  { rank: 7, name: 'Ava', xp: 17600, level: 18 },
-  { rank: 8, name: 'Isabella', xp: 16500, level: 17 },
-  { rank: 9, name: 'Mason', xp: 15200, level: 16 },
-  { rank: 10, name: 'Ethan', xp: 14800, level: 15 },
+  { rank: 1, name: 'Sophia', xp: 25800, level: 25, country: 'South Africa', province: 'Western Cape' },
+  { rank: 2, name: 'Liam', xp: 24100, level: 24, country: 'South Africa', province: 'KwaZulu-Natal' },
+  { rank: 3, name: 'Olivia', xp: 22500, level: 23, country: 'South Africa', province: 'Gauteng' },
+  { rank: 4, name: 'Noah', xp: 20300, level: 21, country: 'South Africa', province: 'Western Cape' },
+  { rank: 5, name: 'Emma', xp: 19800, level: 20, country: 'South Africa', province: 'Gauteng' },
+  { rank: 6, name: 'Alex', xp: 18050, level: 8, country: 'South Africa', province: 'Gauteng' },
+  { rank: 7, name: 'Ava', xp: 17600, level: 18, country: 'South Africa', province: 'KwaZulu-Natal' },
+  { rank: 8, name: 'Isabella', xp: 16500, level: 17, country: 'South Africa', province: 'Free State' },
+  { rank: 9, name: 'Mason', xp: 15200, level: 16, country: 'South Africa', province: 'Limpopo' },
+  { rank: 10, name: 'Ethan', xp: 14800, level: 15, country: 'South Africa', province: 'Eastern Cape' },
 ];
 
 export const tasks = [
