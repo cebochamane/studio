@@ -5,6 +5,8 @@ import {
   FileText,
   Trophy,
   User,
+  Clock,
+  Podcast,
 } from 'lucide-react';
 
 export const user = {
@@ -44,9 +46,31 @@ export const notes = [
 
 export const navLinks = [
     { href: "/dashboard", label: "Dashboard", icon: LayoutDashboard },
+    { href: "/pomodoro", label: "Pomodoro", icon: Clock },
     { href: "/flashcards", label: "Flashcards", icon: Book },
+    { href: "/podcast", label: "AI Podcast", icon: Podcast },
     { href: "/schedule", label: "Scheduler", icon: Calendar },
     { href: "/notes", label: "Notes & Tasks", icon: FileText },
     { href: "/leaderboard", label: "Leaderboard", icon: Trophy },
     { href: "/profile", label: "Profile", icon: User },
+];
+
+export const flashcardDecks = [
+  {
+    id: 'deck-1',
+    title: 'Biology Chapter 5',
+    cards: [
+      { id: 'card-1-1', question: 'What is metabolism?', answer: 'The set of life-sustaining chemical reactions in organisms.' },
+      { id: 'card-1-2', question: 'What are the three main purposes of metabolism?', answer: '1. Conversion of food to energy. 2. Conversion of food to building blocks. 3. Elimination of metabolic wastes.' },
+    ],
+  },
+  {
+    id: 'deck-2',
+    title: 'Spanish Vocabulary',
+    cards: [
+      { id: 'card-2-1', question: 'La casa', answer: 'House' },
+      { id: 'card-2-2', question: 'El libro', answer: 'Book' },
+      { id: 'card-2-3', question: 'El sol', answer: 'Sun' },
+    ],
+  },
 ];
