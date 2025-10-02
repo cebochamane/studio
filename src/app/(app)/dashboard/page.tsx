@@ -24,7 +24,7 @@ export default function DashboardPage() {
             <CardDescription className="font-headline">Level</CardDescription>
             <CardTitle className="text-4xl font-bold">
               <span className="flex items-center gap-2">
-                <Award className="h-8 w-8 text-accent" /> {user.level}
+                <Award className="h-8 w-8 text-primary" /> {user.level}
               </span>
             </CardTitle>
           </CardHeader>
@@ -40,7 +40,7 @@ export default function DashboardPage() {
             <CardDescription className="font-headline">Study Streak</CardDescription>
             <CardTitle className="text-4xl font-bold">
               <span className="flex items-center gap-2">
-                <Flame className="h-8 w-8 text-accent" /> {user.streak} days
+                <Flame className="h-8 w-8 text-primary" /> {user.streak} days
               </span>
             </CardTitle>
           </CardHeader>
@@ -53,7 +53,7 @@ export default function DashboardPage() {
             <CardDescription className="font-headline">Tasks Completed</CardDescription>
             <CardTitle className="text-4xl font-bold">
               <span className="flex items-center gap-2">
-                <Check className="h-8 w-8 text-accent" /> {completedTasks} / {tasks.length}
+                <Check className="h-8 w-8 text-primary" /> {completedTasks} / {tasks.length}
               </span>
             </CardTitle>
           </CardHeader>
@@ -66,7 +66,7 @@ export default function DashboardPage() {
             <CardDescription className="font-headline">XP Earned</CardDescription>
             <CardTitle className="text-4xl font-bold">
               <span className="flex items-center gap-2">
-                <Zap className="h-8 w-8 text-accent" /> {user.xp.toLocaleString()}
+                <Zap className="h-8 w-8 text-primary" /> {user.xp.toLocaleString()}
               </span>
             </CardTitle>
           </CardHeader>

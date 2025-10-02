@@ -61,7 +61,7 @@ export default function LeaderboardPage() {
         <Card>
           <CardHeader>
             <CardTitle className="flex items-center gap-3">
-              <Trophy className="h-8 w-8 text-accent" />
+              <Trophy className="h-8 w-8 text-primary" />
               <span className="font-headline text-3xl">Top Learners</span>
             </CardTitle>
             <CardDescription>

@@ -14,22 +14,22 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 const features = [
   {
-    icon: <Award className="h-8 w-8 text-accent" />,
+    icon: <Award className="h-8 w-8 text-primary" />,
     title: 'Gamified Learning',
     description: 'Earn XP, level up, and collect badges. Turn studying into a rewarding adventure.',
   },
   {
-    icon: <Book className="h-8 w-8 text-accent" />,
+    icon: <Book className="h-8 w-8 text-primary" />,
     title: 'Flashcard Mastery',
     description: 'Optimize learning with spaced repetition. Remember more, in less time.',
   },
   {
-    icon: <BrainCircuit className="h-8 w-8 text-accent" />,
+    icon: <BrainCircuit className="h-8 w-8 text-primary" />,
     title: 'AI-Powered Tools',
     description: 'Convert notes to audio with text-to-speech and get smart summaries.',
   },
   {
-    icon: <CalendarCheck className="h-8 w-8 text-accent" />,
+    icon: <CalendarCheck className="h-8 w-8 text-primary" />,
     title: 'Intelligent Planner',
     description: 'Manage tasks, notes, and deadlines in one integrated dashboard.',
   },
