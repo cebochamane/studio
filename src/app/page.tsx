@@ -44,7 +44,7 @@ export default function Home() {
         <Link href="/" className="flex items-center gap-2">
           <Sparkles className="h-7 w-7 text-primary" />
           <span className="font-headline text-2xl font-bold text-foreground">
-            StudyVerse
+            Uhambo
           </span>
         </Link>
         <nav className="flex items-center gap-4">
@@ -66,7 +66,7 @@ export default function Home() {
               Unlock Your Learning Potential
             </h1>
             <p className="mt-6 text-lg text-muted-foreground md:text-xl">
-              StudyVerse is the all-in-one platform to organize your studies,
+              Uhambo is the all-in-one platform to organize your studies,
               master subjects with AI-powered tools, and make learning fun.
             </p>
             <Button size="lg" className="mt-8" asChild>
@@ -109,7 +109,7 @@ export default function Home() {
               A smarter way to study.
             </h2>
             <p className="mt-4 text-lg text-muted-foreground">
-              From intelligent scheduling to AI-driven flashcards, StudyVerse provides the tools you need to succeed academically and stay motivated. Stop juggling apps and start learning effectively.
+              From intelligent scheduling to AI-driven flashcards, Uhambo provides the tools you need to succeed academically and stay motivated. Stop juggling apps and start learning effectively.
             </p>
             <Button size="lg" className="mt-6" asChild>
               <Link href="/dashboard">Explore Dashboard</Link>
@@ -123,11 +123,11 @@ export default function Home() {
           <div className="flex items-center gap-2">
             <Sparkles className="h-6 w-6 text-primary" />
             <span className="font-headline text-xl font-bold text-foreground">
-              StudyVerse
+              Uhambo
             </span>
           </div>
           <p className="mt-4 text-sm text-muted-foreground md:mt-0">
-            © {new Date().getFullYear()} StudyVerse. All rights reserved.
+            © {new Date().getFullYear()} Uhambo. All rights reserved.
           </p>
         </div>
       </footer>
