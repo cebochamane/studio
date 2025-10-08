@@ -3,7 +3,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
-import { Sparkles } from 'lucide-react';
 import {
   Sidebar,
   SidebarContent,
@@ -18,6 +17,7 @@ import { Progress } from '@/components/ui/progress';
 import { navLinks, user } from '@/lib/data';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { cn } from '@/lib/utils';
+import { UhamboLogo } from '@/components/uhambo-logo';
 
 export function AppSidebar() {
   const pathname = usePathname();
@@ -28,7 +28,7 @@ export function AppSidebar() {
     <Sidebar>
       <SidebarHeader>
         <Link href="/" className="flex items-center gap-2">
-          <Sparkles className="h-7 w-7 text-primary" />
+          <UhamboLogo className="h-8 w-auto text-sidebar-primary" />
           <span className="font-headline text-2xl font-bold text-sidebar-foreground">
             Uhambo
           </span>

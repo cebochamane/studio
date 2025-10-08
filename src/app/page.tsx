@@ -5,12 +5,12 @@ import {
   BrainCircuit,
   CalendarCheck,
   ChevronRight,
-  Sparkles,
   Award,
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { UhamboLogo } from '@/components/uhambo-logo';
 
 const features = [
   {
@@ -42,7 +42,7 @@ export default function Home() {
     <div className="flex min-h-screen flex-col bg-background">
       <header className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Link href="/" className="flex items-center gap-2">
-          <Sparkles className="h-7 w-7 text-primary" />
+          <UhamboLogo className="h-8 w-auto text-foreground" />
           <span className="font-headline text-2xl font-bold text-foreground">
             Uhambo
           </span>
@@ -121,7 +121,7 @@ export default function Home() {
       <footer className="bg-muted/30 py-8">
         <div className="container mx-auto flex flex-col items-center justify-between px-4 md:flex-row md:px-6">
           <div className="flex items-center gap-2">
-            <Sparkles className="h-6 w-6 text-primary" />
+            <UhamboLogo className="h-7 w-auto text-foreground" />
             <span className="font-headline text-xl font-bold text-foreground">
               Uhambo
             </span>

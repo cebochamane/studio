@@ -19,8 +19,9 @@ import {
 } from '@/components/ui/select';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { Sparkles, Trophy, Globe, MapPin } from 'lucide-react';
+import { Trophy, Globe, MapPin } from 'lucide-react';
 import { leaderboardData, user as currentUser } from '@/lib/data';
+import { UhamboLogo } from '@/components/uhambo-logo';
 
 export default function LeaderboardPage() {
   const [selectedCountry, setSelectedCountry] = useState<string>('South Africa');
@@ -47,7 +48,7 @@ export default function LeaderboardPage() {
     <div className="min-h-screen bg-background">
        <header className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Link href="/" className="flex items-center gap-2">
-          <Sparkles className="h-7 w-7 text-primary" />
+          <UhamboLogo className="h-8 w-auto text-primary" />
           <span className="font-headline text-2xl font-bold text-foreground">
             Uhambo
           </span>
