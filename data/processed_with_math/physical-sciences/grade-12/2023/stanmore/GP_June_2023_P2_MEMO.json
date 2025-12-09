@@ -1,0 +1,3516 @@
+{
+  "file": "physical-sciences\\grade-12\\2023\\stanmore\\GP_June_2023_P2_MEMO.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": " \nPlease turn over \n \n \n \nJUNE EXAMINATION \nGRADE 12 \n \n2023 \n \n \n \nPHYSICAL SCIENCES: (CHEMISTRY) \n \n(PAPER 2) \n \n \n \nTIME: \n3 hours \n \n \n \n \nMARKS: 150 \n \n \n12 pages and 2 data sheets \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "PHYSICAL SCIENCES: CHEMISTRY \n(PAPER 2) \n \nGR12 0623 \n2 \n \nPlease turn over \n \nINSTRUCTIONS AND INFORMATION \n \n \n \n \n1. \nWrite your name on your ANSWER BOOK.  \n \n \n \n \n2. \nThis question paper consists of 7 questions. Answer ALL the questions in the \nANSWER BOOK. \n \n \n \n \n3. \nStart the answers to each question on a NEW page.  \n \n \n \n \n4. \nNumber the answers correctly according to the numbering system used in this \nquestion paper.  \n \n \n \n \n5. \nLeave ONE line open between sub-questions, for example, between \nQUESTION 2.1 and QUESTION 2.2.  \n \n \n \n \n6. \nYou may use a non-programmable calculator. \n \n \n \n \n7. \nYou may use appropriate mathematical instruments. \n \n \n \n \n8. \nYou are advised to use the attached DATA SHEETS. \n \n \n \n \n9. \nShow ALL formulae and substitutions in ALL calculations. \n \n \n \n \n10. \nRound-off your final numerical answers to TWO decimal places. \n \n \n \n \n11. \nGive brief discussions, et cetera where required. \n \n \n \n \n12. \nWrite neatly and legibly. \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "Leave ONE line open between sub-questions, for example, between ",
+          "bbox": [
+            78.02400207519531,
+            266.6300048828125,
+            443.51007080078125,
+            280.0099792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "You may use a non-programmable calculator. ",
+          "bbox": [
+            78.02400207519531,
+            308.030029296875,
+            324.2860107421875,
+            321.4100036621094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Round-off your final numerical answers to TWO decimal places. ",
+          "bbox": [
+            78.02400207519531,
+            419.0500183105469,
+            420.3160095214844,
+            432.42999267578125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "PHYSICAL SCIENCES: CHEMISTRY \n(PAPER 2) \n \nGR12 0623 \n3 \n \n \nPlease turn over \n \nQUESTION 1: MULTIPLE-CHOICE QUESTIONS \n \n \n \nVarious options are given as possible answers to the following questions. Each \nquestion has only correct answer. Write only the letter (A – D) next to the question \nnumbers (1.1 to 1.10) in the ANSWER BOOK, e.g. 1.11 D. \n \n \n \n \n1.1 \nThe compound with the hydroxyl group is … \n \n \n \n \n \n \nA \nNaOH. \n \n \nB \nCH3COOH. \n \n \nC \nCH3CH2OH. \n \n \nD \nCH3CHO. \n(2) \n \n \n \n1.2 \nWhich of the following compounds represents the first member of the ketones? \n \n \n \n \n \n \nA \nHCHO \n \n \nB \nCH3OH \n \n \nC \nCH3COCH3 \n \n \nD \nCH3CH2COOH \n(2) \n \n \n \n1.3 \nWhich of the following compounds has the highest boiling point? \n \n \n \n \n \n \nA \nCH3CH3 \n \n \nB \nCH3(CH2)4CH3 \n \n \nC \nCH3CH2CH2CH3 \n \n \nD \nCH3CH2CH2CH2CH3 \n(2) \n \n \n \n1.4 \nWhen CH3CH3 is converted to CH2=CH2, the type of reaction is … \n \n \n \n \n \nA \ndehydration. \n \n \nB \ndehalogenation. \n \n \nC \nsubstitution. \n \n \nD \ndehydrogenation. \n(2) \n \n \n1.5 \nWhich of the following changes will increase the rate of production of H2(g) in the \nreaction given below? \n \n \n \n \n \nMg(s) + H2SO4(aq) → MgSO4(aq) + H2(g) \n \n \n \n \n \n \nA \nIncrease the pressure by decreasing the volume. \n \n \nB \nAdd water to the reaction mixture. \n \n \nC \nIncrease the volume of the H2SO4(aq). \n \n \nD \nIncrease the concentration of the H2SO4(aq). \n(2) \n \n \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "QUESTION 1: MULTIPLE-CHOICE QUESTIONS",
+          "bbox": [
+            48.0,
+            100.39994812011719,
+            312.6859436035156,
+            113.77994537353516
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "=CH",
+          "bbox": [
+            267.1700134277344,
+            473.04998779296875,
+            291.4580078125,
+            486.4299621582031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Mg(s) + H",
+          "bbox": [
+            164.4199981689453,
+            612.0399780273438,
+            217.3280029296875,
+            625.4199829101562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "(aq) + H",
+          "bbox": [
+            322.1499938964844,
+            612.0399780273438,
+            365.8179931640625,
+            625.4199829101562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "PHYSICAL SCIENCES: CHEMISTRY \n(PAPER 2) \n \nGR12 0623 \n4 \n \n \nPlease turn over \n1.6 \nConsider the following reversible reaction: \n \n \n \n \n \n3 Y2(g) ⇌ 2 Y3(g)    ΔH = -80 kJ \n \n \n \n \n \nIf the activation energy for the reverse reaction is 180 kJ, then the activation \nenergy for the forward reaction is … \n \n \n \n \n \n \nA \n– 80 kJ. \n \n \nB \n80 kJ. \n \n \nC \n100 kJ. \n \n \nD \n180 kJ. \n(2) \n \n \n \n1.7 \nConsider the gas phase equilibrium system represented by the following \nequation: \n \n \n \n \n \n2 H2O (g) ⇌ 2 H2 (g) + O2 (g)                   ∆H>0 \n \n \n \n \n \nWhich of the following changes will DECREASE the equilibrium amount of H2O? \n \n \n \n \n \n \nA \nDecreasing the volume of the container at constant temperature \n \n \nB \nAdding more oxygen \n \n \nC \nAdding a catalyst \n \n \nD \nIncreasing the temperature at constant pressure \n(2) \n \n \n \n \n1.8 \nThe following equilibrium constant expression is given for a hypothetical \nreaction: \n \n \n \n \n \n \nKc = \n5\n2\n8\n3\n3\n2\n4\n2\n]\n][Z\nY\n[X\n]\n[XZ\nZ]\n[Y\n \n \n \n \n \n \nFor which of the following reactions is the above expression of Kc correct? \n \n \n \n \n \n \nA \nX3Y8 (g) + 5Z2(g) ⇌ 4Y2Z(g) + 3XZ2 (g) \n \n \nB \n4Y2Z (g) + 3XZ2 (g) ⇌ X3Y8 (g) + 5Z2 (g) \n \n \nC \n2X3Y8 (g) + 7Z2 (g) ⇌ 6XZ2 (g) + 8Y2Z (g) \n \n \nD \nX3Y8 (g) + 5Z2 (g) ⇌ 3Y2Z (g) + 4XZ2 (g) \n(2) \n \n \n \n1.9 \nHPO42- can act as an ampholyte. In which of the following reactions does  \nHPO42- act as a Brønsted-Lowry acid? \n \n \n \n \n \n \nA \nHPO42- + H+ → H2PO41- \n \n \nB \nHPO42- + HPO42- → 2HPO42- \n \n \nC \nHPO42- + H2O → PO43- + H3O+ \n \n \nD \nHPO42- + H2O → H2PO41- + OH1- \n(2) \n \n \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "(g)    ΔH = -80 kJ ",
+          "bbox": [
+            290.3299865722656,
+            114.55998229980469,
+            384.7659912109375,
+            127.93997955322266
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " (g) + O",
+          "bbox": [
+            264.6499938964844,
+            294.22998046875,
+            305.65399169921875,
+            307.6099548339844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " (g)                   ∆H>0 ",
+          "bbox": [
+            310.1300048828125,
+            294.22998046875,
+            424.6059875488281,
+            307.6099548339844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "=",
+          "bbox": [
+            222.41000366210938,
+            469.8580017089844,
+            229.17800903320312,
+            483.1419982910156
+          ],
+          "font": "TimesNewRomanPSMT",
+          "size": 12.0
+        },
+        {
+          "text": " (g) + 5Z",
+          "bbox": [
+            143.66000366210938,
+            537.489990234375,
+            189.37998962402344,
+            550.8699951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Z(g) + 3XZ",
+          "bbox": [
+            244.3699951171875,
+            537.489990234375,
+            301.9579772949219,
+            550.8699951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Z (g) + 3XZ",
+          "bbox": [
+            137.89999389648438,
+            551.530029296875,
+            198.8599853515625,
+            564.9100341796875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " (g) + 5Z",
+          "bbox": [
+            262.9700012207031,
+            551.530029296875,
+            308.6899719238281,
+            564.9100341796875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " (g) + 7Z",
+          "bbox": [
+            150.25999450683594,
+            565.6900024414062,
+            195.96798706054688,
+            579.0700073242188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " (g) + 8Y",
+          "bbox": [
+            261.6499938964844,
+            565.6900024414062,
+            308.0419921875,
+            579.0700073242188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " (g) + 5Z",
+          "bbox": [
+            143.66000366210938,
+            579.72998046875,
+            189.37998962402344,
+            593.1099853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Z (g) + 4XZ",
+          "bbox": [
+            247.61000061035156,
+            579.72998046875,
+            308.5580139160156,
+            593.1099853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "2-",
+          "bbox": [
+            113.9000015258789,
+            606.8338012695312,
+            121.01731872558594,
+            615.7984008789062
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "2-",
+          "bbox": [
+            113.9000015258789,
+            620.6637573242188,
+            121.01731872558594,
+            629.6283569335938
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " act as a Brønsted-Lowry acid? ",
+          "bbox": [
+            120.9800033569336,
+            621.0399780273438,
+            289.70599365234375,
+            634.4199829101562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "2- ",
+          "bbox": [
+            147.6199951171875,
+            648.2637939453125,
+            156.93511962890625,
+            657.2283935546875
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "+ H",
+          "bbox": [
+            156.97999572753906,
+            648.6400146484375,
+            175.9399871826172,
+            662.02001953125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            175.94000244140625,
+            648.2637939453125,
+            180.63536071777344,
+            657.2283935546875
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "1-",
+          "bbox": [
+            234.2899932861328,
+            648.2637939453125,
+            241.28732299804688,
+            657.2283935546875
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "2-",
+          "bbox": [
+            147.6199951171875,
+            662.0637817382812,
+            154.73731994628906,
+            671.0283813476562
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " + HPO",
+          "bbox": [
+            154.6999969482422,
+            662.4400024414062,
+            194.3839874267578,
+            675.8200073242188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "2-",
+          "bbox": [
+            198.88999938964844,
+            662.0637817382812,
+            206.00732421875,
+            671.0283813476562
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "2-",
+          "bbox": [
+            261.7699890136719,
+            662.0637817382812,
+            268.8872985839844,
+            671.0283813476562
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "2-",
+          "bbox": [
+            147.6199951171875,
+            675.8638305664062,
+            154.73731994628906,
+            684.8284301757812
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " + H",
+          "bbox": [
+            154.6999969482422,
+            676.239990234375,
+            177.01998901367188,
+            689.6199951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "3-",
+          "bbox": [
+            231.41000366210938,
+            675.8638305664062,
+            238.52732849121094,
+            684.8284301757812
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " + H",
+          "bbox": [
+            238.49000549316406,
+            676.239990234375,
+            260.80999755859375,
+            689.6199951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            274.6099853515625,
+            675.8638305664062,
+            279.30535888671875,
+            684.8284301757812
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "2-",
+          "bbox": [
+            147.6199951171875,
+            689.6637573242188,
+            154.73731994628906,
+            698.6283569335938
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " + H",
+          "bbox": [
+            154.6999969482422,
+            690.0399780273438,
+            177.01998901367188,
+            703.4199829101562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "1-",
+          "bbox": [
+            244.49000549316406,
+            689.6637573242188,
+            251.60731506347656,
+            698.6283569335938
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " + OH",
+          "bbox": [
+            251.57000732421875,
+            690.0399780273438,
+            283.2619934082031,
+            703.4199829101562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "1-",
+          "bbox": [
+            283.25,
+            689.6637573242188,
+            290.3673095703125,
+            698.6283569335938
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "PHYSICAL SCIENCES: CHEMISTRY \n(PAPER 2) \n \nGR12 0623 \n5 \n \n \nPlease turn over \n \n1.10 Which of the following weak acids, each of concentration 0,1 mol∙dm-3, has the \nlowest H3O+(aq) concentration? \n \n \n \n \n \n \nACID \nKa VALUE \n \n \n \nA \nH2SO3(aq) \n1,2 x 10-2 \n \n \n \nB \nH2CO3(aq) \n4,2 x 10-7 \n \n \n \nC \n(COOH)2(aq) \n5,6 x 10-2 \n \n \n \nD \nH2S(aq) \n1,0 x 10-7 \n \n(2) \n \n \n \n[20] \n \n \nQUESTION 2 (Start on a new page.) \n \n \n \n \nThe letters A to F in the table below represent six organic compounds. \n \n \nA \n \nC\nC\nC\nC\nC\nC\nC\nC\nH\nH\nH\nH\nH\nH\nH\nH\nH\nH\nH\nH\nH\nH\nH\nH\nH\nH\n \n \nB \n \nC\nH3\nC\nC\nC\nC\nCH2\nCH2\nH\nH\nH\nH\nH\nH\nC\nH3\nC \n                  C3H7Cℓ \nD  \n            Propanoic acid \n \nE \n                Pentanal \n \nF \nCnH2nO2 \n \n2.1 \nDefine the term unsaturated hydrocarbon. \n(2) \n \n \n \n2.2 \nConsider the unsaturated hydrocarbon in the table. \n \n \n \n \n \n \n2.2.1 \nWrite down the letter of this compound.  \n(1) \n \n \n \n \n \n2.2.2 \nThe compound is passed through bromine water Br2(aq) in a test tube, at \nroom temperature. State an observable change in the test tube. \n(2) \n \n \n \n2.3 \nWrite down: \n \n \n \n \n \n \n2.3.1 \nThe IUPAC name of compound B \n(2) \n \n \n \n \n \n2.3.2 \nThe STRUCTURAL FORMULA of compound E \n(2) \n \n \n \n \n \n2.3.3 \nThe NAME of the functional group of compound E \n(1) \n \n \n \n \n \n2.3.4 \nThe homologous series that is a functional isomer of compound D \n(1) \n \n \n \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "1.10 Which of the following weak acids, each of concentration 0,1 mol∙dm",
+          "bbox": [
+            48.0,
+            100.39994812011719,
+            446.7840270996094,
+            113.77994537353516
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-3",
+          "bbox": [
+            447.1000061035156,
+            100.02378845214844,
+            454.2102355957031,
+            108.98838806152344
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "+",
+          "bbox": [
+            143.17999267578125,
+            113.82377624511719,
+            147.87535095214844,
+            122.78837585449219
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-2 ",
+          "bbox": [
+            306.4100036621094,
+            156.1837615966797,
+            315.6251220703125,
+            165.1483612060547
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-7 ",
+          "bbox": [
+            306.4100036621094,
+            170.4637908935547,
+            315.6251220703125,
+            179.4283905029297
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-2 ",
+          "bbox": [
+            306.4100036621094,
+            184.86375427246094,
+            315.6251220703125,
+            193.82835388183594
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-7",
+          "bbox": [
+            306.4100036621094,
+            199.14378356933594,
+            313.5202331542969,
+            208.10838317871094
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "PHYSICAL SCIENCES: CHEMISTRY \n(PAPER 2) \n \nGR12 0623 \n6 \n \n \nPlease turn over \n \n2.4 \nCompound A is an alkane. Write down: \n \n \n \n \n \n \n2.4.1 \nThe GENERAL FORMULA for alkanes \n(1) \n \n \n \n \n \n2.4.2 \nThe MOLECULAR FORMULAE for each of the two products obtained \nduring the complete combustion of compound A \n(2) \n \n \n \n \n2.5 \nCompound C is a primary haloalkane. \n \n \n \n \n \n \n2.5.1 \nDefine the term primary haloalkane. \n(2) \n \n \n \n \n \n2.5.2 \nWrite down the STRUCTURAL FORMULA and IUPAC name of an \nISOMER of compound C. \n(2) \n \n \n \n \n \n2.5.3 \nClassify the isomer in QUESTION 2.5.2 as CHAIN, POSITIONAL or \nFUNCTIONAL. \n(1) \n \n \n \n \n2.6 \nA chemical analysis of compound F shows that it has the following percentage \ncomposition:  \n \nx% carbon (C), y% hydrogen (H) and 12,5% oxygen (O). \n \nUse a calculation to determine the value of x. \n(4) \n \n \n \n[23] \n \n \nQUESTION 3 (Start on a new page.) \n \n \n \nHaloalkanes play an important role in the chemical industry. Haloalkanes can be made \nfrom alcohols. \n \nThe following tables can be used to compare the boiling points of some haloalkanes: \n \n \n \n \n \n \nTable 1 \n \nCompound \nFormula \nBoiling point (ºC) \nA \nchloromethane \nCH3Cℓ \n-24,1 \nB \ndichloromethane \nCH2Cℓ2 \n40,1 \nC \ntrichloromethane \nCHCℓ3 \n61,8 \nD \ntetrachloromethane \nCCℓ4 \n76,6 \n \n \nTable 2 \n \nCompound \nFormula \nBoiling point (ºC) \nE \nfluoromethane \nCH3F \n-78,4 \nF \nmethanal \nCH2O \n-19 \nG \nmethanol \nCH3OH \n64,7 \nH \nmethanoic acid \nCH2O2 \n110,8 \n \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "-24,1 ",
+          "bbox": [
+            401.3500061035156,
+            576.25,
+            432.0459899902344,
+            589.6300048828125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-78,4 ",
+          "bbox": [
+            401.3500061035156,
+            705.760009765625,
+            432.0459899902344,
+            719.1400146484375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-19 ",
+          "bbox": [
+            406.2699890136719,
+            726.1599731445312,
+            427.0060119628906,
+            739.5399780273438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "PHYSICAL SCIENCES: CHEMISTRY \n(PAPER 2) \n \nGR12 0623 \n7 \n \n \nPlease turn over \n \nUse the information given in the tables above to answer QUESTIONS 3.1 to 3.6 below. \n \n \n \n \n3.1 \nDefine the term boiling point. \n(2) \n \n \n \n3.2 \nWrite down the formula of TWO haloalkanes that are the most dangerous at  \n25 ºC. Give a reason for the answer. \n(3) \n \n \n \n \n3.3 \nDescribe the trend in boiling point illustrated by Table 2. Explain this trend. \n(4) \n \n \n \n3.4 \nConsider Table 1. \n \n \n \n \n \n \n3.4.1 \nWhat is the relationship between the number of chlorine atoms and the \nboiling point? \n(2) \n \n \n \n \n \n3.4.2 \nExplain the difference in boiling point between chloromethane and \ntetrachloromethane by referring to the intermolecular force and energy.  \n(3) \n \n \n \n \n \n3.4.3 \nState TWO factors that should be kept constant in this investigation to \nmake it a fair test. \n(2) \n \n \n \n \n3.5 \nDefine the term vapour pressure. \n(2) \n \n \n \n3.6 \nConsider the compounds of methanol and methanoic acid in Table 2. \n \n \n \n \n \n \n3.6.1 \nWhich ONE of these two compounds will have the lower vapour pressure? \n(1) \n \n \n \n \n \n3.6.2 \nExplain the answer to QUESTION 3.6.1. \n(3) \n \n \n \n[22] \n \n \nQUESTION 4 (Start on a new page.) \n \n \n \n \n4.1 \nA group of Grade 12 learners is in a school laboratory preparing an organic \ncompound with the distinct smell of pineapple. They use ethanol and propanoic \nacid. The balanced chemical equation for this reaction is: \n \n \n \n \n \nC2H6O + C3H6O2 → C5H10O2 + H2O \n \n \n \n \n \n4.1.1 \nWhat type of reaction takes place? \n(1) \n \n \n \n \n \n4.1.2 \nName ONE precaution that needs to be taken when heating the alcohol. \n(1) \n \n \n \n \n \n4.1.3 \nWrite down the IUPAC name of the organic compound that is formed. \n(2) \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "O + C",
+          "bbox": [
+            228.77000427246094,
+            583.4500122070312,
+            260.43798828125,
+            596.8300170898438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " + H",
+          "bbox": [
+            355.0299987792969,
+            583.4500122070312,
+            377.3500061035156,
+            596.8300170898438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "PHYSICAL SCIENCES: CHEMISTRY \n(PAPER 2) \n \nGR12 0623 \n8 \n \n \nPlease turn over \n \n \n4.1.4 \nWhen 50 g of impure ethanol fully reacts with excess propanoic acid, it \nproduces 68,88 g C5H10O2. Calculate the percentage purity of the \nethanol. \n(5) \n \n \n \n \n4.2 \nProp-1-ene, an UNSATURATED hydrocarbon, and compound X, a SATURATED \nhydrocarbon, react with chlorine, as represented by the incomplete equations \nbelow. \n \n \n \n \n \n \nReaction I: Prop-1-ene    +    C2      __________________ \n \n \n \n \n \n \nReaction II: X   +    C2        2–chlorobutane    +    Y \n \n \n \n \n \n4.2.1 \nWhat type of reaction (ELIMINATION, ADDITION or SUBSTITUTION) \ntakes place in Reaction I and Reaction II? \n(2) \n \n \n \n \n \n4.2.2 \nWrite down the STRUCTURAL FORMULA and NAME of the product \nformed in Reaction I. \n(2) \n \n \n \n \n \n4.2.3 \nList the reaction condition necessary for Reaction II to take place. \n(1) \n \n \n \n \n \n4.2.4 \nWrite down the IUPAC name for reactant X. \n(1) \n \n \n \n \n \n4.2.5 \nWrite down the NAME or FORMULA of product Y. \n(1) \n \n \n \n \n4.3 \nConsider the organic compound of 2-chlorobutane. This compound can either \nundergo elimination or substitution reactions in the presence of a strong base \nsuch as sodium hydroxide. \n \n \n \n \n \n4.3.1 \nWhich reaction will preferably take place when 2-chlorobutane is heated \nin the presence of CONCENTRATED sodium hydroxide in ethanol. Write \ndown only SUBSTITUTION or ELIMINATION. \n(1) \n \n \n \n \n4.3.2 \nWrite down the IUPAC name of the major organic compound formed in \nQUESTION 4.3.1. \n(2) \n \n \n \n \n \n4.3.3 \nUse structural formulae to write down a balanced equation for the \nreaction that takes place when 2-chlorobutane reacts with a DILUTE \nsodium hydroxide solution. \n(4) \n \n \n \n \n \n4.3.4 \nWrite down the name of the type of substitution reaction that takes place \nin QUESTION 4.3.3. \n(1) \n \n \n \n[24] \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "Prop-1-ene, an UNSATURATED hydrocarbon, and compound ",
+          "bbox": [
+            81.74400329589844,
+            155.59996032714844,
+            414.488037109375,
+            168.97996520996094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Prop-1-ene    +    C",
+          "bbox": [
+            179.05999755859375,
+            210.9199676513672,
+            292.27398681640625,
+            224.2999725341797
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " +    C",
+          "bbox": [
+            204.52999877929688,
+            238.52000427246094,
+            236.95399475097656,
+            251.90000915527344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "    2–chlorobutane    +    ",
+          "bbox": [
+            271.6099853515625,
+            238.52000427246094,
+            401.3260192871094,
+            251.90000915527344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Consider the organic compound of 2-chlorobutane. This compound can either ",
+          "bbox": [
+            81.74400329589844,
+            431.6499938964844,
+            496.67010498046875,
+            445.02996826171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Which reaction will preferably take place when 2-chlorobutane is heated ",
+          "bbox": [
+            124.22000122070312,
+            486.8500061035156,
+            509.1100158691406,
+            500.22998046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "reaction that takes place when 2-chlorobutane reacts with a DILUTE ",
+          "bbox": [
+            125.41999816894531,
+            600.010009765625,
+            490.9219665527344,
+            613.3900146484375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "PHYSICAL SCIENCES: CHEMISTRY \n(PAPER 2) \n \nGR12 0623 \n9 \n \n \nPlease turn over \n \nQUESTION 5 (Start on a new page.) \n \n \n \nA group of learners uses the reaction of magnesium ribbon with dilute hydrochloric acid \nto investigate factors that influence reaction rate. The balanced equation for the \nreaction is: \n \n \n \nMg(s) + 2HCℓ(aq) → MgCℓ2(aq) + H2(g)                        ΔH < 0 \n \n \n \nThe hydrogen gas produced in the reaction was collected as shown in the diagram. \n \n \n \n \n5.1 \nIs the above reaction EXOTHERMIC or ENDOTHERMIC? Give a reason for the \nanswer. \n(2) \n \n \n \n5.2 \nDescribe the method used to collect the hydrogen gas. \n(1) \n \n \n \n5.3 \nIn one of the experiments, 5 g magnesium ribbon was added to the hydrochloric \nacid solution. \n \n \n \n \n \n \n5.3.1 \nIf the average reaction rate is 7,5 x 10-4 mol∙s-1, calculate the VOLUME \n(in cm3) of dilute hydrochloric acid USED UP in 1 minute if the solution \nhas a concentration of 1,5 mol∙dm-3. \n(5) \n \n \n \n \n \n \n \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "Mg(s) + 2HCℓ(aq) → MgCℓ",
+          "bbox": [
+            116.18000030517578,
+            183.1999969482422,
+            257.53997802734375,
+            196.5800018310547
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "(aq) + H",
+          "bbox": [
+            262.1300048828125,
+            183.1999969482422,
+            305.69000244140625,
+            196.5800018310547
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-4",
+          "bbox": [
+            325.8699951171875,
+            565.0737915039062,
+            332.9802551269531,
+            574.0383911132812
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " mol∙s",
+          "bbox": [
+            332.95001220703125,
+            565.449951171875,
+            364.96600341796875,
+            578.8299560546875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            364.989990234375,
+            565.0737915039062,
+            371.9802551269531,
+            574.0383911132812
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "has a concentration of 1,5 mol∙dm",
+          "bbox": [
+            124.22000122070312,
+            593.0499877929688,
+            304.9279479980469,
+            606.4299926757812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-3",
+          "bbox": [
+            305.2099914550781,
+            592.6737670898438,
+            312.32025146484375,
+            601.6383666992188
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "PHYSICAL SCIENCES: CHEMISTRY \n(PAPER 2) \n \nGR12 0623 \n10 \n \n \nPlease turn over \n \n \nThe concentration of the acid used as a function of time in this experiment is \nrepresented by the graph below.  \n(The graph is NOT drawn to scale.) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n5.3.2 \nHow does the rate of the reaction change between t1 and t2? \nOnly write INCREASES, DECREASES or NO CHANGE. \n(1) \n \n \n \n \n \n5.3.3 \nExplain the answer to QUESTION 5.3.2 by making use of the collision \ntheory. \n(3) \n \n \n \n \n \n5.3.4 \nExplain the shape of the graph and what happened after t3. \n(2) \n \n \n \n \n5.4 \nThe following Maxwell-Boltzmann distribution graph was obtained at a low \ntemperature. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n5.4.1 \nCopy the graph given above in your ANSWER BOOK. Use a dotted line \nand indicate on the graph how this distribution would change at a \nHIGHER TEMPERATURE. \n(3) \n \n \n \n \n5.4.2 \nA catalyst was added to the reaction. Refer to the graph to explain \nFULLY how the catalyst affects the rate of the reaction. \n(3) \n \n \n \n[20] \n \n \nConcentration mol.dm–3 \n0 \nt1 \nt2 \nt3 \nTime (s) \nNumber of molecules \nLow temperature \nMolecular (kinetic) energy \nEA \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "The following Maxwell-Boltzmann distribution graph was obtained at a low ",
+          "bbox": [
+            81.74400329589844,
+            441.25,
+            477.2060546875,
+            454.6299743652344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "PHYSICAL SCIENCES: CHEMISTRY \n(PAPER 2) \n \nGR12 0623 \n11 \n \n \nPlease turn over \nQUESTION 6 (Start on a new page.) \n \n \n \n \nDuring the industrial preparation of ammonia, nitrogen gas and hydrogen gas react in a \nclosed container until the following equilibrium is established at a constant temperature \nof 472 °C. \n \n \n \nN2(g) + 3H2(g) ⇌ 2NH3(g)          ∆H = - 92kJ∙mol-1 \n \n \n \n \n6.1 \nState Le Chatelier’s Principle. \n(2) \n \n \n \n6.2 \nAfter equilibrium has been established, the temperature remained constant. \nExplain this observation.          \n(2) \n \n \n \n6.3 \nA catalyst is now added. How will this affect the equilibrium? Write only \nINCREASES, DECREASES or NO EFFECT.  \n(1) \n \n \n \n \n6.4 \nThe temperature is increased to 672°C.  \n \n \n \n \n \nUse Le Chatelier’s Principle to explain what will happen to the concentration of \nthe ammonia. \n(3) \n \n \n \n \n6.5 \nThe equilibrium constant (Kc) for this reaction is 4,96 at the original temperature \nof 472 °C.  \n \nThe volume of the container is 0,5 dm3. The equilibrium concentrations are: \n[NH3] = 0,28 mol∙dm-3 and [H2] = 0,16 mol∙dm-3 respectively. \n \nCalculate the concentration of nitrogen gas at equilibrium. \n(3) \n \n \n \n \n6.6 \nCalculate the initial mass of nitrogen that was used. \n(7) \n \n \n[18] \n \n \nQUESTION 7 (Start on a new page.) \n \n \n \n \n7.1 \nDefine an acid according to the Brønsted-Lowry theory. \n(2) \n \n \n \n7.2 \nThe table below shows the ionisation constants (Ka) of two acids of equal \nconcentrations. \n \n \n \n \n \n \nNAME \nFORMULA \nKa \nSulfuric acid \nH2SO4 \n1,0 x 103 \nSulfurous acid \nH2SO3 \n1,54 x 10-2 \n \n \n \n \n \n7.2.1 \nWhich ONE of these acids will have a higher electric conductivity?  \nGive a reason for the answer. \n(2) \n \n \n \n \n \n7.2.2 \nMake use of a chemical reaction to show the ionisation of sulfuric acid in \nwater. \n(3) \n \n \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "(g) + 3H",
+          "bbox": [
+            161.5399932861328,
+            169.75999450683594,
+            205.2319793701172,
+            183.13999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "(g)          ∆H = - 92kJ∙mol",
+          "bbox": [
+            269.57000732421875,
+            169.75999450683594,
+            402.7660217285156,
+            183.13999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            402.7900085449219,
+            169.38377380371094,
+            409.9002380371094,
+            178.34837341308594
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "] = 0,28 mol∙dm",
+          "bbox": [
+            108.5,
+            431.8899841308594,
+            191.52798461914062,
+            445.26995849609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-3",
+          "bbox": [
+            191.69000244140625,
+            431.4937744140625,
+            198.8002471923828,
+            440.4583740234375
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "] = 0,16 mol∙dm",
+          "bbox": [
+            241.85000610351562,
+            431.8899841308594,
+            324.7460021972656,
+            445.26995849609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-3",
+          "bbox": [
+            324.9100036621094,
+            431.4937744140625,
+            332.0202331542969,
+            440.4583740234375
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " according to the Brønsted-Lowry theory. ",
+          "bbox": [
+            158.5399932861328,
+            555.969970703125,
+            378.64599609375,
+            569.3499755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-2",
+          "bbox": [
+            409.6300048828125,
+            661.2238159179688,
+            416.740234375,
+            670.1884155273438
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "PHYSICAL SCIENCES: CHEMISTRY \n(PAPER 2) \n \nGR12 0623 \n12 \n \n \nEND \n \n7.3 \nA standard solution of sulfuric acid, H2SO4, with a pH of 0,22 was titrated against \na potassium hydroxide, KOH, solution with an unknown concentration. The \nbalanced equation for the reaction is: \n \n \n \n \n \n2 KOH (aq) + H2SO4 (aq) → K2SO4 (aq) + 2 H2O (ℓ) \n \n \n \n \n \n7.3.1 \nDefine the term standard solution. \n(2) \n \n \n \n \n \n7.3.2 \nCalculate the concentration of the hydroxide ions in the standard \nsolution of sulphuric acid at 25 ⁰C. \n(5) \n \n \n \n \n \n7.3.3 \n20 cm3 of H2SO4 neutralises exactly 30 cm3 of KOH. Calculate the \nconcentration of the potassium hydroxide solution. \n(5) \n \n \n \n \n7.4 \nAn aqueous solution of ammonium sulphate ((NH4)2SO4) was mixed in a beaker. \nA few drops of bromothymol blue were added to the solution.  \n \n \n \n \n \n7.4.1 \nWhat is the expected colour? \n(1) \n \n \n \n \n \n7.4.2 \nExplain the answer to QUESTION 7.4.1 by using a HYDROLYSIS \nreaction. \n(3) \n \n \n[23] \n \n \n \n \nTOTAL:  150 \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "2 KOH (aq) + H",
+          "bbox": [
+            160.4600067138672,
+            154.99998474121094,
+            243.4759979248047,
+            168.37998962402344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " (aq) + 2 H",
+          "bbox": [
+            347.4700012207031,
+            154.99998474121094,
+            404.3619689941406,
+            168.37998962402344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "PHYSICAL SCIENCES: CHEMISTRY \n(PAPER 2)  \nGR12 0623 \n2 \n \n \nDATA FOR PHYSICAL SCIENCES GRADE 12 \nPAPER 2 (CHEMISTRY) \n \nGEGEWENS VIR FISIESE WETENSKAPPE \nVRAESTEL 2 (CHEMIE) \n \nTABLE 1: PHYSICAL CONSTANTS/TABEL 1: FISIESE KONSTANTES \n \nNAME/NAAM \nSYMBOL/SIMBOOL \nVALUE/WAARDE \nStandard pressure \nStandaarddruk \n \n1,013 x 105 Pa \nMolar gas volume at STP \nMolêre gasvolume by STD \nVm \n22,4 dm3∙mol-1 \nStandard temperature \nStandaardtemperatuur \n \n273 K \nCharge on electron \nLading op elektron \ne \n-1,6 x 10-19 C \nAvogadro’s constant \nAvogadro se konstante \nNA \n6,02 x 1023 mol-1 \n \nTABLE 2:  FORMULAE/TABEL 2:  FORMULES \n \n \nA\nN\nN\nn \n \nV\nn\nc \n      OR/OF      \n \nM\nV\nV\nn \n \n \nb\na\nb\nb\na\na\nn\nn\nV\nc\nV\nc\n\n \npH = - log[H3O+] \nKw = [H3O+][OH-] = 1 x 10-14 at/by 298 K \n/\n\n\n\n\n\nanode\nkatode\nsel\nE\nE\nE\n \n \nOr/of \noxidation\nθ\nreduction\nθ\ncell\nE\nE\nE\n\n\n\n/\n\n\n\n\n\noksidasie\nreduksie\nsel\nE\nE\nE\n \n \nOr/of \n\n\n\n\n\nagent\nreducing\nagent\ng\nsin\noxidi\ncell\nE\nE\nE\n/\n\n\n\n\n\nmiddel\nreduseer\nmiddel\noksideer\nsel\nE\nE\nE\n \n \n\np\n\nT\nM\nm\nn\nMV\nm\nc \nθ\nanode\nθ\ncathode\nθ\ncell\nE\nE\nE\n\n\nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "TABLE 1: PHYSICAL CONSTANTS/",
+          "bbox": [
+            53.880001068115234,
+            169.40000915527344,
+            253.01998901367188,
+            182.78001403808594
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "NAME/",
+          "bbox": [
+            59.279998779296875,
+            197.59996032714844,
+            97.28399658203125,
+            210.97996520996094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "SYMBOL/",
+          "bbox": [
+            229.3699951171875,
+            197.59996032714844,
+            282.7099914550781,
+            210.97996520996094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "VALUE/",
+          "bbox": [
+            360.07000732421875,
+            197.59996032714844,
+            402.8379821777344,
+            210.97996520996094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "∙mol",
+          "bbox": [
+            439.2699890136719,
+            268.54998779296875,
+            461.99200439453125,
+            281.9299621582031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-1 ",
+          "bbox": [
+            461.9800109863281,
+            268.1437683105469,
+            471.29510498046875,
+            277.1083679199219
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-1,6 x 10",
+          "bbox": [
+            395.1099853515625,
+            349.30999755859375,
+            441.82598876953125,
+            362.6899719238281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-19",
+          "bbox": [
+            441.94000244140625,
+            348.93377685546875,
+            453.4902648925781,
+            357.89837646484375
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            467.260009765625,
+            389.2537536621094,
+            474.3702392578125,
+            398.2183532714844
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "TABLE 2:  FORMULAE/",
+          "bbox": [
+            53.880001068115234,
+            446.2699890136719,
+            185.88002014160156,
+            459.64996337890625
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "      OR/OF      ",
+          "bbox": [
+            91.34400177001953,
+            532.3299560546875,
+            169.38800048828125,
+            545.7099609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "pH = - log[H",
+          "bbox": [
+            298.8500061035156,
+            571.6900024414062,
+            363.19000244140625,
+            585.0700073242188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            376.989990234375,
+            571.3137817382812,
+            381.68536376953125,
+            580.2783813476562
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " = [H",
+          "bbox": [
+            73.2239990234375,
+            606.969970703125,
+            98.91600799560547,
+            620.3499755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            112.69999694824219,
+            606.5938110351562,
+            117.39535522460938,
+            615.5584106445312
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-",
+          "bbox": [
+            142.10000610351562,
+            606.5938110351562,
+            144.77732849121094,
+            615.5584106445312
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "] = 1 x 10",
+          "bbox": [
+            144.74000549316406,
+            606.969970703125,
+            194.4559783935547,
+            620.3499755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-14",
+          "bbox": [
+            194.57000732421875,
+            606.5938110351562,
+            206.12030029296875,
+            615.5584106445312
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " at/by 298 K ",
+          "bbox": [
+            206.08999633789062,
+            606.969970703125,
+            273.385986328125,
+            620.3499755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            196.00999450683594,
+            634.2099609375,
+            199.3459930419922,
+            647.5899658203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Or/of ",
+          "bbox": [
+            59.54399871826172,
+            665.0800170898438,
+            89.63999938964844,
+            678.4600219726562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            237.1699981689453,
+            684.8800048828125,
+            240.50599670410156,
+            698.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Or/of ",
+          "bbox": [
+            59.54399871826172,
+            717.8800048828125,
+            89.63999938964844,
+            731.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "sin",
+          "bbox": [
+            121.97261810302734,
+            741.573974609375,
+            132.1566619873047,
+            750.8543090820312
+          ],
+          "font": "ArialMT",
+          "size": 8.380131721496582
+        },
+        {
+          "text": "/",
+          "bbox": [
+            239.57000732421875,
+            735.2760009765625,
+            242.906005859375,
+            748.656005859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "PHYSICAL SCIENCES: CHEMISTRY \n(PAPER 2) \n \nGR12 0623 \n3 \n \n \n \n \nTABLE 3:  THE PERIODIC TABLE OF ELEMENTS/TABEL 3: DIE PERIODIEKE TABEL VAN ELEMENTE \n \n1 \n(I) \n2 \n(II) \n3 \n \n4 \n \n5 \n \n6 \n \n7 \n \n8 \n \n9 \n \n10 \n \n11 \n \n12 \n \n13 \n(III) \n14 \n(IV) \n15 \n(V) \n16 \n(VI) \n17 \n(VII) \n18 \n(VIII) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n2,1 \n1 \nH \n1 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n2 \nHe \n4 \n1,0 \n3 \nLi \n7 \n1,5 \n4 \nBe \n9 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n2,0 \n5 \nB \n11 \n2,5 \n6 \nC \n12 \n3,0 \n7 \nN \n14 \n3,5 \n8 \nO \n16 \n4,0 \n9 \nF \n19 \n \n10 \nNe \n20 \n0,9 \n11 \nNa \n23 \n1,2 \n12 \nMg \n24 \n \n \n \n \n \n \n \n \n \n \n1,5 \n13 \nAℓ \n27 \n1,8 \n14 \nSi \n28 \n2,1 \n15 \nP \n31 \n2,5 \n16 \nS \n32 \n3,0 \n17 \nCℓ \n35,5 \n \n18 \nAr \n40 \n0,8 \n19 \nK \n39 \n1,0 \n20 \nCa \n40 \n1,3 \n21 \nSc \n45 \n1,5 \n22 \nTi \n48 \n1,6 \n23 \nV \n51 \n1,6 \n24 \nCr \n52 \n1,5 \n25 \nMn \n55 \n1,8 \n26 \nFe \n56 \n1,8 \n27 \nCo \n59 \n1,8 \n28 \nNi \n59 \n1,9 \n29 \nCu \n63,5 \n1,6 \n30 \nZn \n65 \n1,6 \n31 \nGa \n70 \n1,8 \n32 \nGe \n73 \n2,0 \n33 \nAs \n75 \n2,4 \n34 \nSe \n79 \n2,8 \n35 \nBr \n80 \n \n36 \nKr \n84 \n0,8 \n37 \nRb \n86 \n1,0 \n38 \nSr \n88 \n1,2 \n39 \nY \n89 \n1,4 \n40 \nZr \n91 \n \n41 \nNb \n92 \n1,8 \n42 \nMo \n96 \n1,9 \n43 \nTc \n \n2,2 \n44 \nRu \n101 \n2,2 \n45 \nRh \n103 \n2,2 \n46 \nPd \n106 \n1,9 \n47 \nAg \n108 \n1,7 \n48 \nCd \n112 \n1,7 \n49 \nIn \n115 \n1,8 \n50 \nSn \n119 \n1,9 \n51 \nSb \n122 \n2,1 \n52 \nTe \n128 \n2,5 \n53 \nI \n127 \n \n54 \nXe \n131 \n0,7 \n55 \nCs \n133 \n0,9 \n56 \nBa \n137 \n \n57 \nLa \n139 \n1,6 \n72 \nHf \n179 \n \n73 \nTa \n181 \n \n74 \nW \n184 \n \n75 \nRe \n186 \n \n76 \nOs \n190 \n \n77 \nIr \n192 \n \n78 \nPt \n195 \n \n79 \nAu \n197 \n \n80 \nHg \n201 \n1,8 \n81 \nTℓ \n204 \n1,8 \n82 \nPb \n207 \n1,9 \n83 \nBi \n209 \n2,0 \n84 \nPo \n \n2,5 \n85 \nAt \n \n \n86 \nRn \n \n0,7 \n87 \nFr \n \n0,9 \n88 \nRa \n226 \n \n89 \nAc \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n58 \nCe \n140 \n \n59 \nPr \n141 \n \n60 \nNd \n144 \n \n61 \nPm \n \n62 \nSm \n150 \n \n63 \nEu \n152 \n \n64 \nGd \n157 \n \n65 \nTb \n159 \n66 \nDy \n163 \n67 \nHo \n165 \n68 \nEr \n167 \n69 \nTm \n169 \n70 \nYb \n173 \n71 \nLu \n175 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n90 \nTh \n232 \n \n91 \nPa \n \n \n92 \nU \n238 \n \n93 \nNp \n \n \n94 \nPu \n \n \n95 \nAm \n \n \n96 \nCm \n \n \n97 \nBk \n \n98 \nCf \n \n99 \nEs \n \n100 \nFm \n \n101 \nMd \n \n102 \nNo \n \n103 \nLr \n \n \nApproximate relative atomic mass/ \nBenaderde relatiewe atoommassa \nAtomic number/ \nAtoomgetal \n    29 \n   Cu \n    63,5 \n1,9 \nSymbol/ \n Simbool \nElectro negativity/ \nElektronegatiwiteit \nKEY/SLEUTEL \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "TABLE 3:  THE PERIODIC TABLE OF ELEMENTS/",
+          "bbox": [
+            132.6199951171875,
+            89.47999572753906,
+            413.8279724121094,
+            102.85999298095703
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Approximate relative atomic mass/ ",
+          "bbox": [
+            270.5,
+            254.63002014160156,
+            472.0060119628906,
+            268.010009765625
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Atomic number/ ",
+          "bbox": [
+            336.04998779296875,
+            139.0399932861328,
+            430.70599365234375,
+            152.4199981689453
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Symbol/ ",
+          "bbox": [
+            416.45001220703125,
+            195.4700164794922,
+            466.34600830078125,
+            208.8500213623047
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Electro negativity/ ",
+          "bbox": [
+            223.82000732421875,
+            195.4700164794922,
+            330.5060119628906,
+            208.8500213623047
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "KEY/",
+          "bbox": [
+            215.66000366210938,
+            150.5600128173828,
+            243.5959930419922,
+            163.9400177001953
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": " \n \n \n \n \n \nJUNE EXAMINATION \nJUNIE EKSAMEN \n \nGRADE/GRAAD 12 \n \n2023 \n \nMARKING GUIDELINES/ \nNASIENRIGLYNE \n \n \n \nPHYSICAL SCIENCES: CHEMISTRY/  \nFISIESE WETENSKAPPE: CHEMIE \n \n(PAPER/VRAESTEL 2) \n \n \n12 pages/bladsye \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "GRADE/",
+          "bbox": [
+            183.64999389648438,
+            292.8038024902344,
+            284.9014587402344,
+            321.8384094238281
+          ],
+          "font": "Arial-BoldMT",
+          "size": 26.040000915527344
+        },
+        {
+          "text": "GUIDELINES/ ",
+          "bbox": [
+            283.1300048828125,
+            401.068359375,
+            460.21002197265625,
+            429.8946228027344
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "size": 26.040000915527344
+        },
+        {
+          "text": "PHYSICAL SCIENCES: CHEMISTRY/  ",
+          "bbox": [
+            144.86000061035156,
+            529.1799926757812,
+            465.0639953613281,
+            549.25
+          ],
+          "font": "Arial-BoldMT",
+          "size": 18.0
+        },
+        {
+          "text": "(PAPER/",
+          "bbox": [
+            205.00999450683594,
+            591.3699951171875,
+            277.9339904785156,
+            611.4400024414062
+          ],
+          "font": "Arial-BoldMT",
+          "size": 18.0
+        },
+        {
+          "text": "12 pages/",
+          "bbox": [
+            52.560001373291016,
+            639.52001953125,
+            107.36400604248047,
+            652.9000244140625
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "MARKING GUIDELINES \nNASIENRIGLYNE \nPHYSICAL SCIENCES: CHEMISTRY \nFISIESE WETENSKAPPE: CHEMIE \n(PAPER/VRAESTEL 2) \n  GR12 0623 \n \n \n2 \n \nQUESTION/VRAAG 1:  MULTIPLE-CHOICE QUESTIONS/  \nMEERVOUDIGEKEUSE-VRAE \n \n \n \n1.1 \nC  \n(2) \n \n \n \n1.2 \nC  \n(2) \n \n \n \n1.3 \nB  \n(2) \n \n \n \n1.4 \nD  \n(2) \n \n \n \n1.5 \nD  \n(2) \n \n \n \n1.6 \nC  \n(2) \n \n \n \n1.7 \nD  \n(2) \n \n \n \n1.8 \nA  \n(2) \n \n \n \n1.9 \nC  \n(2) \n \n \n \n1.10 \nB  \n(2) \n \n \n[20] \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "(PAPER/",
+          "bbox": [
+            332.4700012207031,
+            67.97996520996094,
+            381.1659851074219,
+            81.3599624633789
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "QUESTION/",
+          "bbox": [
+            49.68000030517578,
+            113.84001159667969,
+            115.7959976196289,
+            127.22000885009766
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "MULTIPLE-CHOICE QUESTIONS/",
+          "bbox": [
+            182.66000366210938,
+            113.84001159667969,
+            370.84600830078125,
+            127.22000885009766
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "MEERVOUDIGEKEUSE-VRAE",
+          "bbox": [
+            182.66000366210938,
+            127.63999938964844,
+            351.3819885253906,
+            141.02000427246094
+          ],
+          "font": "Arial-BoldItalicMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "MARKING GUIDELINES \nNASIENRIGLYNE \nPHYSICAL SCIENCES: CHEMISTRY \nFISIESE WETENSKAPPE: CHEMIE \n(PAPER/VRAESTEL 2) \n  GR12 0623 \n \n \n3 \n \nQUESTION/VRAAG 2 \n \n \n \n2.1 A hydrocarbon with multiple bonds between the carbon atoms   (2 or nothing) \n \nŉ Koolwaterstof waarin meervoudige bindings tussen koolstofatome in hul \nkoolwaterstofkettings voorkom. (2 of niks) \n(2) \n \n \n \n \n2.2 2.2.1 \nB  \n(1) \n \n \n \n \n \n2.2.2 \nThe reddish brown  Br2  solution will change to colourless.  \n \nDie rooibruin Br2-oplossing sal na kleurloos verander.  \n(2) \n \n \n \n2.3 2.3.1 \n2,4 – dimethylhex-1-ene /2,4-dimetielheks-1-een \n \nMarking guide/Nasienriglyn \n dimethyl and hexane/dimetiel en hekseen \n numbers, commas, hyphens/nommers, kommas, koppeltekens \n(2) \n \n \n \n \n \n2.3.2 \nH \nH \nH \nH \nO \n \n \nH \nC \nC \nC \nC \nC \nH \n \n \nH \nH \nH \nH \n \n \n \nMarking guideline/ \nNasienriglyn \n functional group/ \nfunksionele groep \n whole structure/ \nhele struktuur \n \n(2) \n \n \n \n \n \n \n \n2.3.3 \nFormyl group /formielgroep \n(1) \n \n \n \n \n \n2.3.4 \nEster  \n(1) \n \n \n \n \n2.4 2.4.1 \nCnH2n + 2  \n(1) \n \n \n \n \n \n2.4.2 \nCO2 ✓ and/en H2O  \n(2) \n \n \n \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "(PAPER/",
+          "bbox": [
+            332.4700012207031,
+            67.97996520996094,
+            381.1659851074219,
+            81.3599624633789
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "QUESTION/",
+          "bbox": [
+            53.400001525878906,
+            113.84001159667969,
+            119.45999908447266,
+            127.22000885009766
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-oplossing sal na kleurloos verander. ",
+          "bbox": [
+            221.3300018310547,
+            265.66998291015625,
+            420.1659851074219,
+            279.0259704589844
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "2,4 – dimethylhex-1-ene ",
+          "bbox": [
+            124.22000122070312,
+            293.27001953125,
+            256.333984375,
+            306.6499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            274.7300109863281,
+            293.27001953125,
+            278.0660095214844,
+            306.6499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "2,4-dimetielheks-1-een ",
+          "bbox": [
+            278.0899963378906,
+            293.27001953125,
+            403.4859924316406,
+            306.6260070800781
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "Marking guide/",
+          "bbox": [
+            124.22000122070312,
+            320.8699951171875,
+            202.96397399902344,
+            334.2499694824219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " dimethyl and hexane/",
+          "bbox": [
+            133.4600067138672,
+            334.66998291015625,
+            250.8079376220703,
+            348.0499572753906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " numbers, commas, hyphens/",
+          "bbox": [
+            133.4600067138672,
+            348.4700012207031,
+            290.7680358886719,
+            361.8499755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Marking guideline/ ",
+          "bbox": [
+            395.4700012207031,
+            382.19000244140625,
+            496.2760009765625,
+            395.5699768066406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " functional group/ ",
+          "bbox": [
+            390.42999267578125,
+            409.7900085449219,
+            485.8300476074219,
+            423.16998291015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " whole structure/ ",
+          "bbox": [
+            390.42999267578125,
+            437.4100036621094,
+            481.7560119628906,
+            450.78997802734375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            207.52999877929688,
+            486.489990234375,
+            210.86599731445312,
+            499.8699645996094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "2n + 2",
+          "bbox": [
+            145.94000244140625,
+            545.7537841796875,
+            168.51634216308594,
+            554.7183837890625
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " and/",
+          "bbox": [
+            159.5,
+            569.2900390625,
+            186.21197509765625,
+            582.6700439453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "MARKING GUIDELINES \nNASIENRIGLYNE \nPHYSICAL SCIENCES: CHEMISTRY \nFISIESE WETENSKAPPE: CHEMIE \n(PAPER/VRAESTEL 2) \n  GR12 0623 \n \n \n4 \n \n2.5 2.5.1 \nThe halogen is bonded to a carbon that is bonded to one other  \ncarbon.  (2 or nothing) \n \nDie halogeen is gebind aan ŉ koolstof wat aan een ander koolstof verbind \nis. (2 of niks) \n(2) \n \n \n \n \n \n2.5.2 \nH \nH \nH \n \n \nH \nC \nC \nC \nH \n \n \nH \nC \nH \n \n2-chloropropane/2-chloropropaan  \n(2) \n \n \n \n \n \n \n2.5.3 \npositional/posisioneel \n(1) \n \n \n \n \n2.6 Option/Opsie 1 \n \n%O = \n𝑚\n𝑀 x 100  \n \n12,5 = \n2𝑥16\n𝑀 x 100 \n \nM = 256 g.mol-1 \n \n12n + 2n(1) + 32 = 256  \n \n  n = 16 \n \n%C = \n𝑚\n𝑀 x 100 \n        \n    x   = \n12𝑥16\n256  x 100 \n \n      x  = 75%  \nOption/Opsie 2 \n \n100 – 12,5 = 87,5 %  \n \n   C : H \n \n12n : 2n x 1  \n \n   6:1 \n \n% C = \n6\n7x 87,5 \n \n     x  = 75%  \n \n \n(4) \n \n \n \n[23] \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "(PAPER/",
+          "bbox": [
+            332.4700012207031,
+            67.97996520996094,
+            381.1659851074219,
+            81.3599624633789
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "2-chloropropane/",
+          "bbox": [
+            124.22000122070312,
+            298.54998779296875,
+            215.02996826171875,
+            311.9299621582031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "2-chloropropaan ",
+          "bbox": [
+            215.08999633789062,
+            298.54998779296875,
+            305.72601318359375,
+            311.9059753417969
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            184.25,
+            326.1499938964844,
+            187.58599853515625,
+            339.52996826171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Option/",
+          "bbox": [
+            82.58399963378906,
+            353.75,
+            124.55599975585938,
+            367.1299743652344
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "%O = ",
+          "bbox": [
+            82.58399963378906,
+            383.1499938964844,
+            116.2760009765625,
+            396.52996826171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "12,5 = ",
+          "bbox": [
+            82.58399963378906,
+            417.1099853515625,
+            119.6400146484375,
+            430.4899597167969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "M = 256 g.mol",
+          "bbox": [
+            82.58399963378906,
+            448.2099914550781,
+            158.9960174560547,
+            461.5899658203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-1 ",
+          "bbox": [
+            159.02000427246094,
+            447.8337707519531,
+            168.3351287841797,
+            456.7983703613281
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "12n + 2n(1) + 32 = 256 ",
+          "bbox": [
+            82.58399963378906,
+            475.80999755859375,
+            208.2359619140625,
+            489.1899719238281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "  n = 16 ",
+          "bbox": [
+            82.58399963378906,
+            503.4100341796875,
+            126.23600006103516,
+            516.7900390625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "%C = ",
+          "bbox": [
+            82.58399963378906,
+            532.8099975585938,
+            115.55599975585938,
+            546.1900024414062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "    x   = ",
+          "bbox": [
+            82.58399963378906,
+            566.77001953125,
+            122.41200256347656,
+            580.1500244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "      x  = 75% ",
+          "bbox": [
+            82.58399963378906,
+            598.0,
+            152.97198486328125,
+            611.3800048828125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Option/",
+          "bbox": [
+            305.45001220703125,
+            353.75,
+            347.45001220703125,
+            367.1299743652344
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "100 – 12,5 = 87,5 % ",
+          "bbox": [
+            305.45001220703125,
+            381.3500061035156,
+            416.6020202636719,
+            394.72998046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "% C = ",
+          "bbox": [
+            305.45001220703125,
+            494.6499938964844,
+            341.7980041503906,
+            508.02996826171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "     x  = 75% ",
+          "bbox": [
+            305.45001220703125,
+            525.72998046875,
+            372.5979919433594,
+            539.1099853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "MARKING GUIDELINES \nNASIENRIGLYNE \nPHYSICAL SCIENCES: CHEMISTRY \nFISIESE WETENSKAPPE: CHEMIE \n(PAPER/VRAESTEL 2) \n  GR12 0623 \n \n \n5 \n \nQUESTION/VRAAG 3 \n \n \n \n3.1 The temperature where the vapour pressure is equal to the atmospheric  \npressure.  (2 or nothing) \n \nDie temperatuur waar die dampdruk gelyk is aan die atmosferiese druk. (2 of niks) \n(2) \n \n \n \n3.2 CH3C  and/en CH3F \nThey are gases at room temperature, very dangerous to inhale. \n \nHulle is gasse by kamertemperatuur, baie gevaarlik om in te asem. \n(3) \n \n \n \n3.3 \n• As the strength of the intermolecular forces increase, the boiling point \nincreases.  \n• Compound E to H all contain dipole-dipole forces between their molecules but \nthe strongest intermolecular force is H, then G then F then E        OR \nIntermolecular forces increase from top to bottom in the table with E and F \nhaving dipole-dipole forces and G and H having hydrogen bonds, with G \nhaving site for one hydrogen bond and H having sites for two hydrogen bonds.  \n• More energy is required to overcome the stronger intermolecular forces and \ntherefore  \n• the boiling points become higher lower down the table.  OR the boiling points \nincrease from E to H in the table, OR boiling points increase from top to \nbottom of the table.   \n \n    \n \n• \nSoos die sterkte van die intermolekulêre kragte toeneem, neem die kookpunt \ntoe. \n• \nVerbindings E tot H bevat almal dipool-dipoolkragte tussen hul molekule \nmaar die sterkste intermolekulêre krag is H, dan G dan F dan E OF \nIntermolekulêre kragte neem toe van bo na onder in die tabel met E en F wat \ndipool-dipoolkragte het en G en H wat waterstofbindings het, met G wat plek \nvir een waterstofbinding het en H met plekke vir twee waterstofbindings. \n• \nMeer energie word benodig om die sterker intermolekulêre kragte te oorkom \nen daarom \n• \nWord die kookpunte hoër laer af in die tabel. OF Die kookpunte neem toe \nvan E na H in die tabel, OF Kookpunte neem toe van bo na onder in die \ntabel. \n(4) \n \n \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "(PAPER/",
+          "bbox": [
+            332.4700012207031,
+            67.97996520996094,
+            381.1659851074219,
+            81.3599624633789
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "QUESTION/",
+          "bbox": [
+            53.400001525878906,
+            113.84001159667969,
+            119.51599884033203,
+            127.22000885009766
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": " and/",
+          "bbox": [
+            129.86000061035156,
+            212.23997497558594,
+            156.71600341796875,
+            225.61997985839844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Compound E to H all contain dipole-dipole forces between their molecules but ",
+          "bbox": [
+            90.86399841308594,
+            310.54998779296875,
+            515.7701416015625,
+            323.9299621582031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "having dipole-dipole forces and G and H having hydrogen bonds, with G ",
+          "bbox": [
+            99.38400268554688,
+            351.8299865722656,
+            485.6180725097656,
+            365.2099609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Verbindings E tot H bevat almal dipool-dipoolkragte tussen hul molekule ",
+          "bbox": [
+            106.33999633789062,
+            491.5299987792969,
+            491.9020080566406,
+            504.885986328125
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "dipool-dipoolkragte het en G en H wat waterstofbindings het, met G wat plek ",
+          "bbox": [
+            106.33999633789062,
+            532.9299926757812,
+            514.7200317382812,
+            546.2859497070312
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "text": "MARKING GUIDELINES \nNASIENRIGLYNE \nPHYSICAL SCIENCES: CHEMISTRY \nFISIESE WETENSKAPPE: CHEMIE \n(PAPER/VRAESTEL 2) \n  GR12 0623 \n \n \n6 \n \n3.4 3.4.1 \nAs the number of C -atoms increase, the boiling point increases.  \n \nSoos die getal  C-atome verhoog, sal die kookpunt verhoog. \n(2) \n \n \n \n \n \n3.4.2 \n• Because CC4 has a larger surface area/increasing molecular mass \nthan CH3C, this causes more intermolecular forces  \n• The intermolecular forces are stronger in CC4 than in CH3C  \n• More energy needed to overcome intermolecular forces in CC4  \n \n• Omdat CC4  ŉ groter oppervlakte het/toenemende molekulêre massa \nas CH3C, veroorsaak dit meer intermolekulêre kragte \n• Die intermolekulêre kragte is sterker in CC4 as in CH3C  \n• Meer energie word benodig om intermolekulêre kragte te oorkom \nCC4 \n(3) \n \n \n \n \n \n3.4.3 \n1. The type of halogen group \n2. The number of carbons in the chain \n \n1. Die tipe halogeengroep \n2. Die aantal koolstofstowwe in die ketting \n(2) \n \n \n \n \n3.5 The pressure exerted by a vapour at equilibrium with its liquid in a closed system  \n(2  or nothing) \n \nDie druk uitgeoefen deur ŉ damp in ewewig met sy vloeistof in ŉ geslote sisteem \n(2 of niks) \n(2) \n \n \n \n \n3.6 3.6.1 \nMethanoic acid /metanoësuur \n(1) \n \n \n \n \n \n3.6.2 \n• \nMethanol and methanoic acid both have hydrogen bonds but \nmethanoic acid has two sites compared to methanol’s one site for \nhydrogen bonds.  \n• \nThe intermolecular forces of methanoic acid are therefore stronger \nthan methanol.  \n• \nMore energy is required to overcome these force therefore the \nvapour pressure is lower.  \n \n• \nMetanol en metanoësuur het albei waterstofbindings, maar \nmetanoësuur het twee plekke in vergelyking met metanol se een plek \nvir waterstofbindings.  \n• \nDie intermolekulêre kragte van metanoësuur is dus sterker as \nmetanol.  \n• \nMeer energie is nodig om hierdie kragte te oorkom, daarom is die \ndampdruk laer.  \n(3) \n \n \n \n[22] \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "(PAPER/",
+          "bbox": [
+            332.4700012207031,
+            67.97996520996094,
+            381.1659851074219,
+            81.3599624633789
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": " -atoms increase, the boiling point increases. ",
+          "bbox": [
+            232.85000610351562,
+            115.63999938964844,
+            473.5700378417969,
+            129.02000427246094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-atome verhoog, sal die kookpunt verhoog. ",
+          "bbox": [
+            220.85000610351562,
+            145.0399627685547,
+            451.635986328125,
+            158.39596557617188
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": " has a larger surface area/increasing molecular mass ",
+          "bbox": [
+            221.08999633789062,
+            174.4399871826172,
+            520.8759765625,
+            187.8199920654297
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " ŉ groter oppervlakte het/toenemende molekulêre massa ",
+          "bbox": [
+            211.85000610351562,
+            250.5499725341797,
+            520.8759765625,
+            263.9059753417969
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            217.61000061035156,
+            505.0899658203125,
+            220.9459991455078,
+            518.469970703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "text": "MARKING GUIDELINES \nNASIENRIGLYNE \nPHYSICAL SCIENCES: CHEMISTRY \nFISIESE WETENSKAPPE: CHEMIE \n(PAPER/VRAESTEL 2) \n  GR12 0623 \n \n \n7 \nQUESTION/VRAAG 4 \n \n \n \n4.1 4.1.1 \nEsterification  or condensation/Verestering of Esterifikasie of \nkondensasie \n(1) \n \n \n \n \n \n4.1.2 \nDo not heat alcohol over an open flame (since it is flammable).  \nOR Heat the alcohol in a water bath. \n \nMoenie alkohol oor ŉ oop vlam verhit nie (aangesien dit vlambaar is). \nOF Verhit die alkohol in ŉ waterbad. \n(1) \n \n \n \n \n \n4.1.3 \nEthyl  propanoate /etiel propanoaat \n(2) \n \n \n \n \n \n4.1.4 \n𝑛𝐶5𝐻10𝑂2 = \n𝑚\n𝑀 \n \n            = \n68,88\n102   \n \n            = 0,675 mol \n \n𝑛𝐶2𝐻6𝑂\n= 𝑛𝐶5𝐻10𝑂2= 0,675 mol  \n \nm = nxM \n \n   = 0,675 x 46  \n \n   = 31,05g \n \n%purity = \n𝑚𝑎𝑐𝑡𝑢𝑎𝑙\n𝑚𝑡ℎ𝑒𝑜𝑟𝑦𝑥100 \n \n             = \n31,05\n50 𝑥100 \n \n             = 62,1%  \nMarking guideline \n• Substitute mass and \nmolar mass \n• Mole ratio \n• Multiply n with 46 \n• Express m/50 x 100 \n• Answer \n \n(5) \n \nNasienriglyn \n• Vervang mass en \nmolêre massa  \n• Mol verhouding  \n• Vermenigvuldig met 46 \n• Uitdrukking m/50 x 100 \n• Antwoord \n \n \n \n \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "(PAPER/",
+          "bbox": [
+            332.4700012207031,
+            67.97996520996094,
+            381.1659851074219,
+            81.3599624633789
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "QUESTION/",
+          "bbox": [
+            53.400001525878906,
+            100.03996276855469,
+            119.51599884033203,
+            113.41996002197266
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": " or condensation/",
+          "bbox": [
+            205.61000061035156,
+            127.63999938964844,
+            297.6500244140625,
+            141.02000427246094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            240.1699981689453,
+            251.86997985839844,
+            243.50599670410156,
+            265.2499694824219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "= ",
+          "bbox": [
+            168.13999938964844,
+            282.83001708984375,
+            178.43600463867188,
+            296.2099914550781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "            = ",
+          "bbox": [
+            124.22000122070312,
+            316.78997802734375,
+            174.59600830078125,
+            330.1699523925781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "            = 0,675 mol ",
+          "bbox": [
+            124.22000122070312,
+            347.989990234375,
+            230.66600036621094,
+            361.3699645996094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "=𝑛",
+          "bbox": [
+            167.4199981689453,
+            377.22198486328125,
+            186.54800415039062,
+            389.2339782714844
+          ],
+          "font": "CambriaMath",
+          "size": 12.0
+        },
+        {
+          "text": "= 0,675 mol ",
+          "bbox": [
+            220.97000122070312,
+            375.7099914550781,
+            287.4019775390625,
+            389.0899658203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "m = nxM ",
+          "bbox": [
+            124.22000122070312,
+            405.4700012207031,
+            173.87599182128906,
+            418.8499755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "   = 0,675 x 46 ",
+          "bbox": [
+            124.22000122070312,
+            433.0899963378906,
+            203.9479522705078,
+            446.469970703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "   = 31,05g ",
+          "bbox": [
+            124.22000122070312,
+            460.69000244140625,
+            184.55599975585938,
+            474.0699768066406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "%purity = ",
+          "bbox": [
+            124.22000122070312,
+            490.0899963378906,
+            177.91998291015625,
+            503.469970703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "             = ",
+          "bbox": [
+            124.22000122070312,
+            527.530029296875,
+            177.9560089111328,
+            540.9100341796875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "             = 62,1% ",
+          "bbox": [
+            124.22000122070312,
+            558.72998046875,
+            215.35997009277344,
+            572.1099853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Express m/50 x 100 ",
+          "bbox": [
+            351.19000244140625,
+            353.2699890136719,
+            470.95599365234375,
+            366.64996337890625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Uitdrukking m/50 x 100 ",
+          "bbox": [
+            361.510009765625,
+            472.0899963378906,
+            487.635986328125,
+            485.44598388671875
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "text": "MARKING GUIDELINES \nNASIENRIGLYNE \nPHYSICAL SCIENCES: CHEMISTRY \nFISIESE WETENSKAPPE: CHEMIE \n(PAPER/VRAESTEL 2) \n  GR12 0623 \n \n \n8 \n \n4.2 \n4.2.1 \nReaction I = Addition /Addisie \nReaction II = Substitution /substitusie \n(2) \n \n \n \n \n \n4.2.2 \nH \nH \nH \n \n \nH \nC \nC \nC \nH \n \n \nCI \nCI \nH  ✓ 1,2-dichloropropane/1,2-dichloropropaan  \n(2) \n \n \n \n \n \n4.2.3 \nHeat or Light /Hitte of lig \n(1) \n \n \n \n \n \n4.2.4 \nbutane /Butaan \n(1) \n \n \n \n \n \n4.2.5 \nHydrogen chloride OR HC /Waterstofchloried OF HC  \n(1) \n \n \n \n \n4.3 \n4.3.1 \nElimination /Eliminasie \n(1) \n \n \n \n \n4.3.2 \nbut-2-ene /but-2-een \n(2) \n \n \n \n \n \n4.3.3 \nH \nCI \nH \nH   + NaOH → \n \n \nH \nC \nC \nC \nC \nH \n \n \nH \nH \nH \nH \n \nH \n+ NaC  \n \n \nH \nH \nO \nH \n \n \nH \nC \nC \nC \nC \nH \n \n \nH \nH \nH \nH \n(4) \n \n \n \n \n \n4.3.4 \nHydrolysis/Hidrolise \n(1) \n \n \n \n[24] \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "(PAPER/",
+          "bbox": [
+            332.4700012207031,
+            67.97996520996094,
+            381.1659851074219,
+            81.3599624633789
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Reaction I = Addition ",
+          "bbox": [
+            124.22000122070312,
+            113.84001159667969,
+            238.61593627929688,
+            127.22000885009766
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            247.85000610351562,
+            113.84001159667969,
+            251.18600463867188,
+            127.22000885009766
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Reaction II = Substitution ",
+          "bbox": [
+            124.22000122070312,
+            127.63999938964844,
+            261.385986328125,
+            141.02000427246094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/substitusie",
+          "bbox": [
+            270.5299987792969,
+            127.63999938964844,
+            330.5899963378906,
+            140.99600219726562
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": " 1,2-dichloropropane/",
+          "bbox": [
+            257.0899963378906,
+            238.0399627685547,
+            370.4060363769531,
+            251.4199676513672
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "1,2-dichloropropaan ",
+          "bbox": [
+            370.510009765625,
+            238.0399627685547,
+            480.5559997558594,
+            251.39596557617188
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            205.61000061035156,
+            265.66998291015625,
+            208.9459991455078,
+            279.0499572753906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            173.5399932861328,
+            293.27001953125,
+            176.87599182128906,
+            306.6499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            281.3299865722656,
+            322.66998291015625,
+            284.6659851074219,
+            336.0499572753906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            195.52999877929688,
+            350.2699890136719,
+            198.86599731445312,
+            363.64996337890625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "but-2-ene ",
+          "bbox": [
+            124.22000122070312,
+            380.6300048828125,
+            179.01197814941406,
+            394.0099792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            197.4499969482422,
+            380.6300048828125,
+            200.78599548339844,
+            394.0099792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "but-2-een",
+          "bbox": [
+            200.69000244140625,
+            380.6300048828125,
+            252.00201416015625,
+            393.9859924316406
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "+ NaOH ",
+          "bbox": [
+            271.25,
+            411.95001220703125,
+            318.2860107421875,
+            425.3299865722656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+ NaC",
+          "bbox": [
+            470.1400146484375,
+            412.9100036621094,
+            504.4720153808594,
+            426.28997802734375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            188.80999755859375,
+            547.2099609375,
+            192.14599609375,
+            560.5899658203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "text": "MARKING GUIDELINES \nNASIENRIGLYNE \nPHYSICAL SCIENCES: CHEMISTRY \nFISIESE WETENSKAPPE: CHEMIE \n(PAPER/VRAESTEL 2) \n  GR12 0623 \n \n \n9 \n \nQUESTION/VRAAG 5 \n \n \n \n5.1 Exothermic /Eksotermies \nHeat of reaction is less than zero. /Reaksiewarmte is kleiner as nul. \n(2) \n \n \n \n5.2 Downward displacement of water  \nOR Gas pushes water down in the cylinder as it moves up in the cylinder.  \n \nAfwaartse verplasing van water  \nOF Die gas druk water in die silinder af terwyl dit in die silinder opbeweeg. \n(1) \n \n \n \n5.3 5.3.1 \nRate of reaction/Tempo van reaksie = \n∆𝑛\n∆𝑡 \n \n         -7,5 x 10-4 = \n0−𝑛𝑖\n60−0 ✓✓ \n \n                      n = 0,045 mol \n \n   c = \n𝑛\n𝑉 ✓ \n \n1,5 = \n0,045\n𝑉✓ \n \n  V  = 0,03 dm3  thus 30 cm3✓ \n(5) \n \n \n \n \n \n5.3.2 \nIncreases ✓/Verhoog \n(1) \n \n \n \n \n \n5.3.3 \n• The reaction is exothermic so the temperature will increase which \nwill increase the kinetic energy of the particles. ✓ \n• More molecules have enough/sufficient kinetic energy. ✓ \n• More effective collisions per unit time. ✓ \n \n• Die reaksie is eksotermies so die temperatuur sal toeneem soos die \nkinetiese energie van die deeltjies verhoog. ✓ \n• Meer molekules het genoeg/voldoende kinetiese energie. ✓ \n• Meer effektiewe botsings per tydseenheid. ✓ \n(3) \n \n \n \n \n \n5.3.4 \nThe graph is a straight line. ✓ \nThe reaction ran to completion OR Some of the reactants are  \ndepleted. ✓ \n \nDie grafiek is ŉ reguitlyn. ✓ \nDie reaksie het tot voltooiing geloop OF Sommige van die reaktante is \nuitgeput. ✓ \n(2) \n \n \n \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "(PAPER/",
+          "bbox": [
+            332.4700012207031,
+            67.97996520996094,
+            381.1659851074219,
+            81.3599624633789
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "QUESTION/",
+          "bbox": [
+            53.400001525878906,
+            113.84001159667969,
+            119.45999908447266,
+            127.22000885009766
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            154.33999633789062,
+            141.4399871826172,
+            157.67599487304688,
+            154.8199920654297
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            272.57000732421875,
+            155.23997497558594,
+            275.906005859375,
+            168.61997985839844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Rate of reaction/",
+          "bbox": [
+            126.0199966430664,
+            268.90997314453125,
+            214.2259979248047,
+            282.2899475097656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " = ",
+          "bbox": [
+            316.2699890136719,
+            268.90997314453125,
+            329.9259948730469,
+            282.2899475097656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "∆𝑛",
+          "bbox": [
+            329.8299865722656,
+            266.05291748046875,
+            340.39947509765625,
+            274.5814514160156
+          ],
+          "font": "CambriaMath",
+          "size": 8.520000457763672
+        },
+        {
+          "text": "∆𝑡",
+          "bbox": [
+            330.6700134277344,
+            279.13287353515625,
+            339.45880126953125,
+            287.6614074707031
+          ],
+          "font": "CambriaMath",
+          "size": 8.520000457763672
+        },
+        {
+          "text": "         -7,5 x 10",
+          "bbox": [
+            126.0199966430664,
+            302.989990234375,
+            202.73597717285156,
+            316.3699645996094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-4",
+          "bbox": [
+            202.85000610351562,
+            302.6137390136719,
+            209.9602508544922,
+            311.5783386230469
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " = ",
+          "bbox": [
+            209.92999267578125,
+            302.989990234375,
+            223.58599853515625,
+            316.3699645996094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "0−𝑛",
+          "bbox": [
+            224.08999633789062,
+            300.13287353515625,
+            240.89947509765625,
+            308.6614074707031
+          ],
+          "font": "CambriaMath",
+          "size": 8.520000457763672
+        },
+        {
+          "text": "60−0",
+          "bbox": [
+            223.49000549316406,
+            313.212890625,
+            244.50308227539062,
+            321.7414245605469
+          ],
+          "font": "CambriaMath",
+          "size": 8.520000457763672
+        },
+        {
+          "text": "                      n = 0,045 mol ",
+          "bbox": [
+            126.0199966430664,
+            334.19000244140625,
+            275.906005859375,
+            347.5699768066406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "   c = ",
+          "bbox": [
+            126.0199966430664,
+            363.5899963378906,
+            155.77999877929688,
+            376.969970703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "1,5 = ",
+          "bbox": [
+            126.0199966430664,
+            397.7900085449219,
+            156.47598266601562,
+            411.16998291015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "  V  = 0,03 dm",
+          "bbox": [
+            126.0199966430664,
+            429.010009765625,
+            201.01995849609375,
+            442.3899841308594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            190.97000122070312,
+            456.6099853515625,
+            194.30599975585938,
+            469.9899597167969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " More molecules have enough/sufficient kinetic energy. ",
+          "bbox": [
+            136.33999633789062,
+            513.489990234375,
+            441.07598876953125,
+            526.8699951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Meer molekules het genoeg/voldoende kinetiese energie. ",
+          "bbox": [
+            148.82000732421875,
+            584.8900146484375,
+            456.55596923828125,
+            598.2459716796875
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "text": "MARKING GUIDELINES \nNASIENRIGLYNE \nPHYSICAL SCIENCES: CHEMISTRY \nFISIESE WETENSKAPPE: CHEMIE \n(PAPER/VRAESTEL 2) \n  GR12 0623 \n \n \n10 \n \n5.4 5.4.1 \n \nMarking guideline/ \nNasienriglyn \n• Dotted line highest point \nbelow solid line/hoogste \npunt van stippellyn onder \nsoliede lyn ✓ \n• EA at same place/EA by \ndieselfde plek ✓ \n• Dotted line above solid \nline after EA /stippellyn bo \nsoliede lyn na EA ✓ \n(3) \n \n \n \n \n \n5.4.2 \n• The position of the activation energy moves to the left since activation \nenergy becomes lower. ✓ \n• More particles will have sufficient energy. ✓ \n• More effective collisions per unit time. ✓ \n \n• Die posisie van die aktiveringsenergie beweeg na links aangesien \naktiveringsenergie laer word. ✓ \n• Meer deeltjies sal genoeg energie hê. ✓ \n• Meer effektiewe botsings per tydseenheid. ✓ \n(3) \n \n \n[20] \nQUESTION/VRAAG 6 \n \n \n \n6.1 \nWhen the equilibrium in a closed system is disturbed, the system will re-instate a \nnew equilibrium by favouring the reaction that will oppose the disturbance. (2  \nor nothing) \n \nWanneer die ewewig in ŉ geslote sisteem versteur word, sal die stelsel ŉ nuwe \newewig herstel deur die reaksie te bevoordeel wat die versteuring sal teenstaan.  \n(2  of nul) \n(2) \n \n \n \n6.2 \nWhen equilibrium is reached the rate of the forward reaction equals the rate of \nthe reverse reaction  so the rate of the exothermic reaction is the same as the \nendothermic reaction.  \n \nWanneer ewewig bereik word, is die tempo van die voorwaartse reaksie gelyk \naan die tempo van die terugwaartse reaksie  dus is die tempo van die \neksotermiese reaksie dieselfde as die endotermiese reaksie.  \n(2) \n \n \n \n \n6.3 \nNo effect /Geen effek \n(1) \n \n \n \n \n \n \nNumber of molecules/ \nNommer molekule \nMolecular (kinetic) energy/Molekulêre \n(kinetiese) krag \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "(PAPER/",
+          "bbox": [
+            332.4700012207031,
+            67.97996520996094,
+            381.1659851074219,
+            81.3599624633789
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Marking guideline/",
+          "bbox": [
+            352.8699951171875,
+            115.40000915527344,
+            450.4360046386719,
+            128.78001403808594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "below solid line/",
+          "bbox": [
+            374.2300109863281,
+            157.63999938964844,
+            459.07598876953125,
+            171.02000427246094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " at same place/",
+          "bbox": [
+            387.6700134277344,
+            199.75999450683594,
+            469.0360107421875,
+            213.13999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            439.29998779296875,
+            241.99998474121094,
+            442.635986328125,
+            255.37998962402344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "QUESTION/",
+          "bbox": [
+            53.400001525878906,
+            427.80999755859375,
+            119.51599884033203,
+            441.1899719238281
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "When the equilibrium in a closed system is disturbed, the system will re-instate a ",
+          "bbox": [
+            83.42400360107422,
+            455.4100036621094,
+            514.3480224609375,
+            468.78997802734375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            144.02000427246094,
+            676.239990234375,
+            147.3560028076172,
+            689.6199951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Number of molecules/ ",
+          "bbox": [
+            130.35499572753906,
+            126.27796936035156,
+            140.38999938964844,
+            216.3800048828125
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "Molecular (kinetic) energy/",
+          "bbox": [
+            186.88999938964844,
+            214.71498107910156,
+            292.50799560546875,
+            224.74998474121094
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "text": "MARKING GUIDELINES \nNASIENRIGLYNE \nPHYSICAL SCIENCES: CHEMISTRY \nFISIESE WETENSKAPPE: CHEMIE \n(PAPER/VRAESTEL 2) \n  GR12 0623 \n \n \n11 \n6.4 \nConcentration of NH3 decreases  \nA temperature increase favours an endothermic reaction.  \nThe reverse (endothermic) reaction will therefore be favoured.  \n \nKonsentrasie van NH3 neem af \nŉ Temperatuurverhoging bevoordeel ŉ endotermiese reaksie.  \nDie omgekeerde (endotermiese) reaksie sal dus bevoordeel word.  \n(3) \n \n \n \n \n6.5 \n𝐾𝑐=\n[𝑁𝐻3]2\n[𝑁2][𝐻2]3 \n \n4,96 =\n(0,28)2\n[𝑁2](0,16)3 \n \n∴[𝑁2] = 3,86 𝑚𝑜𝑙. 𝑑𝑚3 \n(3) \n \n \n \n \n6.6 \nPositive marking from/Positiewe nasien vanaf 6.5 \n \n \n \n \n \n \n𝑐=\n𝑛\n𝑉   \n \n3,86 =\n𝑛\n0,5   \n \nn = 1,93 mol N2 \n \n(7) \nMarking guideline/Nasienriglyn \n• Substitute the c and V /Substituut \ndie c en V \n• mol at equilibrium /mol by ewewig \n• changed moles /veranderde mol \n• ratio 2:1 /verhouding 2:1 \n• neq + nchanged = ninitial / \n• M = 28 in m = nxM  \n• Answer/Antwoord 56g  \n \n \n \n \n \nN2 \nH2 \nNH3 \n \n \nRatio/Verhouding \n1 \n3 \n2 \n \n \nInitial mol/Aanvankllike mol \n2  \n0,29 \n0 \n \n \nChange in mol/Verandering in mol \n–0,07  \n–0,21 \n+0,14  \n \n \nEquilibrium/Ewewig \n1,93 \n0,8 \n0,14  \n \n \n \n \n \n \n \n \nm = nxM \n \n   = 2 x 28 \n \n   = 56g of N2 \n[18] \n \n \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "(PAPER/",
+          "bbox": [
+            332.4700012207031,
+            67.97996520996094,
+            381.1659851074219,
+            81.3599624633789
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "=",
+          "bbox": [
+            99.26399993896484,
+            216.87197875976562,
+            108.22799682617188,
+            228.88397216796875
+          ],
+          "font": "CambriaMath",
+          "size": 12.0
+        },
+        {
+          "text": "4,96=",
+          "bbox": [
+            83.42400360107422,
+            254.70199584960938,
+            118.06399536132812,
+            266.7139892578125
+          ],
+          "font": "CambriaMath",
+          "size": 12.0
+        },
+        {
+          "text": "∴[𝑁",
+          "bbox": [
+            83.42400360107422,
+            287.9419860839844,
+            106.60800170898438,
+            299.9539794921875
+          ],
+          "font": "CambriaMath",
+          "size": 12.0
+        },
+        {
+          "text": "]=3,86 𝑚𝑜𝑙.𝑑𝑚",
+          "bbox": [
+            111.0199966430664,
+            287.9419860839844,
+            198.38600158691406,
+            299.9539794921875
+          ],
+          "font": "CambriaMath",
+          "size": 12.0
+        },
+        {
+          "text": "Positive marking from/",
+          "bbox": [
+            83.42400360107422,
+            314.27001953125,
+            202.12799072265625,
+            327.6499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "𝑐=",
+          "bbox": [
+            83.42400360107422,
+            345.4219970703125,
+            101.62800598144531,
+            357.4339904785156
+          ],
+          "font": "CambriaMath",
+          "size": 12.0
+        },
+        {
+          "text": "3,86=",
+          "bbox": [
+            83.42400360107422,
+            378.302001953125,
+            118.06399536132812,
+            390.3139953613281
+          ],
+          "font": "CambriaMath",
+          "size": 12.0
+        },
+        {
+          "text": "n = 1,93 mol N",
+          "bbox": [
+            83.42400360107422,
+            409.07000732421875,
+            161.8680419921875,
+            422.4499816894531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Marking guideline/",
+          "bbox": [
+            301.1300048828125,
+            357.4700012207031,
+            398.5700378417969,
+            370.8499755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            422.1099853515625,
+            371.989990234375,
+            425.44598388671875,
+            385.3699645996094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            398.8299865722656,
+            400.42999267578125,
+            402.1659851074219,
+            413.8099670410156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            386.1099853515625,
+            415.07000732421875,
+            389.44598388671875,
+            428.4499816894531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            348.07000732421875,
+            429.6099853515625,
+            351.406005859375,
+            442.9899597167969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " + n",
+          "bbox": [
+            307.75,
+            444.25,
+            328.0779724121094,
+            457.6299743652344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " = n",
+          "bbox": [
+            358.8699951171875,
+            444.25,
+            379.197998046875,
+            457.6299743652344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/ ",
+          "bbox": [
+            409.989990234375,
+            444.25,
+            416.5660095214844,
+            457.6299743652344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " M = 28 in m = nxM ",
+          "bbox": [
+            280.3699951171875,
+            458.8899841308594,
+            394.885986328125,
+            472.26995849609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Answer/",
+          "bbox": [
+            280.3699951171875,
+            473.5299987792969,
+            335.5660095214844,
+            486.90997314453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Ratio/",
+          "bbox": [
+            83.42400360107422,
+            521.4100341796875,
+            114.80401611328125,
+            534.7900390625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Initial mol/",
+          "bbox": [
+            83.42400360107422,
+            535.8099975585938,
+            137.49600219726562,
+            549.1900024414062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Change in mol/",
+          "bbox": [
+            83.42400360107422,
+            550.0899658203125,
+            164.23202514648438,
+            563.469970703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+0,14 ",
+          "bbox": [
+            455.739990234375,
+            550.0899658203125,
+            489.5559997558594,
+            563.469970703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Equilibrium/",
+          "bbox": [
+            83.42400360107422,
+            564.3699951171875,
+            146.11203002929688,
+            577.75
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " = nxM ",
+          "bbox": [
+            93.38400268554688,
+            607.239990234375,
+            133.0760040283203,
+            620.6199951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "   = 2 x 28",
+          "bbox": [
+            83.42400360107422,
+            634.8399658203125,
+            136.53199768066406,
+            648.219970703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "   = 56g of N",
+          "bbox": [
+            83.42400360107422,
+            662.4400024414062,
+            149.14801025390625,
+            675.8200073242188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "text": "MARKING GUIDELINES \nNASIENRIGLYNE \nPHYSICAL SCIENCES: CHEMISTRY \nFISIESE WETENSKAPPE: CHEMIE \n(PAPER/VRAESTEL 2) \n  GR12 0623 \n \n \n12 \n \nQUESTION/VRAAG 7 \n \n \n \n \n7.1 \nAcid is a proton donor. (2  or nothing)/Suur is ŉ protonskenker. (2 of niks) \n(2) \n \n \n \n7.2 \n7.2.1 \nH2SO4  \nMore ions when completely ionised /Meer ione wanneer volledig \ngeïoniseer \nIt is a strong acid which ionises completely./Dit is ŉ sterk suur wat \nvolledig ioniseer. \n(2) \n \n \n \n \n \n7.2.2 \nH2SO4 + H2O  HSO-4 + H3O+      \n \nOR/OF  \nreactant  products  balance  \n \nH2SO4 + 2H2O  SO-24 + H3O+ \n \nReaktante ✓ produkte ✓ gebalanseer ✓ \n(3) \n \n \n \n \n7.3 \n7.3.1 \nA solution with a known concentration/ŉ Oplossing met ŉ bekende \nkonsentrasie \n(2) \n \n \n \n \n \n7.3.2 \npH= -log[H3O+]  \n0,22  = -log[H3O+] \n[H3O+] = 0,60 mol.dm-3 \n \nKw = [H3O+][OH-]  \n1 x 10-14 = 0,60[OH-]  \n[OH-] = 1,67 x 10-14 mol.dm-3  \n(5) \n \n \n \n \n \n \n \n7.3.3 \nPositive marking from/Positiewe nasien vanaf 7.3.3 \nc(H2SO4) = 2x[H3O+] \n            = 1,2 mol.dm-3 \n \nb\na\nb\nb\na\na\nn\nn\nV\nc\nV\nc\n=\n \n \n\n(1,2)20\n𝑐𝑏30 =\n1\n2 \n \n  cb = 1,6 mol.dm-3 \n(5) \n \n \n \n \n7.4 \n7.4.1 \nYellow/Geel \n(1) \n \n \n \n \n \n7.4.2 \nNH+4 + H2O  NH3 + H3O+ \nThe solution will be acid due to H3O+/ \nDie oplossing sal suur wees as gevolg van H3O+ \n(3) \n \n[23] \n \n \nTOTAL/TOTAAL: \n150 \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "(PAPER/",
+          "bbox": [
+            332.4700012207031,
+            67.97996520996094,
+            381.1659851074219,
+            81.3599624633789
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "QUESTION/",
+          "bbox": [
+            53.400001525878906,
+            113.84001159667969,
+            119.51599884033203,
+            127.22000885009766
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": " or nothing)/",
+          "bbox": [
+            239.3300018310547,
+            141.4399871826172,
+            303.385986328125,
+            154.8199920654297
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            325.510009765625,
+            182.8400115966797,
+            328.84600830078125,
+            196.2200164794922
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "It is a strong acid which ionises completely./",
+          "bbox": [
+            126.0199966430664,
+            210.4399871826172,
+            358.7479553222656,
+            223.8199920654297
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " + H",
+          "bbox": [
+            160.94000244140625,
+            251.86997985839844,
+            183.25999450683594,
+            265.2499694824219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            240.52999877929688,
+            251.49375915527344,
+            243.2073211669922,
+            260.4583435058594
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " + H",
+          "bbox": [
+            247.61000061035156,
+            251.86997985839844,
+            269.92999267578125,
+            265.2499694824219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+    ",
+          "bbox": [
+            283.7300109863281,
+            251.49375915527344,
+            297.3577575683594,
+            260.4583435058594
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "OR/",
+          "bbox": [
+            126.0199966430664,
+            279.469970703125,
+            147.3560028076172,
+            292.8499450683594
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": " + 2H",
+          "bbox": [
+            160.94000244140625,
+            307.07000732421875,
+            189.9919891357422,
+            320.4499816894531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-2",
+          "bbox": [
+            238.61000061035156,
+            306.6937561035156,
+            245.72024536132812,
+            315.6583557128906
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "+ H",
+          "bbox": [
+            252.2899932861328,
+            307.07000732421875,
+            271.25,
+            320.4499816894531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+ ",
+          "bbox": [
+            285.04998779296875,
+            306.6937561035156,
+            291.9651184082031,
+            315.6583557128906
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "/",
+          "bbox": [
+            345.30999755859375,
+            348.4700012207031,
+            348.64599609375,
+            361.8499755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "pH= -log[H",
+          "bbox": [
+            126.0199966430664,
+            389.8699951171875,
+            183.72799682617188,
+            403.2499694824219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            197.57000732421875,
+            389.4937744140625,
+            202.26536560058594,
+            398.4583740234375
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " = -log[H",
+          "bbox": [
+            162.02000427246094,
+            403.66998291015625,
+            207.72799682617188,
+            417.0499572753906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            221.57000732421875,
+            403.29376220703125,
+            226.26536560058594,
+            412.25836181640625
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "+",
+          "bbox": [
+            151.82000732421875,
+            417.0937805175781,
+            156.51536560058594,
+            426.0583801269531
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "] = 0,60 mol.dm",
+          "bbox": [
+            156.5,
+            417.4700012207031,
+            239.51596069335938,
+            430.8499755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-3",
+          "bbox": [
+            239.69000244140625,
+            417.0937805175781,
+            246.8002471923828,
+            426.0583801269531
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " = [H",
+          "bbox": [
+            139.82000732421875,
+            445.0899963378906,
+            165.51197814941406,
+            458.469970703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            179.3000030517578,
+            444.7137756347656,
+            183.995361328125,
+            453.6783752441406
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-",
+          "bbox": [
+            208.72999572753906,
+            444.7137756347656,
+            211.40731811523438,
+            453.6783752441406
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-14",
+          "bbox": [
+            158.77999877929688,
+            458.5137634277344,
+            170.33029174804688,
+            467.4783630371094
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " = 0,60[OH",
+          "bbox": [
+            170.3000030517578,
+            458.8899841308594,
+            228.72796630859375,
+            472.26995849609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            228.77000427246094,
+            458.5137634277344,
+            231.44732666015625,
+            467.4783630371094
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-",
+          "bbox": [
+            147.3800048828125,
+            472.31378173828125,
+            150.0573272705078,
+            481.27838134765625
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "] = 1,67 x 10",
+          "bbox": [
+            150.02000427246094,
+            472.69000244140625,
+            216.40394592285156,
+            486.0699768066406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-14",
+          "bbox": [
+            216.52999877929688,
+            472.31378173828125,
+            228.08029174804688,
+            481.27838134765625
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-3 ",
+          "bbox": [
+            270.7699890136719,
+            472.31378173828125,
+            280.08514404296875,
+            481.27838134765625
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "Positive marking from/",
+          "bbox": [
+            126.0199966430664,
+            500.2900085449219,
+            244.8260040283203,
+            513.6699829101562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " = 2x[H",
+          "bbox": [
+            163.5800018310547,
+            514.0899658203125,
+            201.96798706054688,
+            527.469970703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            215.80999755859375,
+            513.7138061523438,
+            220.50535583496094,
+            522.6784057617188
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "            = 1,2 mol.dm",
+          "bbox": [
+            126.0199966430664,
+            527.8900146484375,
+            235.71197509765625,
+            541.27001953125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-3",
+          "bbox": [
+            235.85000610351562,
+            527.5137939453125,
+            242.9602508544922,
+            536.4783935546875
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "=",
+          "bbox": [
+            163.42181396484375,
+            563.4089965820312,
+            170.096435546875,
+            577.58642578125
+          ],
+          "font": "SymbolMT",
+          "size": 11.881414413452148
+        },
+        {
+          "text": "=",
+          "bbox": [
+            168.97999572753906,
+            608.6319580078125,
+            177.94400024414062,
+            620.6439819335938
+          ],
+          "font": "CambriaMath",
+          "size": 12.0
+        },
+        {
+          "text": "= 1,6 mol.dm",
+          "bbox": [
+            145.4600067138672,
+            637.719970703125,
+            215.07199096679688,
+            651.0999755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-3",
+          "bbox": [
+            215.2100067138672,
+            637.3438110351562,
+            222.32025146484375,
+            646.3084106445312
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "/",
+          "bbox": [
+            170.66000366210938,
+            665.3200073242188,
+            173.99600219726562,
+            678.7000122070312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            143.3000030517578,
+            692.5437622070312,
+            147.995361328125,
+            701.5083618164062
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " + H",
+          "bbox": [
+            152.4199981689453,
+            692.9199829101562,
+            174.739990234375,
+            706.2999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " + H",
+          "bbox": [
+            227.69000244140625,
+            692.9199829101562,
+            250.14199829101562,
+            706.2999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            263.92999267578125,
+            692.5437622070312,
+            268.6253662109375,
+            701.5083618164062
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "+",
+          "bbox": [
+            316.0299987792969,
+            706.3438110351562,
+            320.7253723144531,
+            715.3084106445312
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "/ ",
+          "bbox": [
+            329.95001220703125,
+            706.719970703125,
+            336.5260009765625,
+            720.0999755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            377.95001220703125,
+            720.623779296875,
+            382.6453857421875,
+            729.572265625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "TOTAL/",
+          "bbox": [
+            416.1099853515625,
+            761.916015625,
+            459.5559997558594,
+            775.2960205078125
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

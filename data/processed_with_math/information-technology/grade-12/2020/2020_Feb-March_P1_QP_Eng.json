@@ -1,0 +1,954 @@
+{
+  "file": "information-technology\\grade-12\\2020\\2020_Feb-March_P1_QP_Eng.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Copyright reserved  \nPlease turn over \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nMARKS:  150 \n \nTIME:  3 hours \n \n \n \n \n \n \n \nThis question paper consists of 16 pages. \n \n \n \n \n \n \nINFORMATION TECHNOLOGY P1 \n \nFEBRUARY/MARCH 2017 \nNATIONAL \nSENIOR CERTIFICATE \nGRADE 12 \n",
+      "math_regions": [
+        {
+          "text": "FEBRUARY/MARCH 2017 ",
+          "bbox": [
+            212.25,
+            445.2434997558594,
+            387.21148681640625,
+            465.1080017089844
+          ],
+          "font": "Arial-BoldMT",
+          "size": 14.25
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Information Technology/P1 \n2  \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \nINSTRUCTIONS AND INFORMATION \n \n \n \n1. \nThis question paper is divided into THREE sections. Candidates must answer \nALL THREE sections. \n \n \n2. \nThe duration of this examination is three hours. Because of the nature of this \nexamination it is important to note that you will not be permitted to leave the \nexamination room before the end of the examination session. \n \n \n3. \nThis question paper is set with programming terms that are not specific to any \nparticular programming language (Delphi/Java (using the Netbeans IDE)). \n \n \n4. \nMake sure that you answer the questions according to the specifications that \nare given in each question. Marks will be awarded according to the set \nrequirements. \n \n \n5. \nAnswer only what is asked in each question. For example, if the question does \nnot ask for data validation, then no marks will be awarded for data validation. \n \n \n6. \nYour programs must be coded in such a way that they will work with any data \nand not just the sample data supplied or any data extracts that appear in the \nquestion paper. \n \n \n7. \nRoutines, such as search, sort and selection, must be developed from first \nprinciples. You may NOT use the built-in features of a programming language \nfor any of these routines. \n \n \n8. \nAll data structures must be defined by you, the programmer, unless the data \nstructures are supplied.   \n \n \n9. \nYou must save your work regularly on the disk/CD/DVD/flash disk you have \nbeen given, or on the disk space allocated to you for this examination session. \n \n \n10. \nMake sure that your examination number appears as a comment in every \nprogram that you code, as well as on every event indicated. \n \n \n11. \nIf required, print the programming code of all the programs/classes that you \ncompleted. You will be given half an hour printing time after the examination \nsession. \n \n \n12. \nAt the end of this examination session you must hand in a disk/CD/DVD/flash \ndisk with all your work saved on it OR you must make sure that all your work \nhas been saved on the disk space allocated to you for this examination \nsession. Ensure that all files can be read. \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9139862060547,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.75152587890625,
+            35.191497802734375,
+            531.46728515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "particular programming language (Delphi/Java (using the Netbeans IDE)). ",
+          "bbox": [
+            94.5,
+            223.42799377441406,
+            488.58599853515625,
+            239.39999389648438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "principles. You may NOT use the built-in features of a programming language ",
+          "bbox": [
+            94.5,
+            416.9280090332031,
+            519.1917114257812,
+            432.8999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "You must save your work regularly on the disk/CD/DVD/flash disk you have ",
+          "bbox": [
+            94.5,
+            499.4280090332031,
+            519.3059692382812,
+            515.4000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "If required, print the programming code of all the programs/classes that you ",
+          "bbox": [
+            94.5,
+            582.677978515625,
+            519.095703125,
+            598.6500244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "At the end of this examination session you must hand in a disk/CD/DVD/flash ",
+          "bbox": [
+            94.5,
+            637.427978515625,
+            519.2939453125,
+            653.4000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Information Technology/P1 \n3  \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n13. \nThe files that you need to complete this question paper have been given to \nyou on the disk/CD/DVD/flash disk or on the disk space allocated to you. The \nfiles are provided in the form of password-protected executable files. \n \nNOTE:   \n \n• \nDelphi candidates must use the file DelphiDataENGMarch2017.exe. \n• \nJava candidates must use the file JavaDataENGMarch2017.exe. \n \nDo the following: \n \n• \nDouble click on the password-protected executable file. \n• \nClick on the extract button. \n• \nEnter the following password: Prof4U@#! \n \nOnce extracted, the following list of files will be available in the folder \nDelphiDataENGMarch2017/JavaDataENGMarch2017: \n \n \nDELPHI FILES \nJAVA (NETBEANS) FILES \n \n \n \n \n \n \n \n \nQuestion1:  \nQuestion1: \n \n \n \nQuestion1_P.dpr \nQuestion1_P.dproj \nQuestion1_P.res \nQuestion1_U.dfm \nQuestion1_U.pas \nType1.PNG \nType2.PNG \nQuestion1.form \nQuestion1.java \nType1.PNG \nType2.PNG \n \n \n \n \n \n \n \n \nQuestion2:  \nQuestion2: \n \n \n \nCardHolder_U.pas \nDataJanuary2017.txt \nQuestion2_P.dpr \nQuestion2_P.dproj \nQuestion2_P.res \nQuestion2_U.dfm \nQuestion2_U.pas \nCardHolder.java \nDataJanuary2017.txt \nQuestion2.form \nQuestion2.java \n \n \n \n \n \n \n \n \nQuestion3: \nQuestion3: \n \n \n \nQuestion3_P.dpr \nQuestion3_P.dproj \nQuestion3_P.res \nQuestion3_U.dfm \nQuestion3_U.pas                     \nQuestion3.form \nQuestion3.java \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9139862060547,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.75152587890625,
+            35.191497802734375,
+            531.46728515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "you on the disk/CD/DVD/flash disk or on the disk space allocated to you. The ",
+          "bbox": [
+            102.0,
+            99.6780014038086,
+            519.9597778320312,
+            115.6500015258789
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "files are provided in the form of password-protected executable files. ",
+          "bbox": [
+            102.0,
+            113.1780014038086,
+            467.59197998046875,
+            129.14999389648438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Double click on the password-protected executable file. ",
+          "bbox": [
+            125.30400085449219,
+            239.96388244628906,
+            421.89599609375,
+            255.93588256835938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "DelphiDataENGMarch2017/JavaDataENGMarch2017",
+          "bbox": [
+            102.0,
+            309.53399658203125,
+            398.13592529296875,
+            326.2619934082031
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Information Technology/P1 \n4  \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \nSCENARIO \n \nLoyalty cards are often used to create profiles for customers. It is also a popular way of \nmotivating customers to visit shops that regularly award loyalty points for purchases \nmade. \n \nSECTION A \n \n \n \n \n \nQUESTION 1:  GENERAL PROGRAMMING SKILLS \n \n \n \n \n \nAn applicant must complete an application form to obtain a loyalty card. \n \n \n \nDo the following: \n \n \n \n• \nCompile and execute the program found in the Question1 folder. The user \ninterface \ndisplays \nfour \ndifferent \nsections \nnamed \nQUESTION \n1_1 \nto \nQUESTION 1_4. Currently the program has no functionality. \n \n \nExample of graphical user interface (GUI):  \n \n \n \n• \nComplete the code for each section of QUESTION 1, as described in \nQUESTION 1.1 to QUESTION 1.4 on the next page.  \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9139862060547,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.75152587890625,
+            35.191497802734375,
+            531.46728515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Information Technology/P1 \n5  \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n1.1 \nButton [Question 1_1] \n \nA label called lblWelcomeMessage has been created and set to be not visible. \nWrite code to validate the information entered by the user as follows: \n \n• \nName and surname \n \nThe input must contain at least one space to be valid. If the input is not valid, \ndisplay a message to indicate the specific error using a dialog box. \n \n \n \n \n• \nID number \n \nThe asterisk character (*) next to the text box indicates that the field may not \nbe left blank. An ID number must consist of 13 digits to be valid. If the  \nID number field does not contain any information or the ID number that was \nentered does not consist of 13 digits, display a message to indicate the \nspecific error that occurred using a dialog box. \n \n \n \n \nIf the contents in both fields are valid, the label displaying the welcoming \nmessage must be set to visible. \n \n \n \n \n \n \n \n \n \nExample of message if no space was entered in the name-surname field: \n \n \n \n \n \n \n \n \n \n \n \nExample of message if the ID number field was left blank: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nExample of message if the ID number that was entered does not consist of \n13 digits: \n \n \n \n \n \n(14) \n \n1.2 \nButtons with images [Question 1_2] \nA customer must select the preferred type of loyalty card. The images on the \nbuttons in this section of the GUI show two types of loyalty cards. When a \nspecific image is selected (button clicked), the program must do the following: \n \n \n \n \n• \nThe heading in the label above the selected image must be changed  \nto bold. \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9139862060547,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.75152587890625,
+            35.191497802734375,
+            531.46728515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "The asterisk character (*) next to the text box indicates that the field may not ",
+          "bbox": [
+            95.25,
+            252.67799377441406,
+            515.52587890625,
+            268.6499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Example of message if no space was entered in the name-surname field: ",
+          "bbox": [
+            95.25,
+            444.6780090332031,
+            485.58599853515625,
+            460.6499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Information Technology/P1 \n6  \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \n• \nA code for the type of loyalty card that was selected must be assigned to \nthe global variable typeCard that is provided. The code DI represents \nimmediate discount and the code CH represents a donation towards \ncharity. \n \nNOTE:  Only the label for the currently selected button must appear in bold.  \nIf the user selects the other type of loyalty card, the label of the \npreviously selected loyalty card must NOT appear in bold. \n \n(6) \n \n1.3 \nButton [Question 1_3] \n \nThe final purchase amount for today must be entered in the text box.  \n \n \n \n \n \n \n \nThe program must grant the following benefit towards the holder of the type of \nloyalty card selected in QUESTION 1_2: \n \n• \nImmediate discount (DI): \n \n1,5% discount must be granted on the purchase amount. \n \n \n \n \n \n \n \n• \nDonation towards charity (CH): \n \nAn amount of R3 will be donated to a charity organisation for every R100 \nor part of R100 spent by the loyalty card holder. \n \n \n \n \nDisplay a message describing the benefit granted depending on the type of \nloyalty card. \n \nExample of output if the code of the loyalty card is DI and the purchase amount \nR1 200: \n \n \n \nNOTE: The discount amount must be displayed as a currency with two \ndecimal digits. \n \n \n \n \nExample of output if the code of the loyalty card is CH and the purchase \namount R230: \n \n \n(15) \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9139862060547,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.75152587890625,
+            35.191497802734375,
+            531.46728515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Information Technology/P1 \n7  \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n1.4 \nButton [Question 1_4] \n \n \n \n \n \n \n \nThe customer's ID number entered in QUESTION 1_1 and the type of loyalty \ncard selected in QUESTION 1_2 are required to compile the customer's \nloyalty card number. A loyalty card number consists of three parts. Each part \nof the number must be compiled as follows and displayed in the components \nprovided: \n \n \n \n \nPart 1:  \n \nThe first part of the loyalty card number consists of either the letter B if the \nbusiness card check box was selected or the letter P if the business card \ncheck box was not selected, followed by the first three digits of the customer's \nID number. \n \n \n \n \nPart 2:  \n \nA string called charString, which contains the following 10 characters, has \nbeen supplied as part of the code provided: \n  \n        \n! @ # $ % ] & * ^ ~ \n \nEach character contained in the string represents a digit (0–9). This means \nthat the first character (!) represents the digit 0, the second character (@) the \ndigit 1, and so on. \n \nThis part of the loyalty card number must consist of the last digit from the \ncustomer's ID number, followed by the character from charString that \nrepresents that digit.  \n \nExample of this part of the loyalty card number if the customer's ID number is \n8802128756084: \n \n \n4% \n \n \n \n \nPart 3:  \n \nThis part of the loyalty card number consists of the code representing the type \nof loyalty card (DI or CH) established in QUESTION 1_2.  \n \n \n \n \nExample of the loyalty card number of a customer with the following profile: \n \n• \nApplication for a business \n• \nID number: 9210140012083 \n• \nCard type: DI \n \n \n \n \n \n(13) \n \n• \nEnter your examination number as a comment in the first line of the program file. \n• \nSave your program. \n• \nMake a printout of the code if required. \n \n \n \n  \nTOTAL SECTION A:  48 \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9139862060547,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.75152587890625,
+            35.191497802734375,
+            531.46728515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "! @ # $ % ] & * ^ ~ ",
+          "bbox": [
+            167.25,
+            335.74798583984375,
+            311.70599365234375,
+            356.1600036621094
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Information Technology/P1 \n8  \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \nSECTION B \n  \n \nQUESTION 2: OBJECT-ORIENTATED PROGRAMMING \n  \n \nThe local supermarket has a loyalty card system where customers can receive rewards \ndepending on the number of visits, the number of loyalty points gathered and the \npercentage of health food bought.  \n  \n \nDo the following: \n \n  \nDelphi programmers \nJava programmers \n• \nOpen the incomplete program in the \nQuestion2 folder. \n• \nOpen the incomplete program in the \nQuestion2 folder. \n \n• \nOpen the incomplete object class \nCardHolder_U.pas.  \n \n• \nAdd your examination number as a \ncomment in the first line of both files \nQuestion2_U.pas and \nCardHolder_U.pas. \n• \nOpen the incomplete object class \nCardHolder.java. \n \n• \nAdd your examination number as a \ncomment in the first line of both \nclasses Question2.java and \nCardHolder.java. \n \n• \nCompile and execute the program. Currently the program has no functionality. \n \nExample of graphical user interface (GUI): \n  \n \n \n• \nComplete the code for this program, as specified in QUESTION 2.1 and \nQUESTION 2.2 below. \n  \n \n  \n2.1 \nThe given incomplete object class (TCardHolder/CardHolder) contains the \ndeclaration of five attributes, the toString() method and an incomplete \nisCorrect() method.  \n  \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9139862060547,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.75152587890625,
+            35.191497802734375,
+            531.46728515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "QUESTION 2: OBJECT-ORIENTATED PROGRAMMING",
+          "bbox": [
+            54.0,
+            107.03399658203125,
+            362.5439453125,
+            123.76200103759766
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "TCardHolder/CardHolder",
+          "bbox": [
+            298.5,
+            743.0339965820312,
+            441.1559753417969,
+            759.7620239257812
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Information Technology/P1 \n9  \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \nThe given attributes of the CardHolder object: \n \n  \nNAMES OF ATTRIBUTES \nDESCRIPTION \nDelphi \nJava \nfCardNumber \ncardNumber \nA unique number for the card holder \nfCellNumber \ncellNumber \nThe cellphone number of the card holder  \nfNumVisits \nnumVisits \nThe number of times the card holder \nvisited the shop during the month \nfLoyaltyPoints \nloyaltyPoints \nThe total number of loyalty points received \non this card up to now \nfHealthLevel \nhealthLevel \nA character indicating the health level of \nthe card holder, based on the amount of \nhealth food bought during the month: \nS – Silver (Lowest level) \nG – Gold \nP – Platinum (Highest level) \n  \n \n \nComplete the code in the given CardHolder class (TCardHolder/CardHolder) \nas described in QUESTION 2.1.1 to QUESTION 2.1.6 below. \n \n \n \n \n \n \n \n \n2.1.1 \nWrite code for a constructor method to receive the card number, \ncellphone number and loyalty card points already received, as \nparameter values. Assign these values to the relevant attributes. \n \nThe lowest code for the health food level (S) must be assigned to the \nattribute for the health level. The attribute for the number of visits must \nbe set to 0. \n \n(5) \n \n \n \n \n \n \n2.1.2 \nWrite a mutator method to be able to set the attribute for the number of \nvisits to a value received as a parameter. \n \n(2) \n \n \n \n \n \n \n2.1.3 \nWrite code for a method called increaseLoyaltyPoints that receives \nthe total amount spent for this month as a parameter and increases the \ncurrent number of loyalty points based on the amount received. \n \nUse the following criteria:  \n \nFor every four rand (R4) spent, one loyalty point is awarded. \n \n(5) \n \n \n \n \n \n \n2.1.4 \nWrite code for a method called updateHealthLevel that will receive the \ntotal amount spent for this month and the amount spent on health food \nfor this month as parameters. Calculate the percentage that was spent \non health food and set the attribute for the health level according to the \ncriteria provided in the table below. \n \nLevel code \nPercentage indication \nS \nLess than 10% \nG \n10% or more, but less than 40% \nP \n40% or more \n \n \n(7) \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9139862060547,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.75152587890625,
+            35.191497802734375,
+            531.46728515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "TCardHolder/CardHolder",
+          "bbox": [
+            369.75,
+            326.03399658203125,
+            512.406005859375,
+            342.7619934082031
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Information Technology/P1 \n10  \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \n2.1.5 \nAn access code is required to be able to update a customer's loyalty \npoints. The customer's cellphone number has been used to compile the \naccess code. \n \nWrite code to complete the isCorrect method provided. The method \nmust test whether the access code received as a parameter is correct \nby applying the following instructions on the attribute for the cellphone \nnumber: \n \n• \nRemove all zeros (0) from the cellphone number. \n \n \n \n \n \n• \nDetermine the sum of the remaining digits as follows: \n \no If the number of remaining digits is even, every two consecutive \ndigits starting on the left-hand side must be regarded as a two-\ndigit value. Add all these two-digit values. \n \nExample: \n \n \nIf the original cellphone number was 082 340 2113, the \nremaining digits without any zeros would be 82342113. The sum \nof the two-digit values is: \n \n \n82 + 34 + 21 + 13 = 150 \n \n \n \n \n \no If the number of remaining digits is odd, the first digit must be \nregarded as a one-digit value, and thereafter every two \nconsecutive digits must be regarded as a two-digit value. Add all \nthese values. \n \nExample:  \n \nIf the original cellphone number was 082 034 2101, the \nremaining digits after removing the zeros are 8234211. The sum \nof the values is: \n \n \n8 + 23 + 42 + 11 = 84 \n \n(13) \n \n \n \n \n \n \n2.1.6 \nWrite code for a method called identifyStarShopper that will return a \nstring to indicate whether the card holder is a STAR shopper or not. \n \nA card holder is a STAR shopper if the following applies: \n• \nThe card holder earned more than 2 000 loyalty points and the \nshop was visited more than 10 times during the month. \nOR \n• \nThe health level of the card holder is platinum. \n \nThe string to be returned must either be 'STAR shopper' or an  \nempty string. \n \n(6) \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9139862060547,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.75146484375,
+            35.191497802734375,
+            531.4672241210938,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "digits starting on the left-hand side must be regarded as a two-",
+          "bbox": [
+            171.0,
+            280.4280090332031,
+            516.2639770507812,
+            296.3999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "digit value. Add all these two-digit values. ",
+          "bbox": [
+            171.01202392578125,
+            294.6839904785156,
+            391.86004638671875,
+            310.6559753417969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "of the two-digit values is: ",
+          "bbox": [
+            170.9940185546875,
+            377.1900329589844,
+            305.58599853515625,
+            393.1620178222656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "82 + 34 + 21 + 13 = 150 ",
+          "bbox": [
+            171.00599670410156,
+            404.946044921875,
+            302.4899597167969,
+            420.91802978515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "regarded as a one-digit value, and thereafter every two ",
+          "bbox": [
+            171.0,
+            446.1780090332031,
+            519.2939453125,
+            462.1499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "consecutive digits must be regarded as a two-digit value. Add all ",
+          "bbox": [
+            171.0,
+            459.6780090332031,
+            519.263916015625,
+            475.6499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "8 + 23 + 42 + 11 = 84 ",
+          "bbox": [
+            171.0,
+            584.177978515625,
+            289.08599853515625,
+            600.1500244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Information Technology/P1 \n11  \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \n \n \n2.2 \nInformation on the visits and purchases of card holders is saved for one month \nonly in a text file. The text file called DataJanuary2017.txt contains the \ntransactions made by four of the card holders during January. \n \nThe contents of text file is as follows: \n \nEvery three lines represent a transaction for a specific loyalty card holder: \n \nLine 1: The card number of the card holder, for example B921-3$-DI \nLine 2: The total amount of the purchases for this visit, for example 1459.30 \nLine 3: The amount spent on health food during this visit, for example 72.30 \n \nExample of the first 12 lines of the text file DataJanuary2017.txt: \n \nB921-3$-DI \n1459.30 \n72.30 \nB870-4%-CH \n899.80 \n22.50 \nP730-7*-DI \n299.30 \n62.85 \nB870-4%-CH \n869.30 \n182.55 \n \n \n \n \n \n \n \nDo the following to complete the code for each button in the main form unit \n(Delphi)/GUI class (Java), as in the section that follows. \n \n \n \n \n \n \n \nNOTE: The object objCardHolder has been declared globally as part of the \nprovided code. \n \n \n \n \n2.2.1 \nButton – [2.2.1 – Check access code] \n \n \n \n \n \nThe user is required to select a card number from the four card \nnumbers provided in the combo box. \n \nOnce a card number has been selected in the combo box, the \ncellphone number of the card holder and the number of loyalty points \nalready earned from previous purchases are displayed with the \nprovided code.  \n \nThe user must enter the correct access code for the selected card \nnumber to allow the program to process the data of the card holder \nsaved in the text file.  \n \nWrite code to do the following: \n \n• Use the card number, cellphone number and loyalty points of the \ncard holder to instantiate a card holder object.  \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9139862060547,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.75146484375,
+            35.191497802734375,
+            531.4672241210938,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "Line 1: The card number of the card holder, for example B921-3$-DI ",
+          "bbox": [
+            94.5,
+            192.67799377441406,
+            463.11602783203125,
+            208.64999389648438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "B921-3$-DI ",
+          "bbox": [
+            94.5,
+            271.2637634277344,
+            167.24249267578125,
+            290.3999938964844
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.25
+        },
+        {
+          "text": "B870-4%-CH ",
+          "bbox": [
+            94.48873901367188,
+            308.7600402832031,
+            167.23123168945312,
+            327.8962707519531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.25
+        },
+        {
+          "text": "P730-7*-DI ",
+          "bbox": [
+            94.47747802734375,
+            346.25628662109375,
+            167.219970703125,
+            365.39251708984375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.25
+        },
+        {
+          "text": "B870-4%-CH ",
+          "bbox": [
+            94.46621704101562,
+            383.7525329589844,
+            167.20870971679688,
+            402.8887634277344
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.25
+        },
+        {
+          "text": "(Delphi)/GUI class (Java), as in the section that follows. ",
+          "bbox": [
+            94.5,
+            449.1780090332031,
+            390.33599853515625,
+            465.1499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Information Technology/P1 \n12  \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n• Use the method isCorrect to determine whether the access code \nthat was entered is the correct access code for this card holder  \nor not. \n \nIf the correct access code has been entered, use the data in the \nDataJanuary2017.txt text file to determine the following regarding \nthe purchases of the card holder: \n \n• The total amount spent for the month \n \n• The amount spent on health-related products \n• The number of times the user visited the shop and made \npurchases \n \nUse this information and the relevant methods from the object class to \nupdate the number of loyalty points, the health level code and the \nnumber of times the card holder visited the shop for purchases. \nEnable the button for QUESTION 2.2.2. \n \nIf the access code is NOT correct, display a message to indicate that \nthe login was not successful and clear the access code text box. \n \n \n \n \n \n \n \nThe data in the table below can be used for testing purposes. \n \n \n \n \n \nCard number \nAccess code \nB921-3$-DI \n188 \nB870-4%-CH \n41 \nP730-7*-DI \n338 \nB810-2#-DI \n170 \n \n \n(24) \n \n \n2.2.2 \nButton – [2.2.2 – Display card holder details] \n \n \n \n \n \nWrite code to use the toString method to display the card holder \nobject data in the output area provided. \n \nThe method created in QUESTION 2.1.6 must be used to indicate if \nthe card holder is a STAR shopper. \n \n \n \n \n \nExample of output for card number B921-3$-DI: \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9139862060547,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.75146484375,
+            35.191497802734375,
+            531.4672241210938,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": " The amount spent on health-related products ",
+          "bbox": [
+            150.00599670410156,
+            226.42799377441406,
+            404.6100158691406,
+            242.39999389648438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "B921-3$-DI ",
+          "bbox": [
+            225.75,
+            458.9280090332031,
+            289.83599853515625,
+            474.8999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "B870-4%-CH ",
+          "bbox": [
+            225.75,
+            479.1780090332031,
+            299.58599853515625,
+            495.1499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "P730-7*-DI ",
+          "bbox": [
+            225.75,
+            499.4280090332031,
+            287.58599853515625,
+            515.4000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "B810-2#-DI ",
+          "bbox": [
+            225.75,
+            518.927978515625,
+            289.83599853515625,
+            534.9000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "object data in the output area provided. ",
+          "bbox": [
+            144.75,
+            590.177978515625,
+            355.84197998046875,
+            606.1500244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Example of output for card number B921-3$-DI: ",
+          "bbox": [
+            144.75,
+            659.177978515625,
+            400.08599853515625,
+            675.1500244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Information Technology/P1 \n13  \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \n \n \n \n \n \nExample of output for card number B870-4%-CH: \n \n \n \n \n \n \n \n \n \n \n(3) \n \n• \nEnter your examination number as a comment in the first line of the class and  \nthe form. \n• \nSave all the files. \n• \nPrint the code contained in the class and the form (Delphi)/both classes (Java) if \nrequired. \n \n \nTOTAL SECTION B:  \n65 \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9139862060547,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.75146484375,
+            35.191497802734375,
+            531.4672241210938,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "Example of output for card number B870-4%-CH: ",
+          "bbox": [
+            144.75,
+            85.4280014038086,
+            409.83599853515625,
+            101.4000015258789
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Print the code contained in the class and the form (Delphi)/both classes (Java) if ",
+          "bbox": [
+            75.0,
+            250.42799377441406,
+            519.8397216796875,
+            266.3999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Information Technology/P1 \n14  \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \nSECTION C \n  \n \nQUESTION 3: PROBLEM-SOLVING PROGRAMMING \n \n \n \nSCENARIO \n \nA social media companion app called Dine-Is-Fine has been designed specifically for \nthe 10 restaurants at your local mall. You and your friends are registered users of this \napp. The app can be used to share your location with other registered users. \n \nDo the following: \n  \n \n  \n• \nCompile and execute the program in the Question3 folder. Currently the program \nhas no functionality. \n  \n \n  \n• \nComplete the code for each question, as described in QUESTION 3.1 to \nQUESTION 3.3. \n  \n \nSupplied GUI: \n \n \n \n \n \n \n \n \n \n \nSupplied data: \n \n \n \n \n \nYou are provided with a two-dimensional array called arrMall filled with characters that \nrepresent the layout of the mall. The characters A to J represent 10 restaurants that \nyou and your friends regularly visit.   \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9139862060547,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.75146484375,
+            35.191497802734375,
+            531.4672241210938,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "QUESTION 3: PROBLEM-SOLVING PROGRAMMING ",
+          "bbox": [
+            54.0,
+            112.28399658203125,
+            352.08599853515625,
+            129.01199340820312
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Dine-Is-Fine",
+          "bbox": [
+            264.0,
+            170.2740020751953,
+            329.9280090332031,
+            186.14999389648438
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "You are provided with a two-dimensional array called ",
+          "bbox": [
+            54.0,
+            689.177978515625,
+            341.5018615722656,
+            705.1500244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Information Technology/P1 \n15  \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \nOutput area: \n \n \n \n \n \nDecide on a suitable output component to be placed in the output area provided to \ndisplay the content of the two-dimensional array. \n \n \n \nNOTE: \n \n \n \n• You are NOT allowed to modify supplied data manually. Code must be written to \nmanipulate the supplied data according to the requirements. \n \n \n \n \n \n• Good programming techniques and modular design must be applied in the design \nand coding of your solution. \n \n \n \n \n \n• NO marks will be assigned for hardcoding. Use control structures and variables \nwhere necessary. \n \n \n \n3.1 \nButton [Display layout] \n \n \n \n \n \n \n \nThe program must display the layout of the mall. Write code to use the data \nsupplied in the two-dimensional array to display the layout in neat columns.  \n \n \n \n \nExample of output: \n \n \n \n \n \n \n \n \n \n(5) \n \n \n \n \n \nExplanation of the data in the array: \n \n• The characters A to J represent the position of each of the 10 restaurants in \nthe mall. \n• The character X is a placeholder indicating that none of your friends are \ncurrently in a restaurant. \n• The character O indicates the open area where one can move around. \n• The asterisk character (*) indicates your position (first row and fourth \ncolumn). \n \nNOTE: You will always remain in the same position for the purpose of this \nquestion.  \n \n \n \n3.2 \nCombo box with restaurant codes \n \n \n \n \n \n \n \nYou are requested to select a restaurant from the combo box where one of \nyour friends will dine.  \n \n \n \n \nWrite code to replace the X placeholder at the selected restaurant with a \nhashtag symbol (#) to indicate that a friend is at the restaurant and display an \nupdated layout of the mall. \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9139862060547,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.75146484375,
+            35.191497802734375,
+            531.4672241210938,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "Output area: ",
+          "bbox": [
+            54.0,
+            82.28399658203125,
+            129.33599853515625,
+            99.01200103759766
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Decide on a suitable output component to be placed in the output area provided to ",
+          "bbox": [
+            54.0,
+            110.1780014038086,
+            519.9717407226562,
+            126.1500015258789
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "display the content of the two-dimensional array. ",
+          "bbox": [
+            54.0,
+            123.6780014038086,
+            313.8479919433594,
+            139.64999389648438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "supplied in the two-dimensional array to display the layout in neat columns.  ",
+          "bbox": [
+            94.5,
+            339.6780090332031,
+            499.83599853515625,
+            355.6499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " The character O indicates the open area where one can move around. ",
+          "bbox": [
+            99.75599670410156,
+            573.677978515625,
+            487.8720397949219,
+            589.6500244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "(*)",
+          "bbox": [
+            247.5,
+            587.927978515625,
+            259.7519836425781,
+            603.9000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Information Technology/P1 \n16  \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved  \n \n \n \nExample of output if two of your friends are dining at restaurant C and F \nrespectively: \n \n \n \n \n \n \n \n \n \n(13) \n \n3.3 \nButton [Locate nearest friend(s)] \n \n \n \n \n \n \n \nThe program must determine at which restaurant(s) in the mall your friends \ncurrently are and how far they are from where you are. Every vertical or \nhorizontal movement on the matrix represents a distance of 4,5 metres. From \nthe restaurant(s) where your friends are, determine and display the \nrestaurant(s) closest to where you are. \n \n \n \n \n \n \n \nExample of output if your friends are dining at restaurants C and F: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nExample of output if your friends are dining at restaurants C, F and H: \n \n \n \n \n \n \n \n \n \n \n \nNOTE:  You cannot move diagonally on the matrix. \n \n \n \n \nMARK ALLOCATION FOR QUESTION 3.3 \n \nLocate the friends  \n3 \n \nDetermine the name of the restaurant  \n4 \n \nCalculate the distance \n6 \n \nFind the nearest friend(s)  \n3 \n \nOutput to indicate position of friend(s) and distance \n2 \n \nCorrect format of output for the nearest friend(s) \n1 \n \nTOTAL \n19 \n \n• \nEnter your examination number as a comment in the first line of the program file. \n• \nSave your program. \n• \nMake a printout of the code if required. \n \n \n \n  \n \n \nTOTAL SECTION C: \nGRAND TOTAL: \n \n37 \n150 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9139862060547,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.75146484375,
+            35.191497802734375,
+            531.4672241210938,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

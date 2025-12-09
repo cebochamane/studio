@@ -1,0 +1,810 @@
+{
+  "file": "information-technology\\grade-12\\2022\\2022_November_P2_QP_Eng.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": " \nCopyright reserved \n \n      Please turn over \n \n \nMARKS:  150 \n \nTIME:  3 hours \n \n \n \n \n \n \n \nThis question paper consists of 16 pages. \n \nINFORMATION TECHNOLOGY P2 \n \nNOVEMBER 2014 \nNATIONAL \nSENIOR CERTIFICATE \nGRADE 12 \n",
+      "math_regions": []
+    },
+    {
+      "page": 3,
+      "text": "Information Technology/P2                                         2                                                    DBE/November 2014 \nNSC \nCopyright reserved \n \n      Please turn over \n \n \nINSTRUCTIONS AND INFORMATION \n  \n \n1. \nThis question paper consists of SIX sections: \n  \n \n \nSECTION A:   \nSECTION B:   \nSECTION C:   \nSECTION D:   \nSECTION E:   \nSECTION F: \nMultiple-choice Questions \n(10) \nSystem Technologies \n(25) \nCommunication and Network Technologies \n(25) \nData and Information Management \n(25) \nSolution Development \n(25) \nIntegrated Scenario \n(40) \n  \n \n2. \nAnswer ALL the questions. \n  \n \n3. \nRead ALL the questions carefully.   \n  \n \n4. \nThe mark allocation generally gives an indication of the number of facts \nrequired in your answer.  \n  \n \n5. \nNumber the answers correctly according to the numbering system used in \nthis question paper. \n  \n \n6. \nWrite neatly and legibly. \n  \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2                                         2                                                    DBE/November 2014 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            533.8922119140625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Multiple-choice Questions ",
+          "bbox": [
+            186.83999633789062,
+            140.80799865722656,
+            327.57598876953125,
+            156.77999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Information Technology/P2                                         3                                                    DBE/November 2014 \nNSC \nCopyright reserved \n \n      Please turn over \n \n \nSECTION A:  MULTIPLE-CHOICE QUESTIONS  \n  \n \nQUESTION 1  \n  \n \nVarious options are given as possible answers to the following questions. Choose the \nanswer and write only the letter (A–D) next to the question number (1.1–1.10) in the \nANSWER BOOK. \n  \n \n1.1 \nWhich ONE of the following is NOT an example of an operating system? \n  \n \n \nA \nMicrosoft Windows 8 \n  \n \nB \nMicrosoft Office \n  \n \nC \niOS \n  \n \nD \nUbuntu \n (1) \n \n1.2 \nWhich ONE of the following devices is needed to allow communication \nbetween networks? \n  \n \n \nA \nRouter \n  \n \nB \nSwitch \n  \n \nC \nHub \n  \n \nD \nHot Spot \n (1) \n \n1.3 \nConvergence refers to ... \n  \n \n \nA \ntechnology that is always on. \n  \n \nB \ntechnology that does not need to be tethered to wired connections. \n  \n \nC \nfunctionalities of many devices built into one. \n  \n \nD \nthe ability of mobile devices to connect to one another. \n (1) \n \n1.4 \nA Trojan horse is ... \n  \n \n \nA \na malicious program disguised as an innocent application. \n  \n \nB \nsoftware that tries to monitor and track which applications you use on \nyour computer. \n  \n \nC \nsoftware that downloads and displays pop-up adverts when your \ncomputer is connected to the Internet. \n  \n \nD \nan example of application software. \n (1) \n \n1.5 \nThe ... translates an entire program into machine language before execution. \n  \n \n \nA \ncompiler \n  \n \nB \ninterpreter \n  \n \nC \ntranslator \n  \n \nD \noperating system \n (1) \n \n1.6 \nWhich ONE of the following statements is NOT true? \n  \n \n \nA \nAn interactive web page might contain code that can be executed. \n  \n \nB \nFlash-applets might be part of a static web page.  \n  \n \nC \nA static web page can be interactive. \n  \n \nD \nFacebook is a dynamic website. \n (1) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2                                         3                                                    DBE/November 2014 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            533.8922119140625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "SECTION A:  MULTIPLE-CHOICE QUESTIONS",
+          "bbox": [
+            53.880001068115234,
+            83.06396484375,
+            314.60406494140625,
+            99.7919692993164
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "software that downloads and displays pop-up adverts when your ",
+          "bbox": [
+            130.1999969482422,
+            550.1279296875,
+            519.6959838867188,
+            566.0999755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Flash-applets might be part of a static web page.",
+          "bbox": [
+            130.1999969482422,
+            735.2879638671875,
+            389.0162353515625,
+            751.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Information Technology/P2 \n 4   \nDBE/November 2014 \nNSC \nCopyright reserved  \nPlease turn over \n \n \n1.7 \nA plug-in is ... \n  \n \n \nA \nsystem software which controls all activities that take place in a \ncomputer. \n  \n \nB \nsoftware which adds functionality to a program. \n  \n \nC \nsoftware which allows the operating system to communicate with and \ncontrol a hardware device. \n  \n \nD \nan area of storage that the operating system reserves for its own use. \n (1) \n \n1.8 \nAn organisation's private network environment consisting of documents and \nresources relating to the organisation's business is known as their … \n  \n \n \nA \nEthernet. \n  \n \nB \nextranet. \n  \n \nC \nintranet. \n  \n \nD \nInternet. \n (1) \n \n1.9 \nThe BIOS is responsible for ... \n  \n \n \n(i) \nprimary memory management. \n  \n \n(ii) \ncontrolling hardware. \n  \n \n(iii) all logical processing in a computer. \n  \n \n(iv) locating and loading the operating system. \n  \n \n \nA \n(i) and (ii) \n  \n \nB \n(ii) and (iv) \n  \n \nC \n(iii) and (iv) \n  \n \nD \n(i) and (iii) \n (1) \n \n1.10 \nThe following algorithm tests whether a value is greater than 50 and less than \nor equal to 60. The algorithm is tested with a number of input values. \n \nWhich set of input values for the variable Size will cause the final value of the \nvariable InRange to be set to True? \n  \n \n \nLine \n \n  \n \n1 \nLoop \n  \n \n2 \n \nSize  Read Number \n  \n \n3 \n \nInRange  False  \n  \n \n4 \n \nIf Size > 50 And Size <= 60 Then  \n  \n \n5 \n \n \nInRange  True \n  \n \n \nA \n49, 53, 50 \n  \n \nB \n51, 57, 61 \n  \n \nC \n50, 54, 60 \n  \n \nD \n51, 55, 59 \n (1) \n \nTOTAL SECTION A:  10 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            434.2723388671875,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "A plug-in is ... ",
+          "bbox": [
+            101.76000213623047,
+            85.60799407958984,
+            177.8159942626953,
+            101.57999420166016
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "an area of storage that the operating system reserves for its own use. ",
+          "bbox": [
+            130.1999969482422,
+            179.80799865722656,
+            502.4159851074219,
+            195.77999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "If Size > 50 And Size <= 60 Then  ",
+          "bbox": [
+            172.67999267578125,
+            615.8280029296875,
+            417.4800109863281,
+            639.0
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Information Technology/P2                                         5                                                    DBE/November 2014 \nNSC \nCopyright reserved \n \n      Please turn over \n \n \nSECTION B: SYSTEM TECHNOLOGIES  \n  \n \nQUESTION 2 \n  \n \nYour school is doing an audit of the technology in the school. Decisions about \nupgrading and replacing various technologies will be based on the outcome of this \naudit. \n \n \n \n2.1 \nAs part of the audit process the hardware in the computer laboratory was \nchecked. It has been suggested that the RAM of the computers in the \nlaboratory be upgraded. \n  \n \n \n2.1.1 \nWhat is the purpose of RAM? \n (2) \n \n \n2.1.2 \nGive TWO reasons why it may not be possible to upgrade the RAM \nof old computers. \n \n(2) \n \n2.2 \nMobile devices are used at the school for research purposes. The firmware of \nmobile devices is stored in read-only memory (ROM). \n  \n \n \n2.2.1 \nGive ONE reason why ROM is used to store firmware. \n (1) \n \n \n2.2.2 \nGive TWO reasons why it is beneficial to update firmware on a \nmobile device. \n \n(2) \n \n \n2.2.3 \nThe school has been warned against jail breaking of mobile \ndevices. \n \nExplain what jail breaking means in this context. \n \n(2) \n \n2.3 \nYour school would like to use educational applications that have been \ndeveloped for mobile devices and desktop computers. \n  \n \n \n2.3.1 \nHigh-level languages are commonly used to develop software \napplications. \n \nWhat are the advantages when a programmer uses a high-level \nprogramming language instead of a low-level programming \nlanguage? \n \n(2) \n \n \n2.3.2 \nState ONE challenge faced by developers when they design \nsoftware applications for mobile devices. \n \n(1) \n \n \n2.3.3 \nSome software applications are classified as open-source \nsoftware. \n \nExplain what is meant by open-source software. \n \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2                                         5                                                    DBE/November 2014 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            533.8922119140625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "mobile devices is stored in read-only memory (ROM). ",
+          "bbox": [
+            101.76000213623047,
+            336.88800048828125,
+            388.656005859375,
+            352.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "High-level languages are commonly used to develop software ",
+          "bbox": [
+            158.52000427246094,
+            543.887939453125,
+            519.5760498046875,
+            559.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "What are the advantages when a programmer uses a high-level ",
+          "bbox": [
+            158.52000427246094,
+            585.2879638671875,
+            519.5760498046875,
+            601.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "programming language instead of a low-level programming ",
+          "bbox": [
+            158.52001953125,
+            599.0879516601562,
+            519.5760498046875,
+            615.0599975585938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Some software applications are classified as open-source ",
+          "bbox": [
+            158.52000427246094,
+            681.887939453125,
+            519.5759887695312,
+            697.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "open-source software",
+          "bbox": [
+            294.6000061035156,
+            723.2639770507812,
+            409.9919738769531,
+            739.1400146484375
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Information Technology/P2 \n 6   \nDBE/November 2014 \nNSC \nCopyright reserved  \nPlease turn over \n \n \n2.4 \nThe Internet is used by learners to do research and this can be time-\nconsuming. \n  \n \n \n2.4.1 \nDescribe how web caching speeds up the web browsing process. \n (2) \n \n \n2.4.2 \nDescribe another type of caching that may enhance the \nperformance of a computer system. \n \n(2) \n \n2.5 \nYour school wants to use the cloud to store administrative data. \n  \n \n \n2.5.1 \nExplain what is meant by storing data in the cloud. \n (2) \n \n \n2.5.2 \nMotivate why it could be problematic if the school only uses the \ncloud to store their administrative data. \n \nState TWO problems that may occur as part of your motivation. \n \n(2) \n \n2.6 \nTo encourage interactive learning, wearable technology such as interactive \nglasses is being investigated. \n  \n \n \n2.6.1 \nState ONE advantage of interactive glasses. \n (1) \n \n \n2.6.2 \nName ONE type of technology that is used in interactive glasses. \n (1) \n \n \n2.6.3 \nWhy do you think the use of interactive glasses has been banned \nin some workplaces? \n \n(1) \n \nTOTAL SECTION B:  25 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            434.2723388671875,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "The Internet is used by learners to do research and this can be time-",
+          "bbox": [
+            101.76000213623047,
+            85.60799407958984,
+            516.39599609375,
+            101.57999420166016
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Information Technology/P2                                         7                                                    DBE/November 2014 \nNSC \nCopyright reserved \n \n      Please turn over \n \n \nSECTION C:  COMMUNICATION AND NETWORK TECHNOLOGIES  \n  \n \nQUESTION 3 \n  \n \nDuring the audit process it was established that your school uses a cabled and a \nwireless network to share hardware resources. \n \n \n \n3.1 \nSome aspects need to be clarified for the auditors. \n  \n \n \n3.1.1 \nGive TWO reasons for having a network other than the sharing of \nhardware resources. \n \n(2) \n \n \n3.1.2 \nState TWO benefits of using a star topology for the cabled part of \nthe network. \n \n(2) \n \n \n3.1.3 \nGive TWO reasons why fibre-optic cable is not the best option for a \nschool network. \n \n(2) \n \n \n3.1.4 \nBriefly describe the role of an access point in a wireless network. \n (1) \n \n3.2 \nVoIP is one of the protocols that is used by the school network.  \n \nMotivate the need for VoIP in an interactive learning environment. \n \n(2) \n \n3.3 \nYour school uses an ADSL Internet connection. \n  \n \n \n3.3.1 \nGive TWO reasons why ADSL can be considered to be the best \nInternet connection option for the school. \n \n(2) \n \n \n3.3.2 \nName any other readily available Internet connection that may be \nused by the school. \n \n(1) \n \n \n3.3.3 \nA firewall prevents unauthorised online access from outside the \nschool network. \n \nSuggest TWO other measures that could be implemented to \nprevent unauthorised online access. \n \n(2) \n \n3.4 \nMany teachers choose to use their personal mobile devices to send and \nreceive e-mail on the school's wireless network. \n  \n \n \n3.4.1 \nPush technology is used to send and receive e-mails on a mobile \ndevice. Explain what push technology is. \n  \n(2) \n \n \n3.4.2 \nE-mail attachments are usually not automatically downloaded on \nmobile devices. \n \nGive TWO reasons why this is the case. \n \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2                                         7                                                    DBE/November 2014 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            533.8922119140625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Give TWO reasons why fibre-optic cable is not the best option for a ",
+          "bbox": [
+            158.52000427246094,
+            289.1279602050781,
+            519.5760498046875,
+            305.0999450683594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "receive e-mail on the school's wireless network. ",
+          "bbox": [
+            101.76000213623047,
+            620.3279418945312,
+            358.1759948730469,
+            636.2999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Push technology is used to send and receive e-mails on a mobile ",
+          "bbox": [
+            158.52000427246094,
+            647.8079833984375,
+            519.5760498046875,
+            663.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "E-mail attachments are usually not automatically downloaded on ",
+          "bbox": [
+            158.52000427246094,
+            689.2079467773438,
+            519.5759887695312,
+            705.1799926757812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Information Technology/P2 \n 8   \nDBE/November 2014 \nNSC \nCopyright reserved  \nPlease turn over \n \n \n3.5 \nTeachers are encouraged to create podcasts of their lessons to promote  \ne-learning.  \n \nWhat is a podcast? \n \n(2) \n \n3.6 \nSome learners use GPS technology in their school projects. \n  \n \n \n3.6.1 \nWhat does a GPS device use to determine a specific location? \n (1) \n \n \n3.6.2 \nGive TWO examples of how GPS technology can be used by \nlearners as part of school projects. \n \n(2) \n \n3.7 \nLearners create personal area networks in the classroom to do their research. \n \nState TWO useful applications of a personal area network while doing \nresearch. \n \n(2) \n \nTOTAL SECTION C:  25 \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            434.2723388671875,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "e-learning.  ",
+          "bbox": [
+            101.76000213623047,
+            99.4079818725586,
+            165.09600830078125,
+            115.3799819946289
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Learners create personal area networks in the classroom to do their research. ",
+          "bbox": [
+            101.76000213623047,
+            248.80799865722656,
+            518.0159912109375,
+            264.7799987792969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "State TWO useful applications of a personal area network while doing ",
+          "bbox": [
+            101.76000213623047,
+            276.4079895019531,
+            519.5760498046875,
+            292.3799743652344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Information Technology/P2                                         9                                                    DBE/November 2014 \nNSC \nCopyright reserved \n \n      Please turn over \n \n \nSECTION D:  DATA AND INFORMATION MANAGEMENT  \n  \n \nQUESTION 4 \n  \n \nThe audit process showed that a database needs to be designed and implemented to \nstore data for the tuck-shop. \n  \n \n4.1 \nQuality data is required as input to the database. \n  \n \n \n4.1.1 \nBriefly describe the difference between data and information.   \n (2) \n \n \n4.1.2 \nName and briefly describe THREE characteristics of quality data. \n (3) \n \n4.2 \nYour school has advertised a position for a database administrator. \n  \n \n \n4.2.1 \nState TWO responsibilities of a database administrator. \n (2) \n \n \n4.2.2 \nApplicants for the database administrator post need to have some \nknowledge of SQL injection attacks.  \n \nBriefly explain how SQL injection can be used as a hacking tool. \n \n(2) \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2                                         9                                                    DBE/November 2014 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            533.8922119140625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "store data for the tuck-shop. ",
+          "bbox": [
+            53.880001068115234,
+            154.6079864501953,
+            206.73599243164062,
+            170.57998657226562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Information Technology/P2                                         10                                                    DBE/November 2014 \nNSC \nCopyright reserved \n \n      Please turn over \n \n \n4.3 \nIt has been suggested that the Tuckshop database should contain two  \ntables – one table, called SuppliersTb, must contain data about the suppliers \nand another, called OrdersTb, must contain data about all the items ordered \nfrom the suppliers. \n  \n \n \nThe suggested table structures are as follows: \n  \n \n \n \n \nSuppliersTb \n  Key Field name \nData type \n \nSupplierID  \nAutoNumber \n \nName \nText \n \nContactNumber Text \nOrdersTb \nKey Field name \nData type \n \nItemName    \nText \n \nSupplierID   \nNumber \n \nUnitPrice \nNumber \n \nDateOrdered \nDate/Time \n \nQuantityOrdered Number \n \nDeliveryDate \nDate/Time \n \nDeliveryCost \nCurrency \n  \n \n \n4.3.1 \nBriefly explain why the suggested Tuckshop database is a \nrelational database. \n  \n(1) \n \n \n4.3.2 \nUse the suggested table structures and write SQL statements for \neach of the following queries: \n  \n \n \n \n(a) \n \nDisplay the content of the OrdersTb (all the fields) in \ndescending order of the quantity of items ordered. \n  \n(3) \n \n \n \n(b) \nFor each item, display the name of the item, the unit price, the \nquantity ordered and the total cost for the order in a new field \nnamed TotalCost. \n \nNOTE: \nTotal cost is a calculated field and is calculated  \nby multiplying the unit price by the quantity that  \nwas ordered. \n \n(3) \n \n \n \n(c) \nIncrease the unit price for all records in the OrdersTb table \nby 5%. \n \n(3) \n \n \n \n(d) \nRemove all records from the OrdersTb where the order date \nis before 1/1/2013. \n \n(2) \n \n \n \n(e) \nDisplay the supplier name, contact number and item name for \nall deliveries that will arrive in 2015. \n \n(4) \n \nTOTAL SECTION D:  25 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2                                         10                                                    DBE/November 2014 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Date/Time ",
+          "bbox": [
+            341.2799987792969,
+            342.7679748535156,
+            399.9360046386719,
+            358.7399597167969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Date/Time ",
+          "bbox": [
+            341.2799987792969,
+            371.927978515625,
+            399.9360046386719,
+            387.89996337890625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "is before 1/1/2013. ",
+          "bbox": [
+            186.83999633789062,
+            697.0079345703125,
+            289.5360107421875,
+            712.97998046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Information Technology/P2                                         11                                                    DBE/November 2014 \nNSC \nCopyright reserved \n \nPlease turn over \n \n \nSECTION E:  SOLUTION DEVELOPMENT  \n  \n \nQUESTION 5 \n  \n \nThe auditors suggested that new software should be developed to manage learner \ninformation. \n  \n \n5.1 \nThe following GUI is currently used to allow a user to input learner \ninformation. \n  \n \n \n  \n \n \n5.1.1 \nComment critically on THREE design aspects of the given GUI  \nthat need to be improved on in the new system. \n  \n(3) \n \n \n5.1.2 \nIdentify a component on the given GUI and an event of that \ncomponent that can be utilised in an event-driven solution.  \n \n(2) \n \n5.2 \nData validation is an important technique used to ensure that input data  \nis valid.  \n \nA user is required to input a FOUR-character security code which contains \nONE alphabetical character and THREE digits. The first character must be \nalphabetical, for example D845. \n \nWrite an algorithm using pseudocode to validate the code for the correct \nformat once the code has been entered. \n \nNOTE:  Use at least ONE loop as part of your solution. \n \n(3) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2                                         11                                                    DBE/November 2014 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "component that can be utilised in an event-driven solution.  ",
+          "bbox": [
+            158.52000427246094,
+            485.3279724121094,
+            474.69598388671875,
+            501.2999572753906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "A user is required to input a FOUR-character security code which contains ",
+          "bbox": [
+            101.76000213623047,
+            554.3279418945312,
+            519.5760498046875,
+            570.2999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Information Technology/P2 \n 12   \nDBE/November 2014 \nNSC \nCopyright reserved  \nPlease turn over \n \n \n5.3 \nObject-orientated programming (OOP) will be used in the design of the new \nsoftware. \n  \n \n \n5.3.1 \nExplain the concept of encapsulation in object-orientated \nprogramming. \n \n(1) \n \n \n5.3.2 \nA design is needed for a Learner class for the school's \nadministrative program. \n \nDraw a unified modelling language (UML) diagram for an object \nclass called Learner and include the following: \n \n• \nName and Age attributes with appropriate data types \n• \nConstructor without parameters \n• \nMutator method for the Name attribute \n \nNOTE: Also indicate the accessibility of the attributes and \nmethods. \n \n(5) \n \n5.4 \nA security feature of the new software will use a check digit. The digit is \ngenerated by counting the number of factors of the user code. \n \nA factor of a given number is a number which can be divided into the given \nnumber without a remainder.  \n \nThe algorithm below, written in pseudocode, determines the number of factors \nthat a given number has. \n \n \n \n \nLine \n \n  \n \n1 \nNumber  4 \n  \n \n2 \nCount  1 \n  \n \n3 \nNumFactors  0 \n  \n \n4 \nWhile Count <= Number \n  \n \n5 \n \nIf Number modulus Count = 0 Then \n  \n \n6 \n \n \nNumFactors  NumFactors + 1  \n  \n \n7 \n \nCount  Count + 1 \n  \n \n8 \nDisplay NumFactors \n  \n \n \nNOTE: The result of the modulus operation is the remainder when a number \nis divided by another number. \n  \n \n \nUse the following headings to draw and complete a trace table in your \nANSWER BOOK to show how the content of the variables change while \ntracing the steps of the given algorithm. Use as many lines as you require. \n  \n \n \nNumber Count NumFactors \nCount <= \nNumber ? \nNumber modulus \nCount = 0 ? \nDisplay \n \n \n \n \n \n \n \n \n(6) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            434.28228759765625,
+            35.22023010253906,
+            531.4918823242188,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Object-orientated programming (OOP) will be used in the design of the new ",
+          "bbox": [
+            101.76000213623047,
+            85.60799407958984,
+            519.5759887695312,
+            101.57999420166016
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " in object-orientated ",
+          "bbox": [
+            391.9200134277344,
+            126.8879623413086,
+            519.5759887695312,
+            142.85995483398438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "While Count <= Number ",
+          "bbox": [
+            144.72000122070312,
+            529.18798828125,
+            303.1200256347656,
+            552.3599853515625
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "If Number modulus Count = 0 Then ",
+          "bbox": [
+            172.67999267578125,
+            542.988037109375,
+            410.2799987792969,
+            566.1600341796875
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": " NumFactors + 1  ",
+          "bbox": [
+            292.0799865722656,
+            557.5079956054688,
+            414.3600158691406,
+            580.6799926757812
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": " Count + 1 ",
+          "bbox": [
+            227.75999450683594,
+            571.9080200195312,
+            306.84002685546875,
+            595.0800170898438
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Count <= ",
+          "bbox": [
+            291.4800109863281,
+            716.4479370117188,
+            344.25604248046875,
+            732.4199829101562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Count = 0 ? ",
+          "bbox": [
+            380.2799987792969,
+            730.2479248046875,
+            446.0159912109375,
+            746.219970703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Information Technology/P2 \n 13   \nDBE/November 2014 \nNSC \nCopyright reserved  \nPlease turn over \n \n \n5.5 \nAn algorithm needs to be designed for a program to manage a learner's \nmarks. You have been provided with a line of pseudocode below which \npopulates an array with marks.  \n \nWrite an algorithm using pseudocode to sort the array of marks into \ndescending order. \n  \n \n \narrMarks  (67,65,78,83,67,72,65) \n (5) \n \nTOTAL SECTION E:  25 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            434.28228759765625,
+            35.22023010253906,
+            531.4918823242188,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Information Technology/P2                                         14                                                    DBE/November 2014 \nNSC \nCopyright reserved \n \nPlease turn over \n \n \nSECTION F:  INTEGRATED SCENARIO \n  \n \nQUESTION 6 \n  \n \nRead the scenario below and answer the questions that follow. \n  \n \nSCENARIO \n \nAfter the implementation of the suggestions from the audit, your school is recognised \nas one of the leading schools in terms of the use of ICT. The school has an e-learning \nportal where teachers can upload learning materials and learners can access these \nmaterials on an interactive basis. An IT technician has been appointed to assist with \nthe new technology. \n \n \n \n6.1 \nThe different departments in the school are all networked and use a central \nserver as shown in the diagram below. \n \n  \n \n \n6.1.1 \nA client-server network is being currently used.    \n \nGive TWO reasons why a client-server network would be a better \noption than a peer-to-peer network. \n \n(2) \n \n \n6.1.2 \nState TWO hardware features of a server that are significantly \ndifferent from those of a desktop computer. \n \n(2) \n \n \n6.1.3 \nThe school server uses virtualisation to run different servers on a \nsingle physical server. \n  \n \n \n \n(a) \nGive ONE example of virtualisation software. \n (1) \n \n \n \n(b) \nExplain how different operating systems can be used in \ndifferent virtual servers on the same physical server. \n \n(2) \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2                                         14                                                    DBE/November 2014 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "as one of the leading schools in terms of the use of ICT. The school has an e-learning ",
+          "bbox": [
+            53.879974365234375,
+            211.24794006347656,
+            519.8159790039062,
+            227.21994018554688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "A client-server network is being currently used.    ",
+          "bbox": [
+            158.52000427246094,
+            468.1679992675781,
+            420.69598388671875,
+            484.1399841308594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Give TWO reasons why a client-server network would be a better ",
+          "bbox": [
+            158.52000427246094,
+            495.7679748535156,
+            519.575927734375,
+            511.7399597167969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "option than a peer-to-peer network. ",
+          "bbox": [
+            158.52000427246094,
+            509.5680236816406,
+            349.2959899902344,
+            525.5400390625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Information Technology/P2                                         15                                                    DBE/November 2014 \nNSC \nCopyright reserved \n \nPlease turn over \n \n \n6.2 \nThe school runs a dynamic website which is often updated with news and \nphotographs of school events. \n  \n \n \n6.2.1 \nThe school's website offers an RSS feed. \n \nGive TWO reasons why an RSS feed is useful. \n \n(2) \n \n \n6.2.2 \nThe website uses lossy compression for the photographs that are \nuploaded.  \n \nExplain the concept lossy compression. \n \n(1) \n \n \n6.2.3 \nMany learners and parents view the school's website on their \nmobile devices. \n \nIn what TWO ways could the mobile version of the website differ \nfrom the standard version? \n \n(2) \n \n \n6.2.4 \nThe principal has learnt that Web 3.0 is the latest evolution of \nwebsites. \n \nWhy would a school prefer a Web 3.0 site to a Web 2.0 site? \n \n(2) \n \n6.3 \nParents are able to pay school fees online through the school website.  \nThe school website uses encryption to ensure that parent details are secure. \n  \n \n \n6.3.1 \nHow can parents ascertain that the school website is secure from \nthe information on their web browsers? \n \n(1) \n \n \n6.3.2 \nBriefly describe what encryption is. \n (2) \n \n \n6.3.3 \nParents are encouraged to use 'strong' passwords.  \n  \nGive TWO guidelines parents can follow to create strong \npasswords. \n \n(2) \n \n6.4 \nThe school has joined a social media website. \n  \n \n \n6.4.1 \nName TWO ways in which the school will benefit from having a \npresence on a social media website. \n \n(2) \n \n \n6.4.2 \nWhy would the school warn learners about posting personal \ninformation, such as phone numbers and addresses, on their \nprofiles? \n \n(2) \n \n \n6.4.3 \nState TWO ways in which the school can ensure its acceptable use \npolicy (AUP) will be implemented when the social media website is \nused. \n \n(2) \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2                                         15                                                    DBE/November 2014 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Information Technology/P2                                         16                                                    DBE/November 2014 \nNSC \nCopyright reserved \n \n \n \n \n6.5 \nThe majority of teachers are now using e-learning to enhance their teaching \nand learning.  \n  \n \n \n6.5.1 \nState TWO ways in which e-learning may be beneficial to the \nlearner. \n \n(2) \n \n \n6.5.2 \nLesson videos are made available to download or stream.  \n \nWhat is difference between downloading and streaming? \n \n(2) \n \n \n6.5.3 \nYour school is planning live broadcasts for Mathematics revision \nlessons. \n \nGive TWO requirements of connectivity to successfully host a live \nbroadcast. \n \n(2) \n \n6.6 \nLearners and teachers are encouraged to use mobile devices such as \nsmartphones and tablets for teaching and learning.  \n  \n \n \n6.6.1 \nName TWO ways in which mobile technology can improve \nteaching and learning. \n \n(2) \n \n \n6.6.2 \nMobile devices are powered by rechargeable batteries.    \n \nState TWO techniques that are used to extend the battery life of \nthese devices. \n \n(2) \n \n6.7 \nThe school's IT technician telecommutes on specific days. Telecommuting is \nusing technology to work from home instead of actually being present in the \nworkplace.  \n  \n \n \n6.7.1 \nName TWO tools/technologies that make telecommuting possible. \n (2) \n \n \n6.7.2 \nIdentify ONE possible challenge with telecommuting that is not \ntechnology-related. \n \n(1) \n \n6.8 \nYour school is investigating the option of using Software as a Service (SaaS) \nto provide access to applications for the development of e-learning resources. \n \nMotivate, by giving TWO reasons, why it would be advantageous for your \nschool to use SaaS. \n \n(2) \n \nTOTAL SECTION F:  \nGRAND TOTAL: \n 40 \n150 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2                                         16                                                    DBE/November 2014 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "The majority of teachers are now using e-learning to enhance their teaching ",
+          "bbox": [
+            101.76000213623047,
+            85.60799407958984,
+            519.5761108398438,
+            101.57999420166016
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "State TWO ways in which e-learning may be beneficial to the ",
+          "bbox": [
+            158.52000427246094,
+            127.0079574584961,
+            519.5760498046875,
+            142.97994995117188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Name TWO tools/technologies that make telecommuting possible. ",
+          "bbox": [
+            158.52000427246094,
+            513.2879638671875,
+            512.7360229492188,
+            529.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "technology-related. ",
+          "bbox": [
+            158.52000427246094,
+            554.68798828125,
+            263.97601318359375,
+            570.6600341796875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "to provide access to applications for the development of e-learning resources. ",
+          "bbox": [
+            101.76000213623047,
+            596.0879516601562,
+            517.416015625,
+            612.0599975585938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

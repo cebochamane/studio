@@ -1,0 +1,1855 @@
+{
+  "file": "information-technology\\grade-12\\2022\\2022_P1_QP_Afr.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": " \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nPUNTE:  120 \n \nTYD:  3 uur \n \n \n \n \n \n \nHierdie vraestel bestaan uit 23 bladsye, 3 bylaes en 'n inligtingsblad. \n \n \n \n \nKopiereg voorbehou                                                                                                              Blaai om asseblief \nINLIGTINGSTEGNOLOGIE V1 \n \nNOVEMBER 2009\nNASIONALE \nSENIOR SERTIFIKAAT  \nGRAAD 12 \n",
+      "math_regions": []
+    },
+    {
+      "page": 3,
+      "text": "Inligtingstegnologie/V1                                                 2                                                  DoE/November 2009 \nNSS  \n                                    \nKopiereg voorbehou                                                                                                                Blaai om asseblief                     \n \n \nINSTRUKSIES EN INLIGTING \n \n \n1. \nDie duur van hierdie eksamen is DRIE uur.  As gevolg van die aard van \nhierdie eksamen is dit belangrik om kennis te neem dat jy NIE toegelaat sal \nword om die eksamenlokaal voor die einde van die eksamensessie te verlaat \nnie. \n \n \n2. \nBeantwoord ÓF AFDELING A (vir Delphi-programmeerders) ÓF AFDELING B  \n(vir Java-programmeerders). \n \n \n3. \nJy het die onderstaande lys lêers nodig om die vrae te beantwoord.  Dit sal op \n'n stiffie of 'n CD aan jou uitgereik word, of die toesighouer/opvoeder sal jou \nsê waar om dit op die hardeskyf van die werkstasie wat jy gebruik, te vind of \nin watter netwerklêergids ('network folder') dit is. Indien die lêers aan jou op ‘n \nCD voorsien is moet jy dit kopieer na jou hardeskyf. \n \nVRAAG 1 \n \nDelphi:  \nJava: \n  \nBandB.mdb \nBandB.mdb \nVraag1_U.pas \ntoetsBandB.java \nVraag1_P.dpr \nBandB.java \nVraag1_U.dfm  \ntblKliente.txt \ntblKliente.txt \ntblBestellings.txt \ntblBestellings.txt \nBandB.odb (vir die Linux gebruikers) \n \nVRAAG 2  \n \nDelphi:  \nJava: \nVraag2_P.dpr \ntoetsEkstraItem.java \nVraag2_U.dfm \nEkstras.txt \nVraag2_U.pas \nEkstras.txt \n \nVRAAG 3: \n \nDelphi: \nJava: \nVraag3_P.dpr \ntoetsNommers.java \n \nVraag3_U.dfm \nVraag3_U.pas \n \nIndien jy die lêers op 'n stiffie ontvang het, skryf jou eksamennommer en \nsentrumnommer op die etiket. \n \n \n4. \nStoor jou werk met gereelde tussenposes as 'n voorsorgmaatreël teen \nkragonderbrekings. \n \n \n5. \nStoor AL jou oplossings in lêergidse ('folders') met die nommer van die vraag \nen jou eksamennommer as deel van die naam van die lêergids, byvoorbeeld \nVraag2_3020160012. \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                                                 2                                                  DoE/November 2009 ",
+          "bbox": [
+            56.880001068115234,
+            42.65162658691406,
+            534.2628784179688,
+            53.833946228027344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "F AFDELING A (vir Delphi-programmeerders) ",
+          "bbox": [
+            180.9600067138672,
+            190.67967224121094,
+            427.9826354980469,
+            204.07167053222656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "(vir Java-programmeerders). ",
+          "bbox": [
+            104.82000732421875,
+            204.4796600341797,
+            260.2920227050781,
+            217.8716583251953
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "'n stiffie of 'n CD aan jou uitgereik word, of die toesighouer/opvoeder sal jou ",
+          "bbox": [
+            104.82229614257812,
+            245.8796844482422,
+            522.5053100585938,
+            259.2716979980469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Inligtingstegnologie/V1                                                 3                                                  DoE/November 2009 \nNSS  \n                                    \nKopiereg voorbehou                                                                                                                Blaai om asseblief                     \n \n \n \n6. \nTik jou eksamennommer as 'n kommentaar in die eerste reël van elke \nprogram. \n \n \n7. \nLees AL die vrae aandagtig deur.  Doen slegs wat deur die vraag vereis \nword. \n \n \n8. \nGedurende die eksamen mag jy gebruik maak van die handleidings wat \noorspronklik saam met die apparatuur en programmatuur verskaf is. Jy mag \nook die HELP-funksies van die programmatuur gebruik.  Java-kandidate mag \ndie Java API-lêers gebruik.  Jy mag NIE enige ander hulpbronne gebruik nie.  \n \n \n9. \nAan die einde van hierdie eksamensessie moet jy die stiffie of CD met al die \nlêers met die werk wat jy daarop gedoen het, ingee of jy moet seker maak dat \nal die lêers met jou werk op die netwerk gestoor is soos deur die \ntoesighouer/opvoeder aan jou verduidelik is.  Maak seker dat al die lêers \ngelees kan word voordat jy die rekenaar verlaat.   \n \n \n10. \nJy moet ook drukstukke inhandig van die programmeringskode van al die \nvrae wat jy gedoen het.  \n \n \n11. \nAl die drukwerk van die programmeringsvrae sal binne 'n uur nadat die \neksamen afgehandel is, plaasvind. \n \n \n12. \nVoltooi die aparte inligtingsblad wat saam met die vraestel verskaf is en lewer \ndit aan die einde van die eksamen by die toesighouer in. \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                                                 3                                                  DoE/November 2009 ",
+          "bbox": [
+            56.880001068115234,
+            42.65162658691406,
+            534.2628784179688,
+            53.833946228027344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "ook die HELP-funksies van die programmatuur gebruik.  Java-kandidate mag ",
+          "bbox": [
+            104.81968688964844,
+            217.4996795654297,
+            522.5900268554688,
+            230.8916778564453
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "die Java API-lêers gebruik.",
+          "bbox": [
+            104.8197021484375,
+            231.29966735839844,
+            248.2040557861328,
+            244.69166564941406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "toesighouer/opvoeder aan jou verduidelik is.  Maak seker dat al die lêers ",
+          "bbox": [
+            104.81510925292969,
+            300.2996826171875,
+            522.5421752929688,
+            313.6916809082031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Inligtingstegnologie/V1                                                 4                                                  DoE/November 2009 \nNSS  \n                                    \nKopiereg voorbehou                                                                                                                Blaai om asseblief                     \n \n \nAFDELING A \n \nBeantwoord hierdie afdeling slegs as jy Delphi bestudeer het. \n \nBeantwoord AL die vrae in hierdie afdeling. \n  \n \nSCENARIO \n \nDie Petersen Groep BK het Bed-en-Ontbyt-gastehuise (B&O'e) gestig in al die dorpe \nwaar Sokkerwêreldbeker-wedstryde in 2010 gespeel gaan word.  Hulle het jou genader \nom werk te doen om hulle te help om verskeie gedeeltes van hulle besigheid te \nbestuur. \n  \n \nVRAAG 1:  DELPHI – PROGRAMMERING EN DATABASIS \n  \n \nDie Petersen Groep BK wil programmatuur gebruik om hulle personeel te help om \nnavrae van die bestuur te beantwoord. Tydens die ontwikkeling van die \nprogrammatuur is 'n databasis met die naam BandB.mdb geskep.  Die program is \nonvolledig.  Jou taak sal wees om die program te voltooi wat gebruik sal word om \nnavrae van die bestuur te beantwoord. \n  \n \nLET WEL:   Die ontwerp en voorbeeld van die data in die databasis kan gesien word in \nBYLAE A: Beskrywing van tabelle. \n \nLET WEL: As jy nie die databasis wat voorsien is kan gebruik nie, gebruik die \ninstruksies in BYLAE B om die databasis te skep voordat jy die vrae \nbeantwoord. \n  \n \nJy het 'n onvolledige Delphi-program ontvang met 'n eenheid ('unit') met die naam \nVraag1_U en 'n projek met die naam Vraag1_P in die lêergids ('folder') \nVraag 1 Delphi.   \n  \n \nDoen die volgende: \n \n• Verander die naam van die lêergids Vraag 1 Delphi na Vraag1_X, waar X vervang \nmoet word met jou eksamennommer.  \n \n• Maak Delphi oop en maak dan die lêer Vraag1_P.dpr in die Vraag1_X-lêergids \noop.  Die program vertoon sewe knoppies ('buttons') sowel as 'n DBGrid wat as 'n \nafvoerkomponent gebruik sal word (sien voorbeeld op die volgende bladsy). \n \n• Voeg jou eksamennommer aan die regterkant van 'Vraag 1 –' in die opskrif \n('caption') van die vorm by. \n \n• Gaan na 'File/Save As …' en stoor die eenheid ('unit') as Vraag1_Uxxxx (waar \nxxxx die laaste VIER syfers van jou eksamennommer verteenwoordig).  \n \n• Gaan na 'File/Save Project As …' en stoor die projek as Vraag1_Pxxxx (waar xxxx \ndie laaste VIER syfers van jou eksamennommer verteenwoordig). \n \n  \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                                                 4                                                  DoE/November 2009 ",
+          "bbox": [
+            56.880001068115234,
+            42.65162658691406,
+            534.2628784179688,
+            53.833946228027344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Die Petersen Groep BK het Bed-en-Ontbyt-gastehuise (B&O'e) gestig in al die dorpe ",
+          "bbox": [
+            56.880001068115234,
+            202.9197235107422,
+            522.6493530273438,
+            216.3117218017578
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "waar Sokkerwêreldbeker-wedstryde in 2010 gespeel gaan word.  Hulle het jou genader ",
+          "bbox": [
+            56.879974365234375,
+            216.71971130371094,
+            522.6825561523438,
+            230.11170959472656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Jy het 'n onvolledige Delphi-program ontvang met 'n eenheid ('unit') met die naam ",
+          "bbox": [
+            56.880001068115234,
+            480.4197082519531,
+            522.6624145507812,
+            493.81170654296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêergids ",
+          "bbox": [
+            473.1000061035156,
+            606.23974609375,
+            522.6599731445312,
+            619.6317138671875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Gaan na 'File/Save As …' en stoor die eenheid ('unit') as ",
+          "bbox": [
+            62.400001525878906,
+            704.459716796875,
+            399.5375671386719,
+            717.8516845703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Gaan na 'File/Save Project As …' en stoor die projek as ",
+          "bbox": [
+            62.400001525878906,
+            746.6397094726562,
+            376.3077087402344,
+            760.0316772460938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Inligtingstegnologie/V1                                                 5                                                  DoE/November 2009 \nNSS  \n                                    \nKopiereg voorbehou                                                                                                                Blaai om asseblief                     \n  \n \n• Die program behoort met die databasis BandB.mdb te kan koppel.  Gebruik die \nstappe in BYLAE C om konnektiwiteit met die databasis te bewerkstellig indien jy \nVRAAG 1.1 doen (wat op die volgende bladsy volg) en agterkom dat die \nkonnektiwiteit nie werk nie. \n \nWENK: As jou program nie met die databasis wil koppel nie, maak seker dat die \ndatabasislêer BandB.mdb in dieselfde lêergids as jou program is. Indien nie, \nkopieer die databasislêer BandB.mdb in dieselfde lêergids as jou program. \n \nLET WEL:  As jy steeds nie konnektiwiteit met die databasis kan bewerkstellig \nwanneer \njy \ndie \nprogram \nuitvoer \nnie, \nmoet \njy \nnogtans \ndie \nprogrammeerkode doen en die kode ingee om nagesien te word.   \n \nPunte sal slegs toegeken word vir die programmeerkode wat die SQL-stellings \nbevat in die  Vraag1_Uxxxx eenheid (unit).   \n \nLET WEL:    Maak 'n kopie van die gegewe BandB.mdb databasis VOORDAT jy met \ndie oplossing begin. Jy sal 'n kopie van die oorspronklike databasis nodig \nhê om jou program deeglik te toets. \n \n \n \nVoltooi die SQL-stellings vir elke knoppie ('button') soos aangedui word in VRAAG 1.1 tot \nVRAAG 1.6 wat volg.  \n        \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                                                 5                                                  DoE/November 2009 ",
+          "bbox": [
+            56.880001068115234,
+            42.65162658691406,
+            534.2628784179688,
+            53.833946228027344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Punte sal slegs toegeken word vir die programmeerkode wat die SQL-stellings ",
+          "bbox": [
+            56.880001068115234,
+            273.5997314453125,
+            522.5762329101562,
+            286.9917297363281
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Voltooi die SQL-stellings vir elke knoppie ('button') soos aangedui word in VRAAG 1.1 tot ",
+          "bbox": [
+            56.87990188598633,
+            734.939697265625,
+            532.5924072265625,
+            748.3316650390625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Inligtingstegnologie/V1                                                 6                                                  DoE/November 2009 \nNSS  \n                                    \nKopiereg voorbehou                                                                                                                Blaai om asseblief                     \n \n \n1.1 \nVoltooi die kode in die Lys-knoppie deur 'n SQL-stelling te formuleer wat al \ndie velde in die tblKliente-tabel sal vertoon, gesorteer volgens Van en dan \nvolgens Naam.   \n \nVoorbeeld van afvoer: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(5) \n \n1.2 \nVoltooi die kode in die Mnr Ferreira-knoppie deur 'n navraag te skep wat die \ntotale bedrag sal bereken wat deur mnr. Ferreira (KlientNo-veld se waarde\nis 1) verskuldig is.  Hierdie is 'n berekende antwoord.  Die opskrif moet \nTotaal Verskuldig wees en die resultaat moet geformateer word om TWEE \ndesimale plekke te vertoon.  \n \nVoorbeeld van afvoer: \n \n \n \n \n \n \n \n \n \n \n \n \n(7) \n \n1.3 \nAl die besprekings van die Engelse sokkeraanhangers is gekanselleer. \nVoltooi die kode vir die Engels-knoppie deur 'n navraag te skep wat al die \nEngelse kliënte (die Nasionaliteit-veld se inhoud is Engels) in die \ntblKliente-tabel sal verwyder.  \n \n \n \n(4) \n \n1.4 \nDie groep gebruik 'n winsgrens van 25% wanneer die verkoopprys bereken \nword.  Voltooi die kode in die Kosprys-knoppie deur 'n navraag te skep wat \ndie Datum, Kategorie, Verkoopprys en Kosprys (verkoopprys minus die \n25% winsgrens) sal lys vir elke item wat deur mnr. Guiseppe Ferreira \n(KlientNo-veld se waarde is 1) bestel is in die tblBestellings-tabel. Kosprys \nis 'n berekende veld en moet Kosprys genoem word.  \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                                                 6                                                  DoE/November 2009 ",
+          "bbox": [
+            56.880001068115234,
+            42.65162658691406,
+            534.2628784179688,
+            53.833946228027344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "-knoppie deur 'n SQL-stelling te formuleer wat al ",
+          "bbox": [
+            253.08331298828125,
+            93.35972595214844,
+            522.5867919921875,
+            106.75172424316406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-tabel sal vertoon, gesorteer volgens ",
+          "bbox": [
+            249.06332397460938,
+            107.15971374511719,
+            452.5733337402344,
+            120.55171203613281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-knoppie deur 'n navraag te skep wat die ",
+          "bbox": [
+            299.2832946777344,
+            450.959716796875,
+            522.6605834960938,
+            464.3517150878906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-veld se waarde",
+          "bbox": [
+            431.34332275390625,
+            464.75970458984375,
+            519.2120971679688,
+            478.1517028808594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-knoppie deur 'n navraag te skep wat al die ",
+          "bbox": [
+            276.90118408203125,
+            614.2197265625,
+            522.5067138671875,
+            627.6116943359375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-veld se inhoud is Engels) in die ",
+          "bbox": [
+            306.18115234375,
+            628.0197143554688,
+            522.5581665039062,
+            641.4116821289062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-tabel sal verwyder.  ",
+          "bbox": [
+            159.5411376953125,
+            641.8197021484375,
+            270.2987365722656,
+            655.211669921875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-knoppie deur 'n navraag te skep wat ",
+          "bbox": [
+            316.67620849609375,
+            680.939697265625,
+            522.514404296875,
+            694.3316650390625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-veld se waarde is 1) bestel is in die ",
+          "bbox": [
+            158.15618896484375,
+            722.3397216796875,
+            354.8795471191406,
+            735.731689453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-tabel. ",
+          "bbox": [
+            434.09619140625,
+            722.3397216796875,
+            470.8053894042969,
+            735.731689453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Inligtingstegnologie/V1                                                 7                                                  DoE/November 2009 \nNSS  \n                                    \nKopiereg voorbehou                                                                                                                Blaai om asseblief                     \n \n \nGebruik die volgende formule om die kosprys te bereken: \n \nKosprys = verkoopprys  – ((verkoopprys/125)*25)  \n \nVoorbeeld van afvoer: \n \n \n \n \n \n \n \n \n \n \n \n \n(10) \n1.5 \nDie Petersen Groep het besluit om die sokkeraanhangers te ondersteun deur \nvir hulle almal R5,00 afslag te gee op die verkoopprys van elke item wat hulle \nbestel as die item se verkoopprys R30,00 of meer is.  Voltooi die kode in die \nAfslag-knoppie deur 'n navraag te skryf wat die verkoopprys van die betrokke \nitems in die tblBestellings-tabel met R5,00 sal verminder.   \n \nLET WEL: Elke keer as jy die Afslag-opsie op die keuselys kies, sal die pryse \n \nvan die items wat steeds R30,00 of meer is, verder met R5,00 \n \nverminder word.  \n \nVoorbeeld van afvoer nadat die Afslag-opsie een maal uitgevoer is: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(5) \n \n1.6 \nVoltooi die kode in die Faltemeyer-knoppie deur 'n navraag te skryf wat die \nvolgende kliëntedata in die tblKliente-tabel sal byvoeg: \n \nMnr. Harald Faltemeyer, ID 7407185683074, Sweeds \n \nLET WEL: Die inhoud van die IDNommer-veld is string en die inhoud van die \n \nSA-veld is Bools ('Boolean'). \n \n \n \n \n \n \n(9) \n \n• Tik jou eksamennommer as kommentaar in die eerste reёl van die Vraag1_Uxxxx \neenheid ('unit') wat die SQL-stellings bevat.  \n• Gaan na 'File/SaveAll' om al jou werk te stoor.   \n• 'n Drukstuk van die kode in die Vraag1_Uxxxx-eenheid ('unit') sal vereis word. \n \n           \n \n \n[40] \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                                                 7                                                  DoE/November 2009 ",
+          "bbox": [
+            56.880001068115234,
+            42.65162658691406,
+            534.2628784179688,
+            53.833946228027344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Kosprys = verkoopprys  – ((verkoopprys/125)*25)",
+          "bbox": [
+            104.81999969482422,
+            107.15971374511719,
+            366.53515625,
+            120.55171203613281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-knoppie deur 'n navraag te skryf wat die verkoopprys van die betrokke ",
+          "bbox": [
+            141.48019409179688,
+            281.939697265625,
+            522.5448608398438,
+            295.3316955566406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-tabel met R5,00 sal verminder.   ",
+          "bbox": [
+            247.44020080566406,
+            295.73968505859375,
+            424.9949645996094,
+            309.1316833496094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "LET WEL: Elke keer as jy die Afslag-opsie op die keuselys kies, sal die pryse ",
+          "bbox": [
+            104.81999969482422,
+            318.7197265625,
+            522.5047607421875,
+            332.1117248535156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Voorbeeld van afvoer nadat die Afslag-opsie een maal uitgevoer is: ",
+          "bbox": [
+            104.81999969482422,
+            369.2997131347656,
+            465.09326171875,
+            382.69171142578125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-knoppie deur 'n navraag te skryf wat die ",
+          "bbox": [
+            294.89617919921875,
+            573.6596069335938,
+            522.581298828125,
+            587.0515747070312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-tabel sal byvoeg: ",
+          "bbox": [
+            304.9161682128906,
+            587.4595947265625,
+            402.3297119140625,
+            600.8515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-veld is string en die inhoud van die ",
+          "bbox": [
+            328.44000244140625,
+            642.599609375,
+            522.51953125,
+            655.9915771484375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-veld is Bools ('Boolean'). ",
+          "bbox": [
+            181.5,
+            656.3995971679688,
+            319.4568176269531,
+            669.7915649414062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "eenheid ('unit') wat die SQL-stellings bevat.  ",
+          "bbox": [
+            74.8800048828125,
+            700.1396484375,
+            311.5655517578125,
+            713.5316162109375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Gaan na 'File/SaveAll' om al jou werk te stoor.   ",
+          "bbox": [
+            62.400001525878906,
+            714.7796020507812,
+            329.7697448730469,
+            728.1715698242188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-eenheid ('unit') sal vereis word. ",
+          "bbox": [
+            323.27996826171875,
+            729.359619140625,
+            495.3674621582031,
+            742.7515869140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Inligtingstegnologie/V1                                                 8                                                  DoE/November 2009 \nNSS  \n                                    \nKopiereg voorbehou                                                                                                                Blaai om asseblief                     \n \n \nVRAAG 2:  DELPHI – OBJEKGEÖRIËNTEERDE PROGRAMMERING \n  \n \nGaste vir die Sokkerwêreldbeker wil in Suid-Afrika rondtoer om hulle spanne te volg. \nNormaalweg moet gaste die rekening betaal vir al die ekstra items wat hulle tydens \nhulle verblyf bestel het wanneer hulle uitteken by 'n gastehuis.  Om 'n diens te lewer \nwat hulle anders (en beter) maak as ander B&O'e, het die Peterson Groep besluit om \nhulle gaste toe te laat om hulle opgehoopte ekstra kostes oor te dra tussen die \ngastehuise in elke dorp.  Gaste moet hulle rekeninge vir hierdie items betaal wanneer \nhulle uitteken by die laaste gastehuis op hulle reis.  Hulle het besluit dat die beste \nmanier om dit te bestuur sal wees om 'n tekslêer wat die ekstra kostes van die gaste \naandui, per e-pos na die volgende gastehuis te stuur.   \n \nJy is gevra om die program te skryf om die ekstra kostes van die gaste te hanteer. \n \nDie data is gestoor in 'n tekslêer met die naam Ekstras.txt in die volgende formaat: \n \nGasNom#GasNaam#EkstraTipe#KostePerItem \n \n'n Voorbeeld van sommige van die data in die tekslêer: \n \n1#Mnr G Ferreira#Telefoon#7.05 \n2#Mev L Honeywell#Drankies#71.95 \n3#Me I Mendes#Kombuis#39.95 \n1#Mnr G Ferreira#Kombuis#23.95 \n1#Mnr G Ferreira#Drankies#7.15 \n4#Mnr B Khoza#Taxi#127.25 \n: \n  \n \nDoen die volgende: \n \n• \nVerander die naam van die lêergids Vraag 2 Delphi na Vraag2_X (waar X jou \neksamennommer verteenwoordig).  \n• \nMaak Delphi oop en maak dan die lêer Vraag2_P.dpr in die lêergids Vraag2_X \noop. \n• \nGaan na 'File/Save As …' en stoor die eenheid (unit) as toetsEkstraItem_Uxxxx \n(waar xxxx die laaste VIER syfers van jou eksamennommer verteenwoordig).  \n• \nGaan na 'File/Save Project As …' en stoor die projek as toetsEkstraItem_Pxxxx \n(waar xxxx die laaste VIER syfers van jou eksamennommer verteenwoordig).  \n• \nDie volgende keuselys sal vertoon word wanneer jy die program uitvoer:  \n \n \n \n  \n \n \n \n \n• \nVoeg jou eksamennommer regs van 'Vraag 2 – ' in die opskrif ('caption') van die \nvorm in. \n  \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                                                 8                                                  DoE/November 2009 ",
+          "bbox": [
+            56.880001068115234,
+            42.65162658691406,
+            534.2628784179688,
+            53.833946228027344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Gaste vir die Sokkerwêreldbeker wil in Suid-Afrika rondtoer om hulle spanne te volg. ",
+          "bbox": [
+            56.880001068115234,
+            118.61967468261719,
+            524.8992309570312,
+            132.0116729736328
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "aandui, per e-pos na die volgende gastehuis te stuur.   ",
+          "bbox": [
+            56.880035400390625,
+            229.0195770263672,
+            349.919921875,
+            242.4115753173828
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Gaan na 'File/Save As …' en stoor die eenheid (unit) as ",
+          "bbox": [
+            80.88240051269531,
+            560.3397216796875,
+            386.4742126464844,
+            573.731689453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Gaan na 'File/Save Project As …' en stoor die projek as ",
+          "bbox": [
+            80.88240051269531,
+            588.7797241210938,
+            387.1405029296875,
+            602.1716918945312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Inligtingstegnologie/V1                                                 9                                                  DoE/November 2009 \nNSS  \n                                    \nKopiereg voorbehou                                                                                                                Blaai om asseblief                     \n \n \n2.1 \nSkep 'n objekklas ('n ander eenheid) met die naam EkstraItem_Uxxxx en \nstoor hierdie eenheid as EkstraItem_Uxxxx in jou Vraag2_X lêergids (xxxx \nmoet vervang word met die laaste VIER syfers van jou eksamennommer).  Al \ndie velde in hierdie klas is privaat en al die metodes is publiek.  Die velde en \nmetodes wat jy moet skep en kodeer word hieronder beskryf: \n \n \n \n \n \n2.1.1 \nDefinieer 'n klas met die naam TEkstraItem.  Skep privaat velde \nmet geskikte name en tipes om die volgende data te hou \n(voorgestelde name vir die velde word in hakies gegee): \n \n• Gas Nommer (gasNom) \n• Beskrywing van die tipe item (itemTipe) \n• Kosprys per item (kosprys)                 \n \n        (10 ÷ 2) \n \n \n \n \n \n \n \n(5) \n \n \n2.1.2 \nSkryf 'n konstruktormetode wat die nommer van die gas, die \nbeskrywing van die tipe item en die kosprys per item as \nparameters sal aanvaar. Al die velde moet in die konstruktor \ngeïnisialiseer word.  \n \n                       \n          (8 ÷ 2) \n \n \n \n(4) \n \n \n2.1.3 \nSkryf 'n get-metode (aksessormetode) met 'n geskikte naam om \ndie nommer van die gas terug te stuur.  \n                     (4 ÷ 2)\n \n(2) \n \n \n2.1.4 \nDie maatskappy gebruik 'n 25%-winsgrens op die kosprys per item \nom wins te bepaal.  Skryf 'n metode met die naam  berekenWins \nwat die wins sal bereken en terugstuur (dit is: kosprys * 25 / 100).\n \n  \n \n \n \n \n                                (4 ÷ 2)\n \n \n \n(2) \n \n \n2.1.5 \nSkryf 'n metode met die naam berekenPrys wat die finale prys van \ndie item sal bereken (dit is: kosprys + die berekende wins).   (4 ÷ 2) \n \n(2) \n \n \n2.1.6 \nSkryf 'n metode met die naam toString wat 'n string met die \ninligting van die item wat as volg geformateer is, sal opbou en \nterugstuur: \n \nItemtipe<tab>Kosprys<tab>Wins<tab>FinalePrys                                \n \nDie waardes moet met twee desimale plekke geformateer wees. \n \n \n \n \n \n \n \n \n          (8 ÷ 2) \n \n \n \n \n \n \n \n(4) \n \n2.2 \n Skryf kode in die toetsEkstraItem_Uxxxx-lêer (die hoofeenheid) om die \nvolgende te doen: \n \n \n \n2.2.1 \nSkep 'n skikking ('array') met die naam arrItems wat TEkstraItem-\nobjekte sal hou.  Skryf kode in die OnActivate Eventhandler van \ndie vorm wat inligting uit die tekslêer Ekstras.txt sal lees volgens \ndie volgende stappe:  \n \n(a)  Toets of die tekslêer bestaan.  Vertoon 'n geskikte boodskap \nindien die lêer nie bestaan nie en stop die program. \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                                                 9                                                  DoE/November 2009 ",
+          "bbox": [
+            56.880001068115234,
+            42.65162658691406,
+            534.2628784179688,
+            53.833946228027344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Skryf 'n get-metode (aksessormetode) met 'n geskikte naam om ",
+          "bbox": [
+            161.5063934326172,
+            357.959716796875,
+            522.576904296875,
+            371.3517150878906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Die maatskappy gebruik 'n 25%-winsgrens op die kosprys per item ",
+          "bbox": [
+            161.48899841308594,
+            399.3597106933594,
+            522.604736328125,
+            412.751708984375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "wat die wins sal bereken en terugstuur (dit is: kosprys * 25 / 100).",
+          "bbox": [
+            161.52499389648438,
+            426.9596862792969,
+            519.3146362304688,
+            440.3516845703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "die item sal bereken (dit is: kosprys + die berekende wins).   (4 ÷ 2) ",
+          "bbox": [
+            161.5251007080078,
+            482.0997009277344,
+            521.2324829101562,
+            495.49169921875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêer (die hoofeenheid) om die ",
+          "bbox": [
+            344.09869384765625,
+            631.6197509765625,
+            522.4883422851562,
+            645.01171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            515.2249145507812,
+            673.0197143554688,
+            519.2208862304688,
+            686.4116821289062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Inligtingstegnologie/V1                                                 10                                                  DoE/November 2009 \nNSS  \n                                    \nKopiereg voorbehou                                                                                                                Blaai om asseblief                     \n \n \n \n \n(b)  Gebruik 'n lus om …  \n \n• 'n reël uit die tekslêer te lees. \n• die teks te verdeel in die gas se nommer, tipe item en \nkosprys. \n• hierdie inligting te gebruik om 'n nuwe TEkstraItem-objek \nte skep en die objek in die skikking ('array') met die naam \narrItems te plaas. \n(c)  Gebruik 'n tellerveld ('counter field') om boek te hou van  \n \n hoeveel items daar in die skikking is.   \n \n \n \n \n \n \n \n \n \n                   (28 ÷ 2)  \n \n \n \n \n \n \n \n \n \n \n \n(14) \n \n \n2.2.2 \nKeuselysopsie: Lys van items \n \nWanneer die gebruiker hierdie opsie op die keuselys kies, moet die \nprogram die volgende doen: \n \n• \nLaat die gebruiker toe om die nommer van 'n gas in te tik \n \n• \nSoek deur die tekslêer en vir elke item van die gas wat gevind \nword, … \n \no \nbereken die wins deur die persentasie winsgrens te \ngebruik en bereken die finale prys. \no \nvertoon die inligting deur die toString-metode te gebruik. \no \ntel die finale prys van elke item op om 'n groottotaal te kry. \n \n• \nWanneer die soektog voltooi is, moet die program … \n \no \ndie groottotaal wat deur die gas verskuldig is, vertoon. \no \n'n geskikte boodskap vertoon wat sê dat daar geen ekstra \nkostes vir hierdie gas is nie, indien geen items gevind is \nnie.  \n \nVoorbeeld van die afvoer: \n \n                    \n                (20 ÷ 2) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(10) \n \n• Tik jou eksamennommer as kommentaar in die eerste reёl van hoofeenheid ('main \nunit') \ntoetsEkstraItem_Uxxxx \nen \ndie \nobjek-eenheid \n('object \nunit') \nEkstraItem_Uxxxx.  \n• Stoor al die lêers ('File/Save All'). \n• Drukstukke van die kode van die twee eenhede (toetsEkstraItem_Uxxxx en \nEkstraItem_Uxxxx) sal vereis word. \n \n           \n \n \n \n[43] \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                                                 10                                                  DoE/November 2009 ",
+          "bbox": [
+            56.880001068115234,
+            42.65162658691406,
+            539.9752807617188,
+            53.833946228027344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "-objek ",
+          "bbox": [
+            486.6599426269531,
+            163.6196746826172,
+            522.6455078125,
+            177.0116729736328
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "vertoon die inligting deur die toString-metode te gebruik. ",
+          "bbox": [
+            206.8824005126953,
+            435.4197082519531,
+            508.4703674316406,
+            448.81170654296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "objek-eenheid ",
+          "bbox": [
+            340.6199645996094,
+            714.4197387695312,
+            419.3565979003906,
+            727.8117065429688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Stoor al die lêers ('File/Save All').",
+          "bbox": [
+            62.400001525878906,
+            742.8597412109375,
+            250.94517517089844,
+            756.251708984375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Inligtingstegnologie/V1                                                 11                                                  DoE/November 2009 \nNSS  \n                                    \nKopiereg voorbehou                                                                                                                Blaai om asseblief                     \n \n \nVRAAG 3:  DELPHI-PROGRAMMERING  \n  \n \nJy het 'n onvolledige program in die lêergids met die naam Vraag 3 Delphi ontvang. \n \n \nDoen die volgende: \n \n• Verander die naam van die lêergids Vraag 3 Delphi na Vraag3_X.  Vervang X met \njou eksamennommer.  \n• Maak die Delphi-program in hierdie lêergids oop.  \n• Stoor die eenheid ('unit') ('File/Save As') as Nommers_Uxxxx en die projek \n('File/Save Project As') as Nommers_Pxxxx binne die lêergids (xxxx moet vervang \nword met die laaste VIER syfers van jou eksamennommer).  \n• Voeg jou eksamennommer by aan die regterkant van 'Vraag 3 – ' in die opskrif \n('caption') van die vorm. \n• 'n Keuselys met die volgende opsies sal vertoon word wanneer jy die program \nuitvoer: \n \n \n \n  \n \nDie gegewe program genereer 'n skikking ('array') met telefoonnommers waarmee jy \nkan werk.  Die skikking met die naam arrTelNos hou 20 stringe.  Die data in die \nskikking lyk soos volg: \n \n086NewHill  \n086DialBar  \n086BayView  \n086KyaSand \n086SowetoN \n086CasaSol \n086TheHavn \n086GetFood \n086ThaiPlc \n086Cleaner \n086CasaRok \n086RixTaxi \n086AirTime \n086DialBed \n086DialCar \n086DialHlp \n086KyaRosa \n086BaySand \n086Cater4U \n0861to1Air \n  \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                                                 11                                                  DoE/November 2009 ",
+          "bbox": [
+            56.880001068115234,
+            42.65162658691406,
+            539.9752807617188,
+            53.833946228027344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "VRAAG 3:  DELPHI-PROGRAMMERING  ",
+          "bbox": [
+            56.880001068115234,
+            93.41972351074219,
+            286.3031921386719,
+            106.81172180175781
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": " Maak die Delphi-program in hierdie lêergids oop.  ",
+          "bbox": [
+            62.400001525878906,
+            200.7596893310547,
+            340.34393310546875,
+            214.1516876220703
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Stoor die eenheid ('unit') ('File/Save As') as ",
+          "bbox": [
+            62.400001525878906,
+            215.3997039794922,
+            332.6159973144531,
+            228.7917022705078
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "('File/Save Project As') as",
+          "bbox": [
+            74.87997436523438,
+            229.1396942138672,
+            212.3843994140625,
+            242.5316925048828
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Inligtingstegnologie/V1                                                 12                                                  DoE/November 2009 \nNSS  \n                                    \nKopiereg voorbehou                                                                                                                Blaai om asseblief                     \n \n \n3.1 \n \n \nSkryf kode om al die alfanumeriese karakters in die arrTelNos-skikking \n('array') om te skakel na gewone telefoonnommers en hulle te vervang in \ndieselfde skikking.  Vervang die alfabetiese karakters (hoofletters en \nkleinletters) in die telefoonnommers met die ooreenstemmende getalle wat \nhieronder gegee is: \n \nA, B, C \n2 \nD, E, F \n3 \nG, H, I  \n4 \nJ, K, L  \n5 \nM, N, O \n6 \nP, Q, R, S \n7 \nT, U, V \n8 \nW, X, Y, Z \n9 \n \nDie numeriese waardes in die telefoonnommers bly soos hulle is. \n \nLET WEL:  Die telefoonnommer wat as resultaat verkry word, moet  soos volg \n \ngeformateer word: 3 getalle, spasie, 3 getalle, spasie, 4 getalle \n \n(byvoorbeeld 086 345 6546). \n \nDie program moet die oorspronklike alfanumeriese nommer en die nuwe \nnumeriese weergawe vertoon. \n \nLET WEL:  Gebruik modulêre programmeringstegnieke in die oplossing van \nhierdie probleem.  \n  \n \n \nVoorbeeld van die afvoer: \n \n \n \n  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(22) \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                                                 12                                                  DoE/November 2009 ",
+          "bbox": [
+            56.880001068115234,
+            42.65162658691406,
+            539.9752807617188,
+            53.833946228027344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "-skikking ",
+          "bbox": [
+            472.4435729980469,
+            93.35972595214844,
+            522.5986328125,
+            106.75172424316406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Inligtingstegnologie/V1                                                 13                                                  DoE/November 2009 \nNSS  \n                                    \nKopiereg voorbehou                                                                                                                Blaai om asseblief                     \n \n \n3.2 \nGebruik die numeriese telefoonnommers om te kontroleer dat daar nie \nduplikate in die skikking is nie. Indien daar duplikate gevind word, moet die \nprogram die duplikaatnommers vertoon.  Indien geen duplikate gevind word \nnie, moet 'n geskikte boodskap vertoon word.  Aan die einde van die lys moet \ndaar 'n opsomming vertoon word wat aandui hoeveel duplikate gevind is \n(indien enige). \n  \n \n \nVoorbeeld van die afvoer: \n \n \n \nOpsioneel: Doen die volgende as jy jou program verder wil toets: \n \nOm te toets vir geen duplikate, verander die gegewe elemente van die \nskikking as volg: \n \n• Verander 086DialBar (die tweede element in die skikking) na 086DialBax \n• Verander 086CasaSol (die sesde element in die skikking) na 086CasaSox \n \nOm te toets vir meer as twee duplikate, verander die gegewe elemente van \ndie skikking as volg: \n \n• Verander 086DialBax (die tweede element in die skikking) terug na \n086DialBar \n• Verander 086CasaSox (die sesde element in die skikking) terug na \n086CasaSol  \n• Vervang die laaste DRIE elemente van die skikking met die volgende \nnommers: \n \n     086AirVine \n     086BayThe9 \n     086SoxDunn  \n \n(15) \n \n• Tik jou eksamennommer as kommentaar in die eerste reël van die eenheid ('unit') \nNommers_Uxxxx. \n• Stoor die eenheid ('unit')  en die projek ('File/Save All') \n• 'n Drukstuk van die kode in die eenheid ('unit')  Nommer_Uxxxx sal vereis word. \n \n[37] \n \nTOTAAL AFDELING A:\n 120 \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                                                 13                                                  DoE/November 2009 ",
+          "bbox": [
+            56.880001068115234,
+            42.65162658691406,
+            539.9752807617188,
+            53.833946228027344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " Stoor die eenheid ('unit')  en die projek ('File/Save All') ",
+          "bbox": [
+            62.400001525878906,
+            634.1995849609375,
+            365.495849609375,
+            647.591552734375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Inligtingstegnologie/V1                                                 14                                                  DoE/November 2009 \nNSS  \n                                    \nKopiereg voorbehou                                                                                                                Blaai om asseblief                     \n \n \nAFDELING B \n \nBeantwoord hierdie afdeling slegs as jy Java bestudeer het.  \n \nBeantwoord AL die vrae in hierdie afdeling. \n  \n \nSCENARIO \n \nDie Petersen Groep BK het Bed-en-Ontbyt-gastehuise (B&O'e) gestig in al die dorpe \nwaar Sokkerwêreldbeker-wedstryde in 2010 gespeel gaan word.  Hulle het jou genader \nom werk te doen om hulle te help om verskeie gedeeltes van hulle besigheid te \nbestuur. \n  \n \nVRAAG 1:  JAVA – PROGRAMMERING EN DATABASIS  \n  \n \nDie Petersen Groep BK wil programmatuur gebruik om hulle personeel te help om \nnavrae van die bestuur te beantwoord. Tydens die ontwikkeling van die \nprogrammatuur is 'n databasis met die naam BandB.mdb geskep.  Die program is \nonvolledig.  Jou taak sal wees om die program te voltooi wat gebruik sal word om \nnavrae van die bestuur te beantwoord. \n  \n \n \nLET WEL:   Die ontwerp en voorbeeld van die data in die databasis kan gesien word in \nBYLAE A: Beskrywing van tabelle. \n \nLET WEL: As jy nie die databasis wat voorsien is kan gebruik nie, gebruik die \ninstruksies in BYLAE B om die databasis te skep voordat jy die vrae \nbeantwoord. \n  \n \nJy het 'n onvolledige Java-program ontvang met 'n toetsklas met die naam \ntoetsBandB.java en 'n objekklas met die naam BandB.java in die lêergids met die \nnaam Vraag 1 Java wat die resultate van navrae sal vertoon.   \n  \n \nDoen die volgende: \n \n• Verander die naam van die lêergids Vraag 1 Java na Vraag1_X, waar X met jou \neksamennommer vervang moet word. \n• Maak \ndie \nlêergids \noop \nen \nherbenoem \ndie \nlêer \ntoetsBandB.java \nas \ntoetsBandBxxxx (waar xxxx vervang moet word met die laaste VIER syfers van \njou eksamennommer).  \n• Maak die onvolledige program toetsBandBxxxx.java oop. Verander die naam van \ndie klas na toetsBandBxxxx (waar xxxx vervang moet word met die laaste VIER \nsyfers van jou eksamennommer).  \n• Die program sal as gevolg van die onvolledige SQL-stellings nie uitvoer nie.  Nadat \njy die regte SQL-stellings ingetik het, sal die program 'n eenvoudige keuselys \nvertoon met sewe opsies (sien volgende bladsy).  \n \n \n \n \n \n \n  \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                                                 14                                                  DoE/November 2009 ",
+          "bbox": [
+            56.880001068115234,
+            42.65162658691406,
+            539.9752807617188,
+            53.833946228027344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Die Petersen Groep BK het Bed-en-Ontbyt-gastehuise (B&O'e) gestig in al die dorpe ",
+          "bbox": [
+            56.880001068115234,
+            190.2596893310547,
+            522.6493530273438,
+            203.6516876220703
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "waar Sokkerwêreldbeker-wedstryde in 2010 gespeel gaan word.  Hulle het jou genader ",
+          "bbox": [
+            56.879974365234375,
+            204.05967712402344,
+            522.6492309570312,
+            217.45167541503906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Jy het 'n onvolledige Java-program ontvang met 'n toetsklas met die naam ",
+          "bbox": [
+            56.880001068115234,
+            460.8597106933594,
+            522.64111328125,
+            474.251708984375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Die program sal as gevolg van die onvolledige SQL-stellings nie uitvoer nie.  Nadat ",
+          "bbox": [
+            62.400001525878906,
+            652.6796875,
+            522.6166381835938,
+            666.0716552734375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "jy die regte SQL-stellings ingetik het, sal die program 'n eenvoudige keuselys ",
+          "bbox": [
+            74.8800048828125,
+            666.479736328125,
+            522.5266723632812,
+            679.8717041015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Inligtingstegnologie/V1                                                 15                                                  DoE/November 2009 \nNSS  \n                                    \nKopiereg voorbehou                                                                                                                Blaai om asseblief                     \n \n \n \n                             \nDie kode om met die databasis te koppel en die kode om die resultate van die navrae \nte vertoon, is reeds geskryf as deel van die gegewe kode in die lêer met die naam \nBandB.java.  Dit is nie nodig om enige addisionele kode by te voeg om konnektiwiteit \nmet die databasis te bewerkstellig nie. \n \nWENK: As jou program nie met die databasis wil koppel nie, maak seker dat die \ndatabasislêer BandB.mdb in dieselfde lêergids as jou program is. Indien nie, \nkopieer die databasislêer BandB.mdb in dieselfde lêergids as jou program. \n \nLET WEL:  As jy steeds nie konnektiwiteit met die databasis kan bewerkstellig \n \nwanneer \njy \ndie \nprogram \nuitvoer \nnie, \nmoet \njy \nnogtans \ndie \n \nprogrammeerkode doen en die kode ingee om nagesien te word.   \n \nPunte sal slegs toegeken word vir die programmeerkode wat die SQL-stellings \nbevat in die program met die naam  toetsBandBxxxx.java.   \n \nLET WEL:  Maak 'n kopie van die gegewe BandB.mdb databasis VOORDAT jy met \n \ndie oplossing begin.  Jy sal 'n kopie van die oorspronklike databasis nodig \n \nhê om jou program deeglik te toets. \n \n         \nVoltooi die SQL-stellings in die toetsBandBxxxx.java-lêer vir elke opsie in die keuselys \nsoos aangedui in VRAAG 1.1 tot 1.6 hieronder.  Die kode om die SQL-stellings oor te dra \nna die relevante metodes in BandB.java, is gegee.  Jy hoef slegs die SQL-stellings te \nvoltooi. \n \n1.1 \nVoltooi die kode vir keuselysopsie A (Lys) deur 'n SQL-stelling te formuleer \nwat al die velde in die tblKliente-tabel sal vertoon, gesorteer volgens Van en \ndan volgens Naam.   \n \nVoorbeeld van afvoer (op die volgende bladsy): \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                                                 15                                                  DoE/November 2009 ",
+          "bbox": [
+            56.880001068115234,
+            42.65162658691406,
+            539.9752807617188,
+            53.833946228027344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Punte sal slegs toegeken word vir die programmeerkode wat die SQL-stellings ",
+          "bbox": [
+            56.880001068115234,
+            411.5397033691406,
+            522.5762329101562,
+            424.93170166015625
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Voltooi die SQL-stellings in die ",
+          "bbox": [
+            56.880001068115234,
+            503.51971435546875,
+            228.49441528320312,
+            516.9116821289062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêer vir elke opsie in die keuselys ",
+          "bbox": [
+            350.6400146484375,
+            503.51971435546875,
+            541.742431640625,
+            516.9116821289062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "soos aangedui in VRAAG 1.1 tot 1.6 hieronder.  Die kode om die SQL-stellings oor te dra ",
+          "bbox": [
+            56.8800048828125,
+            517.3197021484375,
+            541.7579956054688,
+            530.711669921875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": ", is gegee.  Jy hoef slegs die SQL-stellings te ",
+          "bbox": [
+            282.2400207519531,
+            531.1196899414062,
+            541.739990234375,
+            544.5116577148438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": ") deur 'n SQL-stelling te formuleer ",
+          "bbox": [
+            332.5802001953125,
+            572.5197143554688,
+            522.576416015625,
+            585.9116821289062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-tabel sal vertoon, gesorteer volgens ",
+          "bbox": [
+            280.3201904296875,
+            586.3197021484375,
+            479.5481262207031,
+            599.711669921875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Inligtingstegnologie/V1                                                 16                                                  DoE/November 2009 \nNSS  \n                                    \nKopiereg voorbehou                                                                                                                Blaai om asseblief                     \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(5) \n \n1.2 \nVoltooi die kode vir keuselysopsie B (Mnr Ferreira) deur 'n navraag te skep \nwat die totale bedrag sal bereken wat deur mnr. Ferreira (KlientNo-veld se \nwaarde is 1) verskuldig is.  Hierdie is 'n berekende antwoord.  Die opskrif \nmoet Totaal Verskuldig wees en die resultaat moet geformateer wees om \nTWEE desimale plekke te vertoon.  \n \nVoorbeeld van die afvoer: \n \n \n \n \n \n \n \n \n \n \n \n(7) \n \n1.3 \nAl die besprekings van die Engelse sokkeraanhangers is gekanselleer. \nVoltooi die kode vir keuselysopsie C (Engels) deur 'n navraag te skep wat al \ndie Engelse kliënte (Nasionaliteit-veld se inhoud is Engels) in die \ntblKliente-tabel sal verwyder.  \n \n \n \n(4) \n \n1.4 \nDie groep gebruik 'n winsgrens van 25% wanneer die verkoopprys bereken \nword.  Voltooi die kode vir keuselysopsie D (Kosprys) deur 'n navraag te \nskep wat die Datum, Kategorie, Verkoopprys en Kosprys (verkoopprys \nminus die 25%-winsgrens) vir elke item wat deur mnr. Guiseppe Ferreira \n(KlientNo-veld se waarde is 1) bestel is in die tblBestellings-tabel. Kosprys \nis 'n berekende veld en moet Kosprys genoem word.  Gebruik die volgende \nformule om die kosprys te bereken: \n \nKosprys = verkoopprys  – ((verkoopprys/125)*25)  \n \nVoorbeeld van afvoer: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(10) \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                                                 16                                                  DoE/November 2009 ",
+          "bbox": [
+            56.880001068115234,
+            42.65162658691406,
+            539.9752807617188,
+            53.833946228027344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "-veld se ",
+          "bbox": [
+            475.6802062988281,
+            348.5997009277344,
+            522.564208984375,
+            361.99169921875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-veld se inhoud is Engels) in die ",
+          "bbox": [
+            306.12115478515625,
+            509.5797119140625,
+            522.611572265625,
+            522.9716796875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-tabel sal verwyder.  ",
+          "bbox": [
+            159.54116821289062,
+            523.379638671875,
+            270.29876708984375,
+            536.7716064453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "minus die 25%-winsgrens) vir elke item wat deur mnr. Guiseppe Ferreira ",
+          "bbox": [
+            104.82022094726562,
+            590.099609375,
+            522.5747680664062,
+            603.4915771484375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-veld se waarde is 1) bestel is in die ",
+          "bbox": [
+            158.16021728515625,
+            603.8995971679688,
+            354.8835754394531,
+            617.2915649414062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-tabel. ",
+          "bbox": [
+            434.1002197265625,
+            603.8995971679688,
+            470.8094177246094,
+            617.2915649414062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Kosprys = verkoopprys  – ((verkoopprys/125)*25)",
+          "bbox": [
+            104.81999969482422,
+            654.479736328125,
+            366.53515625,
+            667.8717041015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Inligtingstegnologie/V1                                                 17                                                  DoE/November 2009 \nNSS  \n                                    \nKopiereg voorbehou                                                                                                                Blaai om asseblief                     \n \n \n1.5 \nDie Petersen Groep het besluit om die sokkeraanhangers te ondersteun deur \nvir hulle almal R5,00 afslag te gee op die verkoopprys van elke item wat hulle \nbestel as die item se verkoopprys R30,00 of meer is.  Voltooi die kode in \nkeuselysopsie E (Afslag) deur 'n navraag te skryf wat die verkoopprys van \ndie betrokke items in die tblBestellings-tabel met R5,00 sal verminder.  \n \nLET WEL: Elke keer as jy die Afslag-opsie op die keuselys kies, sal die pryse \n \nvan dié items wat steeds R30,00 of meer is, verder met R5,00 \n \nverminder word.  \n \nVoorbeeld van dié afvoer nadat die Afslag-opsie eenmaal uitgevoer is:   \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(5) \n \n1.6 \nVoltooi die kode vir keuselysopsie F (Faltemeyer) deur 'n navraag te skryf \nwat die volgende kliëntedata in die tblKliente-tabel sal byvoeg: \n \nMnr. Harald Faltemeyer, ID 7407185683074, Sweeds \n \nLET WEL: Die inhoud van die IDNumber-veld is string en die inhoud van die \n \nSA-veld is Bools ('Boolean'). \n \n \n \n \n \n \n(9) \n \n• Tik jou eksamennommer as kommentaar in die eerste reёl van die lêer met die \nnaam toetsBandBxxxx.java wat die SQL-stellings bevat.  \n• Stoor die lêers toetsBandBxxxx.java en BandB.java.   \n• 'n Drukstuk van die kode in die lêer toetsBandBxxxx.java sal vereis word. \n \n           \n \n \n[40] \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                                                 17                                                  DoE/November 2009 ",
+          "bbox": [
+            56.880001068115234,
+            42.65162658691406,
+            539.9752807617188,
+            53.833946228027344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "-tabel met R5,00 sal verminder.  ",
+          "bbox": [
+            316.26019287109375,
+            148.55967712402344,
+            490.35491943359375,
+            161.95167541503906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "LET WEL: Elke keer as jy die Afslag-opsie op die keuselys kies, sal die pryse ",
+          "bbox": [
+            104.81999969482422,
+            171.5397186279297,
+            522.5047607421875,
+            184.9317169189453
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Voorbeeld van dié afvoer nadat die Afslag-opsie eenmaal uitgevoer is:   ",
+          "bbox": [
+            104.81999969482422,
+            222.1196746826172,
+            487.83380126953125,
+            235.5116729736328
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-tabel sal byvoeg: ",
+          "bbox": [
+            346.26019287109375,
+            434.87969970703125,
+            443.6163024902344,
+            448.2716979980469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-veld is string en die inhoud van die ",
+          "bbox": [
+            322.8599853515625,
+            490.0797119140625,
+            514.2886352539062,
+            503.4717102050781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-veld is Bools ('Boolean'). ",
+          "bbox": [
+            181.49996948242188,
+            503.87969970703125,
+            319.4568176269531,
+            517.2716674804688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "wat die SQL-stellings bevat.  ",
+          "bbox": [
+            232.260009765625,
+            549.8397216796875,
+            387.7234802246094,
+            563.231689453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "Inligtingstegnologie/V1                                                 18                                                  DoE/November 2009 \nNSS  \n                                    \nKopiereg voorbehou                                                                                                                Blaai om asseblief                     \n \n \nVRAAG 2:  JAVA – OBJEKGEÖRIËNTEERDE PROGRAMMERING  \n  \n \nGaste vir die Sokkerwêreldbeker wil in Suid-Afrika rondtoer om hulle spanne te volg. \nNormaalweg moet gaste die rekening betaal vir al die ekstra items wat hulle tydens \nhulle verblyf bestel het wanneer hulle uitteken by 'n gastehuis.  Om 'n diens te lewer \nwat hulle anders (en beter) maak as ander B&O'e, het die Peterson Groep besluit om \nhulle gaste toe te laat om hulle opgehoopte ekstra kostes oor te dra tussen die \ngastehuise in elke dorp.  Gaste moet hulle rekeninge vir hierdie items betaal wanneer \nhulle uitteken by die laaste gastehuis op hulle reis.  Hulle het besluit dat die beste \nmanier om dit te bestuur sal wees om 'n tekslêer wat die ekstra kostes van die gaste \naandui per e-pos na die volgende gastehuis te stuur.   \n \nJy is gevra om die program te skryf om die ekstra kostes van die gaste te hanteer. \n \nDie data is gestoor in 'n tekslêer met die naam Ekstras.txt in die volgende formaat: \n \nGasNommer#GasNaam#EkstraTipe#KostePerItem \n \n'n Voorbeeld van sommige van die data in die tekslêer: \n \n1#Mnr G Ferreira#Telefoon#7.05 \n2#Mev L Honeywell#Drankies#71.95 \n3#Me I Mendes#Kombuis#39.95 \n1#Mnr G Ferreira#Kombuis#23.95 \n1#Mnr G Ferreira#Drankies#7.15 \n4#Mnr B Khoza#Taxi#127.25 \n: \n  \n \nDoen die volgende: \n \n• Verander die naam van die lêergids Vraag 2 Java na Vraag2_X (waar X jou \neksamennommer verteenwoordig).  \n• Maak die lêergids oop en herbenoem die lêer toetsExtraItem na \ntoetsEkstraItemxxxx (waar xxxx vervang moet word met die laaste VIER \nsyfers van jou eksamennommer).  \n• Maak die lêer toetsExtraItemxxxx (klas) oop. Verander die naam van die klas \nna toetsEkstraItemxxxx (waar xxxx vervang moet word met die laaste VIER \nsyfers van jou eksamennommer).  \n• Voer die program uit. Die volgende keuselys sal vertoon word as die program \nuitgevoer word: \n \n \n \n \n \n  \n  \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                                                 18                                                  DoE/November 2009 ",
+          "bbox": [
+            56.880001068115234,
+            42.65162658691406,
+            539.9752807617188,
+            53.833946228027344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Gaste vir die Sokkerwêreldbeker wil in Suid-Afrika rondtoer om hulle spanne te volg. ",
+          "bbox": [
+            56.880001068115234,
+            122.09971618652344,
+            524.8992309570312,
+            135.49171447753906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "aandui per e-pos na die volgende gastehuis te stuur.   ",
+          "bbox": [
+            56.880035400390625,
+            232.49961853027344,
+            346.6115417480469,
+            245.89161682128906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "text": "Inligtingstegnologie/V1                                                 19                                                  DoE/November 2009 \nNSS  \n                                    \nKopiereg voorbehou                                                                                                                Blaai om asseblief                     \n \n \n2.1 \nSkep 'n objekklas met die naam EkstraItemxxxx en stoor die klas as \nEkstraItemxxxx in jou Vraag2_X-lêergids (waar xxxx vervang moet word met \ndie laaste VIER syfers van jou eksamennommer).  Al die velde in die klas is \nprivaat en al die metodes is publiek.  Die velde en metodes wat jy moet skep \nen kodeer, word hieronder beskryf: \n \n \n \n \n \n2.1.1 \nDefinieer 'n klas met die naam EkstraItemxxxx.  Skep privaat \nvelde met geskikte name en tipes om die volgende data te hou \n(voorgestelde name vir die velde word in hakies gegee): \n \n• Gas Nommer (gasNom) \n• Beskrywing van die tipe item (itemTipe) \n• Kosprys per item (kosprys)                                              (10 ÷ 2) \n \n \n \n \n \n \n(5) \n \n \n2.1.2 \nSkryf 'n konstruktormetode wat die nommer van die gas, die \nbeskrywing van die tipe item en die kosprys per item as \nparameters sal aanvaar. Al die velde moet in die konstruktor \ngeïnisialiseer word.                                                \n(8 ÷ 2) \n \n \n \n(4) \n \n \n2.1.3 \nSkryf 'n get-metode (aksessor-metode) met 'n geskikte naam om \ndie nommer van die gas terug te stuur.   \n \n          (4 ÷ 2) \n \n(2) \n \n \n2.1.4 \nDie maatskappy gebruik 'n 25%-winsgrens op die kosprys per item \nom wins te bepaal.  Skryf 'n metode met die naam  berekenWins \nwat die wins sal bereken en terugstuur (dit is: kosprys * 25/100)\n \n \n \n \n                                                   (4 ÷ 2) \n \n \n \n(2) \n \n \n2.1.5 \nSkryf 'n metode met die naam berekenPrys wat die finale prys van \ndie item sal bereken (dit is: kosprys + die berekende wins).   (4 ÷ 2) \n \n(2) \n \n \n2.1.6 \nSkryf 'n metode met die naam toString wat 'n string met die \ninligting van die item wat as volg geformateer is, sal opbou en \nterugstuur: \n \nItemtipe<tab>Kosprys<tab>Wins<tab>Finale Prys                           \n \nDie waardes moet met twee desimale plekke geformateer word. \n                                                                                                (8 ÷ 2) \n \n \n \n \n \n \n \n(4) \n \n2.2 \n Skryf kode in die lêer toetsEkstraItem (klas) om die volgende te doen: \n \n \n \n2.2.1 \nSkep \n'n \nskikking \n('array') \nmet \ndie \nnaam \narrItems \nwat \nEkstraItemxxxx-objekte sal hou.  Skryf kode wat inligting uit die \ntekslêer Ekstras.txt sal lees volgens die volgende stappe:  \n \n(a)  Toets of die tekslêer bestaan. Vertoon 'n geskikte boodskap \nindien die lêer nie bestaan nie en stop die program. \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                                                 19                                                  DoE/November 2009 ",
+          "bbox": [
+            56.880001068115234,
+            42.65162658691406,
+            539.9752807617188,
+            53.833946228027344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "-lêergids (waar xxxx vervang moet word met ",
+          "bbox": [
+            283.2542724609375,
+            107.15971374511719,
+            522.5125122070312,
+            120.55171203613281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Skryf 'n get-metode (aksessor-metode) met 'n geskikte naam om ",
+          "bbox": [
+            161.51280212402344,
+            357.959716796875,
+            522.609619140625,
+            371.3517150878906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Die maatskappy gebruik 'n 25%-winsgrens op die kosprys per item ",
+          "bbox": [
+            161.48899841308594,
+            399.3597106933594,
+            522.604736328125,
+            412.751708984375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "wat die wins sal bereken en terugstuur (dit is: kosprys * 25/100)",
+          "bbox": [
+            161.52499389648438,
+            426.9596862792969,
+            519.2171020507812,
+            440.3516845703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "die item sal bereken (dit is: kosprys + die berekende wins).   (4 ÷ 2) ",
+          "bbox": [
+            161.5251007080078,
+            482.0997009277344,
+            521.2254638671875,
+            495.49169921875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-objekte sal hou.  Skryf kode wat inligting uit die ",
+          "bbox": [
+            249.5395050048828,
+            673.0196533203125,
+            522.6396484375,
+            686.41162109375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "text": "Inligtingstegnologie/V1                                                 20                                                  DoE/November 2009 \nNSS  \n                                    \nKopiereg voorbehou                                                                                                                Blaai om asseblief                     \n \n \n \n \n(b)  Gebruik 'n lus om … \n \n• 'n reёl uit die tekslêer te lees \n• die teks te verdeel in die gas se nommer, tipe item en \nkosprys  \n• hierdie inligting te gebruik om 'n nuwe EkstraItemxxxx-\nobjek te skep en die objek in die skikking ('array') met die \nnaam arrItems te plaas. \n \n \n \n \n \n \n(c)   Gebruik 'n tellerveld ('counter field') om boek te hou van \nhoeveel items daar in die skikking is.                              (28 ÷ 2)  \n \n(14) \n \n \n2.2.2 \nKeuselysopsie A: Lys Items \n \nWanneer die gebruiker hierdie opsie op die keuselys kies, moet die \nprogram die volgende doen: \n \n• \nLaat die gebruiker toe om die nommer van 'n gas in te tik \n \n• \nSoek deur die skikking en elke keer as 'n item van die gas  \ngevind word, … \n \no \nbereken die wins deur die persentasie winsgrens te \ngebruik en bereken die finale prys. \no \nvertoon die inligting deur die toString-metode te gebruik. \no \ntel die finale prys van elke item op om 'n groottotaal te \nkry. \n \n• \nWanneer die soektog voltooi is, moet die program … \n \no \ndie groottotaal wat deur die gas verskuldig is, vertoon. \no \n'n geskikte boodskap vertoon wat sê dat daar geen \nekstra kostes vir hierdie gas is nie, indien geen items \ngevind is nie.  \n \nVoorbeeld van die afvoer: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(20 ÷ 2) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(10) \n \n• Tik jou eksamennommer in as kommentaar in die eerste reёl van die \ntoetsExtraItem-klas, en die objekklas EkstraItemxxxx.   \n• Stoor al die lêers. \n• Drukstukke van die kode van die twee klasse toetsEkstraItemxxxx en \nEkstraItemxxxx sal vereis word. \n \n           \n \n \n \n[43] \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                                                 20                                                  DoE/November 2009 ",
+          "bbox": [
+            56.880001068115234,
+            42.65162658691406,
+            539.9752807617188,
+            53.833946228027344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "-",
+          "bbox": [
+            515.2200317382812,
+            160.19969177246094,
+            519.2160034179688,
+            173.59169006347656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "vertoon die inligting deur die toString-metode te gebruik. ",
+          "bbox": [
+            212.8824005126953,
+            405.5397033691406,
+            514.4703979492188,
+            418.93170166015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-klas, en die",
+          "bbox": [
+            158.27996826171875,
+            722.57958984375,
+            222.8687744140625,
+            735.9715576171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "text": "Inligtingstegnologie/V1                                                 21                                                  DoE/November 2009 \nNSS  \n                                    \nKopiereg voorbehou                                                                                                                Blaai om asseblief                     \n \n \nVRAAG 3:  JAVA-PROGRAMMERING \n  \n \nJy het 'n onvolledige program in die lêergids met die naam Vraag 3 Java ontvang. \n \n \nDoen die volgende: \n \n• Verander die naam van die lêergids Vraag 3 Java na Vraag3_X.  Vervang X met \njou eksamennommer.  \n• Maak \nhierdie \nlêergids \noop \nen \nherbenoem \ndie \ntoetsNommers-klas \nna \ntoetsNommersxxxx (xxxx moet vervang word met die laaste VIER syfers van jou \neksamennommer).   \n• Maak die toetsNommersxxxx program oop.  Verander die naam van die \ntoetsNommers-klas na toetsNommersxxxx (xxxx moet vervang word met die \nlaaste VIER syfers van jou eksamennommer). \n• Voer die program uit. 'n Keuselys met die volgende opsies sal vertoon word:  \n \n \n \n \n \n \n \n \nLET WEL: Jou oplossing kan bestaan uit een klas met metodes OF 'n objekklas met \n \n \ndie naam Nommer wat metodes bevat. \n  \n \nDie gegewe program genereer 'n skikking ('array') met telefoonnommers waarmee jy \nkan werk.  Die skikking met die naam arrTelNos hou 20 stringe. Die data in die \nskikking lyk soos volg: \n \n086NewHill  \n086DialBar  \n086BayView  \n086KyaSand \n086SowetoN \n086CasaSol \n086TheHavn \n086GetFood \n086ThaiPlc \n086Cleaner \n086CasaRok \n086RixTaxi \n086AirTime \n086DialBed \n086DialCar \n086DialHlp \n086KyaRosa \n086BaySand \n086Cater4U \n0861to1Air \n  \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                                                 21                                                  DoE/November 2009 ",
+          "bbox": [
+            56.880001068115234,
+            42.65162658691406,
+            539.9752807617188,
+            53.833946228027344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "VRAAG 3:  JAVA-PROGRAMMERING ",
+          "bbox": [
+            56.880001068115234,
+            93.41972351074219,
+            270.8460693359375,
+            106.81172180175781
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-klas ",
+          "bbox": [
+            467.52001953125,
+            193.85972595214844,
+            496.236083984375,
+            207.25172424316406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-klas na ",
+          "bbox": [
+            158.87998962402344,
+            249.83970642089844,
+            207.32395935058594,
+            263.2317199707031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "text": "Inligtingstegnologie/V1                                                 22                                                  DoE/November 2009 \nNSS  \n                                    \nKopiereg voorbehou                                                                                                                Blaai om asseblief                     \n \n \n3.1 \nSkryf kode om al die alfanumeriese karakters in die arrTelNos-skikking \n('array') om te skakel na gewone telefoonnommers en hulle te vervang in \ndieselfde skikking.  Vervang die alfabetiese karakters (hoofletters en \nkleinletters) in die telefoonnnommers met die ooreenstemmende getalle wat \nhieronder gegee is: \n \nA, B, C \n2 \nD, E, F \n3 \nG, H, I  \n4 \nJ, K, L  \n5 \nM, N, O \n6 \nP, Q, R, S \n7 \nT, U, V \n8 \nW, X, Y, Z \n9 \n \nDie numeriese waardes in die telefoonnommers bly soos hulle is. \n \nLET WEL:  \nDie telefoonnommer wat as resultaat verkry word, moet soos \nvolg geformateer word:  3 getalle, spasie, 3 getalle, spasie, \n4 getalle (byvoorbeeld 086 345 6546) \n \nDie program moet die oorspronklike alfanumeriese nommer en die nuwe \nnumeriese weergawe vertoon. \n \nLET WEL:   Gebruik modulêre programmeringstegnieke in die oplossing van \n hierdie probleem.   \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nVoorbeeld van die afvoer: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(22) \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                                                 22                                                  DoE/November 2009 ",
+          "bbox": [
+            56.880001068115234,
+            42.65162658691406,
+            539.9752807617188,
+            53.833946228027344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "-skikking ",
+          "bbox": [
+            472.43988037109375,
+            88.73966979980469,
+            522.594970703125,
+            102.13166809082031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "text": "Inligtingstegnologie/V1                                                 23                                                  DoE/November 2009 \nNSS  \n                                    \nKopiereg voorbehou                                                                                                                                                                  \n \n \n3.2 \nGebruik die numeriese telefoonnommers om te kontroleer dat daar nie \nduplikate in die skikking is nie. Indien daar duplikate gevind word, moet die \nprogram die duplikaatnommers vertoon. Indien geen duplikate gevind word \nnie, moet 'n geskikte boodskap vertoon word.  Aan die einde van die lys moet \ndaar 'n opsomming vertoon word wat aandui hoeveel duplikate gevind is \n(indien enige).  \n \n \n \n \n \n \n \n \nVoorbeeld van die afvoer: \n \n \n \nOpsioneel: Doen die volgende as jy jou program verder wil toets: \n \nOm te toets vir geen duplikate, verander die gegewe elemente van die \nskikking as volg: \n \n• Verander 086DialBar (die tweede element in die skikking) na 086DialBax \n• Verander 086CasaSol (die sesde element in die skikking) na 086CasaSox \n \nOm te toets vir meer as twee duplikate, verander die gegewe elemente van \ndie skikking as volg: \n \n• Verander 086DialBax (die tweede element in die skikking) terug na \n086DialBar \n• Verander 086CasaSox (die sesde element in die skikking) terug na \n086CasaSol  \n• Vervang die laaste DRIE elemente van die skikking met die volgende \nnommers: \n \n     086AirVine \n     086BayThe9 \n     086SoxDunn  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(15) \n \n• Voeg jou eksamennommer as kommentaar in die eerste reёl van die klas \ntoetsNommersxxxx \n• Stoor die klas(se).       \n• 'n Drukstuk van die kode van die klas toetsNommersxxxx sal vereis word en \nenige ander klas(se) wat jy geskep het. \n \n           \n \n \n \n[37] \n \nTOTAAL AFDELING B:\n 120 \n \nGROOTTOTAAL:\n 120 \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                                                 23                                                  DoE/November 2009 ",
+          "bbox": [
+            56.880001068115234,
+            42.65162658691406,
+            539.9752807617188,
+            53.833946228027344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "text": "Inligtingstegnologie/V1 \n \nDoE/November 2009 \n \nNSS \n \n        \nKopiereg voorbehou                                                                                                                                                                                                        \n \nBYLAE A: Beskrywing van tabelle \nDie datastruktuur en voorbeeld van die data vir die tabelle in die databasis BandB.mdb wat in VRAAG 1 gebruik word, word op hierdie \nbladsy gegee. \n \ntblKliente Tabelstruktuur: \n \n \n \n \n \n \n \n \n \n \n \ntblKliente Tabel Voorbeelddata: \n \n \n \ntblBestellings Tabelstruktuur: \n \n \n \n \n \n \n \n                  tblBestellings Tabel Voorbeelddata: \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            36.17190170288086,
+            684.8121337890625,
+            47.35422134399414,
+            788.1895141601562
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            36.17190170288086,
+            59.517051696777344,
+            47.35422134399414,
+            155.63385009765625
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "text": "Inligtingstegnologie/V1 \n \nDoE/November 2009 \n \nNSS \nKopiereg voorbehou \n \n \n \n \nBYLAE B: Instruksies om die databasis BandB.Mdb te skep \n \nIndien jy nie die databasis kan gebruik wat voorsien word nie, doen die volgende: \n \n• \nGebruik die twee tekslêers met die name tblKliente en tblBestellings wat \nvoorsien is. Skep jou eie databasis met die naam BandB.mdb met 'n tabel met die \nnaam tblKliente en 'n ander tabel met die naam tblBestellings in die \nVraag 1-lêergids.   \n• \nVerander die datatipes en die groottes van die velde in die twee tabelle volgens \ndie spesifikasies wat hieronder gegee word.  \n• \nSkep 'n verwantskap (met referensiële integriteit) tussen die tblKliente-tabel en \ndie tblBestellings-tabel. \n  \n \nDie velde van die tblKliente-tabel is soos volg gedefinieer: \n \nVeldnaam \nTipe \nGrootte \nBeskrywing \nKliëntNo  \nAutoNumber \n \n \nUnieke kode van die kliënt \nTitel  \nText \n4 \n \nMnr. / Mev. /Dr. ens. \nVan  \nText \n20  \nVan \nNaam \nText \n20  \nNaam \nIDNommer \nText \n20 \nID/Paspoortnommer  \nSA  \nYes/No \n \n    SA Burger \nNasionaliteit \nText \n 20 \n  Land  \n \nSien BYLAE A: Voorbeeld van die data wat die tblKliente-tabel bevat. \n \nInhoud van die lêer tblKliente.txt: \n \n\"KlientNo\",\"Titel\",\"Van\",\"Naam\",\"IDNommer\",\"SA\",\"Nasionaliteit\" \n1,\"Mnr\",\"Ferreira\",\"Guiseppe\",\"3712183567065\",0,\"Portugees\" \n2,\"Mev\",\"Honeywell\",\"Lucy\",\"5907234676012\",1,\"SA\" \n3,\"Me\",\"Mendes\",\"Isaac\",\"6708139075176\",1,\"SA\" \n4,\"Mnr\",\"Khoza\",\"Bantu\",\"7706161545342\",1,\"SA\" \n5,\"Mev\",\"Freulich\",\"Ina\",\"8107166893475\",0,\"Duits\" \n6,\"Mnr\",\"Kowalski\",\"Joachim\",\"7407189162348\",0,\"Pools\" \n7,\"Me\",\"Krzyaikis\",\"Stavro\",\"7305172654765\",0,\"Grieks\" \n8,\"Me\",\"Von Braun\",\"Gertrude\",\"5608237896212\",0,\"Duits\" \n9,\"Mnr\",\"Fouche\",\"Jean-Claude\",\"7805263478653\",0,\"Frans\" \n10,\"Me\",\"Baker\",\"Jean\",\"5612130067143\",0,\"Engels\" \n11,\"Mnr\",\"Griffiths\",\"Daffyd\",\"2311078237876\",0,\"Wallies\" \n12,\"Mev\",\"Van Rheede\",\"Roxanne\",\"6312054763457\",0,\"Nederlands\" \n13,\"Me\",\"Nguni\",\"Priscilla\",\"7609248768934\",1,\"SA\" \n14,\"Mnr\",\"Yamimoto\",\"Ishiguru\",\"7907186427868\",0,\"Japannees\" \n15,\"Mnr\",\"Saint-Ypres\",\"Yves\",\"6610278547278\",0,\"Frans\" \n16,\"Mnr\",\"Smythe\",\"Andrew\",\"7410287656786\",0,\"Engels\" \n17,\"Mnr\",\"Johnstone\",\"Paul\",\"8002027876086\",0,\"Engels\" \n18,\"Me\",\"Rodriguez\",\"Laura\",\"8211263788743\",0,\"Spaans\" \n19,\"Mnr\",\"Bekker\",\"Hendrik\",\"5607187367892\",1,\"SA\" \n20,\"Me\",\"Kowalski\",\"Nikitha\",\"8012230067083\",0,\"Pools\" \n21,\"Mnr\",\"Bekker\",\"Boris\",\"7710145678083\",0,\"Duits\" \n \n \n \n \n \n \nBYLAE B (vervolg) \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            157.25733947753906,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            440.4385986328125,
+            36.17158508300781,
+            536.5514526367188,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "-lêergids.   ",
+          "bbox": [
+            121.20000457763672,
+            181.91966247558594,
+            180.66476440429688,
+            195.31166076660156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-tabel en ",
+          "bbox": [
+            467.82000732421875,
+            224.9996795654297,
+            519.6624755859375,
+            238.3916778564453
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-tabel. ",
+          "bbox": [
+            175.92001342773438,
+            238.7396697998047,
+            212.57879638671875,
+            252.1316680908203
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-tabel is soos volg gedefinieer: ",
+          "bbox": [
+            203.94000244140625,
+            266.3397216796875,
+            369.4870300292969,
+            279.7317199707031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Mnr. / Mev. /Dr. ens. ",
+          "bbox": [
+            341.9232177734375,
+            321.5397033691406,
+            454.00439453125,
+            334.93170166015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "ID/Paspoortnommer  ",
+          "bbox": [
+            341.89678955078125,
+            362.9397277832031,
+            462.81597900390625,
+            376.33172607421875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Yes/No ",
+          "bbox": [
+            198.5640106201172,
+            376.7397155761719,
+            241.24562072753906,
+            390.1317138671875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-tabel bevat. ",
+          "bbox": [
+            360.6600036621094,
+            418.13970947265625,
+            430.1015930175781,
+            431.5317077636719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "9,\"Mnr\",\"Fouche\",\"Jean-Claude\",\"7805263478653\",0,\"Frans\" ",
+          "bbox": [
+            53.880001068115234,
+            562.7012329101562,
+            395.890380859375,
+            572.7212524414062
+          ],
+          "font": "Courier",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "15,\"Mnr\",\"Saint-Ypres\",\"Yves\",\"6610278547278\",0,\"Frans\" ",
+          "bbox": [
+            53.880001068115234,
+            622.7010498046875,
+            389.8904113769531,
+            632.7210693359375
+          ],
+          "font": "Courier",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "text": "Inligtingstegnologie/V1 \n \nDoE/November 2009 \n \nNSS \nKopiereg voorbehou \n \n \n \nDie velde in die tblBestellings-tabel is as volg gedefinieer: \n \nVeldnaam \nTipe \nGrootte \nBeskrywing \nBestelNo \nNumber \nByte  \nUnieke kode vir bestelling  \nKliëntNo  \nNumber \nLongint  \nNommer van klient wat bestelling geplaas het \nDatum \nDate/Time \nShortDate  \nDatum waarop die bestelling geplaas is \nKategorie  \nText \n20  \n  \n \nVerkoopprys \nCurrency \n \nVerkoopprys van die item wat bestel is \n \nSien BYLAE A: Voorbeeld van die data wat die tblBestellings-tabel bevat. \n \nInhoud van die lêer tblBestellings.txt: \n \n\"BestelNo\",\"KlientNo\",\"Datum\",\"Kategorie\",\"Verkoopprys\" \n1,1,25/1/2009 0:00:00,\"Telefoonoproep\",R8.75 \n2,2,25/1/2009 0:00:00,\"Kroeg\",R89.95 \n3,3,25/1/2009 0:00:00,\"Kombuis\",R49.95 \n4,1,25/1/2009 0:00:00,\"Kombuis\",R29.95 \n5,1,25/1/2009 0:00:00,\"Kroeg\",R8.95 \n6,4,26/1/2009 0:00:00,\"Taxi\",R159.00 \n7,5,26/1/2009 0:00:00,\"Sekuriteit\",R30.00 \n8,5,26/1/2009 0:00:00,\"Internet\",R14.95 \n9,6,26/1/2009 0:00:00,\"Telefoonoproep\",R22.86 \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            157.25733947753906,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            440.4385986328125,
+            36.17158508300781,
+            536.5514526367188,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "-tabel is as volg gedefinieer: ",
+          "bbox": [
+            204.29278564453125,
+            73.04277801513672,
+            344.3074035644531,
+            85.29645538330078
+          ],
+          "font": "ArialMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "Date/Time ",
+          "bbox": [
+            155.8734130859375,
+            136.2817840576172,
+            209.72042846679688,
+            148.53546142578125
+          ],
+          "font": "ArialMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "-tabel bevat. ",
+          "bbox": [
+            357.1829528808594,
+            186.92161560058594,
+            420.773681640625,
+            199.17529296875
+          ],
+          "font": "ArialMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "1,1,25/1/2009 0:00:00,\"Telefoonoproep\",R8.75 ",
+          "bbox": [
+            53.880001068115234,
+            251.1441192626953,
+            350.8230895996094,
+            263.573486328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "2,2,25/1/2009 0:00:00,\"Kroeg\",R89.95 ",
+          "bbox": [
+            53.880001068115234,
+            263.5647277832031,
+            298.0313415527344,
+            275.99407958984375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "3,3,25/1/2009 0:00:00,\"Kombuis\",R49.95 ",
+          "bbox": [
+            53.880001068115234,
+            276.0445251464844,
+            311.2292785644531,
+            288.473876953125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "4,1,25/1/2009 0:00:00,\"Kombuis\",R29.95 ",
+          "bbox": [
+            53.880001068115234,
+            288.5244445800781,
+            311.2292785644531,
+            300.95379638671875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "5,1,25/1/2009 0:00:00,\"Kroeg\",R8.95 ",
+          "bbox": [
+            53.880001068115234,
+            300.9439392089844,
+            291.432373046875,
+            313.373291015625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "6,4,26/1/2009 0:00:00,\"Taxi\",R159.00 ",
+          "bbox": [
+            53.880001068115234,
+            313.4237365722656,
+            298.0313415527344,
+            325.85308837890625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "7,5,26/1/2009 0:00:00,\"Sekuriteit\",R30.00 ",
+          "bbox": [
+            53.880001068115234,
+            325.9036560058594,
+            331.02618408203125,
+            338.3330078125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "8,5,26/1/2009 0:00:00,\"Internet\",R14.95 ",
+          "bbox": [
+            53.880001068115234,
+            338.383544921875,
+            317.8282470703125,
+            350.8128967285156
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "9,6,26/1/2009 0:00:00,\"Telefoonoproep\",R22.86 ",
+          "bbox": [
+            53.880001068115234,
+            350.80303955078125,
+            357.42205810546875,
+            363.2323913574219
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.979999542236328
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "text": "Inligtingstegnologie/V1 \n \nDoE/November 2009 \n \nNSS \nKopiereg voorbehou \n \n \n \n \nBYLAE C: Instruksies om met die databasis te koppel in Delphi \n \nIn Delphi: Indien jy nie die gegewe databasis kan gebruik nie, doen die volgende: \n \n• \nKliek op die 'ADOQuery'-komponent met die naam qryBandB. \n• \nKliek op die 'Ellipse button' (drie kolletjies) regs van die 'Connection'-stringeienskap \nin die Objek-inspekteur ('Object Inspector'). \n• \nKliek op die 'Build button' wat jou na die 'Data Link Properties dialogue box' lei. \n• \nKies 'Microsoft Jet 4.0 OLE DB Provider' en kliek op 'Next'. \n• \nDie eerste opsie op die 'Connection tab sheet' laat jou toe om deur te blaai en die \nBandB.mdb-lêer te vind. \n• \nVerwyder die gebruikersnaam ('user name') 'Admin'. \n• \nKliek op die 'Test Connection button'. \n• \nKliek 'OK' op elkeen van die oop dialoogvenstertjies. \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            157.25733947753906,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            440.4385986328125,
+            36.17158508300781,
+            536.5514526367188,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Kliek op die 'ADOQuery'-komponent met die naam ",
+          "bbox": [
+            83.88240051269531,
+            142.85972595214844,
+            355.2049255371094,
+            156.25172424316406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Kliek op die 'Ellipse button' (drie kolletjies) regs van die 'Connection'-stringeienskap ",
+          "bbox": [
+            83.88240051269531,
+            157.4996795654297,
+            534.8984985351562,
+            170.8916778564453
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "in die Objek-inspekteur ('Object Inspector'). ",
+          "bbox": [
+            83.8800048828125,
+            171.2396697998047,
+            316.5382995605469,
+            184.6316680908203
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêer te vind. ",
+          "bbox": [
+            151.1999969482422,
+            228.83970642089844,
+            220.64158630371094,
+            242.23170471191406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

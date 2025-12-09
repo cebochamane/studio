@@ -1,0 +1,5068 @@
+{
+  "file": "information-technology\\grade-12\\2022\\2022_Feb-March_P1_MEMO_Eng_1.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": " \nCopyright reserved \n \nPlease turn over \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nMARKS:  120 \n \n \n \n \n \n \n \n \nThe memorandum consists of 27 pages. \nINFORMATION TECHNOLOGY P1 \n \nFEBRUARY/MARCH 2011 \n \nMEMORANDUM \nNATIONAL \nSENIOR CERTIFICATE\nGRADE 12 \n",
+      "math_regions": [
+        {
+          "text": "FEBRUARY/MARCH 2011 ",
+          "bbox": [
+            214.38063049316406,
+            439.4475402832031,
+            387.02655029296875,
+            455.0491943359375
+          ],
+          "font": "Arial-BoldMT",
+          "size": 13.979999542236328
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Information Technology P1 \n2 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum  \nCopyright reserved \n \nPlease turn over \n \n \nGENERAL INFORMATION: \n• \nPages 2 – 12 contain the Delphi memoranda of possible solutions for \nQUESTIONS 1 to 3 in programming code. \n• \nPages 13 – 21 contain the Java memoranda of possible solutions for \nQUESTIONS 1 to 3 in programming code. \n• \nPages 22 – 27 contain ANNEXURES A to F which include a marking grid for \neach question for candidates using either one of the two programming \nlanguages. \n• \nCopies of the ANNEXURES should be made for each learner to be completed \nduring the marking session. \n  \n \nSECTION A:  DELPHI \n \nQUESTION 1:  PROGRAMMING AND DATABASE (DELPHI) \n  \n \nunit Question1_U; \n \ninterface \n \nuses \n  Windows, Messages, SysUtils, Variants, Classes, Graphics, Controls, Forms, \n  Dialogs, StdCtrls, DB, ADODB, Grids, DBGrids, ExtCtrls, Buttons; \n \ntype \n  TfrmRec = class(TForm) \n    Panel1: TPanel; \n    Panel2: TPanel; \n    btnA: TButton; \n    btnB: TButton; \n    btnC: TButton; \n    btnD: TButton; \n    btnE: TButton;  \n    btnF: TButton;  \n    btnG: TButton; \n    BitBtn1: TBitBtn; \n    qryRec: TADOQuery; \n    tblRecAg: TDataSource; \n    grdRec: TDBGrid; \n     \n    procedure btnAClick(Sender: TObject); \n    procedure btnBClick(Sender: TObject); \n    procedure btnCClick(Sender: TObject); \n    procedure btnDClick(Sender: TObject); \n    procedure btnEClick(Sender: TObject); \n    procedure btnFClick(Sender: TObject); \n    procedure btnGClick(Sender: TObject); \n  private \n    { Private declarations } \n  public \n    { Public declarations } \n  end; \n \nvar \n  frmRec: TfrmRec; \n \nimplementation \n \n{$R *.dfm} \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.2142333984375,
+            36.17158508300781,
+            531.5315551757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  TfrmRec = class(TForm) ",
+          "bbox": [
+            53.880001068115234,
+            398.9395751953125,
+            203.86744689941406,
+            410.2822265625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "{$R *.dfm} ",
+          "bbox": [
+            53.880001068115234,
+            772.7876586914062,
+            119.88177490234375,
+            784.1303100585938
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Information Technology P1 \n3 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum  \nCopyright reserved \n \nPlease turn over \n \n \n \nprocedure TfrmRec.btnAClick(Sender: TObject); \nbegin \n  qryRec.Active := False;  \n//Question 1.1 \n \n  qryRec.SQL.Text := 'SELECT *3 FROM tblAgencies3 ORDER BY NumPrevPlacements3 \nDESC'3; \n  qryRec.Active := True; \nend;  \n \n \n \n \n \n \n \n \n \n \n(4) \n//============================================================================= \nprocedure TfrmRec.btnBClick(Sender: TObject);  \n//Question 1.2 \nbegin \n  qryRec.Active := False; \n  qryRec.SQL.Text := 'SELECT Name, Surname, Salary3 FROM tblClients3 WHERE  \n \n \n \n \n \nFullTime = False3 AND Salary < 150003'; \n  qryRec.Active := True; \nend;  \n \n \n \n \n \n \n \n \n \n \n(4) \n//=========================================================================== \n \n \n \n \n \n \n \n \n \n \n //Question 1.3 \nprocedure TfrmRec.btnCClick(Sender: TObject); \nbegin \n  qryRec.Active := False; \n  qryRec.SQL.Text := 'SELECT Count(*)3 AS [The number of agencies that offer \ninternational jobs are] 3 FROM tblAgencies3 WHERE International=True3'; \n  qryRec.Active := True; \nend;  \n \n \n \n \n \n \n \n \n \n \n(4) \n//============================================================================ \nprocedure TfrmRec.btnDClick(Sender: TObject); \n//Question 1.4 \nbegin \n  qryRec.Active := False; \n  qryRec.SQL.Text := 'SELECT Name,Surname,Salary3,format3 (salary * (10 /  \n \n \n \n100),\".00\"3)AS [AgentComm] 3 FROM tblClients3'; \n  qryRec.Active := True; \nend; \n \n \n \n \n \n \n \n \n \n \n \n \n(5) \n//============================================================================ \nprocedure TfrmRec.btnEClick(Sender: TObject); \n//Question 1.5 \nbegin \n  qryRec.Active := False; \n  qryRec.SQL.Text :=  'INSERT INTO tblAgencies3 VALUES3 (\"Jobs  \n \n \n \n \n \nUnlimited\",\"Western Cape\",False,0) 33 '; \n \n  qryRec.ExecSQL; \n  MessageDlg ( 'Record inserted successfully',mtInformation,[mbOk],0); \n  qryRec.Active := True; \nend;  \n \n \n \n \n \n \n \n \n \n \n(4) \n//============================================================================ \n \n//Question 1.6 \n \nprocedure TfrmRec.btnFClick(Sender: TObject); \nbegin \n  qryRec.Active := False; \n  qryRec.SQL.Text := 'SELECT Name,Surname,AgencyName,Province 3FROM \ntblAgencies, tblClients3 WHERE tblAgencies.AgencyName3 = tblClients.PlacedBy3 \nAND (Province = 'Western Cape'3 OR   Province = 'Gauteng') '3; \n  qryRec.Active := True; \n \nend;  \n(6) \n \n \n \n \nOR:(salary * 0.1, 2) \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.2142333984375,
+            36.17158508300781,
+            531.5315551757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  qryRec.Active := False;",
+          "bbox": [
+            53.880001068115234,
+            115.56222534179688,
+            203.86744689941406,
+            126.90486145019531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//Question 1.1 ",
+          "bbox": [
+            422.458740234375,
+            115.56222534179688,
+            512.4562377929688,
+            126.90486145019531
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  qryRec.SQL.Text := 'SELECT *",
+          "bbox": [
+            53.8800048828125,
+            139.44192504882812,
+            233.86233520507812,
+            150.78456115722656
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  qryRec.Active := True; ",
+          "bbox": [
+            53.88022994995117,
+            163.02261352539062,
+            203.86767578125,
+            174.36524963378906
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//============================================================================= ",
+          "bbox": [
+            53.8802490234375,
+            185.70291137695312,
+            533.810791015625,
+            197.04554748535156
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//Question 1.2",
+          "bbox": [
+            422.45794677734375,
+            196.80307006835938,
+            506.4564514160156,
+            208.1457061767578
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  qryRec.Active := False; ",
+          "bbox": [
+            53.8802490234375,
+            219.66275024414062,
+            209.86666870117188,
+            231.00538635253906
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  qryRec.SQL.Text := 'SELECT Name, Surname, Salary",
+          "bbox": [
+            53.8802490234375,
+            231.96231079101562,
+            353.8418884277344,
+            243.30494689941406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "FullTime = False",
+          "bbox": [
+            233.8740692138672,
+            244.26260375976562,
+            329.87054443359375,
+            255.60523986816406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  qryRec.Active := True; ",
+          "bbox": [
+            53.879730224609375,
+            255.54257202148438,
+            203.86717224121094,
+            266.8852233886719
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//=========================================================================== ",
+          "bbox": [
+            53.8797607421875,
+            278.2228698730469,
+            521.8123779296875,
+            289.5655212402344
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//Question 1.3",
+          "bbox": [
+            419.87933349609375,
+            289.3230285644531,
+            503.8778381347656,
+            300.6656799316406
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  qryRec.Active := False; ",
+          "bbox": [
+            53.8787841796875,
+            323.5223388671875,
+            209.86520385742188,
+            334.864990234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  qryRec.SQL.Text := 'SELECT Count(*)",
+          "bbox": [
+            53.8787841796875,
+            335.8218994140625,
+            275.8539123535156,
+            347.16455078125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " WHERE International=True",
+          "bbox": [
+            317.3999938964844,
+            348.06304931640625,
+            467.3870849609375,
+            359.40570068359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  qryRec.Active := True; ",
+          "bbox": [
+            53.87969970703125,
+            359.4026794433594,
+            203.8671417236328,
+            370.7453308105469
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//============================================================================ ",
+          "bbox": [
+            53.879730224609375,
+            382.08294677734375,
+            527.8113403320312,
+            393.42559814453125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//Question 1.4",
+          "bbox": [
+            422.4594421386719,
+            393.12298583984375,
+            506.45794677734375,
+            404.46563720703125
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  qryRec.Active := False; ",
+          "bbox": [
+            53.87872314453125,
+            416.042724609375,
+            209.86514282226562,
+            427.3853759765625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  qryRec.SQL.Text := 'SELECT Name,Surname,Salary",
+          "bbox": [
+            53.87872314453125,
+            428.34228515625,
+            341.8424377441406,
+            439.6849365234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " (salary * (10 /  ",
+          "bbox": [
+            400.79998779296875,
+            428.3430480957031,
+            508.7943420410156,
+            439.6856994628906
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  qryRec.Active := True; ",
+          "bbox": [
+            53.879547119140625,
+            451.9226989746094,
+            203.8669891357422,
+            463.2653503417969
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//============================================================================ ",
+          "bbox": [
+            53.879547119140625,
+            485.8824768066406,
+            527.8111572265625,
+            497.2251281738281
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//Question 1.5",
+          "bbox": [
+            422.4592590332031,
+            496.9826354980469,
+            506.457763671875,
+            508.3252868652344
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  qryRec.Active := False; ",
+          "bbox": [
+            53.8785400390625,
+            519.90234375,
+            209.86495971679688,
+            531.2449951171875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  qryRec.SQL.Text :=  'INSERT INTO tblAgencies",
+          "bbox": [
+            53.8785400390625,
+            532.201904296875,
+            329.8443298339844,
+            543.5445556640625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  qryRec.Active := True; ",
+          "bbox": [
+            53.879547119140625,
+            589.741455078125,
+            203.8669891357422,
+            601.0841064453125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//============================================================================ ",
+          "bbox": [
+            53.87957763671875,
+            612.4216918945312,
+            527.8111572265625,
+            623.7643432617188
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//Question 1.6",
+          "bbox": [
+            422.45928955078125,
+            623.5218505859375,
+            506.4577941894531,
+            634.864501953125
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  qryRec.Active := False; ",
+          "bbox": [
+            53.878570556640625,
+            657.7210693359375,
+            209.864990234375,
+            669.063720703125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  qryRec.SQL.Text := 'SELECT Name,Surname,AgencyName,Province ",
+          "bbox": [
+            53.878570556640625,
+            670.0206298828125,
+            425.8277587890625,
+            681.36328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " = tblClients.PlacedBy",
+          "bbox": [
+            382.79998779296875,
+            682.2630615234375,
+            514.7902221679688,
+            693.605712890625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "AND (Province = 'Western Cape'",
+          "bbox": [
+            53.879974365234375,
+            694.5625610351562,
+            233.8623046875,
+            705.9052124023438
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " OR   Province = 'Gauteng') '",
+          "bbox": [
+            242.33999633789062,
+            694.5630493164062,
+            416.3229675292969,
+            705.9057006835938
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  qryRec.Active := True; ",
+          "bbox": [
+            53.879608154296875,
+            705.9026489257812,
+            203.86705017089844,
+            717.2453002929688
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": ":(salary * 0.1, 2)",
+          "bbox": [
+            344.2799987792969,
+            463.2630615234375,
+            452.21527099609375,
+            474.605712890625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Information Technology P1 \n4 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum  \nCopyright reserved \n \nPlease turn over \n \n \n \n//=========================================================================== \nprocedure TfrmRec.btnGClick(Sender: TObject); \n//Question 1.7 \nvar \n  sName, sDate :string; \nbegin \n  sName := InputBox('Recruitment Agency', 'Enter the name of the agency', ''); \n3 \n  sDate := InputBox('Recruitment Agency', 'Enter the cut off date', ''); 3 \n  qryRec.Active := False; \n  qryRec.SQL.Text :=   'SELECT Name, Surname, DatePlaced3 FROM tblClients \n3WHERE DatePlaced < #' + sDate + '# 33AND PlacedBy  =\"'+ sName +'\" 33 '; \n  qryRec.ExecSQL; \n  qryRec.Active := True; \nend;  \n \n \n \n \n \n \n \n \n \n \n(8) \n//=========================================================================== \nend. \n \n \n \nTOTAL QUESTION 1:  35 \n \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.2142333984375,
+            36.17158508300781,
+            531.5315551757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//=========================================================================== ",
+          "bbox": [
+            53.880001068115234,
+            93.18252563476562,
+            521.8126220703125,
+            104.52516174316406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//Question 1.7",
+          "bbox": [
+            422.459716796875,
+            104.28268432617188,
+            506.4582214355469,
+            115.62532043457031
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  sName := InputBox('Recruitment Agency', 'Enter the name of the agency', '');",
+          "bbox": [
+            53.878997802734375,
+            149.82168579101562,
+            521.8116455078125,
+            161.16432189941406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  sDate := InputBox('Recruitment Agency', 'Enter the cut off date', '');",
+          "bbox": [
+            53.88011169433594,
+            173.70266723632812,
+            485.8189392089844,
+            185.04530334472656
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  qryRec.Active := False; ",
+          "bbox": [
+            53.87957763671875,
+            184.98257446289062,
+            209.86599731445312,
+            196.32521057128906
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  qryRec.SQL.Text :=   'SELECT Name, Surname, DatePlaced",
+          "bbox": [
+            53.87957763671875,
+            197.28213500976562,
+            389.8349914550781,
+            208.62477111816406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "WHERE DatePlaced < #' + sDate + '# ",
+          "bbox": [
+            62.34000015258789,
+            209.58303833007812,
+            272.31719970703125,
+            220.92567443847656
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "AND PlacedBy  =\"'+ sName +'\" ",
+          "bbox": [
+            289.20001220703125,
+            209.58303833007812,
+            463.1829528808594,
+            220.92567443847656
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  qryRec.Active := True; ",
+          "bbox": [
+            53.880218505859375,
+            232.20321655273438,
+            203.86766052246094,
+            243.5458526611328
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//=",
+          "bbox": [
+            53.8802490234375,
+            254.64303588867188,
+            71.89019775390625,
+            265.9856872558594
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "========================================================================== ",
+          "bbox": [
+            71.88017272949219,
+            254.64303588867188,
+            521.81591796875,
+            265.9856872558594
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Information Technology P1 \n5 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum  \nCopyright reserved \n \nPlease turn over \n \n \nQUESTION 2:   OBJECT-ORIENTED PROGRAMMING (DELPHI) \n \nunit uCityXXXX; \n \ninterface \n \nuses SysUtils; \n//=========================================================================== \n// Q 2.1.1 \n(3) \ntype TCity = class \n    private 3 \n \n      cityName : String; \n      degreeJobs : integer; \n      diplomaJobs : integer; \n33 \n      salaryTotal : real; \n    public \n      constructor Create; overload; \n      constructor Create(sCity : String); overload; \n      procedure addDipJob(rSalary : real); \n      procedure addDegJob(rSalary : real); \n      function averageSalary : real; \n      function getCityName : String; \n      function isMatchCity(rSalary : real; sJobType : String) : boolean; \n      function toString : String; \n  end; \n \nimplementation \n \n{ City } \n//=========================================================================== \n// Q 2.1.2 \n(3) \nconstructor TCity.Create(sCity: String); 3  \nbegin \n   cityName := sCity; 3 \n   degreeJobs := 0; \n   diplomaJobs := 0; \n3 \n   salaryTotal := 0.00; \nend; \n \nconstructor TCity.Create; \nbegin \n \nend; \n//=========================================================================== \n// Q 2.1.3 \n(5) \nprocedure TCity.addDegJob(rSalary: real); \nbegin \n   inc(degreeJobs); \n   salaryTotal := salaryTotal + rSalary; \nend; \n \n \n \n3 remove comment signs \nprocedure TCity.addDipJob(rSalary: real); \nbegin \n   inc(diplomaJobs); \n   salaryTotal := salaryTotal + rSalary; \nend; \n \nfunction TCity.averageSalary3: real; 3 \nbegin \n  Result := Round(salaryTotal / (diplomaJobs + degreeJobs)3 * 100.0) / 100.0; 3 \nend; \n//=========================================================================== \n \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.2142333984375,
+            36.17158508300781,
+            531.5315551757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "QUESTION 2:   OBJECT-ORIENTED PROGRAMMING (DELPHI) ",
+          "bbox": [
+            53.880001068115234,
+            86.87968444824219,
+            411.3505554199219,
+            100.27168273925781
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "//=========================================================================== ",
+          "bbox": [
+            53.880001068115234,
+            172.50192260742188,
+            521.8126220703125,
+            183.8445587158203
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "// Q 2.1.1 ",
+          "bbox": [
+            53.880001068115234,
+            183.98277282714844,
+            102.16785430908203,
+            196.2364501953125
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "type TCity = class ",
+          "bbox": [
+            53.880001068115234,
+            196.50308227539062,
+            167.8735809326172,
+            207.84571838378906
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//=========================================================================== ",
+          "bbox": [
+            53.880001068115234,
+            402.8430480957031,
+            521.8126220703125,
+            414.1856994628906
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "// Q 2.1.2 ",
+          "bbox": [
+            53.880001068115234,
+            414.32281494140625,
+            102.16785430908203,
+            426.57647705078125
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "   cityName := sCity; ",
+          "bbox": [
+            53.88002014160156,
+            449.7034606933594,
+            185.8705291748047,
+            461.0461120605469
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   degreeJobs := 0; ",
+          "bbox": [
+            53.88102722167969,
+            461.0430908203125,
+            173.8735809326172,
+            472.3857421875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   diplomaJobs := 0; ",
+          "bbox": [
+            53.88102722167969,
+            472.5029602050781,
+            179.87255859375,
+            483.8456115722656
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   salaryTotal := 0.00; ",
+          "bbox": [
+            53.88102722167969,
+            483.782470703125,
+            197.86949157714844,
+            495.1251220703125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//=========================================================================== ",
+          "bbox": [
+            53.88102722167969,
+            563.0997314453125,
+            521.8136596679688,
+            574.4423828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "// Q 2.1.3 ",
+          "bbox": [
+            53.880001068115234,
+            574.5828247070312,
+            102.16785430908203,
+            586.8364868164062
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "   salaryTotal := salaryTotal + rSalary; ",
+          "bbox": [
+            53.880001068115234,
+            621.0618896484375,
+            299.8509826660156,
+            632.404541015625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   salaryTotal := salaryTotal + rSalary; ",
+          "bbox": [
+            53.8800048828125,
+            689.1007080078125,
+            299.8509826660156,
+            700.443359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  Result := Round(salaryTotal / (diplomaJobs + degreeJobs)",
+          "bbox": [
+            53.8809814453125,
+            745.979248046875,
+            401.8343200683594,
+            757.3218994140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " * 100.0) / 100.0;",
+          "bbox": [
+            409.5609436035156,
+            745.979248046875,
+            517.5552978515625,
+            757.3218994140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//=========================================================================== ",
+          "bbox": [
+            53.88104248046875,
+            768.598388671875,
+            521.8136596679688,
+            779.9410400390625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Information Technology P1 \n6 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum  \nCopyright reserved \n \nPlease turn over \n \n \n// Q 2.1.4 \n(2) \nfunction TCompetitor.getCityName: String; 3 \nbegin \n  Result := cityName 3 \nend; \n//=========================================================================== \n// Q 2.1.5 \n(5) \nfunction TCity.isMatchCity(rSalary: real; sJobType: String3): boolean3; \nbegin \nif ((UpperCase(sJobType) = 'DEGREE') AND (degreeJobs > diplomaJobs) AND \n(averageSalary > rSalary))3 then \n    begin \n      Result := true; \n    end \n  else  \nif ((UpperCase(sJobType) = 'DIPLOMA') AND (diplomaJobs > degreeJobs) AND \n(averageSalary > rSalary))3 then \n    begin \n      Result := true; \n    end \n  else \n    Result := false; 3 \nend; \n//=========================================================================== \n//Q 2.1.6 \n(4) \nfunction TCity.toString: String; \nvar \n  objStr : String; \nbegin \n  objStr := 'City : ' + cityName + #13; 3 \n  objStr := objStr+'Diploma Jobs : '+intToStr(diplomaJobs)+ #9 +'Degree Jobs :  \n \n' +  3intToStr(degreeJobs) + #13; \n  objStr := objStr + 'Average Salary : R' 3+ floatToStr(averageSalary); 3 \n \n  Result := objStr; \nend; \n//=========================================================================== \nunit Question2_UXXXX; \n \ninterface \n \nuses \n  Windows, Messages, SysUtils, Variants, Classes, Graphics, Controls, Forms, \n  Dialogs, StdCtrls, ComCtrls, Menus; \n \ntype \n  TfrmQuest2 = class(TForm) \n    redOutput: TRichEdit; \n    MainMenu1: TMainMenu; \n    mnuA: TMenuItem; \n    mnuB: TMenuItem; \n    Quit: TMenuItem; \n    function jobCategory(sJob : String) : String; \n    procedure QuitClick(Sender: TObject); \n    procedure DisplayCityInfoClick(Sender: TObject); \n    procedure CheckJobMatchClick(Sender: TObject); \n    procedure FormActivate(Sender: TObject); \n  private \n    { Private declarations } \n  public \n    { Public declarations } \n  end; \n \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.2142333984375,
+            36.17158508300781,
+            531.5315551757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "// Q 2.1.4 ",
+          "bbox": [
+            53.880001068115234,
+            82.34282684326172,
+            102.16785430908203,
+            94.59650421142578
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "  Result := cityName ",
+          "bbox": [
+            53.8800048828125,
+            117.72262573242188,
+            179.8715362548828,
+            129.0652618408203
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//===========================================================================",
+          "bbox": [
+            53.881011962890625,
+            140.34182739257812,
+            515.8146362304688,
+            151.68446350097656
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "// Q 2.1.5 ",
+          "bbox": [
+            53.880001068115234,
+            151.8227996826172,
+            102.16785430908203,
+            164.07647705078125
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "if ((UpperCase(sJobType) = 'DEGREE') AND (degreeJobs > diplomaJobs) AND ",
+          "bbox": [
+            53.8800048828125,
+            187.08322143554688,
+            485.8188171386719,
+            198.4258575439453
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "      Result := true; ",
+          "bbox": [
+            53.881011962890625,
+            221.16232299804688,
+            185.87152099609375,
+            232.5049591064453
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "if ((UpperCase(sJobType) = 'DIPLOMA') AND (diplomaJobs > degreeJobs) AND ",
+          "bbox": [
+            53.881011962890625,
+            255.18130493164062,
+            491.81878662109375,
+            266.5239562988281
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "      Result := true; ",
+          "bbox": [
+            53.88200378417969,
+            289.2604064941406,
+            185.8725128173828,
+            300.6030578613281
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "    Result := false;",
+          "bbox": [
+            53.88200378417969,
+            323.3394775390625,
+            173.8745574951172,
+            334.68212890625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//===========================================================================",
+          "bbox": [
+            53.88200378417969,
+            346.01873779296875,
+            515.815673828125,
+            357.36138916015625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//Q 2.1.6 ",
+          "bbox": [
+            53.87994384765625,
+            357.4429016113281,
+            99.12303161621094,
+            369.6965637207031
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "  objStr := 'City : ' + cityName + #13;",
+          "bbox": [
+            53.880001068115234,
+            415.3817138671875,
+            287.8530578613281,
+            426.724365234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  objStr := objStr+'Diploma Jobs : '+intToStr(diplomaJobs)+ #9 +'Degree Jobs :  ",
+          "bbox": [
+            53.8809814453125,
+            426.7213439941406,
+            533.8115234375,
+            438.0639953613281
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "' +  ",
+          "bbox": [
+            223.9805145263672,
+            438.18121337890625,
+            253.98841857910156,
+            449.52386474609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "intToStr(degreeJobs) + #13; ",
+          "bbox": [
+            261.72186279296875,
+            438.18121337890625,
+            429.6457214355469,
+            449.52386474609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  objStr := objStr + 'Average Salary : R' ",
+          "bbox": [
+            53.88200378417969,
+            449.5809631347656,
+            305.8519592285156,
+            460.9236145019531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "+ floatToStr(averageSalary);",
+          "bbox": [
+            313.6224670410156,
+            449.5809631347656,
+            481.54632568359375,
+            460.9236145019531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  Result := objStr; ",
+          "bbox": [
+            53.880001068115234,
+            469.9830627441406,
+            173.87255859375,
+            481.3257141113281
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//===========================================================================",
+          "bbox": [
+            53.880001068115234,
+            492.6022033691406,
+            515.8136596679688,
+            503.9448547363281
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  TfrmQuest2 = class(TForm) ",
+          "bbox": [
+            53.880001068115234,
+            601.5625610351562,
+            221.8643798828125,
+            612.9052124023438
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Information Technology P1 \n7 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum  \nCopyright reserved \n \nPlease turn over \n \n \nvar \n \n  frmQuest2: TfrmQuest2; \n \nimplementation \n \n{$R *.dfm} \n \nuses \n  uCityXXXX; \n//=========================================================================== \nQ 2.2.1 \n(20) \nvar \n  city : TCity; \n33  \nconst \n  degreeJobs : array[1..6] of String = ('Doctor', 'Programmer', 'Architect', \n'Teacher', 'Lawyer', 'Engineer'); \n  diplomaJobs : array[1..6] of String = ('Secretary', 'Mechanic', \n'Electrician', 'Beautician', 'Nurse', 'Plumber'); \n \nfunction TfrmQuest2.jobCategory(job: String): String; \nvar \n  k : integer; \nbegin \n   Result := 'Error'; \n   for k := 1 to 6 do \n     begin \n       if (sJob = degreeJobs[k]) then \n         Result := 'Degree'; \n       if (sJob = diplomaJobs[k])  then \n         Result := 'Diploma'; \n     end;  \nend; \n \nprocedure TfrmQuest2.QuitClick(Sender: TObject); \nbegin \n  Application.Terminate; \nend; \n \nprocedure TfrmQuest2.FormActivate(Sender: TObject); \nvar \n  tFile : textfile; 3 \n  sCity, sJob, sSalary, sCategory : String; \n  iCounter : integer; \n  rSalary :real; \nbegin \n  redOutput.Lines.Clear; \n  iCounter := 0; 3 \n  if FileExists('Jobs.txt') <> TRUE then3 \n    begin \n      ShowMessage('File not found'); 3 \n      Application.Terminate; \n    end \n  else \n    begin \n      AssignFile(tFile, 'Jobs.txt'); 3 \n      Reset(tFile); \n \n      ReadLn(tFile, sCity); 3 \n      city := TCity.Create(sCity); 33 \n \n      while NOT EOF(tFile) do 3 \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.2142333984375,
+            36.17158508300781,
+            531.5315551757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "{$R *.dfm} ",
+          "bbox": [
+            53.880001068115234,
+            149.82070922851562,
+            119.88177490234375,
+            161.16334533691406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//=========================================================================== ",
+          "bbox": [
+            53.880001068115234,
+            195.11923217773438,
+            521.8126220703125,
+            206.4618682861328
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  degreeJobs : array[1..6] of String = ('Doctor', 'Programmer', 'Architect', ",
+          "bbox": [
+            53.880001068115234,
+            254.04269409179688,
+            515.8136596679688,
+            265.3853454589844
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  diplomaJobs : array[1..6] of String = ('Secretary', 'Mechanic', ",
+          "bbox": [
+            53.880001068115234,
+            276.6628723144531,
+            449.8250427246094,
+            288.0055236816406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   Result := 'Error'; ",
+          "bbox": [
+            53.880001068115234,
+            355.9802551269531,
+            185.87051391601562,
+            367.3229064941406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   for k := 1 to 6 do ",
+          "bbox": [
+            53.880001068115234,
+            367.31988525390625,
+            185.87051391601562,
+            378.66253662109375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "       if (sJob = degreeJobs[k]) then ",
+          "bbox": [
+            53.880001068115234,
+            389.93902587890625,
+            281.8540954589844,
+            401.28167724609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "         Result := 'Degree'; ",
+          "bbox": [
+            53.880001068115234,
+            401.2786560058594,
+            227.8633575439453,
+            412.6213073730469
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "       if (sJob = diplomaJobs[k])  then ",
+          "bbox": [
+            53.880001068115234,
+            412.6182861328125,
+            293.8520202636719,
+            423.9609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "         Result := 'Diploma'; ",
+          "bbox": [
+            53.880001068115234,
+            423.9579162597656,
+            233.86233520507812,
+            435.3005676269531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  iCounter := 0;",
+          "bbox": [
+            53.87998962402344,
+            616.7315673828125,
+            149.8766326904297,
+            628.07421875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "      city := TCity.Create(sCity);",
+          "bbox": [
+            53.88398742675781,
+            753.22802734375,
+            257.86224365234375,
+            764.5706787109375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Information Technology P1 \n8 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum  \nCopyright reserved \n \nPlease turn over \n \n \n        begin \n          ReadLn(tFile, sJob); 3 \n          ReadLn(tFile, sSalary); 3 \n \n \n          rSalary = StrToFloat(sSalary); 3 \n          sCategory := jobCategory(sJob); 3 \n \n          if (sCategory = 'Degree') then  \n            begin \n              city.addDegJob(rSalary);  \n            end \n          else if (sCategory  = 'Diploma') then \n   33 \n            begin \n              city.addDipJob(rSalary); \n            end; \n          inc(iCounter); 3 \n        end; \n \n      CloseFile(tFile); 3 \n      redOutput.Lines.Add('');  \n3 \n      redOutput.Lines.Add(IntToStr(iCounter)+' jobs processed from '+  \n \n \n              city.getCityName);  \n    end; \nend; \n//=========================================================================== \n// Q 2.2.2 \n(2) \nprocedure TfrmQuest2.mnuAClick(Sender: TObject); \nbegin \n   redOutput.Lines.Clear; \n   redOutput.Lines.Add(city.toString); 33 \nend; \n//=========================================================================== \n// Q 2.2.3 \n(5) \nprocedure TfrmQuest2.mnuBClick(Sender: TObject); \nvar \n  sCategory : String; \n  rSalary : real; \nbegin \n  redOutput.Lines.Clear; \n \n  sCategory := InputBox('Test City', 'Enter your qualification  \n \n \n \n \n(Degree/Diploma)','');3 \n  rSalary := StrToFloat(InputBox('Test City', 'Enter your minimum  \n                                               required salary', '')); 3 \n \n  if (city.isMatchCity3(rSalary, sCategory)3) then \n    begin \n        redOutput.Lines.Add(city.getCityName + ' is a good place  \n                                               to look for a job');  \n    end \n  else \n \n \n 3 \n    begin \n      redOutput.Lines.Add(city.getCityName + ' does not  \n                                         meet your minimum requirements');  \n    end;  \nend; \nend. \n//========================================================================== \n \n \nTOTAL QUESTION 2:  49 \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.2142333984375,
+            36.17158508300781,
+            531.5315551757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "          rSalary = StrToFloat(sSalary);",
+          "bbox": [
+            53.881988525390625,
+            138.78164672851562,
+            293.85400390625,
+            150.12428283691406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "          sCategory := jobCategory(sJob); ",
+          "bbox": [
+            53.881988525390625,
+            150.24154663085938,
+            305.8519287109375,
+            161.5841827392578
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "          if (sCategory = 'Degree') then  ",
+          "bbox": [
+            53.881988525390625,
+            172.86074829101562,
+            305.8519287109375,
+            184.20338439941406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "          else if (sCategory  = 'Diploma') then ",
+          "bbox": [
+            53.881988525390625,
+            218.33963012695312,
+            341.845703125,
+            229.68226623535156
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "      redOutput.Lines.Add(IntToStr(iCounter)+' jobs processed from '+  ",
+          "bbox": [
+            53.884979248046875,
+            320.5779113769531,
+            479.8248291015625,
+            331.9205627441406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//===========================================================================",
+          "bbox": [
+            53.88494873046875,
+            365.8773193359375,
+            515.818603515625,
+            377.219970703125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "// Q 2.2.2 ",
+          "bbox": [
+            53.880001068115234,
+            377.3628234863281,
+            102.16785430908203,
+            389.6164855957031
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "//===========================================================================",
+          "bbox": [
+            53.879974365234375,
+            446.5812072753906,
+            515.8135986328125,
+            457.9238586425781
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "// Q 2.2.3 ",
+          "bbox": [
+            53.880001068115234,
+            458.06280517578125,
+            102.16785430908203,
+            470.31646728515625
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "  sCategory := InputBox('Test City', 'Enter your qualification  ",
+          "bbox": [
+            53.880001068115234,
+            549.9003295898438,
+            437.8271179199219,
+            561.2429809570312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "(Degree/Diploma)','');",
+          "bbox": [
+            308.99822998046875,
+            561.300048828125,
+            440.9884338378906,
+            572.6427001953125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  rSalary := StrToFloat(InputBox('Test City', 'Enter your minimum  ",
+          "bbox": [
+            53.8800048828125,
+            572.6397094726562,
+            455.8240051269531,
+            583.9823608398438
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "        redOutput.Lines.Add(city.getCityName + ' is a good place  ",
+          "bbox": [
+            53.883026123046875,
+            629.4581298828125,
+            449.82806396484375,
+            640.80078125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "      redOutput.Lines.Add(city.getCityName + ' does not  ",
+          "bbox": [
+            53.88299560546875,
+            686.2174072265625,
+            395.8373718261719,
+            697.56005859375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//========================================================================== ",
+          "bbox": [
+            53.88299560546875,
+            742.8554077148438,
+            515.816650390625,
+            754.1980590820312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Information Technology P1 \n9 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum  \nCopyright reserved \n \nPlease turn over \n \n \nQUESTION 3:  DELPHI PROGRAMMING \n  \n \nNOTE: This is only a sample – learners may answer this question in any way \nthey see fit. Allocate marks according to principles applied correctly. \nCan use the rubric supplied. \n  \n \nunit Question3_U; \n \ninterface \n \nuses \n  Windows, Messages, SysUtils, Variants, Classes, Graphics, Controls, Forms, \n  Dialogs, StdCtrls, ComCtrls, ExtCtrls, Buttons; \n \ntype \n  TfrmQuestion3 = class(TForm) \n    redOutput: TRichEdit; \n    pnlButtons: TPanel; \n    btnA: TButton; \n    btnB: TButton; \n    BitBtn1: TBitBtn; \n    procedure FormCreate(Sender: TObject); \n    procedure btnListClick(Sender: TObject); \n    procedure btnNumbersClick(Sender: TObject); \n \n    procedure FormActivate(Sender: TObject); \n  private \n    { Private declarations } \n  public \n    { Public declarations } \n  end; \n \nvar \n  frmQuestion3: TfrmQuestion3; \n \nimplementation \n//=========================================================================== \n{$R *.dfm} \nQ 3.1  \n \n(12) \ntype \n  arrType = array[1..20] of string; \n  Alpha = Set of 'A'..'Z'; \nvar \n  arrLearners : array[1..20] of string; \n  arrVisitors :arrType; 3 \n  iCount  :integer; \n  Consonants : Alpha; \n \nprocedure TfrmQuestion3.FormCreate(Sender: TObject); \nvar \n   iComma, iColon, iMark, K :integer; \n   sSubject, sName:string; \n \n begin \n  arrLearners[1] := 'Susan Thompson,Maths:77'; \n  arrLearners[2] := 'Eric Ntumba,IT:89'; \n  arrLearners[3] := 'Sean Franklin,Accounting:70'; \n  arrLearners[4] := 'Mohammed Naidoo,Maths:68'; \n  arrLearners[5] := 'Rowan Huntley,IT:77'; \n  arrLearners[6] := 'Elizabeth Xaba,Economics:77'; \n \nNote: \nTransfer of parameter values to the Sort \nsubprogram is not a requirement. The following \ndeclaration is acceptable: \n \narrVisitors: array[1..20] of string;\n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.2142333984375,
+            36.17158508300781,
+            531.5315551757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  TfrmQuestion3 = class(TForm) ",
+          "bbox": [
+            53.880001068115234,
+            266.9408874511719,
+            239.86131286621094,
+            278.2835388183594
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//=========================================================================== ",
+          "bbox": [
+            53.880001068115234,
+            504.8327941894531,
+            521.8126220703125,
+            516.1754150390625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "{$R *.dfm} ",
+          "bbox": [
+            53.880001068115234,
+            516.1122436523438,
+            119.88177490234375,
+            527.4548950195312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  arrType = array[1..20] of string; ",
+          "bbox": [
+            53.880001068115234,
+            551.462646484375,
+            269.8561706542969,
+            562.8052978515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  Alpha = Set of 'A'..'Z'; ",
+          "bbox": [
+            53.880001068115234,
+            562.80224609375,
+            215.8654022216797,
+            574.1448974609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  Consonants : Alpha; ",
+          "bbox": [
+            53.8804931640625,
+            620.3421630859375,
+            185.87100219726562,
+            631.684814453125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  arrLearners[1] := 'Susan Thompson,Maths:77'; ",
+          "bbox": [
+            53.8804931640625,
+            711.0001220703125,
+            335.8452453613281,
+            722.3427734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  arrLearners[2] := 'Eric Ntumba,IT:89'; ",
+          "bbox": [
+            53.8804931640625,
+            722.3397216796875,
+            299.8514709472656,
+            733.682373046875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  arrLearners[3] := 'Sean Franklin,Accounting:70'; ",
+          "bbox": [
+            53.8804931640625,
+            733.6192626953125,
+            359.8410949707031,
+            744.9619140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  arrLearners[4] := 'Mohammed Naidoo,Maths:68'; ",
+          "bbox": [
+            53.8804931640625,
+            744.9588623046875,
+            341.8442077636719,
+            756.301513671875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  arrLearners[5] := 'Rowan Huntley,IT:77'; ",
+          "bbox": [
+            53.8804931640625,
+            756.2985229492188,
+            311.8493957519531,
+            767.6411743164062
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  arrLearners[6] := 'Elizabeth Xaba,Economics:77'; ",
+          "bbox": [
+            53.8804931640625,
+            767.63818359375,
+            359.8410949707031,
+            778.9808349609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Information Technology P1 \n10 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum  \nCopyright reserved \n \nPlease turn over \n \n \n  arrLearners[7] := 'Sue Daniels,IT:69'; \n  arrLearners[8] := 'Zane Shameez,Maths:90'; \n  arrLearners[9] := 'Mpho Anderson,Science:81'; \n  arrLearners[10] := 'Bryan Smith,IT:75'; \n  arrLearners[11] := 'Christopher Khumalo,Accounting:78'; \n  arrLearners[12] := 'Camilla Johnson,Science:88'; \n  arrLearners[13] := 'Taryn Peterson,Science:70'; \n  arrLearners[14] := 'Jack Nelson,Maths:68'; \n  arrLearners[15] := 'Joe Zimmerman,Science:76'; \n  arrLearners[16] := 'Gregory Thompson,IT:87'; \n  arrLearners[17] := 'Dwane Franklin,IT:89'; \n  arrLearners[18] := 'Sean Franklin,Accounting:70'; \n  arrLearners[19] := 'Mohammed Naidoo,Maths:68'; \n  arrLearners[20] := 'Cindy Mokoena,IT:70'; \n \n   iCount := 0; 3 \n   for K := 1 to 20 do3 \n     begin \n      iPlace := pos(',', arrLearners[k]); 3 \n  \nsName := copy(arrLearners[K],1,iPlace - 1); 3 \ndelete(arrLearners[K],1,iPlace);     3 \niPlace := pos(':', arrLearners[K]);  \nsSubject := copy(arrLearners[K],1, iPlace -1); 3 \niMark := StrToInt(copy(arrLearners[K], iPlace + 1, 3)); 3 \n \n       if ((sSubject ='Maths') or (sSubject = 'Science') or (sSubject = 'IT')) \n \n \n \n \n \n \n \n \n3 and (iMark >= 70) 3 then \n         begin \n           inc(iCount); 3 \n           arrVisitors[iCount] := sName; 3 \n         end; \n     end; \nend; \n \n \n \n \n \n \n \n \n \n \n \n//============================================================================= \nQuestion  3.2  \n \n(6) \nprocedure Sort(var arrNames:arrType; iCount:integer); \nvar \nK, J  :integer; \nsTemp :string; \n \nbegin \n  for K := 1 to iCount -1 do3 \n    for J := k + 1 to iCount do3 \n       if arrNames[K] > arrNames[J] then3 \n          begin \n            sTemp := arrNames[K]; 3 \n            arrNames[K] := arrNames[J]; 3 \n            arrNames[J] := sTemp; 3 \n          end; \nend;  \n \nQ 3.2: 6 marks for subprogram\n(1)Outer loop  \n(1)Inner loop \n(1) if \nInside if: \n(3) swap elements correctly \nQ 3.1: 12 marks \nTo test conditions and assign \nname to Visitors array \n(1) Declare visitors array \n(1) Initialize the counter \n(1) Loop  \nExtract the following from \nstring in given array  \n(2) name \n(2) subject  \n(1) mark \n(2) if testing conditions  \n    if true then \n    (1) inc counter \n    (1) assign name to \n   visitors array \nAlternative:To extract the name, subject and mark do the following \nDeclare iComma and iColon as integer variables \n  \niComma := pos(',', arrLearners[k]);  \nsName := copy(arrLearners[K],1,iComma - 1);  \niColon := pos(':', arrLearners[K]);  \nsSubject := copy(arrLearners[K], iComma + 1, iColon – iComma - 1);  \niMark := StrToInt(copy(arrLearners[K], iColon + 1, 3));  \nDelphi: \nSolution without Delete-statement to extract \nname, subject and mark. \nSee comment block below. \nDelphi: \nTransfer of parameters is the best solution but not a \nrequirement. Do not penalise for no parameters being \nused. \nCan use any recognised sorting code. \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.2122497558594,
+            36.17158508300781,
+            531.5296020507812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  arrLearners[7] := 'Sue Daniels,IT:69'; ",
+          "bbox": [
+            53.880001068115234,
+            81.84286499023438,
+            299.8509826660156,
+            93.18550109863281
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  arrLearners[8] := 'Zane Shameez,Maths:90'; ",
+          "bbox": [
+            53.880001068115234,
+            93.18252563476562,
+            323.8468322753906,
+            104.52516174316406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  arrLearners[9] := 'Mpho Anderson,Science:81'; ",
+          "bbox": [
+            53.880001068115234,
+            104.52218627929688,
+            341.8437194824219,
+            115.86482238769531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  arrLearners[10] := 'Bryan Smith,IT:75'; ",
+          "bbox": [
+            53.880001068115234,
+            115.80172729492188,
+            305.8499450683594,
+            127.14436340332031
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  arrLearners[11] := 'Christopher Khumalo,Accounting:78'; ",
+          "bbox": [
+            53.880001068115234,
+            127.14138793945312,
+            401.8333435058594,
+            138.48402404785156
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  arrLearners[12] := 'Camilla Johnson,Science:88'; ",
+          "bbox": [
+            53.880001068115234,
+            138.48104858398438,
+            359.8406066894531,
+            149.8236846923828
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  arrLearners[13] := 'Taryn Peterson,Science:70'; ",
+          "bbox": [
+            53.880001068115234,
+            149.82070922851562,
+            353.8416442871094,
+            161.16334533691406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  arrLearners[14] := 'Jack Nelson,Maths:68'; ",
+          "bbox": [
+            53.880001068115234,
+            161.16036987304688,
+            323.8468322753906,
+            172.5030059814453
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  arrLearners[15] := 'Joe Zimmerman,Science:76'; ",
+          "bbox": [
+            53.880001068115234,
+            172.43991088867188,
+            347.8426818847656,
+            183.7825469970703
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  arrLearners[16] := 'Gregory Thompson,IT:87'; ",
+          "bbox": [
+            53.880001068115234,
+            183.77957153320312,
+            335.8447570800781,
+            195.12220764160156
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  arrLearners[17] := 'Dwane Franklin,IT:89'; ",
+          "bbox": [
+            53.880001068115234,
+            195.11923217773438,
+            323.8468322753906,
+            206.4618682861328
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  arrLearners[18] := 'Sean Franklin,Accounting:70'; ",
+          "bbox": [
+            53.880001068115234,
+            206.45889282226562,
+            365.8395690917969,
+            217.80152893066406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  arrLearners[19] := 'Mohammed Naidoo,Maths:68'; ",
+          "bbox": [
+            53.880001068115234,
+            217.79855346679688,
+            347.8426818847656,
+            229.1411895751953
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  arrLearners[20] := 'Cindy Mokoena,IT:70'; ",
+          "bbox": [
+            53.880001068115234,
+            229.07907104492188,
+            317.8478698730469,
+            240.4217071533203
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   iCount := 0;",
+          "bbox": [
+            53.880001068115234,
+            250.44308471679688,
+            143.87767028808594,
+            261.7857360839844
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   for K := 1 to 20 do",
+          "bbox": [
+            53.88030242919922,
+            262.7426452636719,
+            185.87081909179688,
+            274.0852966308594
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "      iPlace := pos(',', arrLearners[k]);",
+          "bbox": [
+            53.879638671875,
+            286.3231506347656,
+            299.8506164550781,
+            297.6658020019531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "sName := copy(arrLearners[K],1,iPlace - 1);",
+          "bbox": [
+            89.87776184082031,
+            298.6226501464844,
+            347.8465881347656,
+            309.9653015136719
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "iPlace := pos(':', arrLearners[K]);",
+          "bbox": [
+            89.87999725341797,
+            322.20306396484375,
+            299.85711669921875,
+            333.54571533203125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "sSubject := copy(arrLearners[K],1, iPlace -1);",
+          "bbox": [
+            89.87966918945312,
+            334.50262451171875,
+            365.84539794921875,
+            345.84527587890625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "iMark := StrToInt(copy(arrLearners[K], iPlace + 1, 3));",
+          "bbox": [
+            89.88003540039062,
+            346.7434997558594,
+            419.83642578125,
+            358.0861511230469
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "       if ((sSubject ='Maths') or (sSubject = 'Science') or (sSubject = 'IT'))",
+          "bbox": [
+            53.880001068115234,
+            367.14306640625,
+            521.8126220703125,
+            378.4857177734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " and (iMark >= 70)",
+          "bbox": [
+            350.3399963378906,
+            379.44305419921875,
+            458.3343505859375,
+            390.78570556640625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "           arrVisitors[iCount] := sName;",
+          "bbox": [
+            53.8804931640625,
+            415.3226318359375,
+            293.8525085449219,
+            426.665283203125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//============================================================================= ",
+          "bbox": [
+            53.880001068115234,
+            582.9630126953125,
+            533.810546875,
+            594.3056640625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  for K := 1 to iCount -1 do",
+          "bbox": [
+            53.87999725341797,
+            675.8416137695312,
+            221.8643798828125,
+            687.1842651367188
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "    for J := k + 1 to iCount do",
+          "bbox": [
+            53.87977600097656,
+            688.142578125,
+            239.861083984375,
+            699.4852294921875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "            sTemp := arrNames[K];",
+          "bbox": [
+            53.88005065917969,
+            724.0220947265625,
+            251.85931396484375,
+            735.36474609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "            arrNames[K] := arrNames[J];",
+          "bbox": [
+            53.880001068115234,
+            736.2630615234375,
+            287.8530578613281,
+            747.605712890625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "            arrNames[J] := sTemp;",
+          "bbox": [
+            53.87986755371094,
+            748.5625610351562,
+            251.859130859375,
+            759.9052124023438
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "iComma := pos(',', arrLearners[k]);",
+          "bbox": [
+            67.74000549316406,
+            504.2424621582031,
+            277.7171936035156,
+            515.5850830078125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "sName := copy(arrLearners[K],1,iComma - 1);",
+          "bbox": [
+            67.73965454101562,
+            515.5225830078125,
+            325.70855712890625,
+            526.865234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "iColon := pos(':', arrLearners[K]);",
+          "bbox": [
+            67.73983764648438,
+            526.862548828125,
+            277.717041015625,
+            538.2052001953125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "sSubject := copy(arrLearners[K], iComma + 1, iColon – iComma - 1);",
+          "bbox": [
+            67.73965454101562,
+            538.2025146484375,
+            463.6846923828125,
+            549.545166015625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "iMark := StrToInt(copy(arrLearners[K], iColon + 1, 3));",
+          "bbox": [
+            67.74038696289062,
+            549.5426025390625,
+            397.69683837890625,
+            560.88525390625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Solution without Delete-statement to extract ",
+          "bbox": [
+            338.5199890136719,
+            410.391357421875,
+            534.7823486328125,
+            421.57366943359375
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Information Technology P1 \n11 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum  \nCopyright reserved \n \nPlease turn over \n \n \n//=========================================================================== \n// Question  3.3 \n \n(4) \nprocedure TfrmQuestion3.btnAClick(Sender: TObject); \nvar \n    K :integer; \n \n \nbegin \n     redOutput.Clear; \n     Sort(arrVisitors, iCount); 3 \n     redOutput.Lines.Add('Alphabetically Sorted List of Visitors'); 3 \n     redOutput.Lines.Add('====================================='); \n      for K := 1 to iCount do3 \n         redOutput.Lines.Add(arrVisitors[K]); 3 \nend; \n//========================================================================= \n// Question  3.4 \n \n(14) \nprocedure TfrmQuestion3.btnBClick(Sender: TObject); \nvar \n  K, J :integer; \n  sNumber,sNum :string; \n \nbegin \n  Consonants := ['B'..'D', 'F'..'H', 'J'..'N', 'P'..'T', 'V'..'Z'];  \n  Sort(arrVisitors, iCount); 3 \n  redOutput.Clear; \n  redOutput.Lines.Add('List of Visitors with Student Numbers'); 3 \n  redOutput.Lines.Add('===================================='); \n  redOutput.Lines.Add('Name' + #9 + 'Student Number'); 3 \n  redOutput.Lines.Add('============================'); \n   \n  for K := 1 to iCount do3 \n    begin \n      sNumber := '';  \n      for J := 1 to length(arrVisitors[K]) do 3 \n      begin  \n \n \n       if (upcase(arrVisitors[K][J]) 3 in Consonants3) 3  \n         then \n          sNumber := sNumber  + upcase3 (arrVisitors[K][J]); \n      end; \n      sNumber := copy(sNumber,1,3) ; \n      sNumber := sNumber + 3IntToStr(random(900) + 100); 33 \n \n \n \n \n \n      redOutput.Lines.Add(arrVisitors[K] + #93 + sNumber); 3 \n    end; \n    redOutput.Lines.Add(' '); \n  end; \n \n//============================================================================= \n \n \n \n \n \n \n \n \n \n \n \n \nQ 3.3: 4 marks for Display Names\n(1)Sort array – call subprogram \n(1)Display heading \n(1) Loop \n(1)  Inside loop: display \nQ 3.4: 14 marks for \nStudent Numbers \n(1) Sort Array \n(call subprogram) \n(2) Heading and \nsubheadings \n(1) Loop to iCount \nInside loop: \nGet Consonants: \n(1) Loop / repeat \n3x  \n(3) get \ncharacter,test for \nconsonant & add to \nstring \n(1) capital letters \nGet 3 digit number: \n(2) generate random \nvalue  \n(1) join consonants \nand number together \nin single string \n(2) neatly display \nname and number \nDelphi: Alternative: \nCan use a set with vowels instead of consonants and \nmake use of NOT in the if-statement. \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.2122497558594,
+            36.17158508300781,
+            531.5296020507812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//=========================================================================== ",
+          "bbox": [
+            53.880001068115234,
+            81.84286499023438,
+            521.8126220703125,
+            93.18550109863281
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "// Question  3.3 ",
+          "bbox": [
+            53.880001068115234,
+            93.32280731201172,
+            135.1880340576172,
+            105.57648468017578
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "     redOutput.Lines.Add('====================================='); ",
+          "bbox": [
+            53.879547119140625,
+            209.64260864257812,
+            455.82354736328125,
+            220.98524475097656
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "      for K := 1 to iCount do",
+          "bbox": [
+            53.879547119140625,
+            221.94216918945312,
+            227.86289978027344,
+            233.28480529785156
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//========================================================================= ",
+          "bbox": [
+            53.8800048828125,
+            256.8622741699219,
+            509.8146667480469,
+            268.2049255371094
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "// Question  3.4 ",
+          "bbox": [
+            53.880001068115234,
+            268.34283447265625,
+            135.2022705078125,
+            280.59649658203125
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "  Consonants := ['B'..'D', 'F'..'H', 'J'..'N', 'P'..'T', 'V'..'Z'];",
+          "bbox": [
+            53.8795166015625,
+            348.84161376953125,
+            455.8235168457031,
+            360.18426513671875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  redOutput.Lines.Add('===================================='); ",
+          "bbox": [
+            53.88043212890625,
+            396.0035705566406,
+            431.8285827636719,
+            407.3462219238281
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  redOutput.Lines.Add('Name' + #9 + 'Student Number');",
+          "bbox": [
+            53.88043212890625,
+            408.3031311035156,
+            377.8379211425781,
+            419.6457824707031
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  redOutput.Lines.Add('============================'); ",
+          "bbox": [
+            53.880218505859375,
+            419.6427001953125,
+            383.836669921875,
+            430.9853515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  for K := 1 to iCount do",
+          "bbox": [
+            53.880218505859375,
+            443.2227478027344,
+            203.86766052246094,
+            454.5653991699219
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "      sNumber := '';",
+          "bbox": [
+            53.87969970703125,
+            465.9023132324219,
+            173.87225341796875,
+            477.2449645996094
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "      for J := 1 to length(arrVisitors[K]) do ",
+          "bbox": [
+            53.88029479980469,
+            478.2026062011719,
+            329.8460998535156,
+            489.5452575683594
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "          sNumber := sNumber  + upcase",
+          "bbox": [
+            53.880218505859375,
+            525.3630981445312,
+            281.85430908203125,
+            536.7057495117188
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "      sNumber := copy(sNumber,1,3) ; ",
+          "bbox": [
+            53.8800048828125,
+            548.0421752929688,
+            275.8551330566406,
+            559.3848266601562
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "      sNumber := sNumber + ",
+          "bbox": [
+            53.8800048828125,
+            560.3417358398438,
+            215.8654022216797,
+            571.6843872070312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "IntToStr(random(900) + 100);",
+          "bbox": [
+            224.33999633789062,
+            560.343017578125,
+            392.3240661621094,
+            571.6856689453125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "      redOutput.Lines.Add(arrVisitors[K] + #9",
+          "bbox": [
+            53.87957763671875,
+            583.9225463867188,
+            323.8464050292969,
+            595.2651977539062
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " + sNumber);",
+          "bbox": [
+            332.3399963378906,
+            583.9230346679688,
+            404.340576171875,
+            595.2656860351562
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//============================================================================= ",
+          "bbox": [
+            53.880401611328125,
+            640.56103515625,
+            533.8109741210938,
+            651.9036865234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "(1) Loop / repeat ",
+          "bbox": [
+            429.7200012207031,
+            463.7403564453125,
+            537.7144165039062,
+            475.0830078125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "make use of NOT in the if-statement. ",
+          "bbox": [
+            284.3399963378906,
+            318.71136474609375,
+            450.4844970703125,
+            329.8937072753906
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Information Technology P1 \n12 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum  \nCopyright reserved \n \nPlease turn over \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nprocedure TfrmQuestion3.FormActivate(Sender: TObject); \nbegin \n  redOutput.Paragraph.TabCount := 1; \n  redOutput.Paragraph.Tab[0] := 100; \nend; \n \nend. \n//========================================================================== \n \n \nTOTAL QUESTION 3:  36 \n \n \nTOTAL SECTION A:  120 \n \nAlternative for inner loop instead of FOR loop. Can use a WHILE loop: \n iCounter := 0; \n J := 1; \n while (iCounter < 3) and (J <=length(arrVisitors)) do \n  begin \n   if NOT(upcase(arrVisitors[K][J]) in ['A','E','I','O','U',' ']) then \n     begin \n      sNummer := sNummer + upcase(arrVisitors [K][J]); \n      inc(iCounter); \n     end; \n   inc(J); \n  end; \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.2122497558594,
+            36.17158508300781,
+            531.5296020507812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  redOutput.Paragraph.TabCount := 1; ",
+          "bbox": [
+            53.880001068115234,
+            263.0980529785156,
+            275.8551330566406,
+            274.4407043457031
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  redOutput.Paragraph.Tab[0] := 100; ",
+          "bbox": [
+            53.880001068115234,
+            274.4377136230469,
+            275.8551330566406,
+            285.7803649902344
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//========================================================================== ",
+          "bbox": [
+            53.880001068115234,
+            319.7372131347656,
+            515.8136596679688,
+            331.0798645019531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " iCounter := 0; ",
+          "bbox": [
+            61.319000244140625,
+            98.70260620117188,
+            157.31565856933594,
+            110.04524230957031
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " J := 1; ",
+          "bbox": [
+            61.319000244140625,
+            110.04226684570312,
+            115.32282257080078,
+            121.38490295410156
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " while (iCounter < 3) and (J <=length(arrVisitors)) do ",
+          "bbox": [
+            61.319000244140625,
+            121.38192749023438,
+            391.27545166015625,
+            132.7245635986328
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "      sNummer := sNummer + upcase(arrVisitors [K][J]); ",
+          "bbox": [
+            61.319000244140625,
+            166.68142700195312,
+            391.27545166015625,
+            178.02406311035156
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Information Technology P1 \n13 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum  \nCopyright reserved \n \nPlease turn over \n \n \nSECTION B:  JAVA \n \nQUESTION 1:  PROGRAMMING AND DATABASE (JAVA) \n \n   import java.io.*; \n   import java.sql.*; \n   import javax.swing.*; \n   import java.util.Scanner; \n \n    public class TestRecruitment \n   { \n       public static void main (String[] args) throws SQLException,IOException \n      { \n   BufferedReader inKb = new BufferedReader (new InputStreamReader \n(System.in)); \n      Recruitment DB = new Recruitment(); \n      System.out.println(); \n      char choice = ' ';  \n        do \n         {          \n            System.out.println(\"       MENU\"); \n            System.out.println(); \n            System.out.println(\"    Option A\"); \n            System.out.println(\"    Option B\"); \n            System.out.println(\"    Option C\"); \n            System.out.println(\"    Option D\"); \n            System.out.println(\"    Option E\"); \n            System.out.println(\"    Option F\"); \n            System.out.println(\"    Option G\"); \n            System.out.println(); \n            System.out.println(\"    Q - QUIT\"); \n            System.out.println(\" \"); \n            System.out.print(\"    Your Choice? \"); \n            choice = inKb.readLine().toUpperCase().charAt(0); \n            System.out.println(\" \"); \n            String sql = \"\"; \n            switch(choice) \n            { \n               case 'A':  \n//Question 1.1 \n                 { \n          sql = \"SELECT *3FROM tblAgencies3ORDER BY NumPrevPlacements3  \n \nDESC3\";                       \n                     DB.A(sql);  \n                     break; \n                  } \n \n(4) \n//============================================================================= \n               case 'B':  \n//Question 1.2 \n                  { \n              sql = \"SELECT Name, Surname, Salary3 FROM tblClients3 WHERE  \n                     FullTime = False3 AND Salary < 150003\";   \n                                   \n                     DB.B(sql);   \n                     break; \n                  } \n \n(4) \n//============================================================================= \n              case 'C':  \n//Question 1.3 \n                  {  \n              sql = \"SELECT Count(*)3 AS [Count] 3FROM tblAgencies 3 \n                     WHERE International = True\"3;               \n                     DB.C(sql);    \n                     break; \n                  }   \n \n(4) \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.2122497558594,
+            36.17158508300781,
+            531.5296020507812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   import java.io.*; ",
+          "bbox": [
+            53.880001068115234,
+            131.64303588867188,
+            179.8715362548828,
+            142.9856719970703
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   import java.sql.*; ",
+          "bbox": [
+            53.880001068115234,
+            142.98269653320312,
+            185.87051391601562,
+            154.32533264160156
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   import javax.swing.*; ",
+          "bbox": [
+            53.880001068115234,
+            154.26223754882812,
+            203.86744689941406,
+            165.60487365722656
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   BufferedReader inKb = new BufferedReader (new InputStreamReader ",
+          "bbox": [
+            53.880001068115234,
+            231.30258178710938,
+            455.8240051269531,
+            242.6452178955078
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "      Recruitment DB = new Recruitment(); ",
+          "bbox": [
+            53.880001068115234,
+            253.98190307617188,
+            305.8499450683594,
+            265.3245544433594
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "      char choice = ' ';  ",
+          "bbox": [
+            53.880001068115234,
+            276.6020812988281,
+            209.86642456054688,
+            287.9447326660156
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "            System.out.println(\"    Q - QUIT\"); ",
+          "bbox": [
+            53.880001068115234,
+            423.89813232421875,
+            341.8437194824219,
+            435.24078369140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "            choice = inKb.readLine().toUpperCase().charAt(0); ",
+          "bbox": [
+            53.880001068115234,
+            457.8569030761719,
+            425.8291931152344,
+            469.1995544433594
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "            String sql = \"\"; ",
+          "bbox": [
+            53.880001068115234,
+            480.5361633300781,
+            227.8633575439453,
+            491.8788146972656
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//Question 1.1 ",
+          "bbox": [
+            415.37860107421875,
+            514.2554321289062,
+            505.3760681152344,
+            525.5980834960938
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "          sql = \"SELECT *",
+          "bbox": [
+            53.88001251220703,
+            538.1951904296875,
+            203.86746215820312,
+            549.537841796875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//============================================================================= ",
+          "bbox": [
+            53.879638671875,
+            595.982421875,
+            533.8101806640625,
+            607.3250732421875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//Question 1.2",
+          "bbox": [
+            415.37823486328125,
+            607.0826416015625,
+            499.3767395019531,
+            618.42529296875
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "              sql = \"SELECT Name, Surname, Salary",
+          "bbox": [
+            53.879638671875,
+            630.9622802734375,
+            347.8423156738281,
+            642.304931640625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                     FullTime = False",
+          "bbox": [
+            53.879730224609375,
+            643.2034912109375,
+            275.8548583984375,
+            654.546142578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//============================================================================= ",
+          "bbox": [
+            53.87957763671875,
+            699.842041015625,
+            533.8101196289062,
+            711.1846923828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//Question 1.3",
+          "bbox": [
+            415.378173828125,
+            710.9422607421875,
+            499.3766784667969,
+            722.284912109375
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "              sql = \"SELECT Count(*)",
+          "bbox": [
+            53.87957763671875,
+            734.8218994140625,
+            269.8557434082031,
+            746.16455078125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                     WHERE International = True\"",
+          "bbox": [
+            53.8798828125,
+            747.0634765625,
+            341.8435974121094,
+            758.4061279296875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Information Technology P1 \n14 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum  \nCopyright reserved \n \nPlease turn over \n \n \n//============================================================================= \n               case 'D':  \n//Question 1.4 \n                  { \n            sql = \"SELECT Name,Surname,Salary3,round3(salary * (10 / 100),2)3  \n                      AS [AgentComm] 3 FROM tblClients3\";    \n                                  \n                     DB.D(sql);  \n                     break; \n                  }   \n \n(5) \n//============================================================================= \n               case 'E':  \n//Question 1.5 \n                  {   \n                     Scanner kb = new Scanner (System.in); \n                     System.out.println(); \n                                       \n               sql = \"INSERT INTO tblAgencies 3 \n                     VALUES 3('Jobs Unlimited','Western Cape',False,0) 33\";   \n                     DB.E(sql);  \n                      \n                     break;   \n                  } \n \n(4) \n//============================================================================= \n               case 'F':  \n//Question 1.6 \n                  { \n              sql = \"Select Name,Surname,AgencyName,Province 3from  \n                     tblAgencies, tblClients 3where tblAgencies.AgencyName3  \n                     = tblClients.PlacedBy 3AND (Province = 'Western Cape'3              \n                     OR Province = 'Gauteng') 3\";   \n                                  \n                     DB.F(sql); \n                      \n                     break;  \n                  } \n \n(6) \n  \n//============================================================================= \n                \n               case 'G':  \n//Question 1.7 \n                  { \n                     Scanner kb = new Scanner (System.in);  \n                     System.out.println(\"Enter the name of the agency \"); \n                     String agencyName = kb.nextLine();3 \n                     System.out.println(\"Enter the date\"); \n                     String date = kb.next();3 \n                   \n                     sql = \"SELECT Name,Surname,DatePlaced3 FROM tblClients3 \n \nWHERE DatePlaced < #\"+date+\"#33AND  \n                      \n \n \nPlacedBy='\"+agencyName+\"'\"33;  \n                                \n                     DB.G(sql); \n                     break \n}     \n \n \n \n \n \n \n \n(8) \n//============================================================================= \n            }         \n         }while (choice != 'Q');   \n       \n         DB.disconnect(); \n         System.out.println(\"Done\");   \n      } \n   } \n//========================================================================== \n \n \nTOTAL QUESTION 1:  35 \nOR:(salary * 0.1, 2) \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.2122497558594,
+            36.17158508300781,
+            531.5296020507812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//============================================================================= ",
+          "bbox": [
+            53.880001068115234,
+            81.84286499023438,
+            533.810546875,
+            93.18550109863281
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//Question 1.4",
+          "bbox": [
+            415.37860107421875,
+            92.94302368164062,
+            499.3771057128906,
+            104.28565979003906
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "            sql = \"SELECT Name,Surname,Salary",
+          "bbox": [
+            53.8800048828125,
+            116.76358032226562,
+            323.8468322753906,
+            128.10621643066406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "(salary * (10 / 100),2)",
+          "bbox": [
+            376.79998779296875,
+            116.76303100585938,
+            514.7891845703125,
+            128.1056671142578
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//============================================================================= ",
+          "bbox": [
+            53.88031005859375,
+            185.70223999023438,
+            533.8108520507812,
+            197.0448760986328
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//Question 1.5",
+          "bbox": [
+            415.37890625,
+            196.80239868164062,
+            499.3774108886719,
+            208.14503479003906
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                     Scanner kb = new Scanner (System.in); ",
+          "bbox": [
+            53.88031005859375,
+            219.66207885742188,
+            407.8326110839844,
+            231.0047149658203
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "               sql = \"INSERT INTO tblAgencies ",
+          "bbox": [
+            53.88031005859375,
+            254.64096069335938,
+            329.8460998535156,
+            265.9836120605469
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//============================================================================= ",
+          "bbox": [
+            53.87982177734375,
+            323.523193359375,
+            533.8103637695312,
+            334.8658447265625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//Question 1.6",
+          "bbox": [
+            415.37841796875,
+            334.62335205078125,
+            499.3769226074219,
+            345.96600341796875
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "              sql = \"Select Name,Surname,AgencyName,Province ",
+          "bbox": [
+            53.87982177734375,
+            358.4438781738281,
+            419.8300476074219,
+            369.7865295410156
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                     = tblClients.PlacedBy ",
+          "bbox": [
+            53.87994384765625,
+            383.0426330566406,
+            311.8488464355469,
+            394.3852844238281
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "AND (Province = 'Western Cape'",
+          "bbox": [
+            320.3399963378906,
+            383.0430603027344,
+            500.3218994140625,
+            394.3857116699219
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                     OR Province = 'Gauteng')",
+          "bbox": [
+            53.87994384765625,
+            395.2834777832031,
+            323.8467712402344,
+            406.6261291503906
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//============================================================================= ",
+          "bbox": [
+            53.880035400390625,
+            463.26171875,
+            533.8106079101562,
+            474.6043701171875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//Question 1.7",
+          "bbox": [
+            252.298095703125,
+            485.6413879394531,
+            336.2966003417969,
+            496.9840393066406
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                     Scanner kb = new Scanner (System.in);  ",
+          "bbox": [
+            53.881011962890625,
+            508.5611267089844,
+            413.832275390625,
+            519.9037475585938
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                     String agencyName = kb.nextLine();",
+          "bbox": [
+            53.881011962890625,
+            532.2003173828125,
+            383.83746337890625,
+            543.54296875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                     String date = kb.next();",
+          "bbox": [
+            53.880401611328125,
+            555.781982421875,
+            323.84722900390625,
+            567.1246337890625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                     sql = \"SELECT Name,Surname,DatePlaced",
+          "bbox": [
+            53.88018798828125,
+            579.3630981445312,
+            401.8335266113281,
+            590.7057495117188
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "WHERE DatePlaced < #\"+date+\"#",
+          "bbox": [
+            252.29896545410156,
+            591.66259765625,
+            426.28192138671875,
+            603.0052490234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "PlacedBy='\"+agencyName+\"'\"",
+          "bbox": [
+            269.8550109863281,
+            603.9624633789062,
+            425.841064453125,
+            615.3051147460938
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//============================================================================= ",
+          "bbox": [
+            53.87969970703125,
+            660.5419311523438,
+            533.8102416992188,
+            671.8845825195312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "         }while (choice != 'Q');   ",
+          "bbox": [
+            53.87969970703125,
+            683.22119140625,
+            263.8569030761719,
+            694.5638427734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//========================================================================== ",
+          "bbox": [
+            53.87969970703125,
+            751.1989135742188,
+            515.8133544921875,
+            762.5415649414062
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": ":(salary * 0.1, 2)",
+          "bbox": [
+            375.6000061035156,
+            149.46304321289062,
+            483.5352783203125,
+            160.80567932128906
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Information Technology P1 \n15 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum  \nCopyright reserved \n \nPlease turn over \n \n \nQUESTION 2:  OBJECT-ORIENTED PROGRAMMING (JAVA) \n \nCity.java \n//========================================================================= \npublic class City \n{ \n \n \n// Q 2.1.1 \n(3) \n \nprivate3 String cityName; \n \nprivate int degreeJobs; \n33 \n \nprivate int diplomaJobs; \n \nprivate double salaryTotal;     \n \n    public City() \n    { \n     \n    } \n//========================================================================= \n \n \n// Q 2.1.2 \n(3) \n    public City(String name) 3  \n    { \n        cityName = name;3 \n        degreeJobs = 0; \n        diplomaJobs = 0; \n3 \n        salaryTotal = 0;     \n \n    } \n//========================================================================= \n     \n    // Q 2.1.3 \n(5) \n \npublic void addDipJob(double salary) \n    { \n        diplomaJobs++; \n        salaryTotal = salaryTotal + salary; \n    } \n     \n \n3 Remove comment signs \n    public void addDegJob(double salary) \n    { \n        degreeJobs++; \n        salaryTotal = salaryTotal + salary; \n    } \n     \n    public double3 averageSalary()3 \n    { \n \n \ndouble salary = Math.round(salaryTotal / (degreeJobs + diplomaJobs)* 3 \n100) / 100.0;3 \n        return salary; \n    }  \n//=========================================================================   \n \n// Q 2.1.4 \n(2) \n    public String getCityName()3 \n    { \n        return cityName; 3 \n \n    } \n //=========================================================================    \n      // Q 2.1.5 \n(5) \n    public boolean3 jobMatch(double sal, String type3) \n    { \n        if (type.equalsIgnoreCase(\"degree\") & degreeJobs > diplomaJobs & \naverageSalary() > sal) 3 \n        { \n            return true; \n        } \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.2122497558594,
+            36.17158508300781,
+            531.5296020507812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "QUESTION 2:  OBJECT-ORIENTED PROGRAMMING (JAVA) ",
+          "bbox": [
+            53.880001068115234,
+            84.23966979980469,
+            396.0238952636719,
+            97.63166809082031
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "//=========================================================================",
+          "bbox": [
+            53.880001068115234,
+            123.18307495117188,
+            503.8157043457031,
+            134.5257110595703
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "// Q 2.1.1 ",
+          "bbox": [
+            75.18229675292969,
+            157.3428192138672,
+            123.47014617919922,
+            169.59649658203125
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "//=========================================================================",
+          "bbox": [
+            53.88017272949219,
+            273.6611022949219,
+            503.8158874511719,
+            285.0037536621094
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "// Q 2.1.2 ",
+          "bbox": [
+            75.18229675292969,
+            285.14324951171875,
+            123.47014617919922,
+            297.39691162109375
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "        cityName = name;",
+          "bbox": [
+            53.87959289550781,
+            322.2031555175781,
+            197.86805725097656,
+            333.5458068847656
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "        degreeJobs = 0; ",
+          "bbox": [
+            53.87968444824219,
+            333.5426940917969,
+            197.86814880371094,
+            344.8853454589844
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "        diplomaJobs = 0; ",
+          "bbox": [
+            53.87968444824219,
+            345.8422546386719,
+            203.86712646484375,
+            357.1849060058594
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "        salaryTotal = 0;     ",
+          "bbox": [
+            53.87959289550781,
+            357.12255859375,
+            227.86294555664062,
+            368.4652099609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//========================================================================= ",
+          "bbox": [
+            53.87959289550781,
+            379.80181884765625,
+            509.81427001953125,
+            391.14447021484375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "// Q 2.1.3 ",
+          "bbox": [
+            77.87999725341797,
+            391.2828063964844,
+            126.16785430908203,
+            403.5364685058594
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "        diplomaJobs++; ",
+          "bbox": [
+            53.88011169433594,
+            426.4219970703125,
+            191.86959838867188,
+            437.7646484375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "        salaryTotal = salaryTotal + salary; ",
+          "bbox": [
+            53.88011169433594,
+            437.7616271972656,
+            317.8479919433594,
+            449.1042785644531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "        degreeJobs++; ",
+          "bbox": [
+            53.88006591796875,
+            495.36181640625,
+            185.87057495117188,
+            506.7044677734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "        salaryTotal = salaryTotal + salary; ",
+          "bbox": [
+            53.88006591796875,
+            506.7014465332031,
+            317.8479309082031,
+            518.0440673828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "double salary = Math.round(salaryTotal / (degreeJobs + diplomaJobs)*",
+          "bbox": [
+            100.79864501953125,
+            565.2030639648438,
+            508.74151611328125,
+            576.5457153320312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "100) / 100.0;",
+          "bbox": [
+            395.8795166015625,
+            577.5025634765625,
+            473.8790588378906,
+            588.84521484375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//=========================================================================   ",
+          "bbox": [
+            53.8797607421875,
+            611.4617919921875,
+            521.8123779296875,
+            622.804443359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "// Q 2.1.4 ",
+          "bbox": [
+            75.18229675292969,
+            622.9428100585938,
+            123.47014617919922,
+            635.1964721679688
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": " //=========================================================================    ",
+          "bbox": [
+            53.8795166015625,
+            682.6823120117188,
+            533.81005859375,
+            694.0249633789062
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "      // Q 2.1.5 ",
+          "bbox": [
+            53.880001068115234,
+            694.102783203125,
+            120.55935668945312,
+            706.3564453125
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Information Technology P1 \n16 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum  \nCopyright reserved \n \nPlease turn over \n \n \n        else if (type.equalsIgnoreCase(\"diploma\") & diplomaJobs > degreeJobs & \naverageSalary() > sal) 3 \n        { \n            return true; \n        } \n        else \n        { \n            return false; 3 \n        } \n    } \n //=========================================================================    \n \n//Q 2.1.6 \n(4) \n     \n \npublic String toString() \n    { \n        String objStr = \"\"; \n         \n        objStr = objStr + \"City : \" + cityName + \"\\n\";3 \n        objStr = objStr + \"Diploma Jobs : \" + diplomaJobs + \"\\t\"  3 \n+ \"Degree Jobs : \" + degreeJobs + \"\\n\"; \n        objStr = objStr + \"Average Salary : R\"3 + averageSalary() + \"\\n\";3 \n                 \n        return objStr; \n    }        \n} \n//========================================================================= \nTestCity.java \n \nimport javax.swing.*; \nimport java.io.*; \nimport java.util.*; \n \npublic class TestCity \n{ \n    public static String degreeJobs[] = {\"Doctor\", \"Programmer\", \"Architect\", \n\"Teacher\", \"Lawyer\", \"Engineer\"}; \n    public static String diplomaJobs[] = {\"Secretary\", \"Mechanic\", \n\"Electrician\", \"Beautician\", \"Nurse\", \"Plumber\"}; \n     \n    public static String jobCategory(String jobType) \n    { \n        String jobType = \"Error\"; \n         \n        for(int i = 0; i < 6; i++) \n        { \n            if (degreeJobs[i].equals(job)) \n            { \n                jobType = \"Degree\"; \n            } \n            else if (diplomaJobs[i].equals(job)) \n            { \n                jobType = \"Diploma\"; \n            } \n \n \n \n        } \n        return jobType; \n \n    } \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.2122497558594,
+            36.17158508300781,
+            531.5296020507812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " //=========================================================================    ",
+          "bbox": [
+            53.87992858886719,
+            195.12191772460938,
+            533.8104858398438,
+            206.4645538330078
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//Q 2.1.6 ",
+          "bbox": [
+            75.18000030517578,
+            206.60276794433594,
+            120.42308807373047,
+            218.8564453125
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "        String objStr = \"\"; ",
+          "bbox": [
+            53.88011169433594,
+            253.08169555664062,
+            221.86448669433594,
+            264.4243469238281
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "        objStr = objStr + \"City : \" + cityName + \"\\n\";",
+          "bbox": [
+            53.88011169433594,
+            276.7218933105469,
+            377.8376159667969,
+            288.0645446777344
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "        objStr = objStr + \"Diploma Jobs : \" + diplomaJobs + \"\\t\"  ",
+          "bbox": [
+            53.880401611328125,
+            288.9634704589844,
+            449.825439453125,
+            300.3061218261719
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "+ \"Degree Jobs : \" + degreeJobs + \"\\n\"; ",
+          "bbox": [
+            167.280029296875,
+            300.3027038574219,
+            407.25177001953125,
+            311.6453552246094
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "        objStr = objStr + \"Average Salary : R\"",
+          "bbox": [
+            53.879676818847656,
+            312.6032409667969,
+            329.8454895019531,
+            323.9458923339844
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " + averageSalary() + \"\\n\";",
+          "bbox": [
+            338.3399963378906,
+            312.6030578613281,
+            494.3260498046875,
+            323.9457092285156
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//========================================================================= ",
+          "bbox": [
+            53.880001068115234,
+            369.1824645996094,
+            509.8146667480469,
+            380.5251159667969
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "import javax.swing.*; ",
+          "bbox": [
+            53.880001068115234,
+            404.522705078125,
+            185.87051391601562,
+            415.8653564453125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "import java.io.*; ",
+          "bbox": [
+            53.880001068115234,
+            415.8623352050781,
+            161.87460327148438,
+            427.2049865722656
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "import java.util.*; ",
+          "bbox": [
+            53.880001068115234,
+            427.141845703125,
+            173.87255859375,
+            438.4844970703125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "    public static String degreeJobs[] = {\"Doctor\", \"Programmer\", \"Architect\", ",
+          "bbox": [
+            53.880001068115234,
+            472.5003662109375,
+            521.8126220703125,
+            483.843017578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "    public static String diplomaJobs[] = {\"Secretary\", \"Mechanic\", ",
+          "bbox": [
+            53.880001068115234,
+            495.1195068359375,
+            455.8240051269531,
+            506.462158203125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "        String jobType = \"Error\"; ",
+          "bbox": [
+            53.880001068115234,
+            551.7575073242188,
+            257.8582458496094,
+            563.1001586914062
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "        for(int i = 0; i < 6; i++) ",
+          "bbox": [
+            53.880001068115234,
+            574.436767578125,
+            263.8572082519531,
+            585.7794189453125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                jobType = \"Degree\"; ",
+          "bbox": [
+            53.880001068115234,
+            619.7351684570312,
+            269.8561706542969,
+            631.0778198242188
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                jobType = \"Diploma\"; ",
+          "bbox": [
+            53.880001068115234,
+            665.0335693359375,
+            275.8551330566406,
+            676.376220703125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Information Technology P1 \n17 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum  \nCopyright reserved \n \nPlease turn over \n \n \n//========================================================================= \n \n \n// Q 2.2.1 \n(20)     \n    public static void main(String args[]) throws Exception \n    { \n \n        City city = new City();33 \n         \n        File file = new File(\"Jobs.txt\"); 3 \n                     \n        if (!file.exists())3         \n        { \n            System.out.println(\"File not found\"); 3 \n \n        System.exit(0); \n        } \n        else \n        { \n            Scanner sc = new Scanner(file); 3             \n            String sCity = sc.nextLine();3 \n \n            city = new City(sCity); 33 \n \n \n \n             \n            int counter = 0; 3 \n             \n            while (sc.hasNextLine())3 \n            { \n                String job = sc.nextLine();3 \n                double salary = Double.parseDouble(sc.nextLine());33 \n                 \n                String jobType = jobCategory(job); 3 \n             \n                if (jobType.equals(\"Degree\"))  \n                { \n                    city.addDegJob(salary);  \n                } \n \n33 \n                else if (jobType.equals(\"Diploma\")) \n                { \n                    city.addDipJob(salary);  \n                } \n \n                     \n                counter++; 3 \n \n \n \n \n            } \n \n             \n            System.out.println(counter + \" job opportunities processed from \" +  \n \n \ncity.getCityName());3 \n             \n            System.out.println(); \n            sc.close(); \n3 \n        } \n \n \n \n \n \n \n \n \n \n        file.close(); \n//========================================================================= \n  BufferedReader inKb = new BufferedReader (new InputStreamReader (System.in)); \n  char ch = ' '; \n        while (ch != 'Q') \n        { \n         \n            System.out.println(); \n            System.out.println(\"       MENU\"); \n            System.out.println(\" \"); \n            System.out.println(\"       A – Option A\");  \n            System.out.println(\"       B – Option B\");  \n            System.out.println(\" \"); \n            System.out.println(\"       Q - QUIT\"); \n            System.out.println(\" \"); \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.2122497558594,
+            36.17158508300781,
+            531.5296020507812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//=========================================================================",
+          "bbox": [
+            53.880001068115234,
+            81.84286499023438,
+            503.8157043457031,
+            93.18550109863281
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "// Q 2.2.1 ",
+          "bbox": [
+            75.18230438232422,
+            93.32323455810547,
+            123.47892761230469,
+            105.57691192626953
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "        City city = new City();",
+          "bbox": [
+            53.87989807128906,
+            129.42196655273438,
+            239.8612060546875,
+            140.7646026611328
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "        File file = new File(\"Jobs.txt\"); ",
+          "bbox": [
+            53.880001068115234,
+            150.78305053710938,
+            305.8499450683594,
+            162.1256866455078
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "            Scanner sc = new Scanner(file); ",
+          "bbox": [
+            53.880096435546875,
+            255.54244995117188,
+            317.84796142578125,
+            266.8851013183594
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "            String sCity = sc.nextLine();",
+          "bbox": [
+            53.880157470703125,
+            267.8434753417969,
+            299.85113525390625,
+            279.1861267089844
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "            city = new City(sCity); ",
+          "bbox": [
+            53.880001068115234,
+            289.2030334472656,
+            269.8561706542969,
+            300.5456848144531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "            int counter = 0; ",
+          "bbox": [
+            53.88018798828125,
+            312.7831115722656,
+            227.86354064941406,
+            324.1257629394531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                String job = sc.nextLine();",
+          "bbox": [
+            53.879974365234375,
+            360.00225830078125,
+            311.848876953125,
+            371.34490966796875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                double salary = Double.parseDouble(sc.nextLine());",
+          "bbox": [
+            53.880126953125,
+            372.2434997558594,
+            449.8251647949219,
+            383.5861511230469
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                String jobType = jobCategory(job); ",
+          "bbox": [
+            53.879791259765625,
+            395.88226318359375,
+            359.84039306640625,
+            407.22491455078125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                counter++; ",
+          "bbox": [
+            53.88031005859375,
+            520.0814819335938,
+            215.86570739746094,
+            531.4241333007812
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "            System.out.println(counter + \" job opportunities processed from \" +  ",
+          "bbox": [
+            53.8797607421875,
+            554.101806640625,
+            539.8092651367188,
+            565.4444580078125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//========================================================================= ",
+          "bbox": [
+            53.88006591796875,
+            633.0018310546875,
+            509.8147277832031,
+            644.344482421875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  BufferedReader inKb = new BufferedReader (new InputStreamReader (System.in)); ",
+          "bbox": [
+            53.88006591796875,
+            644.3414306640625,
+            533.8106079101562,
+            655.68408203125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  char ch = ' '; ",
+          "bbox": [
+            53.88006591796875,
+            655.6810302734375,
+            155.8756866455078,
+            667.023681640625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "        while (ch != 'Q') ",
+          "bbox": [
+            53.88006591796875,
+            667.0206909179688,
+            209.86648559570312,
+            678.3633422851562
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "            System.out.println(\"       Q - QUIT\"); ",
+          "bbox": [
+            53.880001068115234,
+            766.6807250976562,
+            359.8406066894531,
+            778.0233764648438
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "Information Technology P1 \n18 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum  \nCopyright reserved \n \nPlease turn over \n \n \n            System.out.print(\"       Your Choice? :\"); \n         \n            ch = inKb.readLine().toUpperCase().charAt(0); \n         \n            switch (ch) \n            { \n//========================================================================= \n \n// Q 2.2.2 \n(2) \n                case 'A': \n                { \n                    System.out.println(); \n                    System.out.println(city.toString());33 \n                    break;  \n                } \n  //=========================================================================          \n \n// Q 2.2.3 \n(5) \n             case 'B': \n             { \n              System.out.print(\"Enter your qualification(Degree/Diploma): \"); \n              String qual_type = inKb.readLine();3 \n              System.out.print(\"Enter your minimum required salary : \"); \n              double money = Double.parseDouble(inKb.readLine());3 \n                     \n              if (city.jobMatch3(money, qual_type3)) \n              { \n                 System.out.println(city.getCityName() + \" is a good place  \nto look for a job\"); \n              } \n              else \n \n    3 \n              { \n                 System.out.println(city.getCityName() + \" does not meet  \nyour minimum requirements\"); \n              }                     \n              break; \n             }  \n  \n                case 'Q': \n                { \n                    System.exit(0); \n                } // case \n                 \n            } // switch \n             \n        } // while \n         \n    } // main \n     \n} // class  \n \n \n \nTOTAL QUESTION 2:  49 \n \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.2122497558594,
+            36.17158508300781,
+            531.5296020507812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "            ch = inKb.readLine().toUpperCase().charAt(0); ",
+          "bbox": [
+            53.880001068115234,
+            104.52218627929688,
+            401.8333435058594,
+            115.86482238769531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//========================================================================= ",
+          "bbox": [
+            53.880001068115234,
+            149.82070922851562,
+            509.8146667480469,
+            161.16334533691406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "// Q 2.2.2 ",
+          "bbox": [
+            75.18229675292969,
+            161.3027801513672,
+            123.47014617919922,
+            173.55645751953125
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "  //=========================================================================          ",
+          "bbox": [
+            53.879547119140625,
+            242.70193481445312,
+            575.8028564453125,
+            254.04457092285156
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "// Q 2.2.3 ",
+          "bbox": [
+            75.18229675292969,
+            254.1827850341797,
+            123.47014617919922,
+            266.43646240234375
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "              System.out.print(\"Enter your qualification(Degree/Diploma): \"); ",
+          "bbox": [
+            53.88011169433594,
+            289.3230285644531,
+            521.812744140625,
+            300.6656799316406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "              String qual_type = inKb.readLine();",
+          "bbox": [
+            53.88011169433594,
+            301.6225891113281,
+            347.8428039550781,
+            312.9652404785156
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "              double money = Double.parseDouble(inKb.readLine());",
+          "bbox": [
+            53.880279541015625,
+            325.2031555175781,
+            443.82635498046875,
+            336.5458068847656
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                 System.out.println(city.getCityName() + \" is a good place  ",
+          "bbox": [
+            53.880340576171875,
+            371.4621887207031,
+            509.81500244140625,
+            382.8048400878906
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                 System.out.println(city.getCityName() + \" does not meet  ",
+          "bbox": [
+            53.880096435546875,
+            429.0632019042969,
+            497.81683349609375,
+            440.4058532714844
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                } // case ",
+          "bbox": [
+            53.880096435546875,
+            530.9996337890625,
+            209.86651611328125,
+            542.34228515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "            } // switch ",
+          "bbox": [
+            53.880096435546875,
+            553.6788330078125,
+            197.86856079101562,
+            565.021484375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "        } // while ",
+          "bbox": [
+            53.880096435546875,
+            576.2979736328125,
+            167.87367248535156,
+            587.640625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "    } // main ",
+          "bbox": [
+            53.880096435546875,
+            598.977294921875,
+            137.8787841796875,
+            610.3199462890625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "} // class  ",
+          "bbox": [
+            53.880096435546875,
+            621.656494140625,
+            125.88084411621094,
+            632.9991455078125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "text": "Information Technology P1 \n19 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum  \nCopyright reserved \n \nPlease turn over \n \n \nQUESTION 3:  JAVA PROGRAMMING \n  \n \nNOTE: This is only a sample – learners may answer this question in any way \nthey see fit. Allocate marks according to principles applied correctly. \nCan use the rubric supplied. \n  \n \nTestVisitors.java \n \nimport java.util.Scanner;    \nimport java.io.*; \nimport javax.swing.*; \n//========================================================================= \n// Question 3.1 \n(12) \npublic class TestVisitors  \n{ \n   static String[] arrLearners = new String[20]; \n   static String[] arrVisitors = new String[20]; 3 \n    \n   public static void main(String[] args) throws Exception \n   { \n   arrLearners[0] =  \"Susan Thompson,Maths:77\"; \n   arrLearners[1] =  \"Eric Ntumba,IT:89\"; \n   arrLearners[2] =  \"Sean Franklin,Accounting:70\"; \n   arrLearners[3] =  \"Mohammed Naidoo,Maths:68\"; \n   arrLearners[4] =  \"Rowan Huntley,IT:77\"; \n   arrLearners[5] =  \"Elizabeth Xaba,Economics:77\"; \n   arrLearners[6] =  \"Sue Daniels,IT:69\"; \n   arrLearners[7] =  \"Zane Shameez,Maths:90\"; \n   arrLearners[8] =  \"Mpho Anderson,Science:81\"; \n   arrLearners[9] =  \"Bryan Smith,IT:75\"; \n   arrLearners[10]=  \"Christopher Khumalo,Accounting:78\"; \n   arrLearners[11] =  \"Camilla Johnson,Science:88\"; \n   arrLearners[12] =  \"Taryn Peterson,Science:70\"; \n   arrLearners[13] =  \"Jack Nelson,Maths:68\"; \n   arrLearners[14] =  \"Joe Zimmerman,Science:76\"; \n   arrLearners[15] =  \"Gregory Thompson,IT:87\"; \n   arrLearners[16] =  \"Dwane Franklin,IT:89\"; \n   arrLearners[17] =  \"Sean Franklin,Accounting:70\"; \n   arrLearners[18] =  \"Mohammed Naidoo,Maths:68\"; \n   arrLearners[19] =  \"Cindy Mokoena,IT:70\"; \n \n   int count = 0; 3 \n   for (int k = 0; k < 20; k++)3 \n    { \n      int comma = arrLearners[k].indexOf(','); 3 \n      String name = arrLearners[k].substring(0,comma); 3 \n     \n      int colon = arrLearners[k].indexOf(':'); 3 \n      String subject = arrLearners[k].substring(comma + 1,colon ); 3 \n       \n \n      int mark = Integer.parseInt(arrLearners[k].substring(colon+1)); 3 \n      if(((subject.equals(\"Maths\")) || (subject.equals(\"Science\")) ||  \n \n(subject.equals(\"IT\"))) 3&& (mark >= 70)) 3 \n       { \n         arrVisitors[count] = name; 3 \n         count++;3 \n       } \n    } \n     \n \nQ 3.1: 12 marks \n(1) Declare Visitors \narray \n(1) Initialize the \ncounter \n(1) Loop  \nExtract the following \nfrom string in given \narray  \n(2) name \n(2) subject  \n(1) mark \n(2) if testing \nconditions  \n    if true then \n    (1) inc counter \n    (1) assign name to  \n   visitors array\n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.2122497558594,
+            36.17158508300781,
+            531.5296020507812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "import java.io.*; ",
+          "bbox": [
+            53.880001068115234,
+            203.70260620117188,
+            161.87460327148438,
+            215.0452423095703
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "import javax.swing.*; ",
+          "bbox": [
+            53.880001068115234,
+            215.04226684570312,
+            185.87051391601562,
+            226.38490295410156
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//========================================================================= ",
+          "bbox": [
+            53.880001068115234,
+            226.38192749023438,
+            509.8146667480469,
+            237.7245635986328
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "// Question 3.1 ",
+          "bbox": [
+            53.880001068115234,
+            237.86277770996094,
+            132.12570190429688,
+            250.116455078125
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "   static String[] arrLearners = new String[20]; ",
+          "bbox": [
+            53.880001068115234,
+            273.0022888183594,
+            347.8426818847656,
+            284.3449401855469
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   static String[] arrVisitors = new String[20];",
+          "bbox": [
+            53.880001068115234,
+            285.3018493652344,
+            341.8437194824219,
+            296.6445007324219
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   arrLearners[0] =  \"Susan Thompson,Maths:77\"; ",
+          "bbox": [
+            53.88006591796875,
+            330.6014404296875,
+            341.8437805175781,
+            341.944091796875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   arrLearners[1] =  \"Eric Ntumba,IT:89\"; ",
+          "bbox": [
+            53.88006591796875,
+            341.9410705566406,
+            305.8500061035156,
+            353.2837219238281
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   arrLearners[2] =  \"Sean Franklin,Accounting:70\"; ",
+          "bbox": [
+            53.88006591796875,
+            353.28070068359375,
+            365.8396301269531,
+            364.62335205078125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   arrLearners[3] =  \"Mohammed Naidoo,Maths:68\"; ",
+          "bbox": [
+            53.88006591796875,
+            364.5602111816406,
+            347.8427429199219,
+            375.9028625488281
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   arrLearners[4] =  \"Rowan Huntley,IT:77\"; ",
+          "bbox": [
+            53.88006591796875,
+            375.89984130859375,
+            317.8479309082031,
+            387.24249267578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   arrLearners[5] =  \"Elizabeth Xaba,Economics:77\"; ",
+          "bbox": [
+            53.88006591796875,
+            387.2394714355469,
+            365.8396301269531,
+            398.5821228027344
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   arrLearners[6] =  \"Sue Daniels,IT:69\"; ",
+          "bbox": [
+            53.88006591796875,
+            398.5791015625,
+            305.8500061035156,
+            409.9217529296875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   arrLearners[7] =  \"Zane Shameez,Maths:90\"; ",
+          "bbox": [
+            53.88006591796875,
+            409.9187316894531,
+            329.8458557128906,
+            421.2613830566406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   arrLearners[8] =  \"Mpho Anderson,Science:81\"; ",
+          "bbox": [
+            53.88006591796875,
+            421.1992492675781,
+            347.8427429199219,
+            432.5419006347656
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   arrLearners[9] =  \"Bryan Smith,IT:75\"; ",
+          "bbox": [
+            53.88006591796875,
+            432.53887939453125,
+            305.8500061035156,
+            443.88153076171875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   arrLearners[10]=  \"Christopher Khumalo,Accounting:78\"; ",
+          "bbox": [
+            53.88006591796875,
+            443.8785095214844,
+            401.8334045410156,
+            455.2211608886719
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   arrLearners[11] =  \"Camilla Johnson,Science:88\"; ",
+          "bbox": [
+            53.88006591796875,
+            455.2181396484375,
+            365.8396301269531,
+            466.560791015625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   arrLearners[12] =  \"Taryn Peterson,Science:70\"; ",
+          "bbox": [
+            53.88006591796875,
+            466.5577697753906,
+            359.8406677246094,
+            477.9004211425781
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   arrLearners[13] =  \"Jack Nelson,Maths:68\"; ",
+          "bbox": [
+            53.88006591796875,
+            477.8372802734375,
+            329.8458557128906,
+            489.179931640625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   arrLearners[14] =  \"Joe Zimmerman,Science:76\"; ",
+          "bbox": [
+            53.88006591796875,
+            489.1769104003906,
+            353.8417053222656,
+            500.5195617675781
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   arrLearners[15] =  \"Gregory Thompson,IT:87\"; ",
+          "bbox": [
+            53.88006591796875,
+            500.51654052734375,
+            341.8437805175781,
+            511.85919189453125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   arrLearners[16] =  \"Dwane Franklin,IT:89\"; ",
+          "bbox": [
+            53.88006591796875,
+            511.8561706542969,
+            329.8458557128906,
+            523.1987915039062
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   arrLearners[17] =  \"Sean Franklin,Accounting:70\"; ",
+          "bbox": [
+            53.88006591796875,
+            523.19580078125,
+            371.8385925292969,
+            534.5384521484375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   arrLearners[18] =  \"Mohammed Naidoo,Maths:68\"; ",
+          "bbox": [
+            53.88006591796875,
+            534.4752807617188,
+            353.8417053222656,
+            545.8179321289062
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   arrLearners[19] =  \"Cindy Mokoena,IT:70\"; ",
+          "bbox": [
+            53.88006591796875,
+            545.81494140625,
+            323.8468933105469,
+            557.1575927734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   int count = 0;",
+          "bbox": [
+            53.88006591796875,
+            569.4541015625,
+            155.8756866455078,
+            580.7967529296875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "   for (int k = 0; k < 20; k++)",
+          "bbox": [
+            53.880348205566406,
+            581.7034912109375,
+            239.86166381835938,
+            593.046142578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "      int comma = arrLearners[k].indexOf(','); ",
+          "bbox": [
+            53.879852294921875,
+            605.3422241210938,
+            335.8446044921875,
+            616.6848754882812
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "      String name = arrLearners[k].substring(0,comma);",
+          "bbox": [
+            53.880218505859375,
+            617.58349609375,
+            377.83770751953125,
+            628.9261474609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "      int colon = arrLearners[k].indexOf(':'); ",
+          "bbox": [
+            53.880218505859375,
+            641.22216796875,
+            335.844970703125,
+            652.5648193359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "      String subject = arrLearners[k].substring(comma + 1,colon );",
+          "bbox": [
+            53.880218505859375,
+            653.4634399414062,
+            449.82525634765625,
+            664.8060913085938
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "      int mark = Integer.parseInt(arrLearners[k].substring(colon+1));",
+          "bbox": [
+            53.8795166015625,
+            677.1021728515625,
+            467.8214416503906,
+            688.44482421875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "&& (mark >= 70)) ",
+          "bbox": [
+            300.8399963378906,
+            700.6830444335938,
+            402.83538818359375,
+            712.0256958007812
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "         arrVisitors[count] = name;",
+          "bbox": [
+            53.879547119140625,
+            724.3222045898438,
+            263.85675048828125,
+            735.6648559570312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "         count++;",
+          "bbox": [
+            53.87977600097656,
+            736.5634765625,
+            155.87539672851562,
+            747.9061279296875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "text": "Information Technology P1 \n20 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum  \nCopyright reserved \n \nPlease turn over \n \n \nScanner input = new Scanner(System.in); \nchar ch = ' '; \nwhile (ch != 'Q') \n { \n    System.out.println(); \n    System.out.println(\"           MENU\"); \n    System.out.println(\" \"); \n    System.out.println(\"       A – Option A\"); \n    System.out.println(\"       B – Option B\");  \n    System.out.println(\" \"); \n    System.out.println(\"       Q - QUIT\"); \n    System.out.println(\" \"); \n    System.out.print(\"       Your Choice? :\"); \n              \n    ch = input.nextLine().toUpperCase().charAt(0); \n    switch (ch) \n    { \n     case 'A': \n     { \n//========================================================================= \n// Question 3.3 \n(14) \n       sort(arrVisitors, count); 3                \n       System.out.println(\" \"); \n       System.out.println(\"Sorted List of Visitors\");3  \n       System.out.println(\"=======================\");   \n       for (int  k = 0;k < count; k++)3 \n        { \n         System.out.println(arrVisitors[k]); 3  \n        }    \n        break; \n      } \n//============================================================================ \n// Question 3.4 \n      case 'B': \n      { \n        sort(arrVisitors, count); 3 \n        System.out.println(\" \");    \n        System.out.println(\"List of Visitors\");3 \n        System.out.println(\"================\");    \n        System.out.printf(\"%-25s%-10s\\n\",\"Name\", \n                                     \"Student Number\"); 3 \n        System.out.println(\"============================= \n                                              ==========\"); \n        String number;  \n        for (int k = 0;k < count; k++)3 \n         { \n           number = \"\"; \n  \n \n \n   \n           for (int j = 0; j < arrVisitors[k].length(); \n                                           j++)3//OR while \n           {    \n \n             char letter = arrVisitors[k].toUpperCase()3 \n          \n \n      .charAt(j); 3 \n             if (!(letter =='A')&& !(letter=='E')&&  \n \n  !(letter=='I')&& !(letter=='O')&& \n \n    !(letter=='U')&& !(letter==' ')) 3 \n                  number = number + letter; 3 \n \n \n \n \nQ 3.3: 4 marks for Display Names\n(1)Sort array  \n(1)Heading \n(1) Loop \n(1)  Inside loop: display\nQ 3.4: 14 marks for \nStudent Numbers \n(1) Sort Array \n(2) Heading and \nsubheadings \n(1) Loop to iCount \nInside loop: \nGet Consonants: \n(1) Loop/repeat 3x  \n(3) get \ncharacter,test for \nconsonant & add to \nstring \n(1) capital letters \nGet 3-digit number: \n(2) generate random \nvalue  \n(1) join consonants \nand number \n(2) neatly display \nname and number  \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.2122497558594,
+            36.17158508300781,
+            531.5296020507812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Scanner input = new Scanner(System.in); ",
+          "bbox": [
+            53.880001068115234,
+            81.84286499023438,
+            293.8520202636719,
+            93.18550109863281
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "char ch = ' '; ",
+          "bbox": [
+            53.880001068115234,
+            93.18252563476562,
+            143.87767028808594,
+            104.52516174316406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "while (ch != 'Q') ",
+          "bbox": [
+            53.880001068115234,
+            104.52218627929688,
+            161.87460327148438,
+            115.86482238769531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "    System.out.println(\"       Q - QUIT\"); ",
+          "bbox": [
+            53.880001068115234,
+            195.11923217773438,
+            311.8489074707031,
+            206.4618682861328
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "    ch = input.nextLine().toUpperCase().charAt(0); ",
+          "bbox": [
+            53.880001068115234,
+            240.41873168945312,
+            359.8406066894531,
+            251.76136779785156
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//========================================================================= ",
+          "bbox": [
+            53.880001068115234,
+            297.0578918457031,
+            509.8146667480469,
+            308.4005432128906
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "// Question 3.3 ",
+          "bbox": [
+            53.880001068115234,
+            308.54278564453125,
+            132.13995361328125,
+            320.79644775390625
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "       System.out.println(\"=======================\");   ",
+          "bbox": [
+            53.88037109375,
+            356.94268798828125,
+            389.8357849121094,
+            368.28533935546875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "       for (int  k = 0;k < count; k++)",
+          "bbox": [
+            53.88037109375,
+            369.24224853515625,
+            281.8544616699219,
+            380.58489990234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//============================================================================ ",
+          "bbox": [
+            53.879974365234375,
+            438.1214599609375,
+            527.8115844726562,
+            449.464111328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "// Question 3.4",
+          "bbox": [
+            53.880001068115234,
+            449.6028137207031,
+            129.06446838378906,
+            461.8564758300781
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "        System.out.println(\"================\");    ",
+          "bbox": [
+            53.880218505859375,
+            520.62255859375,
+            359.8408203125,
+            531.9652099609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "        System.out.printf(\"%-25s%-10s\\n\",\"Name\", ",
+          "bbox": [
+            53.880218505859375,
+            531.962158203125,
+            347.8428955078125,
+            543.3048095703125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "        System.out.println(\"============================= ",
+          "bbox": [
+            53.88043212890625,
+            555.5425415039062,
+            401.8337707519531,
+            566.8851928710938
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                              ==========\"); ",
+          "bbox": [
+            53.88043212890625,
+            566.8822021484375,
+            413.8316955566406,
+            578.224853515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "        for (int k = 0;k < count; k++)",
+          "bbox": [
+            53.88043212890625,
+            590.5213623046875,
+            281.8545227050781,
+            601.864013671875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "           number = \"\"; ",
+          "bbox": [
+            53.8800048828125,
+            613.14208984375,
+            197.86846923828125,
+            624.4847412109375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "           for (int j = 0; j < arrVisitors[k].length(); ",
+          "bbox": [
+            53.87974548339844,
+            635.822265625,
+            389.8351745605469,
+            647.1649169921875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                           j++)",
+          "bbox": [
+            53.87974548339844,
+            647.8823852539062,
+            335.8445129394531,
+            659.2250366210938
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//OR while",
+          "bbox": [
+            344.340087890625,
+            647.0843505859375,
+            410.3188171386719,
+            659.5137329101562
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "             char letter = arrVisitors[k].toUpperCase()",
+          "bbox": [
+            53.880001068115234,
+            672.0030517578125,
+            383.8364562988281,
+            683.345703125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "             if (!(letter =='A')&& !(letter=='E')&&  ",
+          "bbox": [
+            53.880096435546875,
+            695.5824584960938,
+            371.838623046875,
+            706.9251098632812
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  !(letter=='I')&& !(letter=='O')&& ",
+          "bbox": [
+            148.37872314453125,
+            706.9220581054688,
+            364.35467529296875,
+            718.2647094726562
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "    !(letter=='U')&& !(letter==' '))",
+          "bbox": [
+            148.37872314453125,
+            719.2216186523438,
+            364.35467529296875,
+            730.5642700195312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                  number = number + letter;",
+          "bbox": [
+            53.880157470703125,
+            731.4634399414062,
+            311.84906005859375,
+            742.8060913085938
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "(1) Loop/repeat 3x  ",
+          "bbox": [
+            418.32000732421875,
+            543.24072265625,
+            538.3123168945312,
+            554.5833740234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Get 3-digit number: ",
+          "bbox": [
+            418.32000732421875,
+            611.2193603515625,
+            538.3123168945312,
+            622.56201171875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "text": "Information Technology P1 \n21 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum  \nCopyright reserved \n \nPlease turn over \n \n \n           } \n           number = number.substring(0,3) ;   \n           number = number + 3 (int) (Math.random () * (900) + 100); 33  \n             \n           System.out.printf(\"%-25s%-10s\\n\"3,arrVisitors[k],number3);  \n         }                \n         break;  \n      }                 \n                         \n      case 'Q': \n      { \n        System.exit(0); \n      } // case \n                     \n     } // switch \n                 \n  } // while           \n } \n \n \n//============================================================================= \n// Question 3.2 \n(6) \n    \npublic static void sort(String [] arrNames, int count) \n{   \n  for (int k = 0; k < count -1; k++)3 \n    for (int j = k + 1; j < count; j++)3 \n      { \n         if (arrNames[k].compareTo(arrNames[j]) > 0) 3 \n           { \n           String temp = arrNames[k]; 3 \n           arrNames[k] = arrNames[j]; 3 \n           arrNames[j] = temp; 3 \n           } // end if \n      }  // end for \n  } // end method \n \n}      \n \n//============================================================================= \n \n \nTOTAL QUESTION 3:  36 \n \n \nTOTAL SECTION B:  120 \n \nQ 3.2: 6 marks for sorting method\n(1)Outer loop  \n(1)Inner loop \n(1) if \nInside if: \n(3) elements correctly swapped \nCan use any recognised sorting method.\n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.2122497558594,
+            36.17158508300781,
+            531.5296020507812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "           number = number.substring(0,3) ;",
+          "bbox": [
+            53.880001068115234,
+            93.18252563476562,
+            311.8489074707031,
+            104.52516174316406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "           number = number + ",
+          "bbox": [
+            53.879638671875,
+            105.48361206054688,
+            227.8629913330078,
+            116.82624816894531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " (int) (Math.random () * (900) + 100);",
+          "bbox": [
+            236.33999633789062,
+            105.48306274414062,
+            464.31365966796875,
+            116.82569885253906
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "           System.out.printf(\"%-25s%-10s\\n\"",
+          "bbox": [
+            53.879730224609375,
+            129.06216430664062,
+            311.8486328125,
+            140.40480041503906
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "      } // case ",
+          "bbox": [
+            53.879730224609375,
+            219.66012573242188,
+            149.87637329101562,
+            231.0027618408203
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "     } // switch ",
+          "bbox": [
+            53.879730224609375,
+            242.33944702148438,
+            155.87535095214844,
+            253.6820831298828
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  } // while           ",
+          "bbox": [
+            53.879730224609375,
+            264.9596252441406,
+            191.8692169189453,
+            276.3022766113281
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//============================================================================= ",
+          "bbox": [
+            53.879730224609375,
+            310.3182678222656,
+            533.810302734375,
+            321.6609191894531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "// Question 3.2 ",
+          "bbox": [
+            53.880001068115234,
+            321.7427978515625,
+            132.12570190429688,
+            333.9964599609375
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "  for (int k = 0; k < count -1; k++)",
+          "bbox": [
+            53.88044738769531,
+            369.2416687011719,
+            269.85662841796875,
+            380.5843200683594
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "    for (int j = k + 1; j < count; j++)",
+          "bbox": [
+            53.879974365234375,
+            381.4834899902344,
+            287.85302734375,
+            392.8261413574219
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "           String temp = arrNames[k];",
+          "bbox": [
+            53.880157470703125,
+            428.7021179199219,
+            275.85528564453125,
+            440.0447692871094
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "           arrNames[k] = arrNames[j];",
+          "bbox": [
+            53.87980651855469,
+            441.00262451171875,
+            275.8549499511719,
+            452.34527587890625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "           arrNames[j] = temp;",
+          "bbox": [
+            53.87980651855469,
+            453.2434997558594,
+            233.8621368408203,
+            464.5861511230469
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "           } // end if ",
+          "bbox": [
+            53.87965393066406,
+            464.58270263671875,
+            191.869140625,
+            475.92535400390625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "      }  // end for ",
+          "bbox": [
+            53.87965393066406,
+            475.9223327636719,
+            173.87220764160156,
+            487.2649841308594
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "  } // end method ",
+          "bbox": [
+            53.87965393066406,
+            487.20184326171875,
+            161.87425231933594,
+            498.54449462890625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "//============================================================================= ",
+          "bbox": [
+            53.87965393066406,
+            532.560302734375,
+            533.8102416992188,
+            543.9029541015625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "text": "Information Technology P1 \n22 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum  \nCopyright reserved \n \n \n \n \nANNEXURE A  \n \nQUESTION 1: DELPHI – PROGRAMMING AND DATABASE \n \n \nCENTRE NUMBER: ………………………\n \nEXAMINATION NUMBER: ……….……………………. \n \nQUESTION 1:  DELPHI – MARKING GRID \n \nQUESTION \n \nASPECT \nMAX. \nMARKS \nLEARNER'S \nMARKS \n1.1 \n'SELECT *3 FROM tblAgencies3 ORDER BY3 \nNumPrevPlacements DESC'3; \n4 \n \n1.2 \n'SELECT Name, Surname, Salary3 FROM \ntblClients3 WHERE FullTime = False3 AND \nSalary < 150003' \n4 \n \n1.3 \n'SELECT Count(*)3 AS [The number of \nagencies that offer international jobs are] \n3 FROM tblAgencies3 WHERE \nInternational=True3' \n4 \n \n1.4 \n'SELECT Name,Surname,Salary3,format3 \n(salary * (10 / 100),\".00\"3)AS [AgentComm] \n3 FROM tblClients3' \nOR (salary * 0.1 , 2) \n5 \n \n1.5 \n'INSERT INTO tblAgencies3 VALUES3 (\"Jobs \nUnlimited\",\"Western Cape\",False,0) 33 ' \n4 \n \n1.6 \n'SELECT Name,Surname,AgencyName,Province \n3FROM tblAgencies, tblClients 3WHERE \ntblAgencies.AgencyName3 = \ntblClients.PlacedBy3 AND (Province = \n\"Western Cape\" 3OR Province = \"Gauteng\"3) \n'; \n \n \n6 \n \n1.7 \nInput name, 3 input date3 \n'SELECT Name,Surname,DatePlaced3 FROM \ntblClients 3WHERE DatePlaced < #' + sDate + \n'# 33AND PlacedBy  =\"'+ sName +'\" 33 ' \n \n8 \n \n \nTOTAL:\n \n35 \n \n \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.2122497558594,
+            36.17158508300781,
+            531.5296020507812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "'SELECT *",
+          "bbox": [
+            122.16000366210938,
+            221.70303344726562,
+            176.163818359375,
+            233.04566955566406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " WHERE FullTime = False",
+          "bbox": [
+            190.6199951171875,
+            259.5030822753906,
+            328.60931396484375,
+            270.8457336425781
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "'SELECT Count(*)",
+          "bbox": [
+            122.16000366210938,
+            285.0630798339844,
+            218.1566619873047,
+            296.4057312011719
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "International=True",
+          "bbox": [
+            122.15962982177734,
+            320.9434509277344,
+            230.15423583984375,
+            332.2861022949219
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "(salary * (10 / 100),\".00\"",
+          "bbox": [
+            122.16001892089844,
+            346.50262451171875,
+            278.14642333984375,
+            357.84527587890625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "OR (salary * 0.1 , 2)",
+          "bbox": [
+            122.16000366210938,
+            370.1843566894531,
+            260.7276916503906,
+            382.61370849609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": " = ",
+          "bbox": [
+            262.6199951171875,
+            433.6830749511719,
+            280.6299133300781,
+            445.0257263183594
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " AND (Province = ",
+          "bbox": [
+            244.6199951171875,
+            445.9830627441406,
+            346.61541748046875,
+            457.3257141113281
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "OR Province = \"Gauteng\"",
+          "bbox": [
+            220.6199951171875,
+            458.2230529785156,
+            358.6092529296875,
+            469.5657043457031
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "WHERE DatePlaced < #' + sDate + ",
+          "bbox": [
+            196.6199951171875,
+            507.3629455566406,
+            388.5999755859375,
+            518.70556640625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "AND PlacedBy  =\"'+ sName +'\" ",
+          "bbox": [
+            157.0800018310547,
+            519.6629638671875,
+            331.0030822753906,
+            531.005615234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "text": "Information Technology P1 \n23 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum  \nCopyright reserved \n \n \n \n \nANNEXURE B  \n \nQUESTION 2: DELPHI – OBJECT-ORIENTED PROGRAMMING  \n \n \nCENTRE NUMBER:……….………..…. \nEXAMINATION NUMBER: ……………………………… \n \nQUESTION 2: DELPHI – MARKING GRID \nQUESTION \nASPECT \nMAX. \nMARKS \nLEARNER'S \nMARKS \n2.1 \n \n \n \n2.1.1 \nDefine attributes for TCity: four private (1) fields, with the \ncorrect type (1) and names (1) \n3 \n \n2.1.2 \nConstructor: name parameter (1) assigns value of parameter \nto cityName field (1) initialises other fields to zero (1) \n       \n \n \n3 \n \n2.1.3 \naverageSalary function: uncommented addDipJob and \naddDegJob functions (1). Method called averageSalary (1) \nwhich returns real (1) containing correct calculation (1) and \nrounded to two decimal places (1)                       \n5 \n \n2.1.4 \ngetCityName function: Correct name and returns String (1), \nCorrect field returned (1)  \n          \n \n \n \n2 \n \n2.1.5 \njobMatch  function: receives one real and one String \nparameter (1) and returns boolean value (1) correct conditions \nfor determining matches (2) and returns true/false correctly (1) \n5 \n \n2.1.6 \ntoString function: adds tabs (1) new lines (1) to existing code \nand appends average salary (1) with heading and tab (1)            \n4 \n \n2.2 \n \n \n \n2.2.1 \n• Declare a single TCity object (2)  \n• Create a new variable for file (1)  \n• Create an counter integer and initialises it to zero (1)  \n• If file does not exist (1)  \n     display message and exit (1)  \n• If file exists then assignfile (1) \n• Read out first line outside of loop into city name variable (1) \n• Call constructor Create of TCity (1) using name as a \nparameter (1)  \n \n• Loop (1) Read line from file for job (1) and salary (1) which \nis converted to a real (1),  \n• Call jobCategory (1) and compare result (1) call appropriate \nmethod (addDegJob/addDipJob) in TCity (1),  \n• Increase counter (1) and display result of processing (1)  \n• Close file outside loop (1)    \n20 \n \n2.2.2 \nCall toString method of TCity object (2) \n2 \n \n \n2.2.3 \n• Read qualification (1) and salary (1) from the keyboard  \n• Call the isMatchCity method in the TCity class (1) with two \ncorrect parameters (1)  \n• Display correct output based on returned Boolean value (1) \n5 \n \n \n \nTOTAL:\n \n49 \n \n \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.2122497558594,
+            36.17158508300781,
+            531.5296020507812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "QUESTION 2: DELPHI – OBJECT-ORIENTED PROGRAMMING  ",
+          "bbox": [
+            53.87950134277344,
+            113.36309051513672,
+            380.1885681152344,
+            125.61676788330078
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "for determining matches (2) and returns true/false correctly (1) ",
+          "bbox": [
+            130.200439453125,
+            374.0914306640625,
+            408.2254333496094,
+            385.2737731933594
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "method (addDegJob/addDipJob) in TCity (1),  ",
+          "bbox": [
+            143.87974548339844,
+            580.913818359375,
+            348.4020080566406,
+            592.0961303710938
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "text": "Information Technology P1 \n24 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum  \nCopyright reserved \n \n \n \n \nANNEXURE C  \n \nQUESTION 3: DELPHI PROGRAMMING \n \n \nCENTRE NUMBER: ……………………….. \nEXAMINATION NUMBER: …….…………………. \n \nQUESTION 3:  DELPHI – MARKING GRID \n QUESTION \nASPECT \nMAX. \nMARKS \nLEARNER'S \nMARKS \n3.1 \n12 marks to evaluate learners and place names \nin Visitors array \n(1) Declare visitors array \n(1) Initialize the counter \n(1) Loop to read through learners array \nGet the following from the string in the given array \n(2) name \n(2) subject  \n(1) mark \n(2) if testing conditions  \n      if true then \n        (1) inc counter \n        (1) assign name to visitors array \n \n \n \n \n \n \n \n \n12 \n \n3.2 \n6 marks for subprogram \n(1) Outer loop  \n(1) Inner loop \n(1) if \nInside if: \n(3) elements correctly swapped  \n \n \n \n6 \n \n3.3 \n4 marks for Display Names \n(1) Sort array (call subprogram) \n(1) Heading \n(1) Loop \n(1) Inside loop: display \n \n \n \n4 \n \n3.4 \n14 marks for Student Numbers \n(1) Sort Array (call subprogram) \n(2) Heading and subheadings \n(1) Loop to iCount \nInside loop: \nGet Consonants: \n    (1) Loop/repeat 3x  \n    (3) Test for consonant \n    (1) capital letters \nGet 3 digit number: \n    (2) generate random value  \n(1) join consonants and number to form single  \n     string \n(2) display name and number neatly \n \n \n \n \n \n \n \n \n14 \n \n \nTOTAL:\n \n36 \n \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.2122497558594,
+            36.17158508300781,
+            531.5296020507812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "    (1) Loop/repeat 3x  ",
+          "bbox": [
+            137.28033447265625,
+            642.0216674804688,
+            245.52223205566406,
+            654.2753295898438
+          ],
+          "font": "ArialMT",
+          "size": 10.979999542236328
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "text": "Information Technology P1 \n25 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum  \nCopyright reserved \n \n \n \n \nANNEXURE D  \n \nQUESTION 1:  JAVA – PROGRAMMING AND DATABASE \n \n \nCENTRE NUMBER: ……………………… \n \nEXAMINATION NUMBER:……….…………………….\n \nQUESTION 1:  JAVA – MARKING GRID \n \nQUESTION \n \nASPECT \nMAX. \nMARKS \nLEARNER'S \nMARKS \n1.1 \nSELECT * 3 FROM tblAgencies3  \nORDER BY NumPrevPlacements 3DESC3 \n4 \n \n1.2 \nSELECT Name, Surname, Salary3 \nFROM tblClients 3 \nWHERE FullTime=False3 AND Salary < 150003 \n4 \n \n1.3 \nSELECT Count(*)3 AS [Count] 3 FROM \ntblAgencies3 WHERE International = True3 \n4 \n \n1.4 \nSELECT Name,Surname,Salary3, \nround3 (salary * (10 / 100),2) 3AS \n[AgentComm] 3 FROM tblClients3 \nOR (salary * 0.1 , 2) \n5 \n \n1.5 \nINSERT INTO tblAgencies 3  VALUES 3 \n('Jobs Unlimited','Western Cape',False,0) 33 \n4 \n \n1.6 \nSELECT Name,Surname,AgencyName,Province 3FROM \ntblAgencies, tblClients3 WHERE \ntblAgencies.AgencyName3 = tblClients.PlacedBy3 \nAND (Province = 'Western Cape'3 OR   Province = \n'Gauteng') \n \n6 \n \n1.7 \nInput Agencyname 3 \nInput Date 3 \nSELECT Name,Surname,DatePlaced3  \nFROM tblClients3  \nWHERE DatePlaced < #\"+date+\"#33 AND PlacedBy \n= '\"+agencyName+\"'\"33 \n \n \n \n8 \n \n \n \nTOTAL: \n \n35 \n \n \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.2122497558594,
+            36.17158508300781,
+            531.5296020507812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "SELECT * ",
+          "bbox": [
+            122.27987670898438,
+            216.3440704345703,
+            181.6685333251953,
+            228.7734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "WHERE FullTime=False",
+          "bbox": [
+            122.27986145019531,
+            267.6438903808594,
+            254.24855041503906,
+            280.0732421875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "SELECT Count(*)",
+          "bbox": [
+            122.27987670898438,
+            281.2640686035156,
+            221.26902770996094,
+            293.69342041015625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": " WHERE International = True",
+          "bbox": [
+            203.33969116210938,
+            293.8043518066406,
+            381.5010070800781,
+            306.23370361328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": " (salary * (10 / 100),2) ",
+          "bbox": [
+            163.7403564453125,
+            319.9636535644531,
+            328.7038269042969,
+            332.39300537109375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": " (salary * 0.1 , 2) ",
+          "bbox": [
+            135.4800262451172,
+            344.68292236328125,
+            267.44873046875,
+            357.1122741699219
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": " = tblClients.PlacedBy",
+          "bbox": [
+            262.739990234375,
+            410.3430480957031,
+            394.7301940917969,
+            421.6856994628906
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "AND (Province = 'Western Cape'",
+          "bbox": [
+            122.2802734375,
+            422.5834655761719,
+            302.26251220703125,
+            433.9261169433594
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " OR   Province = ",
+          "bbox": [
+            310.739990234375,
+            422.58306884765625,
+            412.7353820800781,
+            433.92572021484375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "WHERE DatePlaced < #\"+date+\"#",
+          "bbox": [
+            122.27983856201172,
+            496.7829895019531,
+            313.6392822265625,
+            509.21234130859375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "= '\"+agencyName+\"'\"",
+          "bbox": [
+            122.27983093261719,
+            509.3232727050781,
+            247.6495361328125,
+            521.7526245117188
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.979999542236328
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "text": "Information Technology P1 \n26 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum  \nCopyright reserved \n \n \n \n \nANNEXURE E  \n \nQUESTION 2:  JAVA – OBJECT-ORIENTED PROGRAMMING   \n \n \nCENTRE NUMBER:……….………..…. \nEXAMINATION NUMBER: ……………………………… \n \nQUESTION 2:  JAVA – MARKING GRID \nQUESTION \nASPECT \nMAX. \nMARKS \nLEARNER’S \nMARKS \n2.1 \n \n \n \n2.1.1 \nDefine attributes for City: four private (1) fields, with the \ncorrect type (1) and names (1) \n3 \n \n2.1.2 \nConstructor: name parameter (1) assigns value of parameter \nto cityName field (1) initialises other fields to zero (1) \n       \n \n \n3 \n \n2.1.3 \naverageSalary method: uncommented addDipJob and \naddDegJob methods (1). Method called averageSalary (1) \nwhich returns double (1) containing correct calculation (1) and \nrounded to two decimal places (1)                       \n5 \n \n2.1.4 \ngetCityName method: Correct name and returns String (1), \nCorrect field returned (1)  \n          \n \n \n \n2 \n \n2.1.5 \njobMatch  method: receives one double and one String \nparameter (1) and returns boolean (1) correct conditions for \ndetermining matches (2) and returns true/false correctly (1) \n5 \n \n2.1.6 \ntoString method: adds tabs (1) new lines (1) to existing code \nand appends average salary (1) with heading and tab (1)            \n4 \n \n2.2 \n \n \n \n2.2.1 \n• Declare a single City object (2)  \n• Creating a new File (1)  \n• Create an counter integer and initialises it to zero (1)  \n• If file does not exist (1)  \n     display message and exit (1)  \n• If file exists then create new Scanner (1)  \n• Read out first line outside of loop into city name variable (1) \n• Call constructor City (1) using name as a parameter (1)  \n \n• Loop to read from file (1)  \n• Read line from file for job (1) and salary (1) which is \nconverted to a double (1),  \n• Call jobCategory (1) and compare result (1) call appropriate \nmethod (addDegJob/addDipJob) in City (1),  \n• Increase counter (1) and display result of processing (1)  \n• Close file outside loop (1)    \n20 \n \n2.2.2 \nCall toString method of City object (2) \n2 \n \n \n2.2.3 \n• Read qualification (1) and salary (1) from keyboard \n• Call the isMatchCity method in the City class (1) with two \ncorrect parameters (1)  \n• Display the correct output based on returned Boolean (1) \n5 \n \n \n \nTOTAL:\n \n49 \n \n \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.2122497558594,
+            36.17158508300781,
+            531.5296020507812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "QUESTION 2:  JAVA – OBJECT-ORIENTED PROGRAMMING   ",
+          "bbox": [
+            53.8804931640625,
+            111.08312225341797,
+            380.9340515136719,
+            123.33679962158203
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "determining matches (2) and returns true/false correctly (1) ",
+          "bbox": [
+            130.200439453125,
+            371.7513427734375,
+            393.64312744140625,
+            382.93365478515625
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "method (addDegJob/addDipJob) in City (1),  ",
+          "bbox": [
+            143.87974548339844,
+            579.2943115234375,
+            342.31585693359375,
+            590.4766235351562
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "text": "Information Technology P1 \n27 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum  \nCopyright reserved \n \n \nANNEXURE F  \n \nQUESTION 3: JAVA PROGRAMMING \n \n \nCENTRE NUMBER: ……………………….. \nEXAMINATION NUMBER: …….…………………. \n \nQUESTION 3:  JAVA – MARKING GRID \n QUESTION \nASPECT \nMAX. \nMARKS \nLEARNER'S \nMARKS \n3.1 \n12 marks to evaluate learners and place names \nin Visitors array \n(1) Declare visitors array \n(1) Initialize the counter \n(1) Loop to read through learners array  \nGet the following from the string in the given array \n(2) name \n(2) subject  \n(1) mark \n(2) if testing conditions  \n      if true then \n        (1) inc counter \n        (1) assign name to visitors array \n \n \n \n \n \n \n \n \n12 \n \n3.2 \n6 marks for subprogram \n(1) Outer loop  \n(1) Inner loop \n(1) if \nInside if: \n(3) elements correctly swapped \n \n \n \n6 \n \n3.3 \n4 marks for Display Names \n(1) Sort array (call method) \n(1) Heading \n(1) Loop \n(1) Inside loop: display \n \n \n4 \n \n3.4 \n14 marks for Student Numbers \n(1) Sort Array (call method) \n(2) Heading and subheadings \n(1) Loop to iCount \nInside loop: \nGet Consonants: \n    (1) Loop/repeat 3x  \n    (3) Test for consonant \n    (1) capital letters \nGet 3 digit number: \n      (2) generate random value  \n(1) join consonants and number to form single   \n      string \n(2) display name and number neatly \n \n \n \n \n \n \n \n14 \n \n \nTOTAL:\n \n36 \n \n \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.2122497558594,
+            36.17158508300781,
+            531.5296020507812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "    (1) Loop/repeat 3x  ",
+          "bbox": [
+            137.28033447265625,
+            630.562744140625,
+            245.52223205566406,
+            642.81640625
+          ],
+          "font": "ArialMT",
+          "size": 10.979999542236328
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

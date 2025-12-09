@@ -1,0 +1,1296 @@
+{
+  "file": "information-technology\\grade-12\\2022\\2022_P2_QP_Eng.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": " \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nMARKS:  180 \n \nTIME:  3 hours \n \n \n \n \n \n \n \nThis question paper consists of 16 pages and a separate 2-page answer sheet. \n \n \n \nCopyright reserved \n \nPlease turn over \nINFORMATION TECHNOLOGY P2 \n \nNOVEMBER 2009 \nNATIONAL \nSENIOR CERTIFICATE\nGRADE 12 \n",
+      "math_regions": [
+        {
+          "text": "This question paper consists of 16 pages and a separate 2-page answer sheet. ",
+          "bbox": [
+            69.0,
+            639.5997314453125,
+            519.7918701171875,
+            652.99169921875
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Information Technology/P2 \n2 \nDoE/November 2009 \n \nNSC \nCopyright reserved \n \nPlease turn over \n \n \nINSTRUCTIONS AND INFORMATION \n \n \n1. \nThis question paper consists of SIX questions subdivided as follows: \n   \nSECTION A:  Multiple-choice questions  \n \n \n \n (10) \nSECTION B:  Hardware and software \n(54) \nSECTION C:  Applications and implications \n(20) \nSECTION D:  Programming and development of software \n(48) \nSECTION E:  Integrated scenario  \n \n \n \n \n (48) \n \n \n2. \nRead ALL the questions carefully.   \n  \n \n3. \nAnswer ALL the questions. \n \n \n4. \nNumber the answers correctly according to the numbering system used in this \nquestion paper. \n \n \n5. \nWrite neatly and legibly. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.2161865234375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3955078125,
+            36.17158508300781,
+            538.5474853515625,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "SECTION A:  Multiple-choice questions  ",
+          "bbox": [
+            101.81999969482422,
+            142.0196990966797,
+            321.284423828125,
+            155.4116973876953
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Information Technology/P2 \n3 \nDoE/November 2009 \n \nNSC \nCopyright reserved \n \nPlease turn over \n \n \nSECTION A:  MULTIPLE-CHOICE QUESTIONS  \n  \n \nQUESTION 1  \n  \n \nVarious options are provided as possible answers to the following questions.  Choose \nthe answer and write only the letter (A – D) next to the question number (1.1 – 1.10) in \nthe ANSWER BOOK. \n  \n \n1.1 \nThe best way to have continuous Internet access when you are very mobile \n(moving from one place to another frequently) is to use a ... \n \n \n \nA \nfibre-optic cable. \n \n \nB \n3G card/adapter. \n \n \nC \nnetwork card. \n \n \nD \nsatellite dish. \n(1) \n \n1.2 \nMost users prefer this way of interacting with their computers: \n \n \n \nA \nGUI \n \n \nB \nCLI \n \n \nC \npunch cards \n \n \nD \nTeletext \n(1) \n \n1.3 \nThe preferred method of physically carrying large amounts of data around for \ndaily use, is using a(n) … \n \n \n \nA \nfloppy disk. \n \n \nB \nmagnetic tape. \n \n \nC \nCD-ROM. \n \n \nD \nexternal hard drive. \n(1) \n \n1.4 \nThe recommended way to connect a cellphone to other devices (such as \nhands-free kits/photo kiosks/other cellphones) is … \n \n \n \nA \ninfrared. \n \n \nB \n802.11g wireless. \n \n \nC \nBluetooth. \n \n \nD \na USB cable. \n(1) \n \n1.5 \nThe performance (speed) of your computer may be improved by adding ...  \n \n \n \nA \nmore RAM. \n \n \nB \nmore hard drive space. \n \n \nC \nan Internet connection. \n \n \nD \nan optical drive. \n(1) \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.2161865234375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3955078125,
+            36.17158508300781,
+            538.5474853515625,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "SECTION A:  MULTIPLE-CHOICE QUESTIONS",
+          "bbox": [
+            53.880001068115234,
+            86.87968444824219,
+            314.6135559082031,
+            100.27168273925781
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "fibre-optic cable. ",
+          "bbox": [
+            158.48500061035156,
+            238.6196746826172,
+            249.8181610107422,
+            252.0116729736328
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "3G card/adapter. ",
+          "bbox": [
+            158.48739624023438,
+            252.4197235107422,
+            251.8798065185547,
+            265.8117370605469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "CD-ROM. ",
+          "bbox": [
+            158.48500061035156,
+            473.2197265625,
+            214.45179748535156,
+            486.6117248535156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "hands-free kits/photo kiosks/other cellphones) is … ",
+          "bbox": [
+            101.8153076171875,
+            528.419677734375,
+            376.7390441894531,
+            541.8116455078125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Information Technology/P2 \n4 \nDoE/November 2009 \n \nNSC \nCopyright reserved \n \nPlease turn over \n \n \n1.6 \nThe method of processing where the processor is able to read new \ninstructions from memory before the instruction that is busy being processed \nis completely processed, is known as … \n \n \n \nA \ncaching. \n \n \nB \nhyperthreading. \n \n \nC \npipelining. \n \n \nD \nRAID. \n(1) \n \n1.7 \nThe most popular LAN communication standard used today is … \n \n \n \nA \nEthernet. \n \n \nB \nWAP. \n \n \nC \nADSL. \n \n \nD \nURL.   \n(1) \n \n1.8 \nThe connection on the motherboard between the CPU and the RAM is known \nas the … \n \n \n \nA \nCLI. \n \n \nB \nPCI. \n \n \nC \nUSB. \n \n \nD \nFSB. \n(1) \n \n1.9 \nWhen a device is 'hot-pluggable' it … \n \n \n \nA \nmeans that the computer must be switched off before the device \ncan be connected/disconnected. \n \n \nB \nmeans that the device gets hot and needs a heat sink and cooling \nfan. \n \n \nC \ncan be connected/disconnected even when the computer is \nswitched on. \n \n \nD \ncan only be used in cooled/air-conditioned environments. \n(1) \n \n1.10 \nAnti-virus software … \n \n \n \nA \nneeds to be updated regularly in order to ensure protection from \nnewly created viruses. \n \n \nB \nneeds to be installed only when your computer is networked. \n \n \nC \nworks best when you have multiple anti-virus programs from \ndifferent companies installed on your computer. \n \n \nD \nneeds to be installed once you have detected a virus on your \ncomputer. \n \n(1) \n \nTOTAL SECTION A:\n 10 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.2161865234375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3955078125,
+            36.17158508300781,
+            538.5474853515625,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "When a device is 'hot-pluggable' it … ",
+          "bbox": [
+            101.81520080566406,
+            418.01971435546875,
+            301.9031677246094,
+            431.4117126464844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "can be connected/disconnected. ",
+          "bbox": [
+            158.46229553222656,
+            459.4197082519531,
+            333.8470764160156,
+            472.81170654296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "can be connected/disconnected even when the computer is ",
+          "bbox": [
+            158.48269653320312,
+            500.8197021484375,
+            519.5172119140625,
+            514.211669921875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "can only be used in cooled/air-conditioned environments. ",
+          "bbox": [
+            158.4875030517578,
+            528.419677734375,
+            464.730224609375,
+            541.8116455078125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Anti-virus software … ",
+          "bbox": [
+            101.8292007446289,
+            556.0197143554688,
+            219.21917724609375,
+            569.4116821289062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "works best when you have multiple anti-virus programs from ",
+          "bbox": [
+            158.4864959716797,
+            625.0197143554688,
+            519.5132446289062,
+            638.4116821289062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Information Technology/P2 \n5 \nDoE/November 2009 \n \nNSC \nCopyright reserved \n \nPlease turn over \n \n \nSCENARIO \n \nIn 2010 South Africa will be proud to be the first African country to host the FIFA \nSoccer World Cup. This year has seen many South Africans working hard to prepare \nfor the thousands of spectators who will come to watch the games. The hospitality and \ntransport sectors have had to rethink their strategies in order to improve service \ndelivery. In most of these sectors, IT has been used to make their services more \neffective and efficient and will play a significant role in South Africa successfully \nhosting the event. \n  \n \nSECTION B:  HARDWARE AND SOFTWARE \n \nQUESTION 2:  HARDWARE AND SOFTWARE \n  \n \nPhumzile is the co-owner of a Bed and Breakfast (B&B). She has decided to open a \n'cyber centre' with 30 computers for the people who will be staying in the B&B.  She \nrealises that most of the other B&Bs in the area will not be able to provide the tourists \nwith the computers and communication facilities that they need.   \n \nListed below are two quotations she has been given for the computers for the centre. \nShe needs you to help her understand the quotations and make a choice. \n  \n \nCOMPUTER A \nCOMPUTER B \n \nCPU – 2.4 GHz (4 MB cache) Quad Core \nRAM – 2 GB DDR2 \nHDD – 200 GB \nMotherboard with a clock speed of  \n100 MHz \n \nGigabit (1 Gbps) network card \nDVD Writer \nNVidia GForce graphics card (512 MB \nVRAM) \n15'' LCD monitor \n \nWindows Vista \nInternet Explorer \nMicrosoft Office \nSkype (VoIP Software) \nGoogle Maps  \nGoogle Earth \nMicrosoft Outlook (e-mail program) \n \nR13 795 \nCPU – 2.8 GHz (1 MB cache) Dual Core \nRAM – 2 GB DDR2 \nHDD – 250 GB \nMotherboard with a clock speed of  \n100 MHz \n \n802.11 g (50 Mbps) wireless network \nadapter \nBlu-Ray drive \nIntegrated graphics (32 MB VRAM) \n17'' LCD monitor \n \nUbuntu Linux \nMozilla Firefox \nOpenOffice \nSkype (VoIP Software) \nGoogle Maps \nGoogle Earth \nThunderbird (e-mail program) \n \nR7 995 \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.2161865234375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3955078125,
+            36.17158508300781,
+            538.5474853515625,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Phumzile is the co-owner of a Bed and Breakfast (B&B). She has decided to open a ",
+          "bbox": [
+            53.880001068115234,
+            283.01971435546875,
+            519.5994262695312,
+            296.4117126464844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "realises that most of the other B&Bs in the area will not be able to provide the tourists ",
+          "bbox": [
+            53.8800048828125,
+            310.61968994140625,
+            519.6334838867188,
+            324.0116882324219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Microsoft Outlook (e-mail program) ",
+          "bbox": [
+            53.880001068115234,
+            658.5596923828125,
+            242.5979766845703,
+            671.95166015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Blu-Ray drive ",
+          "bbox": [
+            293.1600036621094,
+            520.6197509765625,
+            368.4768981933594,
+            534.01171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Thunderbird (e-mail program) ",
+          "bbox": [
+            293.1600036621094,
+            658.5596923828125,
+            453.2138366699219,
+            671.95166015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Information Technology/P2 \n6 \nDoE/November 2009 \n \nNSC \nCopyright reserved \n \nPlease turn over \n \n \n2.1 \nThe first thing she looks at is the CPU of each computer, because she knows \nthat this is where the work gets done. \n \n \n \n \n2.1.1 \nName TWO leading manufacturers of CPUs. \n(2) \n \n \n2.1.2 \nComputer A is described as 'Quad Core' and Computer B as 'Dual \nCore'.  Briefly explain what each of these two terms means. \n \n(2) \n \n \n2.1.3 \nBoth quotations give the CPU speed of the computers as being \nmuch greater than the clock speed of the motherboard (which is \nonly 100 MHz).  \n \n \n \n \n \n(a) \n \n \n(b) \n \n \n(c) \n \nBriefly explain how it is possible that the CPU can work at a \ngreater speed than the motherboard. \n \nWhat is the name of the technique used in QUESTION 2.1.3 \n(a)? \n \nGive an example of how the improved speed of the CPU is \ncalculated using data from any ONE of the two given \nquotations. \n \n(1) \n \n \n(1) \n \n \n \n(2) \n \n \n2.1.4 \nThe two CPUs have different amounts of cache memory. What is \ncache memory?  (You are only required to define the concept.) \n \n(3) \n \n \n2.1.5 \nEach CPU has an instruction set which can have an influence on its \nperformance. What is an instruction set of a processor? \n \n(2) \n \n \n2.1.6 \nOne of the other ways of improving the performance of CPUs is to \nreduce the size of its components (make the parts of the CPU \nsmaller).  Explain TWO ways in which making the components \nsmaller can improve the performance of a computer.  \n \n \n \n(2) \n \n \n2.1.7 \nPhumzile says she has always been curious about how a CPU \nactually works. Explain the process to her by naming the stages of \nthe machine cycle and briefly explain what happens during each \nstage. \n \n \n \n(8) \n \n2.2 \nBoth computers have DDR2 memory. DDR refers to ''Double Data Rate''.   \n \n \n \n2.2.1 \nWhich specific aspect of the performance of a computer will be \nimproved by using DDR memory? Motivate your answer. \n \n(2) \n \n \n2.2.2 \nBriefly explain how DDR works.  \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.2161865234375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3955078125,
+            36.17158508300781,
+            538.5474853515625,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Information Technology/P2 \n7 \nDoE/November 2009 \n \nNSC \nCopyright reserved \n \nPlease turn over \n \n \n2.3 \nPhumzile expects that some of her customers will want to play games on the \ncomputers.  Advise her on which computer (according to the quotations) \nwould be best for games and why. \n \n \n(2) \n \n2.4 \nThe computers have a significant difference in price because of the difference \nin the hardware and software. What is it about the software that may cause \nthis price difference?  \n \n \n(2) \n \n2.5 \nThe operating systems of both computers support multitasking and \nmultithreading. \n \n \n \n2.5.1 \n \n \n2.5.2 \n \n2.5.3 \nWhat does it mean when an operating system allows a computer to \nmultitask? \n \nExplain what multithreading means.  \n \nGive a practical example of multithreading taking place when using \na computer. \n \n(2) \n \n(3) \n \n \n(1) \n \n2.6 \nPhumzile expects that some of the customers will want to use the computers \nfor communication. This means that networking and communication utilities \nwill be important. \n \n \n \n2.6.1 \nOn both quotations Skype has been listed as VoIP software.  \n \n \n \n \n(a) \n \n(b) \n \n(c) \nWhat does the acronym VoIP stand for? \n \nWhat does VoIP allow the user to do? \n \nHow (and why) would VoIP benefit Phumzile's customers? \n(1) \n \n(1) \n \n(2) \n \n \n2.6.2 \nWhat software does Computer B use to browse the Internet? \n(1) \n \n2.7 \nA statement has been made indicating that both Windows and Linux support \nplug-and-play and will therefore not need any drivers.  \n \n \n \n2.7.1 \nExplain why this statement is incorrect. \n(1) \n \n \n2.7.2 \nIn the context of computing, briefly explain what a driver does. \n(3) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.2161865234375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3955078125,
+            36.17158508300781,
+            538.5474853515625,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "plug-and-play and will therefore not need any drivers.  ",
+          "bbox": [
+            100.68339538574219,
+            556.0197143554688,
+            390.2853088378906,
+            569.4116821289062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Information Technology/P2 \n8 \nDoE/November 2009 \n \nNSC \nCopyright reserved \n \nPlease turn over \n \n \n2.8 \nPhumzile says that she often sees her computer slowing down when she has \nmany programs open and the hard drive light shows that the hard drive is \nworking all the time. You tell her that the operating system uses virtual \nmemory and that thrashing is probably taking place on her computer. \n \n \n \n2.8.1 \nWhat is virtual memory? \n(3) \n \n \n2.8.2 \nExplain what happens when thrashing takes place. \n(2) \n \n \n2.8.3 \nSuggest the only real solution to thrashing.  \n(1) \n \n2.9 \nPhumzile says that she often continues working on her computer while she is \nprinting very large documents. You tell her that spooling has taken place. \nBriefly explain what spooling is. \n \n \n(2) \n \nTOTAL SECTION B:\n 54 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.2161865234375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3955078125,
+            36.17158508300781,
+            538.5474853515625,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Information Technology/P2 \n9 \nDoE/November 2009 \n \nNSC \nCopyright reserved \n \nPlease turn over \n \n \nSECTION C:  APPLICATIONS AND IMPLICATIONS  \n  \n \nQUESTION 3:  e-COMMUNICATION \n  \n \nPhumzile says that before you talk about setting up the network, she wants to make \nsure that she clearly understands what e-communication is about.   \n \nAnswer the following questions to help her understand some of the do's and don'ts in \ne-communication: \n \n \n \n3.1 \n''Do not send spam to people.''  Define the term spam. \n(2) \n \n3.2 \n''Don't believe everything you read on the Internet.''  State THREE guidelines \nto follow in an effort to verify the validity of information found on the Web. \n \n(3) \n \n3.3 \nPhishing poses a serious threat to e-communication. Give an example of a \nphishing e-mail and describe what it attempts to do. \n \n(3) \n \n3.4 \nPhumzile has to convince potential stakeholders that Information and \nCommunications Technology (ICT) is a good investment in terms of making \nthe world a better place. List TWO arguments that she can raise in order to \nsupport this point of view.  \n \n \n \n(2) \n[10] \n \nQUESTION 4:  SOCIAL AND ETHICAL ISSUES  \n  \n \n4.1 \nPhumzile has complained to the seller of Computer A about the price.  The \nseller has offered to reduce the price by R6 000 if she is prepared to receive \nthe computer with the software already installed but without the original CDs \nand manuals for the software.  Do you think she should accept this offer? \nSubstantiate your answer. \n \n \n \n(2) \n \n4.2 \nPhumzile is concerned about some of her customers and their children who \nmay spend too much time in front of the computers at her cyber centre. This \nmay have an adverse effect on them.  State TWO ways in which spending too \nmuch time in front of a computer can adversely affect one's health. \n \n \n \n(2) \n \n4.3 \nPhumzile wants to be able to assist her customers to socialise during the \nSoccer World Cup by using e-communication facilities.  List TWO forms of \ne-communication that soccer fans most probably will use to discuss soccer \nresults and/or the performance of the players.  Write ONE sentence about \neach to explain the usage thereof.  \n  \n \n \n \n(4) \n \n4.4 \nSuggest TWO ways in which Phumzile could use the cyber centre to the \nbenefit of her community after the Soccer World Cup. \n \n(2) \n[10] \n \nTOTAL SECTION C:\n 20 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.2161865234375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3955078125,
+            36.17158508300781,
+            538.5474853515625,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "QUESTION 3:  e-COMMUNICATION ",
+          "bbox": [
+            53.880001068115234,
+            114.47972106933594,
+            255.96719360351562,
+            127.87171936035156
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "sure that she clearly understands what e-communication is about.   ",
+          "bbox": [
+            53.87998962402344,
+            155.81968688964844,
+            412.9370422363281,
+            169.21168518066406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "e-communication: ",
+          "bbox": [
+            53.8800048828125,
+            197.21971130371094,
+            151.86961364746094,
+            210.61170959472656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Phishing poses a serious threat to e-communication. Give an example of a ",
+          "bbox": [
+            101.8113021850586,
+            293.8197021484375,
+            519.5026245117188,
+            307.2117004394531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "phishing e-mail and describe what it attempts to do. ",
+          "bbox": [
+            101.82330322265625,
+            307.61968994140625,
+            378.7448425292969,
+            321.0116882324219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Soccer World Cup by using e-communication facilities.  List TWO forms of ",
+          "bbox": [
+            101.81619262695312,
+            611.2197265625,
+            519.5808715820312,
+            624.6116943359375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "e-communication that soccer fans most probably will use to discuss soccer ",
+          "bbox": [
+            101.81619262695312,
+            625.0197143554688,
+            519.5,
+            638.4116821289062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "results and/or the performance of the players.  Write ONE sentence about ",
+          "bbox": [
+            101.81619262695312,
+            638.7597045898438,
+            519.4818725585938,
+            652.1516723632812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Information Technology/P2 \n10 \nDoE/November 2009 \n \nNSC \nCopyright reserved \n \nPlease turn over \n \n \nSECTION D:  PROGRAMMING AND SOFTWARE DEVELOPMENT  \n  \n \nQUESTION 5:  ALGORITHMS AND PLANNING \n  \n \nPhumzile wants you to be part of a team of programmers asked to develop software \nthat will be used to help manage the administrative side of the business at the guest \nhouse. \n  \n \n5.1 \nThe software must, amongst other things, assist in handling queries.  To be \nable to provide consistent answers to queries, the data has to be valid and \nreliable. \n \n \n \n \n5.1.1 \nThe ID numbers of guests will normally be entered from the \nkeyboard. Briefly discuss THREE tests that can be done using \nprogramming code to ensure that the date-of-birth section of the \nID number (the first 6 digits) is valid. \n \n \n \n(3) \n \n \n5.1.2 \nInput, such as the date-of-birth section of the ID number, can still \nbe entered incorrectly even though programming code is in place, \nto check for the validity of the input from the user.  \n \n \n \n \n(a) \n \n(b) \n \n \nGive ONE example to confirm the above statement. \n \nBriefly describe TWO strategies that can be followed to try to \nreduce the number of undetected input errors as far as \npossible. \n(1) \n \n \n \n(2) \n \n5.2 \nA new text file is created daily with the names and the times of arrival of the \nguests in order to be able to answer queries. \n \nThe format of the contents of the text file is as follows: \n \n• \nThe first line contains the date on which the file was created.  \n \n• \nEach of the lines thereafter has the following format: \n \n \n- \nName of the guest#time of arrival \n \nExample of the contents of the text file: \n \n \n \n \n \n \n \n \n \n12/10/2009 \nPeter#10:15 \nSam#14:40 \nJoe#08:00 \nand so on … \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.2161865234375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.38543701171875,
+            36.17158508300781,
+            538.5374145507812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "programming code to ensure that the date-of-birth section of the ",
+          "bbox": [
+            158.46463012695312,
+            283.01971435546875,
+            519.4650268554688,
+            296.4117126464844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Input, such as the date-of-birth section of the ID number, can still ",
+          "bbox": [
+            158.4593963623047,
+            324.4197082519531,
+            519.53564453125,
+            337.81170654296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            124.74240112304688,
+            588.23974609375,
+            132.07200622558594,
+            601.6317138671875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "12/10/2009 ",
+          "bbox": [
+            340.3800048828125,
+            632.5556640625,
+            419.56793212890625,
+            646.1396484375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Information Technology/P2 \n11 \nDoE/November 2009 \n \nNSC \nCopyright reserved \n \nPlease turn over \n \n \n \nOne of the queries is from the kitchen staff who need to know how many \npeople will have lunch and how many will have dinner.  They need a list of \nnames for lunch and another for dinner.  Lunch is served at 13:00 and dinner \nis served at 19:00.   \n \nThe lists are closed at least one hour before each meal.  The names of guests \nwho arrive at least one hour before lunch are added to both the lunch and \ndinner lists.  The names of guests who arrive after the lunch list has been \nclosed and up to one hour before dinner, will be added to the dinner list only. \n \n \n \nThe following algorithm has been created in an attempt to compile the lunch \nand dinner lists. The following words in the algorithm will be used as variables \nin the program: oneLine, name, time, date.  \n \n1. Open the file \n2. Read the first line and assign to date \n3. Repeat until end of file  \n4.  \nRead the next line and assign to oneLine \n5.  \nGet the position of the # in oneLine \n6.  \nExtract the name from oneLine \n7.  \nExtract the time from oneLine \n8.  \nIf the time is less than or equal to 12:00  \n9.  \n \nadd name to lunch list \n10.  \n \nadd name to dinner list \n11.  \nIf the time is less than or equal to 18:00  \n12.  \n \nadd name to dinner list \n \n13. End of loop \n14. Close the file \n \n \n \nThe given algorithm results in a logical error when programmed and \nexecuted. \n  \n \n \n5.2.1 \nComplete the trace table in ANSWER SHEET A to identify the \nlogical error in the given algorithm.  Write your examination number \nand centre number in the spaces provided on ANSWER SHEET A \nand hand it in with your ANSWER BOOK.  Use the following test \ndata:  \n \n12/10/2009 \nPeter#10:15 \nSam#14:40 \nJoe#08:00   \n \n \n \n \n \n \n \n \n \n(6) \n \n \n5.2.2 \nIdentify the statement in the algorithm that causes the logical error \nand rewrite the statement correctly. \n \n(3) \n \n \n5.2.3 \nExplain the difference between a runtime error and a logical error in \na program.  \n \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.2161865234375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.38543701171875,
+            36.17158508300781,
+            538.5374145507812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "12/10/2009 ",
+          "bbox": [
+            157.86000061035156,
+            611.2197265625,
+            221.2439727783203,
+            624.6116943359375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Information Technology/P2 \n12 \nDoE/November 2009 \n \nNSC \nCopyright reserved \n \nPlease turn over \n \n \n5.3 \nStudy the following class diagram representing a Guest object. \n \nNOTE:  A minus (-) indicates a private declaration and a plus (+) indicates a \n \npublic declaration. \n \nGUEST \nFIELDS \nMETHODS \n-  fID:String \n- \nfName:String \n- \nfNumDays:byte \n- \nfFullyPaid:boolean \n- \nfAmountToPay:double \n \n+   constructor (ID, name) \n+ getID():String \n+ getName():String \n+ getAmountToPay():double \n+ calcAmount(tariffPerDay) \n- \nsetNumDays (days) \n \n \n \n \n \n5.3.1 \n(a) What is the purpose of the constructor method of a class? \n \n(b) \nIs it acceptable for a class not to contain a user-defined \n \nconstructor? \nSubstantiate \nyour \nanswer \nwith \na \nbrief \n \nexplanation. \n(2) \n \n \n \n(2) \n \n \n5.3.2 \nThe set method (mutator) has been defined as a private method. \n \n \n \n \n(a) \n \n(b) \n \n(c) \nDo you think that this method should be defined as private? \n \nSubstantiate your answer to QUESTION 5.3.2(a). \n \nWrite a pseudocode statement that would typically be the \ncontent of the setNumDays method. Use the information in the \ngiven class diagram. \n(1) \n \n(2) \n \n \n \n(2) \n \n5.4 \nPhumzile specifically requested that the software must be user-friendly. \n \n \n \n \n5.4.1 \nState THREE guidelines that should be considered when \ndesigning software, that will make navigation (for example, moving \nfrom one screen to the next or choosing the correct options from a \nmenu) easier for the user. \n \n \n \n(3) \n \n \n5.4.2 \nGood programming principles must be applied when programming \nthe requested software. \n \n \n \n \n(a) \n \n \n \n(b) \nOne of the good programming principles is modular \nprogramming. \nName \nTWO \nadvantages \nof \nmodular \nprogramming. \n \nName any TWO other good programming principles that \nshould be considered when programming. \n \n \n(2) \n \n \n(2) \n \n \n5.4.3 \nRuntime errors will result in the display of error messages.  State \nTHREE guidelines in constructing user-friendly and useful error \nmessages. \n \n \n(3) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.2161865234375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.38543701171875,
+            36.17158508300781,
+            538.5374145507812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "NOTE:  A minus (-) indicates a private declaration and a plus (+) indicates a ",
+          "bbox": [
+            101.81999969482422,
+            114.41972351074219,
+            519.6070556640625,
+            127.81172180175781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            107.94000244140625,
+            187.0677032470703,
+            111.93600463867188,
+            200.35169982910156
+          ],
+          "font": "TimesNewRomanPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            107.94000244140625,
+            200.86769104003906,
+            111.93600463867188,
+            214.1516876220703
+          ],
+          "font": "TimesNewRomanPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            107.94000244140625,
+            214.6676788330078,
+            111.93600463867188,
+            227.95167541503906
+          ],
+          "font": "TimesNewRomanPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            107.94000244140625,
+            228.4677276611328,
+            111.93600463867188,
+            241.75172424316406
+          ],
+          "font": "TimesNewRomanPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            107.94000244140625,
+            242.26771545410156,
+            111.93600463867188,
+            255.5517120361328
+          ],
+          "font": "TimesNewRomanPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "+   constructor (ID, name) ",
+          "bbox": [
+            272.3999938964844,
+            186.8997039794922,
+            412.5669860839844,
+            200.2917022705078
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+ getID():String ",
+          "bbox": [
+            272.3999938964844,
+            200.69969177246094,
+            365.078369140625,
+            214.09169006347656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+ getName():String ",
+          "bbox": [
+            272.3999938964844,
+            214.4996795654297,
+            385.0621643066406,
+            227.8916778564453
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+ getAmountToPay():double ",
+          "bbox": [
+            272.3999938964844,
+            228.2997283935547,
+            433.70391845703125,
+            241.6917266845703
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+ calcAmount(tariffPerDay) ",
+          "bbox": [
+            272.3999938964844,
+            242.09971618652344,
+            427.78411865234375,
+            255.49171447753906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            272.2799987792969,
+            256.0677185058594,
+            276.2760009765625,
+            269.3517150878906
+          ],
+          "font": "TimesNewRomanPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "Is it acceptable for a class not to contain a user-defined ",
+          "bbox": [
+            188.52841186523438,
+            324.1197204589844,
+            519.5240478515625,
+            337.51171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Phumzile specifically requested that the software must be user-friendly. ",
+          "bbox": [
+            101.81520080566406,
+            510.419677734375,
+            483.21612548828125,
+            523.8116455078125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "THREE guidelines in constructing user-friendly and useful error ",
+          "bbox": [
+            158.46517944335938,
+            749.57958984375,
+            519.5552368164062,
+            762.9715576171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Information Technology/P2 \n13 \nDoE/November 2009 \n \nNSC \nCopyright reserved \n \nPlease turn over \n \n \n5.5 \nThe table below has been designed to manage information of cleaners and \nthe rooms at the guest house for which they are responsible. Each cleaner is \nresponsible for a number of rooms at the guest house. \n \n \n \n \n \nFIGURE 5.1 \n \n \n5.5.1 \nIt has been suggested that all the fields in the given table \n(FIGURE 5.1) should not be only text-type fields. For each of the \ndata types below, name a field from the table that should be of that \ndata type: \n \n \n \n \n \n \n(a) \n \n(b) \n \n(c) \nNumber \n \nBoolean \n \nDate/Time \n(1) \n \n(1) \n \n(1) \n \n \n5.5.2 \nThe table in FIGURE 5.1 contains information on two separate \ngroups or categories of data, viz. tblRooms and tblCleaners and \nshould therefore be normalised.  Using the following diagram, show \nhow you can normalise the data in the given table (FIGURE 5.1) \ninto Second Normalised Form (2NF).   \n \n \n \n \n \n \n \n \n \n \n \nIndicate the following on the diagram: \n \n \n \n \n(a) \n \n(b) \n \n(c) \n \n \n \n(d) \nThe fields that each of the new tables will contain \n \nThe primary key of each table \n \nThe foreign key and the table that will contain the foreign key \nneeded to establish a one-to-many relationship/link between \nthe tables \n \ntblCleaners \ntblRooms \n(4) \n \n(2) \n \n \n \n(2) \n \n(1) \nThe one-to-many relationship between the tables \n \n 48 \nTOTAL SECTION D:\n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.2161865234375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.38543701171875,
+            36.17158508300781,
+            538.5374145507812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "(FIGURE 5.1) should not be only text-type fields. For each of the ",
+          "bbox": [
+            158.4654083251953,
+            271.85968017578125,
+            519.5547485351562,
+            285.2516784667969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Date/Time ",
+          "bbox": [
+            183.1199951171875,
+            382.19970703125,
+            241.75680541992188,
+            395.5917053222656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "needed to establish a one-to-many relationship/link between ",
+          "bbox": [
+            183.05999755859375,
+            685.6197509765625,
+            519.77490234375,
+            699.01171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "The one-to-many relationship between the tables ",
+          "bbox": [
+            183.05999755859375,
+            727.0197143554688,
+            446.45062255859375,
+            740.4116821289062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Information Technology/P2 \n14 \nDoE/November 2009 \n \nNSC \nCopyright reserved \n \nPlease turn over \n \n \nSECTION E:  INTEGRATED SCENARIO  \n  \n \nQUESTION  6 \n  \n \nThe AmaNdlovhu Company plans to provide various services to members of the  \nmedia during the Soccer World Cup.  They will provide transport, hotel bookings and \ncommunications facilities to journalists, photographers and TV reporters.  They plan to \nhave a media-friendly press room at each of the 2010 soccer stadiums around the \ncountry.  You have been called in as a consultant to examine, comment on and give \nadvice on their plans. \n  \n \n6.1 \nEach press room will need to accommodate up to 30 people at a time and will \nneed to provide Internet connectivity.  AmaNdlovhu has to decide on the type \nof Internet connection they want to establish in each press room.  Some of the \noptions being considered are ADSL, 3G and iBurst. \n \n \n \n6.1.1 \nIndicate the type of communication media used by each of the \nfollowing THREE types of Internet connections: \n \n \n \n \n(a) \n \n(b) \n \n(c) \nADSL \n \n3G  \n \niBurst   \n(1) \n \n(1) \n \n(1) \n \n \n6.1.2 \nThe different needs of the media people will play a role in deciding \non the type of Internet connection to be used. \n \n \n \n \n(a) \n \n \n \n \n(b) \nJournalists tend to have their own laptops for their work. They \nnormally need to connect to the Internet to send short e-mails \nwith text-based attachments.  Which ONE of the three options \nmentioned in QUESTION 6.1.1 will be most suitable for them? \n \nPhotographers and TV reporters need to send larger files \ncontaining high-resolution photos/video snippets.  Which ONE \nof the three options mentioned in QUESTION 6.1.1 will be \nmost suitable for them? \n \n \n \n(1) \n \n \n \n \n(1) \n \n \n6.1.3 \nA network will be established, connecting the computers in each \npress room. To facilitate communication, computers on a network \nrequire a protocol.  \n \n \n \n \n \n(a) \n \n \n \n \n(b) \nTCP/IP is the most common suite of protocols used for \nInternet communication. List and briefly explain the basic \nfeature of any THREE of the protocols included in the TCP/IP \nprotocol suite. \n \nADSL makes use of packet-switching. Briefly explain how \npacket-switching works. \n \n \n \n(3) \n \n \n(3) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.2161865234375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.38543701171875,
+            36.17158508300781,
+            538.5374145507812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "have a media-friendly press room at each of the 2010 soccer stadiums around the ",
+          "bbox": [
+            53.8800048828125,
+            184.91966247558594,
+            519.6494750976562,
+            198.31166076660156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "normally need to connect to the Internet to send short e-mails ",
+          "bbox": [
+            183.05999755859375,
+            490.01971435546875,
+            519.7725830078125,
+            503.4117126464844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "with text-based attachments.  Which ONE of the three options ",
+          "bbox": [
+            183.05999755859375,
+            503.8197021484375,
+            519.7604370117188,
+            517.211669921875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "containing high-resolution photos/video snippets.  Which ONE ",
+          "bbox": [
+            183.0599822998047,
+            559.0197143554688,
+            519.7929077148438,
+            572.4116821289062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "TCP/IP is the most common suite of protocols used for ",
+          "bbox": [
+            183.05999755859375,
+            669.3597412109375,
+            519.7413330078125,
+            682.751708984375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "feature of any THREE of the protocols included in the TCP/IP ",
+          "bbox": [
+            183.05999755859375,
+            696.959716796875,
+            519.8402099609375,
+            710.3516845703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "ADSL makes use of packet-switching. Briefly explain how ",
+          "bbox": [
+            183.05999755859375,
+            738.3597412109375,
+            519.807861328125,
+            751.751708984375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "packet-switching",
+          "bbox": [
+            183.05999755859375,
+            752.1597290039062,
+            271.67999267578125,
+            765.5516967773438
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Information Technology/P2 \n15 \nDoE/November 2009 \n \nNSC \nCopyright reserved \n \nPlease turn over \n \n \n \n6.1.4 \nSince an Internet connection is a priority, the press room at each \nstadium will have to contain equipment necessary to connect the \nnetwork to the Internet. This equipment includes: \n \n• \nA router \n• \nA firewall \n \n \n \n \n(a) \n \n(b) \n \n \n \n(c) \nBriefly describe THREE functions of a router. \n \nOne of the company directors suggests that the firewall is not \nnecessary because each computer will have anti-virus \nsoftware installed. Is this statement correct? \n \nBriefly explain how a firewall protects a computer. \n(3) \n \n \n \n(1) \n \n(2) \n \n6.2 \nEven though the press room will be expensive to set up, AmaNdlovhu decides \nto proceed since it will be to the benefit of all stakeholders. \n \n \n \n \n6.2.1 \nList THREE economic benefits that the press rooms will have for  \npeople of the press. \n \n(3) \n \n \n6.2.2 \nAmaNdlovhu realises that setting up these press rooms will create \njob opportunities.  List THREE IT-related jobs that the setting up \nand managing of the press rooms will create.  \n \n \n(3) \n \n6.3 \nThe company needs to decide on a peer-to-peer network or a \nclient-server network in each of the press rooms.  You should be aware that \nthe press room will host many journalists at each match and that there will \nprobably be different journalists at every match (the journalists will probably \nfollow their country's team). Journalists will only be using the Internet. \n \n \n \n \n6.3.1 \nWhat are the main features of a client-server network that make it \ndifferent from a peer-to-peer network? \n \n(4) \n \n \n6.3.2 \nThe company has chosen a client-server network.  Give TWO \npossible reasons for their choice. \n \n(2) \n \n6.4 \nThe Internet and their computers will be the main means through which media \npeople keep contact with their families at home.  They need to be aware of \nsecurity and safety issues.  The company wants to give them a memo about \nsome of these issues. \n \n \n \n \n6.4.1 \nWrite short notes on spyware, saying ... \n \n \n \n \n(a) what it is. \n \n(b) how to avoid it. \n(1) \n \n(1) \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.2161865234375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.38543701171875,
+            36.17158508300781,
+            538.5374145507812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "necessary because each computer will have anti-virus ",
+          "bbox": [
+            183.1199951171875,
+            226.43968200683594,
+            519.7030639648438,
+            239.83168029785156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "job opportunities.  List THREE IT-related jobs that the setting up ",
+          "bbox": [
+            160.14520263671875,
+            392.0397033691406,
+            519.5664672851562,
+            405.43170166015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "The company needs to decide on a peer-to-peer network or a ",
+          "bbox": [
+            101.80419921875,
+            433.4397277832031,
+            519.5241088867188,
+            446.83172607421875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "client-server network in each of the press rooms.  You should be aware that ",
+          "bbox": [
+            101.81620025634766,
+            447.2397155761719,
+            519.5189819335938,
+            460.6317138671875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "What are the main features of a client-server network that make it ",
+          "bbox": [
+            158.4407958984375,
+            516.23974609375,
+            519.5783081054688,
+            529.6317138671875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "different from a peer-to-peer network? ",
+          "bbox": [
+            158.46478271484375,
+            530.0396728515625,
+            363.986328125,
+            543.431640625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "The company has chosen a client-server network.  Give TWO ",
+          "bbox": [
+            158.4174041748047,
+            557.6397094726562,
+            519.6206665039062,
+            571.0316772460938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Information Technology/P2 \n16 \nDoE/November 2009 \n \nNSC \nCopyright reserved \n \n \n \n6.4.2 \nTrojan horse software can be problematic.  Briefly explain ... \n \n \n \n \n(a) \n \n(b) \nwhat Trojan horse software is. \n \nhow to avoid it. \n(2) \n \n(2) \n \n6.5 \nThe company wants to provide backup facilities in each press room.  Many \npeople are going to do backups and many of the files will be large. \n \n \n \n6.5.1 \nWhat is the technology called that will allow you to combine \nmultiple disks into a single, large, high-speed disk? \n \n(1) \n \n \n6.5.2 \nThis technology has many different formats or 'levels'. Name the \ntechnique used to do a backup on level 1. \n \n(1) \n \n6.6 \nMany of the media people allow the public to follow their work by using \nsocial networking sites.  The most popular of these is Facebook.  \n \n \n \n6.6.1 \nBriefly explain what a social networking site like Facebook is. \n(2) \n \n \n6.6.2 \nOne of the risks of using Facebook is identity theft.  Use an \nexample to describe what identity theft is and how it could occur on \na website such as Facebook. \n \n \n(3) \n \n6.7 \nTo make sure that no other journalist can steal their data, the media people \nwant to have SSL connections to some websites.  \n \n \n \n6.7.1 \nWhat does SSL stand for? \n(1) \n \n \n6.7.2 \nAlmost all computer security relies on passwords.  State THREE \nrules to follow when creating a password that will be very secure. \n \n(3) \n \n \n6.7.3 \nSome new hard drives have encryption built in on the hardware \nlevel. Briefly explain what encryption is. \n \n(2) \n \nTOTAL SECTION E:\n 48 \n \nGRAND TOTAL:\n 180 \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.2161865234375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.38543701171875,
+            36.17158508300781,
+            538.5374145507812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "multiple disks into a single, large, high-speed disk? ",
+          "bbox": [
+            158.46463012695312,
+            224.81968688964844,
+            431.97332763671875,
+            238.21168518066406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Information Technology/P2 \n \nDoE/November 2009 \n \nNSC \nCopyright reserved \n \nANSWER SHEET A \n \nExamination number:  __________________________________\n \nCentre number:  _______________________________________ \n \nQUESTION 5.2.1 \n \nState-\nment \nnumber \nDate \noneLine \nName \nTime \nTime <= \n12:00? \nTime <= \n18:00? \nLunch list \nDinner list \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            36.17190170288086,
+            665.853271484375,
+            47.35422134399414,
+            788.1895141601562
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            36.17190170288086,
+            62.490989685058594,
+            47.35422134399414,
+            158.64288330078125
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "State-",
+          "bbox": [
+            185.0030975341797,
+            752.2486572265625,
+            197.25677490234375,
+            782.7894897460938
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "Time <= ",
+          "bbox": [
+            185.0030975341797,
+            341.18109130859375,
+            197.25677490234375,
+            385.8147888183594
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "Time <= ",
+          "bbox": [
+            185.0030975341797,
+            277.41741943359375,
+            197.25677490234375,
+            322.04998779296875
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "Information Technology/P2 \n \nDoE/November 2009 \n \nNSC \nCopyright reserved \n \nExamination number:  _______________________________\n \nCentre number:  ____________________________________ \n \nQUESTION 5.2.1 (continued) \n \nState-\nment \nnumber \nDate \noneLine \nName \nTime \nTime <= \n12:00? \nTime <= \n18:00? \nLunch list \nDinner list \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            36.17190170288086,
+            665.853271484375,
+            47.35422134399414,
+            788.1895141601562
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            36.17190170288086,
+            62.490989685058594,
+            47.35422134399414,
+            158.64288330078125
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "State-",
+          "bbox": [
+            157.40309143066406,
+            752.2486572265625,
+            169.65676879882812,
+            782.7894897460938
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "Time <= ",
+          "bbox": [
+            157.40309143066406,
+            341.18109130859375,
+            169.65676879882812,
+            385.8147888183594
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "Time <= ",
+          "bbox": [
+            157.40309143066406,
+            277.41741943359375,
+            169.65676879882812,
+            322.04998779296875
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

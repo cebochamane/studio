@@ -1,0 +1,221 @@
+{
+  "timestamp": "2025-10-14T00:11:13.411892",
+  "text_generation": [
+    {
+      "id": "openai-community/gpt2",
+      "downloads": 10364621,
+      "likes": 2983,
+      "task": "text-generation"
+    },
+    {
+      "id": "google/gemma-3-1b-it",
+      "downloads": 7102273,
+      "likes": 653,
+      "task": "text-generation"
+    },
+    {
+      "id": "Qwen/Qwen3-0.6B",
+      "downloads": 6779352,
+      "likes": 708,
+      "task": "text-generation"
+    },
+    {
+      "id": "meta-llama/Llama-3.1-8B-Instruct",
+      "downloads": 6164621,
+      "likes": 4741,
+      "task": "text-generation"
+    },
+    {
+      "id": "Qwen/Qwen3-32B",
+      "downloads": 5924474,
+      "likes": 550,
+      "task": "text-generation"
+    },
+    {
+      "id": "openai/gpt-oss-20b",
+      "downloads": 5850515,
+      "likes": 3698,
+      "task": "text-generation"
+    },
+    {
+      "id": "meta-llama/Llama-3.2-1B-Instruct",
+      "downloads": 5364622,
+      "likes": 1113,
+      "task": "text-generation"
+    },
+    {
+      "id": "Qwen/Qwen2.5-3B-Instruct",
+      "downloads": 5295426,
+      "likes": 319,
+      "task": "text-generation"
+    },
+    {
+      "id": "Qwen/Qwen2.5-7B-Instruct",
+      "downloads": 5210583,
+      "likes": 822,
+      "task": "text-generation"
+    },
+    {
+      "id": "Qwen/Qwen3-Next-80B-A3B-Instruct",
+      "downloads": 5154780,
+      "likes": 814,
+      "task": "text-generation"
+    }
+  ],
+  "conversational": [
+    {
+      "id": "google/gemma-3-1b-it",
+      "downloads": 7102273,
+      "likes": 653
+    },
+    {
+      "id": "Qwen/Qwen3-0.6B",
+      "downloads": 6779352,
+      "likes": 708
+    },
+    {
+      "id": "meta-llama/Llama-3.1-8B-Instruct",
+      "downloads": 6164621,
+      "likes": 4741
+    },
+    {
+      "id": "Qwen/Qwen3-32B",
+      "downloads": 5924474,
+      "likes": 550
+    },
+    {
+      "id": "openai/gpt-oss-20b",
+      "downloads": 5850515,
+      "likes": 3698
+    },
+    {
+      "id": "meta-llama/Llama-3.2-1B-Instruct",
+      "downloads": 5364622,
+      "likes": 1113
+    },
+    {
+      "id": "Qwen/Qwen2.5-3B-Instruct",
+      "downloads": 5295426,
+      "likes": 319
+    },
+    {
+      "id": "Qwen/Qwen2.5-7B-Instruct",
+      "downloads": 5210583,
+      "likes": 822
+    },
+    {
+      "id": "Qwen/Qwen3-Next-80B-A3B-Instruct",
+      "downloads": 5154780,
+      "likes": 814
+    },
+    {
+      "id": "Gensyn/Qwen2.5-0.5B-Instruct",
+      "downloads": 4897982,
+      "likes": 23
+    }
+  ],
+  "tts": [
+    {
+      "id": "coqui/XTTS-v2",
+      "downloads": 5564192,
+      "likes": 3088
+    },
+    {
+      "id": "hexgrad/Kokoro-82M",
+      "downloads": 3531395,
+      "likes": 5133
+    },
+    {
+      "id": "ResembleAI/chatterbox",
+      "downloads": 909052,
+      "likes": 1212
+    },
+    {
+      "id": "Xenova/speecht5_tts",
+      "downloads": 884940,
+      "likes": 32
+    },
+    {
+      "id": "SWivid/F5-TTS",
+      "downloads": 516604,
+      "likes": 1114
+    },
+    {
+      "id": "bosonai/higgs-audio-v2-generation-3B-base",
+      "downloads": 503714,
+      "likes": 623
+    },
+    {
+      "id": "facebook/mms-tts-rus",
+      "downloads": 428813,
+      "likes": 23
+    },
+    {
+      "id": "parler-tts/parler-tts-large-v1",
+      "downloads": 219062,
+      "likes": 261
+    },
+    {
+      "id": "microsoft/VibeVoice-1.5B",
+      "downloads": 190830,
+      "likes": 1902
+    },
+    {
+      "id": "myshell-ai/MeloTTS-English",
+      "downloads": 184724,
+      "likes": 293
+    }
+  ],
+  "embeddings": [
+    {
+      "id": "sentence-transformers/all-MiniLM-L6-v2",
+      "downloads": 112191334,
+      "likes": 3985
+    },
+    {
+      "id": "sentence-transformers/all-mpnet-base-v2",
+      "downloads": 17580101,
+      "likes": 1171
+    },
+    {
+      "id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "downloads": 12462903,
+      "likes": 1035
+    },
+    {
+      "id": "laion/clap-htsat-fused",
+      "downloads": 11305827,
+      "likes": 40
+    },
+    {
+      "id": "BAAI/bge-m3",
+      "downloads": 5925713,
+      "likes": 2405
+    },
+    {
+      "id": "BAAI/bge-base-en-v1.5",
+      "downloads": 5621351,
+      "likes": 355
+    },
+    {
+      "id": "jinaai/jina-embeddings-v3",
+      "downloads": 5268443,
+      "likes": 1079
+    },
+    {
+      "id": "BAAI/bge-small-en-v1.5",
+      "downloads": 4619768,
+      "likes": 375
+    },
+    {
+      "id": "sentence-transformers/all-MiniLM-L12-v2",
+      "downloads": 4460807,
+      "likes": 271
+    },
+    {
+      "id": "sentence-transformers/paraphrase-MiniLM-L6-v2",
+      "downloads": 4221496,
+      "likes": 144
+    }
+  ]
+}

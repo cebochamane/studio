@@ -1,0 +1,1422 @@
+{
+  "file": "information-technology\\grade-12\\2020\\2020_Feb-March_P2_QP_Afr_1.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Kopiereg voorbehou \n \nBlaai om asseblief \n \n \n \nPUNTE:  150 \n \nTYD:  3 uur \n \n \n \n \n \n \n \nHierdie vraestel bestaan uit 17 bladsye. \n \n \n \n \n \n \n \n \n \nINLIGTINGSTEGNOLOGIE V2 \n \nFEBRUARIE/MAART 2015 \nNASIONALE \nSENIOR SERTIFIKAAT \nGRAAD 12 \n",
+      "math_regions": [
+        {
+          "text": "FEBRUARIE/MAART 2015 ",
+          "bbox": [
+            213.11386108398438,
+            446.5030517578125,
+            388.2628479003906,
+            466.0748291015625
+          ],
+          "font": "Arial-BoldMT",
+          "size": 14.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Inligtingstegnologie/V2 \n2 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou \n \nBlaai om asseblief \n \n \nINSTRUKSIES EN INLIGTING \n  \n \n1. \nHierdie vraestel bestaan uit SES afdelings: \n \n \n \nAFDELING A:   \nAFDELING B:   \nAFDELING C:   \nAFDELING D:   \nAFDELING E:   \nAFDELING F: \nMeervoudigekeuse-vrae \n(10) \nStelseltegnologieë \n(25) \nKommunikasie- en Netwerktegnologieë \n(27) \nData- en Inligtingbestuur \n(26) \nOntwikkeling van Oplossings \n(27) \nGeïntegreerde Scenario \n(35) \n  \n \n2. \nBeantwoord AL die vrae. \n  \n \n3. \nLees AL die vrae aandagtig deur.   \n  \n \n4. \nDie puntetoekenning gee gewoonlik 'n aanduiding van die getal feite wat in \njou antwoord verskaf moet word.  \n  \n \n5. \nNommer die antwoorde korrek volgens die nommeringstelsel wat in hierdie \nvraestel gebruik is. \n  \n \n6. \nSkryf netjies en leesbaar. \n  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Meervoudigekeuse-vrae ",
+          "bbox": [
+            193.9199981689453,
+            140.80799865722656,
+            326.0159912109375,
+            156.77999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Kommunikasie- en Netwerktegnologieë ",
+          "bbox": [
+            193.91998291015625,
+            168.40797424316406,
+            406.0560607910156,
+            184.37997436523438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Data- en Inligtingbestuur ",
+          "bbox": [
+            193.91998291015625,
+            182.2079620361328,
+            328.0559997558594,
+            198.17996215820312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Inligtingstegnologie/V2 \n3 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \nAFDELING A:  MEERVOUDIGEKEUSE-VRAE  \n  \n \nVRAAG 1  \n  \n \nVerskeie opsies word as moontlike antwoorde op die volgende vrae gegee. Kies die \nantwoord en skryf slegs die letter (A–D) langs die vraagnommer (1.1–1.10) in die \nANTWOORDEBOEK neer. \n  \n \n1.1 \n'n ... is 'n versameling velde oor 'n enkele entiteit. \n  \n \n \nA \nDatabasis \n  \n \nB \nTabel \n  \n \nC \nRekord \n  \n \nD \nGreep \n (1) \n \n1.2 \nWatter ontwerphulpmiddel ('design tool') is die geskikste vir 'n sagteware-\nontwikkelaar wat die afvoer van 'n algoritme wil bepaal? \n \n \n \n \nA \nGebruik-geval-diagram ('Use case diagram') \n \n \n \nB \nTVA ('IPO') -diagram \n \n \n \nC \nNaspeurtabel \n \n \n \nD \nTOE-kaart \n \n(1) \n \n1.3 \n'n ... is 'n versameling programme wat ontwerp is om 'n rekenaar te infiltreer \nen die hoogste vlak van voorregte te bekom om beheer oor te neem van die \ngeïnfekteerde rekenaar.   \n  \n \n \nA \nTrojaanse perd \n  \n \nB \nSkimverklikker ('Rootkit') \n  \n \nC \nKlikprogram ('Spyware') \n  \n \nD \nWurm \n (1) \n \n1.4 \n... is spesifiek ontwikkel om vinnige data-oordrag vir 'n videokamera en \neksterne databerging te voorsien. \n  \n \n \nA \nFireWire \n  \n \nB \nVGP ('AGP') \n  \n \nC \nRTK ('PCI') \n  \n \nD \nSATA \n (1) \n \n1.5 \nWatter EEN van die volgende opsies van kabellose netwerke se \ndekkingsarea is van die kleinste tot die grootste gerangskik? \n  \n \n \nA \nWiMAX, Wi-Fi, Bluetooth \n  \n \nB \nWi-Fi, WiMAX, Bluetooth \n  \n \nC \nWiMAX, Bluetooth, Wi-Fi \n  \n \nD \nBluetooth, Wi-Fi, WiMAX \n (1) \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "AFDELING A:  MEERVOUDIGEKEUSE-VRAE",
+          "bbox": [
+            54.0,
+            85.4639892578125,
+            306.3239440917969,
+            102.1919937133789
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Watter ontwerphulpmiddel ('design tool') is die geskikste vir 'n sagteware-",
+          "bbox": [
+            101.76000213623047,
+            292.4880065917969,
+            516.1559448242188,
+            308.4599914550781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Gebruik-geval-diagram ('Use case diagram') ",
+          "bbox": [
+            130.1999969482422,
+            333.88800048828125,
+            368.2560119628906,
+            349.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "TVA ('IPO') -diagram ",
+          "bbox": [
+            130.1999969482422,
+            347.68798828125,
+            244.17599487304688,
+            363.65997314453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "TOE-kaart ",
+          "bbox": [
+            130.1999969482422,
+            375.2879943847656,
+            188.8560028076172,
+            391.2599792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "... is spesifiek ontwikkel om vinnige data-oordrag vir 'n videokamera en ",
+          "bbox": [
+            101.76000213623047,
+            524.8079833984375,
+            519.5760498046875,
+            540.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "WiMAX, Wi-Fi, Bluetooth ",
+          "bbox": [
+            130.1999969482422,
+            674.3279418945312,
+            265.5360107421875,
+            690.2999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Wi-Fi, WiMAX, Bluetooth ",
+          "bbox": [
+            130.1999969482422,
+            688.1279296875,
+            265.5360107421875,
+            704.0999755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "WiMAX, Bluetooth, Wi-Fi ",
+          "bbox": [
+            130.1999969482422,
+            701.927978515625,
+            265.5360107421875,
+            717.9000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Bluetooth, Wi-Fi, WiMAX ",
+          "bbox": [
+            130.1999969482422,
+            715.7279663085938,
+            265.5360107421875,
+            731.7000122070312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Inligtingstegnologie/V2 \n4 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \n1.6 \nWatter tipe datavalidering kan NIE deur middel van programmeringskode \ngedoen word NIE? \n  \n \n \nA \nTeenwoordigheidstoets \n  \n \nB \nKorrektheidstoets \n  \n \nC \nIntervaltoets \n  \n \nD \nFormaattoets \n (1) \n \n1.7 \n'n ... kompileer en voer een reël programmeringskode op 'n slag uit. \n  \n \n \nA \nKompileerder ('Compiler') \n  \n \nB \nInterpreteerder ('Interpreter') \n  \n \nC \nVertaler ('Translator') \n  \n \nD \nSaamsteller ('Assembler') \n (1) \n \n1.8 \nWatter EEN van die volgende is 'n voorbeeld van wolkberging ('cloud \nstorage')? \n  \n \n \nA \nWeb 3.0 \n  \n \nB \nMobi  \n  \n \nC \nSkype \n  \n \nD \nGoogle Drive \n (1) \n \n1.9 \nData-ontginning verwys na die proses van die ... \n  \n \n \nA \nonderhoud van die akkuraatheid en bestendigheid van data. \n  \n \nB \nversekering dat data aan 'n spesifieke stel vereistes voldoen. \n  \n \nC \nanalisering van groot versamelings data. \n  \n \nD \nbeskerming van data teen verlies of diefstal. \n (1) \n \n1.10 \nWat sal die afvoer wees as die volgende algoritme uitgevoer word? \n  \n \nnom  5 \nproduk   0 \nlus (herhaal) nom keer \n \nproduk produk * nom \nvertoon produk \n \n \n \n \nA \n0 \n  \n \nB \n25 \n  \n \nC \n5 \n  \n \nD \n625 \n (1) \n \nTOTAAL AFDELING A:  10 \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Data-ontginning verwys na die proses van die ... ",
+          "bbox": [
+            101.76000213623047,
+            398.3279724121094,
+            361.2959899902344,
+            414.2999572753906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "produk * nom ",
+          "bbox": [
+            189.5999755859375,
+            565.367919921875,
+            264.2159729003906,
+            581.3399658203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Inligtingstegnologie/V2 \n5 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \nAFDELING B:  STELSELTEGNOLOGIEË \n  \n \nVRAAG 2 \n  \n \n \n2.1 \nMobiele toestelle sal by die sentrum beskikbaar gestel word om toegang tot \ndie Internet te verkry. Hierdie mobiele toestelle het 'n voorafgelaaide \nbedryfstelsel. \n  \n \n \n2.1.1 \nDefinieer 'n bedryfstelsel. \n (2) \n \n \n2.1.2 \nWatter mobiele bedryfstelsel word met die terme Ice Cream \nSandwich en Jelly Bean geassosieer? \n \n(1) \n \n \n2.1.3 \nNoem EEN probleem wat kan voorkom as die bedryfstelsel op 'n \nmobiele toestel opgegradeer word. \n \n(1) \n \n \n2.1.4 \nVerbeterings in tegnologie het dit vir mobiele bedryfstelsels \nmoontlik gemaak om multitaakverwerking ('multitasking') te \nondersteun.  \n \nVerduidelik die konsep multitaakverwerking. \n \n(2) \n \n2.2 \nDie mobiele toestelle wat die lede van die gemeenskap in die  \nhulpbronsentrum sal gebruik, gebruik soliede-staat-aandrywers ('solid-state \ndrives'). \n \nGee TWEE redes waarom soliede-staat-aandrywers ('solid-state drives') in \nplaas van hardeskyfaandrywers ('hard disk drives') vir berging op mobiele \ntoestelle gebruik word. \n \n(2) \n \n2.3 \nOu tafelrekenaars is aan die sentrum geskenk. Hierdie rekenaars raak baie \nstadig as 'n aantal toepassings gelyktydig oop is. Nadere inspeksie toon dat \ndaar 'n hoë vlak van aaneenlopende hardeskyf-aktiwiteit is. \n \n \n \n \n2.3.1 \nWatter term word gebruik vir die probleem wat hierbo beskryf \nword? \n  \n(1) \n \n \n2.3.2 \nBeskryf hoe 'n rekenaar steeds in staat is om 'n aantal toepassings \noop te maak ten spyte daarvan dat dit beperkte ETG ('RAM') het. \n  \n(2) \n \n \n2.3.3 \nWatter moontlike probleem (probleme) sal ervaar word as die \nsentrum sou probeer om die ETG ('RAM') van hierdie rekenaars op \nte gradeer?  \n \n(1) \n \n \n'n Plaaslike gemeenskapsentrum word met 'n moderne IKT-hulpbronsentrum toegerus. \nDie hulpbronsentrum sal toegang tot digitale hulpbronne, die Internet en mobiele \ntegnologieë insluit. \n  \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "hulpbronsentrum sal gebruik, gebruik soliede-staat-aandrywers ('solid-state ",
+          "bbox": [
+            101.76000213623047,
+            467.68798828125,
+            519.575927734375,
+            483.65997314453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Gee TWEE redes waarom soliede-staat-aandrywers ('solid-state drives') in ",
+          "bbox": [
+            101.76000213623047,
+            509.0879821777344,
+            519.5759887695312,
+            525.0599975585938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "daar 'n hoë vlak van aaneenlopende hardeskyf-aktiwiteit is. ",
+          "bbox": [
+            101.76000213623047,
+            591.887939453125,
+            418.89599609375,
+            607.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "'n Plaaslike gemeenskapsentrum word met 'n moderne IKT-hulpbronsentrum toegerus. ",
+          "bbox": [
+            53.880001068115234,
+            139.6079864501953,
+            519.5759887695312,
+            155.57998657226562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Inligtingstegnologie/V2 \n6 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \n2.4 \n'n Kwotasie met die spesifikasies vir nuwe rekenaars vir die IKT-\nhulpbronsentrum hieronder is ontvang. \n  \n \n \nIntel Core i5 2.6 GHz SVE ('CPU') \n2 GG ('GB') LAG ('RAM') \n3 TB HDD \n \n \n \n \n2.4.1 \nDie Intel Core i5 SVE ('CPU') bevat veelvuldige kerne ('cores'). \n \nVerduidelik kortliks hoekom hierdie eienskap die werkverrigting van \ndie SVE ('CPU') verbeter. \n \n(2) \n \n \n2.4.2 \nDie kwotasie is nie aanvaar nie omdat dit te duur was. \n \nIdentifiseer die enkele komponent in die kwotasie wat duidelik \ngeïdentifiseer kan word as die een met 'n onnodige hoë \nspesifikasie-vlak. \n \n(1) \n \n \n2.4.3 \nDie verwerkingspoed van die SVE ('CPU') word direk bepaal deur \ndie klokspoed waarteen dit loop. Die klokspoed van die SVE \n('CPU') is normaalweg baie hoër as die spoed van die stelselklok. \n \n \n \n \n \n(a) \nBeskryf hoe die klokspoed die verwerkingspoed van die SVE \n('CPU') beïnvloed. \n \n(2) \n \n \n \n(b) \nVerduidelik hoe dit moontlik is dat die SVE ('CPU') teen 'n \nbaie hoër spoed as die spoed van die stelselklok werk. \n \n(2) \n \n \n2.4.4 \nDie rekenaar se moederbord gebruik beide busse en punt-tot-punt- \nkonneksies ('point-to-point connections') om data oor te dra. \n \n \n \n \n \n(a) \nWat is die doel van die interne bus op 'n moederbord? \n (1) \n \n \n \n(b) \n \nVerduidelik die verskil tussen 'n punt-tot-punt-konneksie en 'n \nbus. \n \n(2) \n \n2.5 \nDie hulpbronsentrumbestuurder sal 'n nuwe skootrekenaar vir kantoorgebruik \nkry. Die skootrekenaar is met 'n vingerafdruksensor toegerus. \n  \n \n \n2.5.1 \nNoem \ndie \nvoordeel \nvan \ndie \nvingerafdruksensor \nin \n'n \nskootrekenaar? \n \n(2) \n \n \n2.5.2 \nGee 'n ander voorbeeld van 'n biometriese toestel/stelsel wat \ngebruik kan word om individue op 'n unieke manier te identifiseer. \n \n(1) \n \nTOTAAL AFDELING B:  25 \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "'n Kwotasie met die spesifikasies vir nuwe rekenaars vir die IKT-",
+          "bbox": [
+            101.76000213623047,
+            85.60799407958984,
+            516.39599609375,
+            101.57999420166016
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "spesifikasie-vlak. ",
+          "bbox": [
+            158.52000427246094,
+            309.2879943847656,
+            252.5760040283203,
+            325.2599792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Die rekenaar se moederbord gebruik beide busse en punt-tot-punt- ",
+          "bbox": [
+            158.52000427246094,
+            474.88800048828125,
+            519.5759887695312,
+            490.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "konneksies ('point-to-point connections') om data oor te dra. ",
+          "bbox": [
+            158.52000427246094,
+            488.68798828125,
+            479.97601318359375,
+            504.65997314453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "punt-tot-punt-konneksie",
+          "bbox": [
+            360.1199951171875,
+            543.8639526367188,
+            486.1920166015625,
+            559.739990234375
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "Gee 'n ander voorbeeld van 'n biometriese toestel/stelsel wat ",
+          "bbox": [
+            158.52000427246094,
+            668.0879516601562,
+            519.576171875,
+            684.0599975585938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Inligtingstegnologie/V2 \n7 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \nAFDELING C:  KOMMUNIKASIE- EN NETWERKTEGNOLOGIEË \n  \n \nVRAAG 3 \n  \n \nDie rekenaars by die nuwe hulpbronsentrum moet 'n Internetverbinding deel; daarom \nsal die rekenaars in 'n netwerk verbind wees. \n  \n \n3.1 \nVerskillende topologieë kan gebruik word om 'n gekabelde Ethernet LAN in \ndie hulpbronsentrum op te stel. \n  \n \n \n3.1.1 \nTeken 'n skets met byskrifte om die uitleg van toestelle in 'n ster-\ntopologie te illustreer. \n \nLET WEL:  Sluit byskrifte vir die toestelle by jou skets in. \n \n(3) \n \n \n3.1.2 \nGee TWEE redes waarom 'n stertopologie in die meeste moderne \nLAN's gebruik word. \n \n(2) \n \n \n3.1.3 \nNoem EEN ander tipe topologie wat in 'n LAN gebruik kan word. \n (1) \n \n3.2 \n'n Toegangspunt sal ook in die hulpbronsentrum geïnstalleer word om 'n \nkabellose netwerk (WLAN) te skep. \n  \n \n \n3.2.1 \nWat is die grootste voordeel van die gebruik van 'n WLAN eerder \nas 'n kabelgebaseerde LAN? \n \n(1) \n \n \n3.2.2 \nEen toegangspunt is nie voldoende vir die hulpbronsentrum nie.  \n \nGee TWEE redes waarom meer as een toegangspunt nodig mag \nwees. \n \n(2) \n \n \n3.2.3 \n'n Wagwoord is nodig om toegang tot die WLAN te kry. \n \nWaarom waarborg die gebruik van 'n wagwoord nie die veiligheid \nvan die WLAN nie? \n \n(1) \n \n3.3 \nWanneer lede van die gemeenskap toegang kry tot die Internet, word hulle \naan aanlynrisiko's, soos spoef ('spoofing') en kwaadwillige sagteware \n('malware'), blootgestel. \n \n \n \n \n3.3.1 \nVerduidelik die konsep van spoef kortliks. \n (2) \n \n \n3.3.2 \nNoem TWEE maatreëls wat getref kan word om te voorkom dat die \nrekenaars met kwaadwillige sagteware geïnfekteer word. \n \n(2) \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "AFDELING C:  KOMMUNIKASIE- EN NETWERKTEGNOLOGIEË ",
+          "bbox": [
+            54.0,
+            85.4639892578125,
+            412.656005859375,
+            102.1919937133789
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "ster-",
+          "bbox": [
+            490.32000732421875,
+            222.26397705078125,
+            516.39599609375,
+            238.99197387695312
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Inligtingstegnologie/V2 \n8 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \n3.4 \nGemeenskapslede gebruik soms mobiele toestelle om met die Internet te \nkoppel. \n  \n \n \n3.4.1 \nGee TWEE redes waarom sommige webtuistes nie reg vertoon \nwanneer daarna op mobiele toestelle gekyk word nie. \n \n(2) \n \n \n3.4.2 \nWaarom is dit moontlik vir mobiele toestelle, soos tablette, om \nkabelloos met 'n toestel soos 'n sleutelbord te koppel, terwyl dit \nterselfdertyd 'n kabellose konneksie met die Internet op 'n WLAN \ngebruik? \n \n(2) \n \n3.5 \nDie personeellede by die hulpbronsentrum word aangemoedig om met ander \ngemeenskapshulpbronsentrums via videokonferensies en kitsboodskappe \n('instant messaging') te netwerk. \n \n \n \n \n3.5.1 \nNoem die protokol wat vir videokonferensies gebruik word. \n (1) \n \n \n3.5.2  \nBeskryf kortliks TWEE uitdagings van videokonferensies in Suid-\nAfrika. \n \n(2) \n \n \n3.5.3 \nDie meeste kitsboodskapprogramme is oor-platform ('cross-\nplatform').  \n \nWat beteken oor-platform? \n \n(1) \n \n3.6 \nDie hulpbronsentrumbestuurder moet in staat wees om oor 'n afstand met die \nsentrum te kan koppel wanneer hy/sy nie by die sentrum is nie. Die \nbestuurder het 'n keuse van 'n afstand-tafelrekenaarkonneksie of VPN. \n \n \n    \n \n3.6.1 \nBeskryf hoe die bestuurder in staat sal wees om oor 'n afstand te \nkonnekteer deur 'n VPN te gebruik. \n \n(3) \n \n \n3.6.2 \nVerduidelik kortliks hoe die gebruiker van 'n afstand-tafelrekenaar-\nkonneksie die konneksie aan sy/haar kant (die gebruiker se kant) \nsien en wat dit bied. \n \n(2) \n \nTOTAAL AFDELING C:  27 \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Beskryf kortliks TWEE uitdagings van videokonferensies in Suid-",
+          "bbox": [
+            158.39999389648438,
+            320.0879821777344,
+            515.6759643554688,
+            336.0599670410156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Die meeste kitsboodskapprogramme is oor-platform ('cross-",
+          "bbox": [
+            158.39999389648438,
+            361.48797607421875,
+            515.5559692382812,
+            377.4599609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "oor-platform",
+          "bbox": [
+            229.1999969482422,
+            402.86395263671875,
+            293.91595458984375,
+            418.7399597167969
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "sentrum te kan koppel wanneer hy/sy nie by die sentrum is nie. Die ",
+          "bbox": [
+            101.76000213623047,
+            444.2879943847656,
+            518.8561401367188,
+            460.2599792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "bestuurder het 'n keuse van 'n afstand-tafelrekenaarkonneksie of VPN. ",
+          "bbox": [
+            101.76000213623047,
+            458.0879821777344,
+            480.57598876953125,
+            474.0599670410156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Verduidelik kortliks hoe die gebruiker van 'n afstand-tafelrekenaar-",
+          "bbox": [
+            158.52000427246094,
+            526.0079345703125,
+            516.39599609375,
+            541.97998046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "konneksie die konneksie aan sy/haar kant (die gebruiker se kant) ",
+          "bbox": [
+            158.52000427246094,
+            539.8079833984375,
+            519.5760498046875,
+            555.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Inligtingstegnologie/V2 \n9 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \nAFDELING D:  DATA- EN INLIGTINGBESTUUR \n  \n \nVRAAG 4 \n  \n \nDie nuwe hulpbronsentrum benodig 'n databasis om hulpbronne, soos boeke, DVD's, \niPad's, te bestuur.  \n  \n \n4.1 \n'n Bediener-databasis eerder as 'n tafelrekenaar-databasis sal gebruik word. \nOnderskei tussen 'n tafelrekenaar-databasis en 'n bediener-databasis. \n \n(2) \n \n4.2 \nDie hulpbronsentrum het mobiele toestelle wat deur gemeenskapslede \nuitgeneem kan word. Inligting oor die uitneem van hulpbronne word in 'n \ndatabasis met die naam Hulpbronne gestoor.   \n \nDie tabel met die naam ToestelleTb stoor inligting oor die mobiele toestelle \nen die tabel met die naam UitgeneemTb stoor inligting oor wanneer 'n toestel \nuitgeneem is. \n  \n \n \nDie tabelstrukture is soos volg: \n  \n \n \n \nToestelleTb \nSleutel Veldnaam \nDatatipe \nBeskrywing \n \nToestelID \nText \nUnieke toestel-ID \n \nMaak \nText \nDie vervaardiger van die toestel \n \nTipe \nText \nF-Foon/T-Tablet/S-Skootrekenaar \n \nWaarde \nCurrency \nWaarde van die toestel \n \nUitgeneemTb \nSleutel Veldnaam \nDatatipe \nBeskrywing \n \nUitneemID \nNumber \nUnieke kode vir elke \nuitneemgebeurtenis \n \nDatumUitgeneem Date \nDatum waarop toestel uitgeneem is \n \nDatumTerug \nDate \nDatum waarop toestel teruggebring \nis – by verstek oopgelaat  \n \nLidID \nText \nID van die persoon wat die toestel \nuitneem  \n \nToestelID \nText \nID van toestel wat uitgeneem is \n  \n \n \n4.2.1 \nSkryf die verwantskap tussen ToestelleTb en UitgeneemTb neer \nen dui die volgende duidelik aan: \n  \n \n \n(a) \nTipe verwantskap gevorm – soos vanaf die ToestelleTb se \nkant \n \n(1) \n \n \n(b) \nDie velde wat in die verwantskap gebruik is en van watter \ntabelle \n \n(2) \n \n \n(c) \nDie sleuteltipe van beide sleutels in die verwantskap – dui \nook die tabelname en veldname van die sleutels aan \n  \n(2) \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "AFDELING D:  DATA- EN INLIGTINGBESTUUR ",
+          "bbox": [
+            54.0,
+            85.4639892578125,
+            320.6159973144531,
+            102.1919937133789
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "'n Bediener-databasis eerder as 'n tafelrekenaar-databasis sal gebruik word. ",
+          "bbox": [
+            101.76000213623047,
+            177.52796936035156,
+            519.5759887695312,
+            193.49996948242188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "tafelrekenaar-databasis",
+          "bbox": [
+            210.83999633789062,
+            191.30397033691406,
+            336.3600158691406,
+            207.17996215820312
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "bediener-databasis",
+          "bbox": [
+            368.6400146484375,
+            191.30397033691406,
+            470.6400451660156,
+            207.17996215820312
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "Unieke toestel-ID ",
+          "bbox": [
+            321.4800109863281,
+            389.0879821777344,
+            416.8559875488281,
+            405.0599670410156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "F-Foon/T-Tablet/S-Skootrekenaar ",
+          "bbox": [
+            321.4800109863281,
+            417.6479797363281,
+            504.9360046386719,
+            433.6199645996094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Inligtingstegnologie/V2 \n10 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \n \n4.2.2 \nGebruik die tabelstrukture in VRAAG 4.2.1 om SQL-stellings vir elk \nvan die volgende navrae te skryf: \n  \n \n \n(a) \nVertoon die maak, tipe en waarde van al die tablette in \ndalende volgorde volgens waarde. \n \n(4) \n \n \n(b) \nVee die rekords van die toestelle wat telefone is, uit. \n (3) \n \n \n(c) \nVerminder die waarde van elke toestel met 10%. \n (3) \n \n \n(d) \nVertoon die volgende inligting oor al die toestelle wat nog nie \nteruggebring is nie:  \n• \nID van die persoon wat die toestel uitgeneem het \n• \nDie tipe toestel wat uitgeneem is  \n• \nDie datum waarop die toestel uitgeneem is \n \n(5) \n \n4.3 \nDie tabel hieronder, met die naam LedeTb, is geskep en by die Hulpbronne-\ndatabasis gevoeg. Die tabel hou tred met boeke wat uitgeneem word, maar \ndit is nie goed ontwerp nie.  \n \n \n \n \nLedeTb \nSleutel Veldnaam \nDatatipe Beskrywing \n \nLidID \nText \nLid se ID \n \nVoornaam \nText \nLid se voornaam \n \nVan \nText \nLid se van \n \nAdres \nText \nLid se adres \n \nBoete \nText \nBoete wat betaal moet word vir \nuitgeneemde boeke wat uitstaande is \n \nGeboorteDatum Text \nLid se geboortedatum \n \nBoekTitel \nText \nTitel van die eerste boek wat \nuitgeneem is \n \nBoekSkrywer \nText \nSkrywer van die eerste boek wat \nuitgeneem is \n \nBoekTitel \nText \nTitel van die tweede boek wat \nuitgeneem is \n \nBoekSkrywer \nText \nSkrywer van die tweede boek wat \nuitgeneem is \n \n \n \n \n4.3.1 \nSommige velde in die tabel hierbo se datatipes is nie geskik nie.  \n \nKies TWEE velde en beveel meer geskikte datatipes aan. \n \n(2) \n \n \n4.3.2 \nGee TWEE redes as motivering hoekom die deel van die databasis \nwat die LedeTb-tabel bevat, nie genormaliseer word nie. \n \n(2) \n \nTOTAAL AFDELING D:  26 \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Gebruik die tabelstrukture in VRAAG 4.2.1 om SQL-stellings vir elk ",
+          "bbox": [
+            158.52000427246094,
+            85.60799407958984,
+            519.5761108398438,
+            101.57999420166016
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            512.280029296875,
+            308.8080139160156,
+            516.2760009765625,
+            324.7799987792969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-tabel bevat, nie genormaliseer word nie. ",
+          "bbox": [
+            242.63999938964844,
+            693.0479736328125,
+            462.69598388671875,
+            709.02001953125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Inligtingstegnologie/V2 \n11 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \nAFDELING E:  ONTWIKKELING VAN OPLOSSINGS \n  \n \nVRAAG 5 \n  \n \n'n Administratiewe program is vir die hulpbronsentrum ontwikkel. \n  \n \n5.1 \nDie GGK ('GUI') hieronder word gebruik om lede se besonderhede in te lees. \n  \n \n \n \n  \n \n \n5.1.1 \nGee 'n moontlike motivering waarom elk van die volgende \nkomponente gekies is: \n \n(a) \nKombinasielys ('combo box') vir die kies van die ouderdom \n \n(b) \nRadioknoppies ('radio buttons') vir die kies van geslag \n \nLET WEL: \nDieselfde motivering sal NIE vir beide antwoorde \naanvaar word NIE. \n  \n \n \n(1) \n \n(1) \n \n \n \n \n5.1.2 \nWaarom sal 'n waarde wat in die Van-veld ingesleutel word, selde \ntot 'n looptydfout lei? \n \n(1) \n \n \n5.1.3 \nDie komponente wat vir datum-seleksie gebruik word, sal nie \nvoorkom dat 'n ongeldige datum gekies word nie. \n \nMotiveer hierdie stelling en gebruik 'n voorbeeld om jou antwoord \nte illustreer. \n \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Waarom sal 'n waarde wat in die Van-veld ingesleutel word, selde ",
+          "bbox": [
+            158.52000427246094,
+            578.0879516601562,
+            519.5759887695312,
+            594.0599975585938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Die komponente wat vir datum-seleksie gebruik word, sal nie ",
+          "bbox": [
+            158.52000427246094,
+            619.4879760742188,
+            519.5759887695312,
+            635.4600219726562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Inligtingstegnologie/V2 \n12 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \n \n5.1.4 \nWanneer die Stoor Besonderhede-knoppie geklik word sonder \ndat die naam- of van-velde voltooi is, word die dialoogblokkie \nhieronder vertoon. \n \n \n \nLewer kritiek op die ontwerp van die dialoogblokkie. \n \n(2) \n \n5.2 \nDie administrasieprogram gebruik 'n objekklas met die naam Lid om die lid se \nbesonderhede te stoor.  \n \nDie Lid-klas is met die volgende attribute en metodes verklaar: \nLid \n- naam: String \n- adres: String \n- ouderdom: integer \n- geldigeLidmaatskap: boolean  \n \n+ getNaam(): String \n+ setAdres(nuweAdres) \n+ magUitneem(): boolean \n+ toString(): String \n  \n \n \n5.2.1 \nWat is die doel van 'n konstruktor in objek-georiënteerde \nprogrammering? \n \n(1) \n \n \n5.2.2 \nWaarom word metodes gebruik om die waardes van die attribute \nvan 'n Lid-objek te verander? \n \n(1) \n \n \n5.2.3 \nDie magUitneem()-metode dui aan of 'n lid toegelaat kan word om \ntoestelle by die sentrum uit te neem, of nie. \n  \n \n \n \n(a) \n \nKlassifiseer die magUitneem()-metode as 'n wysigings-, \ntoegangs- of hulp ('auxiliary') -metode. \n \n(1) \n \n \n \n(b) \n'n Lid mag toestelle uitneem as enige EEN van die volgende \nvoorwaardes nagekom word: \n• \nDie lid is 21 jaar of ouer en het 'n bekende adres  \n• \nDie lid is ouer as 16 jaar en lidmaatskap is getoets vir \ngeldigheid  \n \nSkryf pseudokode vir die magUitneem()-metode om te \nbepaal of 'n lid toestelle mag uitneem, of nie. \n \n(4) \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-knoppie geklik word sonder ",
+          "bbox": [
+            357.6000061035156,
+            85.60799407958984,
+            519.5761108398438,
+            101.57999420166016
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "dat die naam- of van-velde voltooi is, word die dialoogblokkie ",
+          "bbox": [
+            158.52000427246094,
+            99.4079818725586,
+            519.5759887695312,
+            115.3799819946289
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-klas is met die volgende attribute en metodes verklaar: ",
+          "bbox": [
+            141.12001037597656,
+            293.3279724121094,
+            438.5759582519531,
+            309.2999572753906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- naam: String ",
+          "bbox": [
+            226.8000030517578,
+            345.2937316894531,
+            298.9905700683594,
+            359.98797607421875
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "- adres: String ",
+          "bbox": [
+            226.8000030517578,
+            357.890380859375,
+            299.0015869140625,
+            372.5846252441406
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "- ouderdom: integer ",
+          "bbox": [
+            226.81101989746094,
+            370.60845947265625,
+            325.89501953125,
+            385.3027038574219
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "- geldigeLidmaatskap: boolean  ",
+          "bbox": [
+            226.82205200195312,
+            383.2051086425781,
+            382.70672607421875,
+            397.89935302734375
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "+ getNaam(): String ",
+          "bbox": [
+            226.8000030517578,
+            415.9737548828125,
+            326.1048278808594,
+            430.6679992675781
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "+ setAdres(nuweAdres) ",
+          "bbox": [
+            226.80001831054688,
+            428.69183349609375,
+            345.0605163574219,
+            443.3860778808594
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "+ magUitneem(): boolean ",
+          "bbox": [
+            226.7889862060547,
+            441.2884826660156,
+            354.267822265625,
+            455.98272705078125
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "+ toString(): String",
+          "bbox": [
+            226.78897094726562,
+            454.0065612792969,
+            316.3233947753906,
+            468.7008056640625
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "Wat is die doel van 'n konstruktor in objek-georiënteerde ",
+          "bbox": [
+            158.52000427246094,
+            487.8479919433594,
+            519.5759887695312,
+            503.8199768066406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-objek te verander? ",
+          "bbox": [
+            211.55999755859375,
+            543.0479736328125,
+            318.21600341796875,
+            559.02001953125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-metode dui aan of 'n lid toegelaat kan word om ",
+          "bbox": [
+            260.2799987792969,
+            570.5279541015625,
+            519.5760498046875,
+            586.5
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-metode as 'n wysigings-, ",
+          "bbox": [
+            363.0,
+            611.927978515625,
+            519.5759887695312,
+            627.9000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "toegangs- of hulp ('auxiliary') -metode. ",
+          "bbox": [
+            186.83999633789062,
+            625.7279663085938,
+            393.45599365234375,
+            641.7000122070312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-metode om te ",
+          "bbox": [
+            426.47998046875,
+            737.8079833984375,
+            519.5760498046875,
+            753.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Inligtingstegnologie/V2 \n13 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \n5.3 \nDie administrasieprogram bied die fasiliteit om 'n opname te doen wat die \ngetal dae vasstel waarop lede items laat terugbring. Vir die opname word \nitems slegs in ag geneem as dit van 1 tot op 'n maksimum van 100 dae laat \nteruggebring is. \n \nDie pseudokode hieronder is ontwerp om die gemiddelde getal dae waarop \nitems laat teruggebring is, te bereken deur die dae laat vir 'n ewekansige \nsteekproef van ses items wat laat is, aan te teken. Die kode bevat enkele \nfoute wat reggemaak moet word. \n \nReël Pseudokode \n1 \nTel  1 \n2 \nTotaal  0 \n3 \nTerwyl Tel < 6 \n4 \n     Lees Dae  \n5 \n \nHerhaal \n6 \n \n    As Dae < 0 of Dae > 100 Dan \n7 \n \n \n     Vertoon “Ongeldige dae ingelees”  \n8 \n               ... ontbrekende kode ...    \n9 \n \nTotdat ... ontbrekende kode ...    \n10 \n     Totaal  Totaal + Dae  \n11 \n     Tel  Tel + 1 \n12 \nEnd Terwyl \n13 \nGemDae  Totaal / Tel \n \n \n \n \n \n5.3.1 \nDie doel van die geneste Herhaal-Totdat-gedeelte is om seker te \nmaak dat slegs dae binne die gespesifiseerde interval ingelees sal \nword. \n  \n \n \n \n(a) \nVoltooi die ontbrekende kode in reël 8. \n (1) \n \n \n \n(b) \n \nSkryf neer die ontbrekende voorwaarde in reël 9 wat nodig is \nom die Herhaal-Totdat-lus te voltooi. \n \n(2) \n \n \n5.3.2 \nMet die geneste Herhaal-Totdat-gedeelte wat nou funksioneer \nsoos vereis, stel ontfouting vas dat die program slegs toelaat dat \nvyf waardes ingelees word in plaas van die vereiste ses waardes. \n  \n \n \n \n(a) \nGebruik die volgende opskrifte en teken en voltooi jou eie \nnaspeurtabel met twee kolomme in jou ANTWOORDEBOEK: \n \nTel en Tel < 6 (WHILE-voorwaarde)  \n \nGebruik die naspeurtabel om aan te dui waarom die fout \nvoorkom. \n \n(3) \n \n \n \n(b) \n \n'n Voorstel is gemaak dat die voorwaarde van die WHILE-lus \nverander moet word sodat die fout reggestel word.  \n \nToon aan hoe die voorwaardes van die WHILE-lus verander \nkan word om te verseker dat ses waardes ingelees kan word. \n \n(1) \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " Totaal + Dae  ",
+          "bbox": [
+            249.9600067138672,
+            361.5479736328125,
+            357.96002197265625,
+            381.9599914550781
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": " Tel + 1 ",
+          "bbox": [
+            228.36000061035156,
+            375.9479675292969,
+            293.1600036621094,
+            396.3599853515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": " Totaal / Tel ",
+          "bbox": [
+            213.9600067138672,
+            404.0279541015625,
+            314.760009765625,
+            424.4399719238281
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "Die doel van die geneste Herhaal-Totdat-gedeelte is om seker te ",
+          "bbox": [
+            158.52000427246094,
+            432.6479797363281,
+            519.5760498046875,
+            448.6199645996094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "om die Herhaal-Totdat-lus te voltooi. ",
+          "bbox": [
+            186.83999633789062,
+            526.9679565429688,
+            383.6159973144531,
+            542.9400024414062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Met die geneste Herhaal-Totdat-gedeelte wat nou funksioneer ",
+          "bbox": [
+            158.52000427246094,
+            553.4879150390625,
+            519.576171875,
+            569.4599609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " (WHILE-voorwaarde)  ",
+          "bbox": [
+            261.9599914550781,
+            647.68798828125,
+            384.57598876953125,
+            663.6600341796875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "'n Voorstel is gemaak dat die voorwaarde van die WHILE-lus ",
+          "bbox": [
+            186.83999633789062,
+            714.407958984375,
+            519.5759887695312,
+            730.3800048828125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Toon aan hoe die voorwaardes van die WHILE-lus verander ",
+          "bbox": [
+            186.83999633789062,
+            754.7279663085938,
+            519.5759887695312,
+            770.7000122070312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Inligtingstegnologie/V2 \n14 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \n \n \n(c) \n \nHoekom sal die verandering van die voorwaarde van die \nWHILE-lus nie die regte oplossing vir die probleem wees nie?  \n \n(1) \n \n \n \n(d) \n \nGee die reëlnommer en die korrekte instruksie vir die reël wat \nverander moes word om die probleem op te los, eerder as om \ndie voorwaarde van die WHILE-lus te verander.  \n \n(1) \n \n5.4 \n• \nDie administrasieprogram hou rekord van die getal boeke wat daagliks \ndeur die lede uitgeneem word. \n• \n'n Skikking met die naam GetalBoeke stoor die getal boeke wat per dag \nvan Maandag tot Vrydag uitgeneem word. \n \nVoorbeeld van moontlike data:  GetalBoeke (16, 19, 21, 13, 17) \n \n \n• \n'n Skikking met die naam Weeksdae stoor die name van die dae van die \nweek. \n \nVoorbeeld: \nWeeksdae(Maandag, Dinsdag, Woensdag, Donderdag, \n \nVrydag) \n \n(4) \n \n \nGebruik pseudokode en skryf 'n algoritme om die dag van die week waarop \ndie meeste boeke uitgeneem word, te bepaal. \n \n \n \nTOTAAL AFDELING E:  27 \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "WHILE-lus nie die regte oplossing vir die probleem wees nie?  ",
+          "bbox": [
+            186.83999633789062,
+            99.4079818725586,
+            520.2960205078125,
+            115.3799819946289
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "die voorwaarde van die WHILE-lus te verander.  ",
+          "bbox": [
+            186.83999633789062,
+            154.6079864501953,
+            445.5360107421875,
+            170.57998657226562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Inligtingstegnologie/V2 \n15 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \nAFDELING F:  GEÏNTEGREERDE SCENARIO \n  \n \nVRAAG 6 \n  \n \nLees die scenario hieronder en beantwoord die vrae wat volg. \n  \n \nSCENARIO \n \nDie IKT ('ICT') -hulpbronsentrum het nuwe geleenthede en uitdagings na vore gebring. \n'n Hulpbronsentrum-administrateur is aangestel om die hulpbronsentrum te bestuur. \n  \n \n6.1 \n'n Voorlopige Aanvaarbare Gebruiksbeleid (AGB) ('Acceptable Use Policy' \n(AUP)) -dokument wat vir die hulpbronsentrum saamgestel is, sluit 'n afdeling \noor groenrekenarisering ('green computing') in. \n  \n \n \n6.1.1 \nDie AGB stel dit dat elektroniese dokumente, waar moontlik, in \nplaas van gedrukte dokumente gebruik moet word.  \n \nNoem TWEE voordele van die gebruik van elektroniese dokumente. \n \n(2) \n \n \n6.1.2 \nDie AGB stel dit dat die simbool hieronder op al die rekenaars wat \nvir die hulpbronsentrum aangekoop word, moet verskyn. \n \n \n \n \n \n \n \n \nWat dui hierdie simbool aan? \n \n(1) \n \n \n6.1.3 \nDie AGB gee nie daaraan aandag om van ou rekenaars ontslae te \nraak nie. \n \nStel TWEE maatreëls voor wat by die beleid ingesluit kan word om \ndaaraan aandag te gee om van ou rekenaars ontslae te raak. \n \n(2) \n \n6.2 \n4G-tegnologie is 'n moontlike alternatiewe opsie vir Internet-konneksie vir die \nhulpbronsentrum wat tans WiMAX gebruik. \n \n \n \n \n6.2.1 \nIn watter opsig verskil 4G-tegnologie van WiMAX? \n \n(2) \n \n \n6.2.2 \nGee 'n belangrike rede waarom 4G nie die geskikste opsie vir \nInternet-konneksie vir die hulpbronsentrum mag wees nie. \n \n(1) \n \n \n6.2.3 \nWatter ooreenkoms is daar tussen die tegnologie wat vir 4G- en \nWiMAX-konneksies gebruik word? \n \n(1) \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Die IKT ('ICT') -hulpbronsentrum het nuwe geleenthede en uitdagings na vore gebring. ",
+          "bbox": [
+            53.880001068115234,
+            197.4479522705078,
+            519.5759887695312,
+            213.41995239257812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "'n Hulpbronsentrum-administrateur is aangestel om die hulpbronsentrum te bestuur. ",
+          "bbox": [
+            53.8800048828125,
+            211.24794006347656,
+            501.81597900390625,
+            227.21994018554688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "(AUP)) -dokument wat vir die hulpbronsentrum saamgestel is, sluit 'n afdeling ",
+          "bbox": [
+            99.72000122070312,
+            260.2079772949219,
+            519.5760498046875,
+            276.1799621582031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "4G-tegnologie is 'n moontlike alternatiewe opsie vir Internet-konneksie vir die ",
+          "bbox": [
+            99.72000122070312,
+            614.3279418945312,
+            519.5760498046875,
+            630.2999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "In watter opsig verskil 4G-tegnologie van WiMAX? ",
+          "bbox": [
+            153.72000122070312,
+            655.7279663085938,
+            423.8160095214844,
+            671.7000122070312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Internet-konneksie vir die hulpbronsentrum mag wees nie. ",
+          "bbox": [
+            153.72000122070312,
+            697.1279296875,
+            465.33599853515625,
+            713.0999755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Watter ooreenkoms is daar tussen die tegnologie wat vir 4G- en ",
+          "bbox": [
+            153.72000122070312,
+            724.7279663085938,
+            519.5759887695312,
+            740.7000122070312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "WiMAX-konneksies gebruik word? ",
+          "bbox": [
+            153.72000122070312,
+            738.5279541015625,
+            339.8160095214844,
+            754.5
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Inligtingstegnologie/V2 \n16 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \n6.3 \nTwee van die uitdagings van die hulpbronsentrum is om te voorkom dat data \nverlore gaan en dat ongemagtigde toegang tot data verkry word.  \n \n \n \n \n6.3.1 \nGee EEN voorbeeld van menslike aksies wat kan veroorsaak dat \ndata verlore gaan. \n \n(1) \n \n \n6.3.2 \nNoem en verduidelik kortliks enige TWEE tegnieke wat gebruik kan \nword om die hulpbronsentrum se data te beskerm. \n \n(4) \n \n6.4 \nDie administrateur wil gemeenskapslede bewus maak van hul digitale \nvoetspoor en privaatheid wanneer hulle op die Internet rondblaai. \n \n \n \n \n6.4.1 \nWanneer iemand op die Internet rondblaai, stoor die webblaaier \nkoekies ('cookies'). \n \nWat is 'n koekie? \n \n(2) \n \n \n6.4.2 \nModerne webblaaiers bied 'n privaatheidmodus aan gebruikers \nwanneer hulle op die Internet rondblaai.  \n \nNoem TWEE redes waarom 'n gebruiker die privaatheidmodus sal \nwil gebruik. \n \n(2) \n \n6.5 \nDie administrateur het 'n wiki vir die hulpbronsentrum opgestel. Die \nbestuurder is bekommerd oor die kwaliteit van inligting wat op die wiki \nbygevoeg word. \n  \n \n \n6.5.1 \nHoe verskil 'n wiki van ander verwysingsbronne? \n (2) \n \n \n6.5.2 \nBeskryf TWEE maniere waarop die administrateur kan seker maak \ndat die inligting wat op die wiki geplaas word, van 'n toepaslike \nstandaard is. \n \n(2) \n \n6.6 \nDie hulpbronsentrum bied ook ekstra klasse vir leerders aan. Video's word vir \nhierdie klasse vervaardig en deur middel van BitTorrent op die Internet \ngedeel. \n \n \n \n \n6.6.1 \nVerduidelik hoe die BitTorrent-protokol werk. \n \n(2) \n \n \n6.6.2 \nNoem 'n alternatiewe manier waarop die video's gedeel kan word. \n \n(1) \n \n6.7 \nDie hulpbronsentrum het die opsie om hulpbronne aanlyn van ontwikkelaars \nen mediawinkels aan te koop.  \n \n \n \n \n6.7.1 \nDie ontwikkelaars gebruik 'n enkripsie-sleutel om hul inligting wat \noor die Internet oorgedra word, te beveilig. \n \nVerduidelik hoe sleutel-enkripsie werk. \n \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "BitTorrent-protokol",
+          "bbox": [
+            259.20001220703125,
+            596.06396484375,
+            358.5840148925781,
+            611.9400024414062
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "Die ontwikkelaars gebruik 'n enkripsie-sleutel om hul inligting wat ",
+          "bbox": [
+            158.52000427246094,
+            692.68798828125,
+            519.576171875,
+            708.6600341796875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "sleutel-enkripsie",
+          "bbox": [
+            244.67999267578125,
+            734.06396484375,
+            331.27203369140625,
+            749.9400024414062
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Inligtingstegnologie/V2 \n17 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou \n \n \n \n6.7.2 \nSommige aanlyn-mediawinkels verskaf 'n fasiliteit waar media \nbewaar word ('media repository').  \n  \n \n \n \n(a) \n \n(b) \nWat is 'n mediabewaarplek ('media repository')? \n \nIdentifiseer TWEE maniere waarop die hulpbronsentrum \nvoordeel kan trek uit die gebruik van 'n mediabewaarplek-\ndiens. \n (1) \n \n \n \n(2) \n \n6.8 \nDie hulpbronsentrum is 'n ontwikkeling wat tot die gebruik van tegnologie \nbygedra het ten opsigte van baie aspekte van die gemeenskapslewe. In \nhierdie era van globalisering probeer die hulpbronsentrum om die digitale \nkloof wat steeds in baie gemeenskappe voorkom, op te los. \n  \n \n \n6.8.1 \nWat beteken die term globalisering? \n (2) \n \n \n6.8.2 \nDie gebruik van tegnologie deur groot organisasies, soos die \nregering, banke en hospitale, vereis dat almal in staat moet wees \nom 'n verskeidenheid nuwe digitale toestelle te kan gebruik. \nDaarom het die aanmoediging van globalisering by die sentrum 'n \npositiewe impak op die alledaagse lewens van gemeenskapslede \ngehad. \n \nGee DRIE voorbeelde om hierdie stelling te ondersteun. \n \n(3) \n \nTOTAAL AFDELING F:  \nGROOTTOTAAL: \n 35 \n150 \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Sommige aanlyn-mediawinkels verskaf 'n fasiliteit waar media ",
+          "bbox": [
+            158.52000427246094,
+            85.60799407958984,
+            519.5762329101562,
+            101.57999420166016
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "voordeel kan trek uit die gebruik van 'n mediabewaarplek-",
+          "bbox": [
+            186.83999633789062,
+            168.40797424316406,
+            516.39599609375,
+            184.37997436523438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

@@ -1,0 +1,3972 @@
+{
+  "file": "information-technology\\grade-12\\2020\\2020_November_P1_MEMO_Eng.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Copyright reserved \n \nPlease turn over \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nMARKS:   150 \n \n \n \n \n \n \n \n \nThese marking guidelines consist of 26 pages. \nINFORMATION TECHNOLOGY P1 \n \nNOVEMBER 2017  \n \nMARKING GUIDELINES \nNATIONAL \nSENIOR CERTIFICATE \nGRADE12 \n",
+      "math_regions": []
+    },
+    {
+      "page": 3,
+      "text": "Information Technology/P1 \n2 \nDBE/November 2017 \n \nNSC – Marking Guidelines \nCopyright reserved \n \nPlease turn over \n \n \nGENERAL INFORMATION: \n  \n \n  \n• \nThese marking guidelines must be used as the basis for the marking session. \nThey were prepared for use by markers. All markers are required to attend a \nrigorous standardisation meeting to ensure that the guidelines are consistently \ninterpreted and applied in the marking of candidates' work.  \n  \n \n  \n• \nNote that learners who provide an alternate correct solution to that given as \nexample of a solution in the marking guidelines will be given full credit for the \nrelevant solution, unless the specific instructions in the question paper were not \nfollowed or the requirements of the question were not met. \n  \n \n  \n• \nAnnexures A, B and C (pages 3–11) include the marking grid for each question \nand a table for a summary of the learner’s marks.  \n  \n \n  \n• \nAnnexures D, E, and F (pages 12–26) contain examples of a programming \nsolution for QUESTION 1 to QUESTION 3 in programming code. \n  \n \n  \n• \nCopies of Annexures A, B and C (pages 3–11) and the summary of learner’s \nmarks (page 12) should be made for each learner and completed during the \nmarking session. \n  \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3539123535156,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Information Technology/P1 \n3 \nDBE/November 2017 \n \nNSC – Marking Guidelines \nCopyright reserved \n \nPlease turn over \n \nANNEXURE A  \n \nSECTION A \n \nQUESTION 1: MARKING GRID – GENERAL PROGRAMMING SKILLS \nGeneral notes: \n• \nA learner must be penalised only once if the same error is repeated. \n• \nBegin and End must be marked together with the structure (Loops, If statements). \nThis means: If the begin and end was not coded where required in order to work \ncorrectly, the mark for the structure (loop or if) must not be allocated. \n \nCENTRE NUMBER:  \nEXAMINATION NUMBER:  \nQUESTION \nDESCRIPTION \nMAX. \nMARKS \nLEARNER'S \nMARKS \n1.1 \nProcedure FormCreate  \nSet caption  \nSet font size  \nSet background colour of panel to lime \n(Or any other colour)  \nNumbers representing colours allowed \nNo marks for changing the properties in the Object inspector. \n3 \n \n1.2.1 \n[Button] Larger number \nExtract number 1 and number 2  as numeric values  \nTest if number 1 > number 2  \n    Set the result edit box to number1  \nTest if number 2 > number 1  \n    Set the result edit box to number2  \nTest if number 1 = number 2  \n    Set the result edit box to ‘Equal’  \n \nNOTE: Accept \n            The correct use of if..else \n            The correct use of Max(Num1,Num2) \n4 \n \n1.2.2 \n[Button] Swap words \n \nExtract word 1 and word 2 from edit boxes  \nStore word 1 in temporary storage  \nAssign word 1 to word 2  \nAssign word 2 to word in temporary storage  \nDisplay both words in the edit boxes  \n \nAlso accept: \nIf word 2 is stored in temp with correct code  \nThe use of the edit box as temporary storage \n \nAlternative solution: \nExtract word 1 and word 2 from edit boxes (1 mark) \nAssign word 1 to word 2 (2 marks) \nAssign word 2 from temporary storage/edit box (1 mark) \nDisplay both words in the edit boxes (1 mark) \n5 \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3539123535156,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Test if number 1 = number 2  ",
+          "bbox": [
+            115.91998291015625,
+            460.0079345703125,
+            273.69598388671875,
+            475.97991943359375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Assign word 2 from temporary storage/edit box (1 mark) ",
+          "bbox": [
+            115.91993713378906,
+            750.7680053710938,
+            416.1358642578125,
+            766.7400512695312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Information Technology/P1 \n4 \nDBE/November 2017 \n \nNSC – Marking Guidelines \nCopyright reserved \n \nPlease turn over \n \n \n1.3.1 \n[Combo box] \nExtract index of number of cakes from combo box and add 1 \n(Or extract number of cakes from combo box) \nCorrect use of code to load an img file onto img component \nCorrect file name  \nCorrect formula to calculate cost of cakes  \nDisplay cost as currency and two decimal places  \nAlso accept: \nThe use of the value of the constant in the formula \nAny acceptable way of formatting output to currency, including \nusing R and formatting the value to two decimal places \n \nNote: Ensure the correct data types are used. \n5 \n \n1.3.2 \nButton [1.3.2 – Calculate the amount of sugar] \nCorrect  formula to calculate the sugar in grams  \nDisplay the sugar in grams in the edit box  \nCalculate number of sugar packets to be purchased  \nrounded up  \nDisplay the number of packets of sugar  \nAlso accept: \n4 If statements \n>0 and <=1000: 1 \n>1000 and <=2000: 2 \n>2000 and <= 3000: 3 \n>3000 and <= 4000: 4 \n5 \n \n1.4.1 \nRadiogroup [Type of user] \nIf the first index  or third index is selected  \n    Display panel   \nElse (if the second index is selected)  \n    Hide panel  \nGuideline for marking: \nLogical constructs to ensure the correct use of   \nshow and hide (2 marks) \nThe code used to display and hide (2 marks) \nAlso accept: \nCase condition \n0 index – display \n1 index – hide \n2 index – display \n4 \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3539123535156,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": ">0 and <=1000: 1 ",
+          "bbox": [
+            115.91993713378906,
+            389.3279113769531,
+            213.69593811035156,
+            405.2998962402344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": ">1000 and <=2000: 2 ",
+          "bbox": [
+            115.91993713378906,
+            403.1278991699219,
+            233.73593139648438,
+            419.0998840332031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": ">2000 and <= 3000: 3 ",
+          "bbox": [
+            115.91993713378906,
+            416.9278869628906,
+            237.09593200683594,
+            432.8998718261719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": ">3000 and <= 4000: 4 ",
+          "bbox": [
+            115.91999816894531,
+            430.7279968261719,
+            237.0959930419922,
+            446.6999816894531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Information Technology/P1 \n5 \nDBE/November 2017 \n \nNSC – Marking Guidelines \nCopyright reserved \n \nPlease turn over \n \n1.4.2 \nButton [1.4.2 – Validate password] \nSet counter to 0 \nExtract the password from the edit box  \nTest if the length is 6 or more  \nTest if the first letter is a capital letter  \nLoop from (1 or 2) to length of password  \n     Check if character is a special character (from list)  \n        Increase counter for special characters  \nTest if all three conditions are true (nested, flag, etc.)  \n      Output (‘Valid Password’)  \n      Enable button  \nElse \n      Output message (‘Invalid password’)  \n      Clear password field  \nAlternative: Test for special characters using case \n11 \n \n1.4.3 \nButton [1.4.3 – Encrypt password] \nIncrements the first character  to the next character  \nChange ‘Z’ to ‘A’  \nReplace only the first character with new character  \nDisplay new password  \nAlso accept: The use of the case statement \n5 \n \n1.5.1 \nButton [1.5.1 –Perfect square] \nUse an input box  to enter a number.  \nConvert to a number  \nTest if the square root  =  trunc (square root)   \n \n \n \n \n (or any other correct way) \n     Display message the number is a perfect square  \nElse \n     Display message the number is not a perfect square  \nAlso accept: \nOutput message without displaying the number \nTest if the square root contains a full stop (.) \nTrunc or any function to remove the decimal part.  \n6 \n \n1.5.2 \nButton [1.5.2 – Sequence of numbers] \nSet the display sequence variable to 1 or null \nSum variable = 0 or 1 – depending on solution \nSet the first number to 1 \nRepeat  (looping - or while) \n     Join/display number to the display sequence  \n     Add the number to sum  \n     Multiply number to the constant variable/value of 3  \nUntil the sum > 1000  (Correct condition) \nDisplay the sequence as a compiled string or display one by \none inside the loop  \nThe display sequence can be horizontal or vertical. \nAlso accept: \nWhile sum <= 1000 \nWhile sum < 1000 \nRepeat until sum >= 1000 \n7 \n \n \nTOTAL SECTION A: \n55 \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3539123535156,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "=  trunc (square root) ",
+          "bbox": [
+            248.88002014160156,
+            405.8879699707031,
+            364.5360107421875,
+            421.8599548339844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Sum variable = 0 or 1 – depending on solution",
+          "bbox": [
+            115.91999816894531,
+            557.5679931640625,
+            361.0321044921875,
+            573.5400390625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " (looping - or while) ",
+          "bbox": [
+            167.51998901367188,
+            585.16796875,
+            272.7359924316406,
+            601.1400146484375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Join/display number to the display sequence  ",
+          "bbox": [
+            132.72000122070312,
+            599.1820068359375,
+            355.1539306640625,
+            613.7879638671875
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "     Multiply number to the constant variable/value of 3 ",
+          "bbox": [
+            115.91998291015625,
+            625.3679809570312,
+            403.5360107421875,
+            641.3400268554688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "While sum <= 1000 ",
+          "bbox": [
+            115.91998291015625,
+            708.16796875,
+            222.69598388671875,
+            724.1400146484375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Repeat until sum >= 1000 ",
+          "bbox": [
+            115.91999816894531,
+            735.7679443359375,
+            256.656005859375,
+            751.739990234375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Information Technology/P1 \n6 \nDBE/November 2017 \n \nNSC – Marking Guidelines \nCopyright reserved \n \nPlease turn over \n \n \nANNEXURE B  \n \nSECTION B \n \nQUESTION 2: MARKING GRID - OBJECT-ORIENTED PROGRAMMING \n \nCENTRE NUMBER:  \nEXAMINATION NUMBER:  \nQUESTION \nDESCRIPTION \nMAX. \nMARKS \nLEARNER'S \nMARKS \n2.1.1 \nConstructor: \nConstructor  Create \nThree string parameters  and one integer parameter  \nAssign parameter values to attributes  \n \n4 \n \n2.1.2 \nincreaseIssueNr Procedure: \nProcedure  (Not function) \nIncrement fIssueNr by 1 \n \nDo not accept: \nResult := fIssueNr + 1 \n2 \n \n2.1.3 \nresetExpiryDate Procedure: \nExtract the year value from system date (sDate)  \nAdd 1 to the year  \nExtract month and day from system date and add year  \nAssign new date to fExpiryDate attribute  \n \nAlso accept: \nAny other way to determine the date and increment the year \nfExpiryDate := DateToStr(StrToDate(sDate)+365) \nfExpiryDate := DateToStr(Date+365) \n \n4 \n \n2.1.4 \nhasExpired FUNCTION: \nConvert string to date format  \nComparison  of the expiry date and system date  (> or <) \n    Result based on the condition \nelse \n    Reverse result  \n \nAlso accept <= or >= \n5 \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3539123535156,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION 2: MARKING GRID - OBJECT-ORIENTED PROGRAMMING ",
+          "bbox": [
+            53.8800048828125,
+            140.6639404296875,
+            450.57598876953125,
+            157.39193725585938
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Result := fIssueNr + 1 ",
+          "bbox": [
+            117.72000122070312,
+            368.2079772949219,
+            237.0959930419922,
+            384.1799621582031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "fExpiryDate := DateToStr(StrToDate(sDate)+365) ",
+          "bbox": [
+            117.71994018554688,
+            499.4879150390625,
+            383.8559265136719,
+            515.4598999023438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "fExpiryDate := DateToStr(Date+365) ",
+          "bbox": [
+            117.71994018554688,
+            513.287841796875,
+            315.2159423828125,
+            529.2598876953125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Also accept <= or >= ",
+          "bbox": [
+            117.72000122070312,
+            644.4479370117188,
+            231.8159942626953,
+            660.4199829101562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Information Technology/P1 \n7 \nDBE/November 2017 \n \nNSC – Marking Guidelines \nCopyright reserved \n \nPlease turn over \n \n \n2.1.5 \ngenerateSecurityCodeMETHOD: \nInitialise security code variable to empty string  \nCreate string with characters 0..9 and A..F  \n                                            sChar := ‘0123456789ABCDEF’ \n                                            (Case, Array, String) \n \nLoop with counter from 1 to 5  (or any applicable range) \n    Randomly generate value in range 1 to 16  \n                                                and extract character  \n    Repeat for second character  \n    Join the two characters to security code  \n    If counter < 5  (or any correct method to remove the last  \n                     colon/not include a colon as the last character) \n         Join colon character to security code  \nAssign security code to securityCode attribute  \n \nNote: \nCandidate loses two marks if the first character to be \ngenerated is always a character and the second character is \nalways a number or the other way around. \n \n10 \n \n2.1.6 \ntoString METHOD \nAdd attributes: certificate holder, expiry date security code  \nAdd issueNr attribute as a string  \nAny code to display attributes in columns  e.g. #9 \n3 \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3539123535156,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "                                            sChar := ‘0123456789ABCDEF’ ",
+          "bbox": [
+            117.719970703125,
+            133.9679718017578,
+            437.4959716796875,
+            149.93997192382812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "                     colon/not include a colon as the last character) ",
+          "bbox": [
+            117.71990966796875,
+            258.1678771972656,
+            438.4559020996094,
+            274.1398620605469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Information Technology/P1 \n8 \nDBE/November 2017 \n \nNSC – Marking Guidelines \nCopyright reserved \n \nPlease turn over \n \n2.2.1 \nButton – [2.2.1 - Search certificate holder]: \nSet bFound to false  \nRead name of certificate holder from edit field  \nText file:  Error handling (try..except OR if File exists) \n               Assign, Reset,  \n               Show message and terminate application \nLoop through text file  \n  Read line  \n  If line contains name of certificate holder  \n     Set found to true  \n \n     Find position of ; in line and obtain/delete name of  \n                                                 certificate holder from line  \n     Find position of # in line and copy issueNr from line ,  \n     convert to integer  (can assign to variable) \n     \n     Extract expiry date  (can assign to variable)  \n     Extract the security code  (can assign to variable) \n \n     Instantiate objDigCert  with all four arguments  \n     (name of certificate holder, expiry date, security code and \n \n \n \n \n \n \nissueNr) \n     Show panel with buttons  \nEnd loop \nClosefile \nIf name of certificate holder is NOT in file  (Found false) \n   The panel with buttons should not be visible and display \n   suitable message  \n19 \n \n2.2.2 \nButton – [2.2.2 - Display]: \nClear output area \nUse toString methodto display object information  \n3 \n \n2.2.3 \nButton – [2.2.3 – Test if certificate has expired]: \nTest if certificate has expired using the hasExpired \nfunction \n     Ask if the digital certificate must be re-issued using an  \n     input box or a message dialog box with the correct  \n     number of parameters  \n        If digital certificate must be re-issued \n            Call methods using the object name  \n               increaseIssueNr \n               generateSecurityCode \n               resetExpiryDate \nElse \n   Display message to indicate that the digital certificate has  \n   not expired  \nUse toString method to display object  or by calling button \nbtn2_2_2. \n8 \n \n \nTOTAL SECTION B \n58 \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3539123535156,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Button – [2.2.1 - Search certificate holder]:",
+          "bbox": [
+            117.72000122070312,
+            72.62396240234375,
+            359.19598388671875,
+            89.35196685791016
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "in line and obtain/delete name of  ",
+          "bbox": [
+            235.3199462890625,
+            230.5678253173828,
+            415.4159240722656,
+            246.53982543945312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Button – [2.2.2 - Display]: ",
+          "bbox": [
+            117.72000122070312,
+            465.9839782714844,
+            265.0559997558594,
+            482.71197509765625
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Clear output area",
+          "bbox": [
+            117.72000122070312,
+            485.927978515625,
+            210.55203247070312,
+            501.89996337890625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "     Ask if the digital certificate must be re-issued using an  ",
+          "bbox": [
+            117.72000122070312,
+            563.087890625,
+            427.1759948730469,
+            579.0599365234375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "        If digital certificate must be re-issued",
+          "bbox": [
+            117.71998596191406,
+            604.4879150390625,
+            339.31201171875,
+            620.4599609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Information Technology/P1 \n9 \nDBE/November 2017 \n \nNSC – Marking Guidelines \nCopyright reserved \n \nPlease turn over \n \n \nANNEXURE C \n \nSECTION C \n \nQUESTION 3: MARKING GRID – PROBLEM SOLVINGPROGRAMMING \n \nQUESTION \nDESCRIPTION \nMAX. \nMARKS \nLEARNER'\nS MARKS \n3.1 \nButton [3.1 - Sales information] \nHeading: Join 'Department'  to week number  \nDisplay heading  \n \nLoop for each department  {iRow} (1 to 8) \n  Set line variable to department name  \n   Loop for each week  {iCol} (1 to 6) \n     Join sales figure from 2D array  to line  \n   Display line variable  \n \nAccept hard coding if reference is made to the index values \nof the array.  \nSubtract two marks will if the String grid is used: \n    Set line variable to department name – 1 mark \n    Join sales figure – 1 mark  \n7 \n \n3.2 \nButton [3.2 - Display underperforming departments] \nDisplay the heading  \nLoop for each week  {column} (1 to 6) \n    Initialize sum to zero  \n    Loop for each department  (1 to 8) nested loop  \n         Increment the sum  with the sales figure  \n    Average = sum / 8 (number of departments)   \n    Display week's heading with average sales figure \n    Loop for each department  {row} (1 to 8) \n      Check IF sales figure  is less than average  \n           Display department name   \n           and sales figure in currency \n \n14 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3539123535156,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Button [3.1 - Sales information]",
+          "bbox": [
+            122.27999877929688,
+            195.50396728515625,
+            300.2760009765625,
+            212.23196411132812
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Button [3.2 - Display underperforming departments]",
+          "bbox": [
+            122.27999877929688,
+            404.9039611816406,
+            417.75616455078125,
+            421.6319580078125
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "    Average = sum / 8 (number of departments) ",
+          "bbox": [
+            122.27984619140625,
+            493.84796142578125,
+            372.0958557128906,
+            509.8199462890625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Information Technology/P1 \n10 \nDBE/November 2017 \n \nNSC – Marking Guidelines \nCopyright reserved \n \nPlease turn over \n \n \n3.3 \nButton [3.3 - New week] \nAssigning the file  with the word ‘Week’   and  \n                                correct week number  (accept Week 1) \nRewrite command  \nLoop from 1 to number of departments  \n     Write department name and sales figure to file  \nClose file command  \n \nIncrease start week variable   or any other suitable variable \nLoop from 1 to number of departments (1 to 8) \n      Loop from 1 to number of weeks – 1  (5 times) \n           Move sales figures one position to the left   \n \nLoop from 1 to number of departments (1 to 8) \n    Populate arrSales in column 6  with random data \n       in the range 500 – 5000  \n \nDisplay updated arrays  \n \nAccept any way of generating data in the given range. \nAccept integer or real. \nAccept random values from 499 to 5001 (inclusive) \n \n16 \n \n \nTOTAL SECTION C \n37 \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Button [3.3 - New week] ",
+          "bbox": [
+            122.27999877929688,
+            86.4239501953125,
+            260.3760070800781,
+            103.1519546508789
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Information Technology/P1 \n11 \nDBE/November 2017 \n \nNSC – Marking Guidelines \nCopyright reserved \n \nPlease turn over \n \n \nSUMMARY OF LEARNER'S MARKS: \n \nCENTRE NUMBER:  \nEXAMINATION NUMBER: \n \nSECTION A \nSECTION B \nSECTION C \n \n \nQUESTION 1 QUESTION 2 QUESTION 3 \nGRAND TOTAL \nMAX. MARKS \n55 \n58 \n37 \n150 \nLEARNER'S \nMARKS \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Information Technology/P1 \n12 \nDBE/November 2017 \n \nNSC – Marking Guidelines \nCopyright reserved \n \nPlease turn over \n \nANNEXURE D: SOLUTION FOR QUESTION 1 \n \nunit Question1_U; \n \ninterface \n \nuses \n  Windows, Messages, SysUtils, Variants, Classes, Graphics, Controls, \nForms, \n  Dialogs, ComCtrls, StdCtrls, pngimage, ExtCtrls, Buttons, Spin, Math; \n \ntype \n  TfrmQuestion1 = class(TForm) \n    btnClose: TBitBtn; \n    PageControl1: TPageControl; \n    tabQues1_1: TTabSheet; \n    pnlQ1_1: TPanel; \n    tabQues1_2: TTabSheet; \n    btnQ1_2_2: TButton; \n    tabQues1_4: TTabSheet; \n    tabQues1_5: TTabSheet; \n    pnlQ1_5_1: TPanel; \n    btnQ1_5_1: TButton; \n    redQ1_5_1: TRichEdit; \n    pnlQ1_5_2: TPanel; \n    btnQ1_5_2: TButton; \n    redQ1_5_2: TRichEdit; \n    tabQues1_3: TTabSheet; \n    imgCakePic: TImage; \n    lblNumCakes: TLabel; \n    btnQ1_3: TButton; \n    cmbNumCakes: TComboBox; \n    Panel4: TPanel; \n    edtNum1: TEdit; \n    edtNum2: TEdit; \n    lblNumber1: TLabel; \n    lblNumber2: TLabel; \n    btnQ1_2_1: TButton; \n    edtQ1_2_1: TEdit; \n    Panel5: TPanel; \n    edtWord1: TEdit; \n    edtWord2: TEdit; \n    lblWord1: TLabel; \n    lblWord2: TLabel; \n    Panel1: TPanel; \n    rgpQ1_4_1: TRadioGroup; \n    pnlQ1_4: TPanel; \n    edtPassword: TEdit; \n    lblPassword: TLabel; \n    btnQ1_4_2: TButton; \n    pnlHeadingQ1_3: TPanel; \n    lblCost: TLabel; \n    edtCost: TEdit; \n    edtSugarPacks: TEdit; \n    lblSugarPacks: TLabel; \n    lblSugarInGrams: TLabel; \n    edtSugarInGrams: TEdit; \n    btnQ1_4_3: TButton; \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "  TfrmQuestion1 = class(TForm) ",
+          "bbox": [
+            53.880001068115234,
+            212.8833770751953,
+            258.5614929199219,
+            231.66241455078125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Information Technology/P1 \n13 \nDBE/November 2017 \n \nNSC – Marking Guidelines \nCopyright reserved \n \nPlease turn over \n \n \n    procedure btnQ1_2_2Click(Sender: TObject); \n    procedure FormCreate(Sender: TObject); \n    procedure btnQ1_3Click(Sender: TObject); \n    procedure btnQ1_5_2Click(Sender: TObject); \n    procedure btnQ1_5_1Click(Sender: TObject); \n    procedure cmbNumCakesChange(Sender: TObject); \n    procedure btnQ1_2_1Click(Sender: TObject); \n    procedure rgpQ1_4_1Click(Sender: TObject); \n    procedure btnQ1_4_2Click(Sender: TObject); \n    procedure btnQ1_4_3Click(Sender: TObject); \n \n  private \n    { Private declarations } \n  public \n    { Public declarations } \n  end; \n \nvar \n  frmQuestion1: TfrmQuestion1; \n  iNumCakes: integer; \n  sPassword: String; \n \nimplementation \n \n{$R *.dfm} \n \n//====================================================================== \n// Question 1.1  \n(3 marks) \n//====================================================================== \nprocedure TfrmQuestion1.FormCreate(Sender: TObject); \nbegin \n  pnlQ1_4.Hide; \n  btnQ1_4_3.Enabled := false; \n \n  pnlQ1_1.Color := clLime; \n  pnlQ1_1.Font.Size := 15; \n  pnlQ1_1.Caption := 'IT is FUN!'; \nend; \n \n//====================================================================== \n// Question 1.2.1 \n(4 marks) \n//====================================================================== \nprocedure TfrmQuestion1.btnQ1_2_1Click(Sender: TObject); \nvar \n  iNum1, iNum2: integer; \nbegin \n   iNum1 := StrToInt(edtNum1.Text); \n   iNum2 := StrToInt(edtNum2.Text); \n \nif (iNum1 > iNum2) then \n     edtQ1_2_1.Text := IntToStr(iNum1) \n   else \n      if (iNum2 > iNum1) then \n         edtQ1_2_1.Text := IntToStr(iNum2) \n      else \n          edtQ1_2_1.Text := 'Equal'; \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "{$R *.dfm} ",
+          "bbox": [
+            53.8800048828125,
+            381.0420227050781,
+            126.5232162475586,
+            399.8210754394531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.8800048828125,
+            405.88201904296875,
+            535.842529296875,
+            424.66107177734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 1.1  ",
+          "bbox": [
+            53.8800048828125,
+            415.79595947265625,
+            168.50831604003906,
+            437.11419677734375
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.89103698730469,
+            430.84344482421875,
+            535.853515625,
+            449.62249755859375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  btnQ1_4_3.Enabled := false; ",
+          "bbox": [
+            53.89103698730469,
+            480.6338195800781,
+            251.97061157226562,
+            499.4128723144531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  pnlQ1_1.Color := clLime; ",
+          "bbox": [
+            53.89103698730469,
+            505.584228515625,
+            232.1648712158203,
+            524.36328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  pnlQ1_1.Font.Size := 15; ",
+          "bbox": [
+            53.89103698730469,
+            518.0593872070312,
+            232.1648712158203,
+            536.8384399414062
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  pnlQ1_1.Caption := 'IT is FUN!'; ",
+          "bbox": [
+            53.89103698730469,
+            530.5345458984375,
+            284.980224609375,
+            549.3135986328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.89103698730469,
+            567.8497314453125,
+            535.853515625,
+            586.6287841796875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 1.2.1 ",
+          "bbox": [
+            53.89103698730469,
+            577.763671875,
+            172.74765014648438,
+            599.0819091796875
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.89103698730469,
+            592.8112182617188,
+            535.853515625,
+            611.5902709960938
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "   iNum1 := StrToInt(edtNum1.Text); ",
+          "bbox": [
+            53.89103698730469,
+            655.0768432617188,
+            291.5821533203125,
+            673.8558959960938
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "   iNum2 := StrToInt(edtNum2.Text); ",
+          "bbox": [
+            53.89103698730469,
+            667.552001953125,
+            291.5821533203125,
+            686.3310546875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "     edtQ1_2_1.Text := IntToStr(iNum1) ",
+          "bbox": [
+            53.89103698730469,
+            704.8672485351562,
+            311.387939453125,
+            723.6463012695312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "         edtQ1_2_1.Text := IntToStr(iNum2) ",
+          "bbox": [
+            53.89103698730469,
+            742.2928466796875,
+            337.795654296875,
+            761.0718994140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "          edtQ1_2_1.Text := 'Equal'; ",
+          "bbox": [
+            53.89103698730469,
+            767.2432250976562,
+            298.18408203125,
+            786.0222778320312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Information Technology/P1 \n14 \nDBE/November 2017 \n \nNSC – Marking Guidelines \nCopyright reserved \n \nPlease turn over \n \n   {OR \n  if (iNum1 = iNum2) then \n    edtQ1_2_1.Text := 'Equal' \n  else \n   edtQ1_2_1.Text:= intToStr(Max(iNum1,iNum2));} \nend; \n \n//====================================================================== \n// Question 1.2.2 \n(5 marks) \n//====================================================================== \nprocedure TfrmQuestion1.btnQ1_2_2Click(Sender: TObject); \n// Provided code \nvar \n  sWord1, sWord2: String; \n  sTempWord: String; \nbegin \n  sWord1 := edtWord1.Text; \n  sWord2 := edtWord2.Text; \n  sTempWord := sWord1; \n  sWord1 := sWord2; \n  sWord2 := sTempWord; \n \n  edtWord1.Text := sWord1; \n  edtWord2.Text := sWord2; \nend; \n \n//====================================================================== \n// Question 1.3.1 \n(5 Marks) \n//====================================================================== \nprocedure TfrmQuestion1.cmbNumCakesChange(Sender: TObject); \n// Provided code \nconst \n  PRICE = 159.50; \nvar \n  rCost: Real; \nbegin \n  iNumCakes := cmbNumCakes.ItemIndex + 1; \n  imgCakePic.Picture.LoadFromFile('Pict' + IntToStr(iNumCakes) + \n'.PNG'); \nrCost:= iNumCakes * PRICE; \n  edtCost.Text := FloatToStrF(rCost, ffCurrency, 6, 2); \nend; \n \n//====================================================================== \n// Question 1.3.2 \n(5 marks) \n//====================================================================== \nprocedure TfrmQuestion1.btnQ1_3Click(Sender: TObject); \n// Provided code \nconst \n  SUGAR = 375; \nvar \n iSugarGrams,iSugarPacks:integer; \nbegin \n iSugarGrams := iNumCakes * SUGAR; \n edtSugarInGrams.Text:= IntToStr(iSugarGrams); \n iSugarPacks := Ceil (iSugarGrams / 1000); \n edtSugarPacks.Text := IntToStr(iSugarPacks); \nend; \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "  if (iNum1 = iNum2) then ",
+          "bbox": [
+            53.880001068115234,
+            82.19998931884766,
+            225.55191040039062,
+            96.26495361328125
+          ],
+          "font": "CourierNewPS-ItalicMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    edtQ1_2_1.Text := 'Equal' ",
+          "bbox": [
+            53.880001068115234,
+            94.67520904541016,
+            251.95956420898438,
+            108.74017333984375
+          ],
+          "font": "CourierNewPS-ItalicMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "   edtQ1_2_1.Text:= intToStr(Max(iNum1,iNum2));",
+          "bbox": [
+            53.880001068115234,
+            119.62564849853516,
+            364.19232177734375,
+            133.69061279296875
+          ],
+          "font": "CourierNewPS-ItalicMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.8800048828125,
+            156.7090606689453,
+            535.842529296875,
+            175.48809814453125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 1.2.2 ",
+          "bbox": [
+            53.8800048828125,
+            166.6230010986328,
+            172.7366180419922,
+            187.9412384033203
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.8800048828125,
+            181.67054748535156,
+            535.842529296875,
+            200.4495849609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Provided code ",
+          "bbox": [
+            53.8800048828125,
+            206.62098693847656,
+            166.13470458984375,
+            225.4000244140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sWord1 := edtWord1.Text; ",
+          "bbox": [
+            53.8800048828125,
+            268.88665771484375,
+            232.15383911132812,
+            287.66571044921875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sWord2 := edtWord2.Text; ",
+          "bbox": [
+            53.8800048828125,
+            281.36187744140625,
+            232.15383911132812,
+            300.14093017578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sTempWord := sWord1; ",
+          "bbox": [
+            53.8800048828125,
+            293.83709716796875,
+            205.74618530273438,
+            312.61614990234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sWord1 := sWord2; ",
+          "bbox": [
+            53.8800048828125,
+            306.201904296875,
+            185.94044494628906,
+            324.98095703125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sWord2 := sTempWord; ",
+          "bbox": [
+            53.8800048828125,
+            318.6771240234375,
+            205.74618530273438,
+            337.4561767578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  edtWord1.Text := sWord1; ",
+          "bbox": [
+            53.8800048828125,
+            343.62750244140625,
+            232.15383911132812,
+            362.40655517578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  edtWord2.Text := sWord2; ",
+          "bbox": [
+            53.8800048828125,
+            356.1026916503906,
+            232.15383911132812,
+            374.8817443847656
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.8800048828125,
+            393.4178771972656,
+            535.842529296875,
+            412.1969299316406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 1.3.1 ",
+          "bbox": [
+            53.8800048828125,
+            403.3318176269531,
+            172.7366180419922,
+            424.6500549316406
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.8800048828125,
+            418.3793029785156,
+            535.842529296875,
+            437.1583557128906
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Provided code ",
+          "bbox": [
+            53.8800048828125,
+            443.3296813964844,
+            166.13470458984375,
+            462.1087341308594
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  PRICE = 159.50; ",
+          "bbox": [
+            53.8800048828125,
+            468.169677734375,
+            172.7366180419922,
+            486.94873046875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  iNumCakes := cmbNumCakes.ItemIndex + 1; ",
+          "bbox": [
+            53.8800048828125,
+            518.0704345703125,
+            331.1827087402344,
+            536.8494873046875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  imgCakePic.Picture.LoadFromFile('Pict' + IntToStr(iNumCakes) + ",
+          "bbox": [
+            53.8800048828125,
+            530.545654296875,
+            483.0270690917969,
+            549.32470703125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "rCost:= iNumCakes * PRICE; ",
+          "bbox": [
+            53.8800048828125,
+            555.3856201171875,
+            232.10975646972656,
+            574.1646728515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  edtCost.Text := FloatToStrF(rCost, ffCurrency, 6, 2); ",
+          "bbox": [
+            53.89103698730469,
+            567.86083984375,
+            423.6207275390625,
+            586.639892578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.89103698730469,
+            605.2864379882812,
+            535.853515625,
+            624.0654907226562
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 1.3.2 ",
+          "bbox": [
+            53.89103698730469,
+            615.2003173828125,
+            172.74765014648438,
+            636.5185546875
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.89103698730469,
+            630.1264038085938,
+            535.853515625,
+            648.9054565429688
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Provided code ",
+          "bbox": [
+            53.89103698730469,
+            655.0768432617188,
+            166.14573669433594,
+            673.8558959960938
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  SUGAR = 375; ",
+          "bbox": [
+            53.89103698730469,
+            680.0272216796875,
+            152.94190979003906,
+            698.8062744140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": " iSugarGrams := iNumCakes * SUGAR; ",
+          "bbox": [
+            53.89103698730469,
+            729.817626953125,
+            284.980224609375,
+            748.5966796875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": " edtSugarInGrams.Text:= IntToStr(iSugarGrams); ",
+          "bbox": [
+            53.89103698730469,
+            742.2928466796875,
+            364.203369140625,
+            761.0718994140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": " iSugarPacks := Ceil (iSugarGrams / 1000); ",
+          "bbox": [
+            53.89103698730469,
+            754.7680053710938,
+            337.795654296875,
+            773.5470581054688
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": " edtSugarPacks.Text := IntToStr(iSugarPacks); ",
+          "bbox": [
+            53.89103698730469,
+            767.2432250976562,
+            357.6014404296875,
+            786.0222778320312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Information Technology/P1 \n15 \nDBE/November 2017 \n \nNSC – Marking Guidelines \nCopyright reserved \n \nPlease turn over \n \n \n//====================================================================== \n// Question 1.4.1 \n(4 marks) \n//===================================================================== \nprocedure TfrmQuestion1.rgpQ1_4_1Click(Sender: TObject); \nbegin \n  if (rgpQ1_4_1.ItemIndex = 0) OR (rgpQ1_4_1.ItemIndex = 2) then \n    pnlQ1_4.Show \n  else \n    pnlQ1_4.Hide; \nend; \n \n//====================================================================== \n// Question 1.4.2 \n(11 marks) \n//====================================================================== \nprocedure TfrmQuestion1.btnQ1_4_2Click(Sender: TObject); \nvar \n  i, iCountChar: Integer; \n  bValid: Boolean; \nbegin \nbValid := false; \n  iCountChar := 0; \n  sPassword := edtPassword.Text; \n  if length(sPassword) >= 6 then \n   begin \n    if sPassword[1] in ['A' .. 'Z'] then \n      for i := 2 to length(sPassword) do \n        if sPassword[i] in ['$', '@', '#', '&'] then \n          Inc(iCountChar); \n      if iCountChar >= 2 then \n       begin \n          ShowMessage('Valid Password'); \n          btnQ1_4_3.Enabled := true; \n          bValid := true; \n       end; \n    end; \n    if (bValid = false) then \n     begin \n       ShowMessage('Invalid Password'); \n       edtPassword.Text := ''; \n     end; \nend; \n \n//====================================================================== \n// Question 1.4.3 \n \n(5 marks) \n//====================================================================== \nprocedure TfrmQuestion1.btnQ1_4_3Click(Sender: TObject); \nbegin \nif sPassword[1] = 'Z' then  \nsPassword[1] := 'A' \nelse \nsPassword[1] := char(ord(sPassword[1])+1); \n  edtPassword.Text := sPassword; \nend; \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.880001068115234,
+            81.96814727783203,
+            535.8424682617188,
+            100.7471923828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 1.4.1 ",
+          "bbox": [
+            53.880001068115234,
+            91.88209533691406,
+            172.73660278320312,
+            113.2003402709961
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//===================================================================== ",
+          "bbox": [
+            53.8800048828125,
+            106.92963409423828,
+            529.2406005859375,
+            125.70867919921875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  if (rgpQ1_4_1.ItemIndex = 0) OR (rgpQ1_4_1.ItemIndex = 2) then ",
+          "bbox": [
+            53.8800048828125,
+            144.3553009033203,
+            483.0160217285156,
+            163.13433837890625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.880008697509766,
+            219.09620666503906,
+            535.842529296875,
+            237.875244140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 1.4.2 ",
+          "bbox": [
+            53.880008697509766,
+            228.88868713378906,
+            172.7366180419922,
+            250.20692443847656
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.8800048828125,
+            243.9362335205078,
+            535.842529296875,
+            262.71527099609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "bValid := false; ",
+          "bbox": [
+            53.8800048828125,
+            318.6771240234375,
+            166.13470458984375,
+            337.4561767578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  iCountChar := 0; ",
+          "bbox": [
+            53.8800048828125,
+            331.1523132324219,
+            179.33853149414062,
+            349.9313659667969
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sPassword := edtPassword.Text; ",
+          "bbox": [
+            53.8800048828125,
+            343.62750244140625,
+            271.7653503417969,
+            362.40655517578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  if length(sPassword) >= 6 then ",
+          "bbox": [
+            53.8800048828125,
+            356.1026916503906,
+            271.7653503417969,
+            374.8817443847656
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      for i := 2 to length(sPassword) do ",
+          "bbox": [
+            53.8800048828125,
+            393.4178771972656,
+            324.5807800292969,
+            412.1969299316406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      if iCountChar >= 2 then ",
+          "bbox": [
+            53.8800048828125,
+            430.84344482421875,
+            251.95957946777344,
+            449.62249755859375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "          btnQ1_4_3.Enabled := true; ",
+          "bbox": [
+            53.8800048828125,
+            468.15863037109375,
+            298.1730651855469,
+            486.93768310546875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "          bValid := true; ",
+          "bbox": [
+            53.8800048828125,
+            480.6338195800781,
+            225.5519256591797,
+            499.4128723144531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    if (bValid = false) then ",
+          "bbox": [
+            53.8800048828125,
+            518.0593872070312,
+            245.357666015625,
+            536.8384399414062
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "       edtPassword.Text := ''; ",
+          "bbox": [
+            53.8800048828125,
+            555.3745727539062,
+            258.5614929199219,
+            574.1536254882812
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.8800048828125,
+            605.275390625,
+            535.842529296875,
+            624.054443359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 1.4.3 ",
+          "bbox": [
+            53.8800048828125,
+            615.1892700195312,
+            172.7366180419922,
+            636.5075073242188
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.87998962402344,
+            630.1153564453125,
+            535.8424682617188,
+            648.8944091796875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "if sPassword[1] = 'Z' then  ",
+          "bbox": [
+            53.87998962402344,
+            667.541015625,
+            238.7557373046875,
+            686.320068359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "sPassword[1] := 'A' ",
+          "bbox": [
+            53.87998962402344,
+            680.0161743164062,
+            185.9404296875,
+            698.7952270507812
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "sPassword[1] := char(ord(sPassword[1])+1); ",
+          "bbox": [
+            53.87998962402344,
+            704.856201171875,
+            337.78460693359375,
+            723.63525390625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  edtPassword.Text := sPassword; ",
+          "bbox": [
+            53.87998962402344,
+            717.3314208984375,
+            271.76531982421875,
+            736.1104736328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Information Technology/P1 \n16 \nDBE/November 2017 \n \nNSC – Marking Guidelines \nCopyright reserved \n \nPlease turn over \n \n \n//====================================================================== \n// Question 1.5.1 \n \n(6 marks) \n//====================================================================== \nprocedure TfrmQuestion1.btnQ1_5_1Click(Sender: TObject); \nvar \n  iNum: integer; \n  rSquareRoot: Real; \nbegin \n  redQ1_5_1.Clear; \n  iNum := StrToInt(InputBox('Perfect Square', 'Enter number', '')); \n  rSquareRoot := Sqrt(iNum); \n  if rSquareRoot = trunc(rSquareRoot) then \n    redQ1_5_1.Lines.Add(IntToStr(iNum) + ' is a perfect square.') \n  else \n    redQ1_5_1.Lines.Add(IntToStr(iNum) + ' is not a perfect square.'); \nend; \n \n//====================================================================== \n// Question 1.5.2 \n \n(7 marks) \n//====================================================================== \nprocedure TfrmQuestion1.btnQ1_5_2Click(Sender: TObject); \n// Provided code \nconst \n  MULTIPLIER = 3; \nvar \n  iSum, iNum: integer; \n  sOutput: String; \nbegin \n  redQ1_5_2.Clear; \n  sOutput := ''; \n  iSum := 0; \n  iNum := 1; \n  repeat \n    sOutput := sOutput + IntToStr(iNum) + '  '; \n    iSum := iSum + iNum; \n    iNum := iNum * MULTIPLIER; \n  until iSum > 1000; \n  redQ1_5_2.Lines.Add(sOutput); \nend; \n \n \nend. \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.880001068115234,
+            81.96814727783203,
+            535.8314819335938,
+            100.7471923828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 1.5.1 ",
+          "bbox": [
+            53.8800048828125,
+            91.88209533691406,
+            172.7366180419922,
+            113.2003402709961
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.87998962402344,
+            106.92963409423828,
+            535.8424682617188,
+            125.70867919921875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  iNum := StrToInt(InputBox('Perfect Square', 'Enter number', '')); ",
+          "bbox": [
+            53.86895751953125,
+            194.14576721191406,
+            502.8218078613281,
+            212.9248046875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  rSquareRoot := Sqrt(iNum); ",
+          "bbox": [
+            53.86895751953125,
+            206.62098693847656,
+            245.34661865234375,
+            225.4000244140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  if rSquareRoot = trunc(rSquareRoot) then ",
+          "bbox": [
+            53.86895751953125,
+            219.09620666503906,
+            337.7735900878906,
+            237.875244140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    redQ1_5_1.Lines.Add(IntToStr(iNum) + ' is a perfect square.') ",
+          "bbox": [
+            53.86895751953125,
+            231.4610137939453,
+            489.6179504394531,
+            250.24005126953125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    redQ1_5_1.Lines.Add(IntToStr(iNum) + ' is not a perfect square.'); ",
+          "bbox": [
+            53.86895751953125,
+            256.41143798828125,
+            522.6276245117188,
+            275.19049072265625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.86895751953125,
+            293.83709716796875,
+            535.8314819335938,
+            312.61614990234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 1.5.2 ",
+          "bbox": [
+            53.86895751953125,
+            303.6296081542969,
+            172.72557067871094,
+            324.9478454589844
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.86894226074219,
+            318.6771240234375,
+            535.8314208984375,
+            337.4561767578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Provided code ",
+          "bbox": [
+            53.86894226074219,
+            343.62750244140625,
+            166.12364196777344,
+            362.40655517578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  MULTIPLIER = 3; ",
+          "bbox": [
+            53.86894226074219,
+            368.577880859375,
+            172.72555541992188,
+            387.35693359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sOutput := ''; ",
+          "bbox": [
+            53.86894226074219,
+            443.3186340332031,
+            166.12364196777344,
+            462.0976867675781
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  iSum := 0; ",
+          "bbox": [
+            53.86894226074219,
+            455.7938232421875,
+            139.7159881591797,
+            474.5728759765625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  iNum := 1; ",
+          "bbox": [
+            53.86894226074219,
+            468.15863037109375,
+            139.7159881591797,
+            486.93768310546875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    sOutput := sOutput + IntToStr(iNum) + '  '; ",
+          "bbox": [
+            53.86894226074219,
+            493.1090087890625,
+            370.783203125,
+            511.8880615234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    iSum := iSum + iNum; ",
+          "bbox": [
+            53.86894226074219,
+            505.584228515625,
+            218.93894958496094,
+            524.36328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    iNum := iNum * MULTIPLIER; ",
+          "bbox": [
+            53.86894226074219,
+            518.0593872070312,
+            258.5504455566406,
+            536.8384399414062
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Information Technology/P1 \n17 \nDBE/November 2017 \n \nNSC – Marking Guidelines \nCopyright reserved \n \nPlease turn over \n \n \nANNEXURE E: SOLUTION FOR QUESTION 2 \n \nOBJECT CLASS:  \n \nunit DCertificate_U; \n \ninterface \n \nuses Windows, Messages, SysUtils, Variants, Classes, Graphics, Controls, \nForms,Dialogs, StdCtrls, ExtCtrls, ComCtrls, Spin, Math, DateUtils; \n \ntype \n  TDigCertificate = class(TObject) \n  private \n    fCertHolder: String; \n    fExpiryDate: String; \n    fSecurityCode: String; \n    fIssueNr: Integer; \n \n  public \n    constructor Create(sCertHolder, sExpdate: String; sCode: String;  \n \n \niIssueNr: Integer); \n    procedure increaseIssueNr; \n    procedure resetExpiryDate; \n    function hasExpired: boolean; \n    procedure generateSecurityCode; \n    function toString: String; \n  end; \n \nimplementation \n \nvar \n  sSysdate: String; \n  \n//======================================================================  \n// Question 2.1.1 \n \n(4 marks) \n//======================================================================  \nconstructor TDigCertificate.Create(sCertHolder, sExpdate: String; sCode: \nString; \n  iIssueNr: Integer); \nbegin \n  fCertHolder := sCertHolder; \n  fExpiryDate := sExpdate; \n  fSecurityCode := sCode; \n  fIssueNr := iIssueNr; \nend; \n \n//======================================================================  \n// Question 2.1.2 \n \n(2 marks) \n//======================================================================  \nprocedure TDigCertificate.increaseIssueNr; \nbegin \n  inc(fIssueNr); \nend; \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "  TDigCertificate = class(TObject) ",
+          "bbox": [
+            53.880001068115234,
+            234.81947326660156,
+            284.96917724609375,
+            253.5985107421875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//======================================================================  ",
+          "bbox": [
+            53.87999725341797,
+            508.832275390625,
+            542.3006591796875,
+            527.611328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ",
+          "bbox": [
+            53.8800048828125,
+            520.9541625976562,
+            73.70784759521484,
+            539.7332153320312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//======================================================================  ",
+          "bbox": [
+            53.87998962402344,
+            533.793701171875,
+            542.3006591796875,
+            552.57275390625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  fCertHolder := sCertHolder; ",
+          "bbox": [
+            53.8800048828125,
+            596.0592651367188,
+            251.95957946777344,
+            614.8383178710938
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  fExpiryDate := sExpdate; ",
+          "bbox": [
+            53.8800048828125,
+            608.5344848632812,
+            232.15383911132812,
+            627.3135375976562
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  fSecurityCode := sCode; ",
+          "bbox": [
+            53.8800048828125,
+            621.0096435546875,
+            225.5519256591797,
+            639.7886962890625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  fIssueNr := iIssueNr; ",
+          "bbox": [
+            53.8800048828125,
+            633.37451171875,
+            212.3480987548828,
+            652.153564453125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//======================================================================  ",
+          "bbox": [
+            53.8800048828125,
+            670.8001098632812,
+            542.3006591796875,
+            689.5791625976562
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ",
+          "bbox": [
+            53.8800048828125,
+            682.9219970703125,
+            73.70784759521484,
+            701.7010498046875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//======================================================================  ",
+          "bbox": [
+            53.87998962402344,
+            695.7615356445312,
+            542.3006591796875,
+            714.5405883789062
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "Information Technology/P1 \n18 \nDBE/November 2017 \n \nNSC – Marking Guidelines \nCopyright reserved \n \nPlease turn over \n \n//====================================================================== \n// Question 2.1.3 \n \n(4 marks) \n//====================================================================== \nprocedure TDigCertificate.resetExpiryDate; \nvar \n  sYear: String; \n  iYear: Integer; \nbegin \n  // Provided code \n  ShortDateFormat := ('dd/mm/yyyy'); \n  sSysdate := FormatDateTime('dd/mm/yyyy', Date); \n \n  sYear := Copy(sSysdate, 7, 4); \n  iYear := StrToInt(sYear) + 1; \n  fExpiryDate := Copy(sSysdate, 1, 6) + IntToStr(iYear); \n  // OR \n  // fExpiryDate := DateToStr(incYear(StrToDate(sSysDate), 1)); \nend; \n \n//======================================================================  \n// Question 2.1.4 \n \n(5 marks) \n//====================================================================== \nfunction TDigCertificate.hasExpired: boolean; \nbegin \n  // Provided code \n  sSysdate := FormatDateTime('dd/mm/yyyy', Date); \n  ShowMessage(sSysdate); \n  if StrToDate(fExpiryDate) < StrToDate(sSysdate) then \n    Result := true; \n  else \n    Result := false; \nend; \n \n//====================================================================== \n// Question 2.1.5 \n \n(10 marks) \n//====================================================================== \nprocedure TDigCertificate.generateSecurityCode; \nvar \n  iRNum, I: Integer; \n  sSecurityCode: String; \n  sChars: String; \n  // sChar: String; \n  // iRNum: Integer; \nbegin \n  sSecurityCode := ''; \n  sChars := '0123456789ABCDEF'; \n  for I := 1 to 14 do \n    if (I mod 3 = 0) then \n      sSecurityCode := sSecurityCode + ':' \n    else \n    begin \n      iRNum := random(16) + 1; \n      sSecurityCode := sSecurityCode + sChars[iRNum]; \n \n    end; \n \n    fSecurityCode := sSecurityCode; \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.880001068115234,
+            69.49292755126953,
+            535.8424682617188,
+            88.27197265625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ",
+          "bbox": [
+            53.880001068115234,
+            81.61487579345703,
+            73.70783996582031,
+            100.3939208984375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.87998962402344,
+            94.45441436767578,
+            535.8424682617188,
+            113.23345947265625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  // Provided code ",
+          "bbox": [
+            53.87998962402344,
+            169.19532775878906,
+            179.33851623535156,
+            187.974365234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  ShortDateFormat := ('dd/mm/yyyy'); ",
+          "bbox": [
+            53.87998962402344,
+            181.67054748535156,
+            298.17303466796875,
+            200.4495849609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sSysdate := FormatDateTime('dd/mm/yyyy', Date); ",
+          "bbox": [
+            53.87998962402344,
+            194.14576721191406,
+            383.99810791015625,
+            212.9248046875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sYear := Copy(sSysdate, 7, 4); ",
+          "bbox": [
+            53.87998962402344,
+            219.09620666503906,
+            271.76531982421875,
+            237.875244140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  iYear := StrToInt(sYear) + 1; ",
+          "bbox": [
+            53.87998962402344,
+            231.4610137939453,
+            265.16339111328125,
+            250.24005126953125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  fExpiryDate := Copy(sSysdate, 1, 6) + IntToStr(iYear); ",
+          "bbox": [
+            53.87998962402344,
+            243.9362335205078,
+            430.21160888671875,
+            262.71527099609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  // OR ",
+          "bbox": [
+            53.87998962402344,
+            256.41143798828125,
+            106.71743774414062,
+            275.19049072265625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  // fExpiryDate := DateToStr(incYear(StrToDate(sSysDate), 1)); ",
+          "bbox": [
+            53.87998962402344,
+            268.88665771484375,
+            476.42510986328125,
+            287.66571044921875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//======================================================================  ",
+          "bbox": [
+            53.87998962402344,
+            306.201904296875,
+            542.3006591796875,
+            324.98095703125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ",
+          "bbox": [
+            53.8800048828125,
+            318.3238525390625,
+            73.70784759521484,
+            337.1029052734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.86897277832031,
+            331.1633605957031,
+            535.8314819335938,
+            349.9424133300781
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  // Provided code ",
+          "bbox": [
+            53.86897277832031,
+            368.58892822265625,
+            179.32749938964844,
+            387.36798095703125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sSysdate := FormatDateTime('dd/mm/yyyy', Date); ",
+          "bbox": [
+            53.86897277832031,
+            381.0641174316406,
+            383.9870910644531,
+            399.8431701660156
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    Result := true; ",
+          "bbox": [
+            53.86897277832031,
+            418.3793029785156,
+            185.90731811523438,
+            437.1583557128906
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    Result := false; ",
+          "bbox": [
+            53.86897277832031,
+            443.3296813964844,
+            192.4982452392578,
+            462.1087341308594
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.86897277832031,
+            480.6448669433594,
+            535.8314819335938,
+            499.4239196777344
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ",
+          "bbox": [
+            53.86897277832031,
+            492.76678466796875,
+            73.69681549072266,
+            511.54583740234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.86895751953125,
+            505.6063232421875,
+            535.8314819335938,
+            524.3853759765625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  // sChar: String; ",
+          "bbox": [
+            53.86895751953125,
+            580.3470458984375,
+            185.9293975830078,
+            599.1260986328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  // iRNum: Integer; ",
+          "bbox": [
+            53.86895751953125,
+            592.822265625,
+            192.53131103515625,
+            611.601318359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sSecurityCode := ''; ",
+          "bbox": [
+            53.86895751953125,
+            617.772705078125,
+            205.73513793945312,
+            636.5517578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sChars := '0123456789ABCDEF'; ",
+          "bbox": [
+            53.86895751953125,
+            630.137451171875,
+            265.1523742675781,
+            648.91650390625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  for I := 1 to 14 do ",
+          "bbox": [
+            53.86895751953125,
+            642.6126708984375,
+            199.1332244873047,
+            661.3917236328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    if (I mod 3 = 0) then ",
+          "bbox": [
+            53.86895751953125,
+            655.087890625,
+            225.54087829589844,
+            673.866943359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      sSecurityCode := sSecurityCode + ':' ",
+          "bbox": [
+            53.86895751953125,
+            667.5631103515625,
+            337.7735900878906,
+            686.3421630859375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      iRNum := random(16) + 1; ",
+          "bbox": [
+            53.86895751953125,
+            704.8782958984375,
+            258.5504455566406,
+            723.6573486328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      sSecurityCode := sSecurityCode + sChars[iRNum]; ",
+          "bbox": [
+            53.86895751953125,
+            717.353515625,
+            410.3948059082031,
+            736.132568359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    fSecurityCode := sSecurityCode; ",
+          "bbox": [
+            53.86895751953125,
+            767.2542724609375,
+            291.5600891113281,
+            786.0333251953125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "text": "Information Technology/P1 \n19 \nDBE/November 2017 \n \nNSC – Marking Guidelines \nCopyright reserved \n \nPlease turn over \n \n \n  // Alternative solution \n  { for I := 1 to 10 do \n    begin \n    iRNum := Random(16); \n    case iRNum of \n    0 .. 9:  sChar := IntToStr(iRNum); \n    10:      sChar := 'A'; \n    11:      sChar := 'B'; \n    12:      sChar := 'C'; \n    13:      sChar := 'D'; \n    14:      sChar := 'E'; \n    15:      sChar := 'F'; \n    end; \n \n    // OR   sChar := IntToHex(iRNum,1); \n \n    if (I mod 2 = 0) AND NOT(I = 10) then \n    sSecurityCode := sSecurityCode + sChar + ':' \n    else \n    sSecurityCode := sSecurityCode + sChar; \n    end; } \n \nend; \n \n//====================================================================== \n// Question 2.1.6 \n \n(3 marks) \n//====================================================================== \nfunction TDigCertificate.toString; \nvar \n  sOut: String; \nbegin \n  sOut := 'Digital certificate information:' + #13#13; \n  sOut := sOut + 'Certificate holder: ' + #9 + fCertHolder + #13#13; \n  sOut := sOut + 'Expiry date: ' + #9 + fExpiryDate + #13#13; \n  sOut := sOut + 'Security code: ' + #9 + fSecurityCode + #13#13; \n  sOut := sOut + 'Issue number: ' + #9 + IntToStr(fIssueNr); \n  result := sOut; \nend; \n \nend. \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "  // Alternative solution ",
+          "bbox": [
+            53.880001068115234,
+            81.96814727783203,
+            225.55191040039062,
+            100.7471923828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  { for I := 1 to 10 do ",
+          "bbox": [
+            53.880001068115234,
+            94.44336700439453,
+            212.34808349609375,
+            113.222412109375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    iRNum := Random(16); ",
+          "bbox": [
+            53.880001068115234,
+            119.39380645751953,
+            218.9499969482422,
+            138.1728515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    0 .. 9:  sChar := IntToStr(iRNum); ",
+          "bbox": [
+            53.880001068115234,
+            144.34425354003906,
+            311.37689208984375,
+            163.123291015625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    10:      sChar := 'A'; ",
+          "bbox": [
+            53.880001068115234,
+            156.7090606689453,
+            232.15382385253906,
+            175.48809814453125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    11:      sChar := 'B'; ",
+          "bbox": [
+            53.880001068115234,
+            169.1842803955078,
+            232.15382385253906,
+            187.96331787109375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    12:      sChar := 'C'; ",
+          "bbox": [
+            53.880001068115234,
+            181.6595001220703,
+            232.15382385253906,
+            200.43853759765625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    13:      sChar := 'D'; ",
+          "bbox": [
+            53.880001068115234,
+            194.1347198486328,
+            232.15382385253906,
+            212.91375732421875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    14:      sChar := 'E'; ",
+          "bbox": [
+            53.880001068115234,
+            206.6099395751953,
+            232.15382385253906,
+            225.38897705078125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    15:      sChar := 'F'; ",
+          "bbox": [
+            53.880001068115234,
+            219.0851593017578,
+            232.15382385253906,
+            237.86419677734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    // OR   sChar := IntToHex(iRNum,1); ",
+          "bbox": [
+            53.880001068115234,
+            256.400390625,
+            317.97882080078125,
+            275.179443359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    if (I mod 2 = 0) AND NOT(I = 10) then ",
+          "bbox": [
+            53.880001068115234,
+            281.350830078125,
+            331.18267822265625,
+            300.1298828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    sSecurityCode := sSecurityCode + sChar + ':' ",
+          "bbox": [
+            53.880001068115234,
+            293.8260498046875,
+            377.39617919921875,
+            312.6051025390625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    sSecurityCode := sSecurityCode + sChar; ",
+          "bbox": [
+            53.880001068115234,
+            318.66607666015625,
+            344.38653564453125,
+            337.44512939453125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.880001068115234,
+            381.0420227050781,
+            535.8424682617188,
+            399.8210754394531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ",
+          "bbox": [
+            53.880001068115234,
+            393.0425109863281,
+            73.70783996582031,
+            411.8215637207031
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.87998962402344,
+            405.88201904296875,
+            535.8424682617188,
+            424.66107177734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sOut := 'Digital certificate information:' + #13#13; ",
+          "bbox": [
+            53.87998962402344,
+            468.1475830078125,
+            417.00775146484375,
+            486.9266357421875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sOut := sOut + 'Certificate holder: ' + #9 + fCertHolder + #13#13; ",
+          "bbox": [
+            53.87998962402344,
+            480.6227722167969,
+            509.43475341796875,
+            499.4018249511719
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sOut := sOut + 'Expiry date: ' + #9 + fExpiryDate + #13#13; ",
+          "bbox": [
+            53.87998962402344,
+            493.09796142578125,
+            463.22125244140625,
+            511.87701416015625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sOut := sOut + 'Security code: ' + #9 + fSecurityCode + #13#13; ",
+          "bbox": [
+            53.87998962402344,
+            505.5731201171875,
+            489.5958557128906,
+            524.3521728515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sOut := sOut + 'Issue number: ' + #9 + IntToStr(fIssueNr); ",
+          "bbox": [
+            53.87998962402344,
+            518.04833984375,
+            456.61932373046875,
+            536.827392578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  result := sOut; ",
+          "bbox": [
+            53.87998962402344,
+            530.5235595703125,
+            172.73660278320312,
+            549.3026123046875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "text": "Information Technology/P1 \n20 \nDBE/November 2017 \n \nNSC – Marking Guidelines \nCopyright reserved \n \nPlease turn over \n \nMAIN FORM UNIT: QUESTION2_U.PAS \n \nunit Question2_U; \n \ninterface \n \nuses \n  Windows, Messages, SysUtils, Variants, Classes, Graphics, Controls, \nForms,Dialogs, DCertificate_U, StdCtrls, ExtCtrls, ComCtrls, DateUtils, \nButtons; \n \ntype \n  TfrmQuestion2 = class(TForm) \n    Panel1: TPanel; \n    Panel2: TPanel; \n    Label1: TLabel; \n    Panel3: TPanel; \n    Panel4: TPanel; \n    btnQ2_2_1: TButton; \n    btnQ2_2_2: TButton; \n    redOutput: TRichEdit; \n    btnClose: TBitBtn; \n    btnReset: TBitBtn; \n    pnlDate: TPanel; \n    edtCertificateHolder: TEdit; \n    pnlQ2_Buttons: TPanel; \n    btnQ2_2_3: TButton; \n    procedure btnQ2_2_1Click(Sender: TObject); \n    procedure btnQ2_2_2Click(Sender: TObject); \n    procedure FormCreate(Sender: TObject); \n    procedure btnResetClick(Sender: TObject); \n    procedure btnQ2_2_3Click(Sender: TObject); \n  private \n    { Private declarations } \n    objDigCert: TDigCertificate; \n  public \n    { Public declarations } \n  end; \n \nvar \n  frmQuestion2: TfrmQuestion2; \n  sSysDate: String; \n \nimplementation \n \n{$R *.dfm} \n \n// ===================================================================== \n// Question 2.2.1               (19 marks) \n// ===================================================================== \nprocedure TfrmQuestion2.btnQ2_2_1Click(Sender: TObject); \nvar \n  tFile: TextFile; \n  sLine, sCertHolder, sHolder, sExpDate, sCode: String; \n  iIssueNr, iPos, iPosHash, iPosDash: Integer; \n  bFound: boolean; \nbegin \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "  TfrmQuestion2 = class(TForm) ",
+          "bbox": [
+            53.880001068115234,
+            221.73475646972656,
+            258.5614929199219,
+            240.5137939453125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "{$R *.dfm} ",
+          "bbox": [
+            53.880001068115234,
+            632.8643188476562,
+            126.52320861816406,
+            651.6433715820312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ===================================================================== ",
+          "bbox": [
+            53.880001068115234,
+            657.704345703125,
+            535.8424682617188,
+            676.4833984375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ",
+          "bbox": [
+            53.880001068115234,
+            669.8262939453125,
+            73.70783996582031,
+            688.6053466796875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ===================================================================== ",
+          "bbox": [
+            53.86895751953125,
+            682.665771484375,
+            535.8314819335938,
+            701.44482421875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "text": "Information Technology/P1 \n21 \nDBE/November 2017 \n \nNSC – Marking Guidelines \nCopyright reserved \n \nPlease turn over \n \n \n  iIssueNr := 0; \n  bFound := false; \n  sCertHolder := edtCertificateHolder.Text; \n \n  AssignFile(tFile, 'DigitalCertificates.txt'); \n  try \n    reset(tFile);  \n  except \n    ShowMessage('File not found'); \n    EXIT; \n  end; \n \n  while NOT eof(tFile) and NOT(bFound) do \n   begin \n    readln(tFile, sLine); \n    iPos := pos(';', sLine); \n    sHolder := copy(sLine, 1, iPos - 1); \n    if (sCertHolder = sHolder) then \n     begin \n      bFound := true; \n      Delete(sLine, 1, iPos); \n      iPosHash := pos('#', sLine); \n      iIssueNr := strToInt(copy(sLine, 1, iPosHash - 1)); \n      delete(sLine, 1, iPosHash); \n      iPosHash := pos('#', sLine); \n      sExpDate := copy(sLine, 1, iPosHash - 1); \n      sCode :=  copy(sLine, iPosHash + 1); \n \n    end; \n  end; \n \nif bFound then \n   begin \nobjDigCert := TDigCertificate.Create(sCertHolder,  \n \n \nsExpDate, sCode, iIssueNr); \n      pnlQ2_Buttons.Visible := true; \nend \n  else \n   begin \n    pnlQ2_Buttons.Visible := false; \n    ShowMessage(sCertHolder + ' was not found'); \n   end; \nend; \n \n// ===================================================================== \n// Question 2.2.2               (3 marks) \n// ===================================================================== \nprocedure TfrmQuestion2.btnQ2_2_2Click(Sender: TObject); \nbegin \n  redOutput.Lines.Clear; \n  redOutput.Lines.Add(objDigCert.toString); \nend; \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "  iIssueNr := 0; ",
+          "bbox": [
+            53.880001068115234,
+            81.96814727783203,
+            166.1346893310547,
+            100.7471923828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  bFound := false; ",
+          "bbox": [
+            53.880001068115234,
+            94.44336700439453,
+            179.33851623535156,
+            113.222412109375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sCertHolder := edtCertificateHolder.Text; ",
+          "bbox": [
+            53.880001068115234,
+            106.91858673095703,
+            344.38653564453125,
+            125.6976318359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    iPos := pos(';', sLine); ",
+          "bbox": [
+            53.8800048828125,
+            268.8756103515625,
+            245.357666015625,
+            287.6546630859375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    sHolder := copy(sLine, 1, iPos - 1); ",
+          "bbox": [
+            53.8800048828125,
+            281.350830078125,
+            324.51458740234375,
+            300.1298828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    if (sCertHolder = sHolder) then ",
+          "bbox": [
+            53.8800048828125,
+            293.8260498046875,
+            291.5711364746094,
+            312.6051025390625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      bFound := true; ",
+          "bbox": [
+            53.8800048828125,
+            318.66607666015625,
+            199.14427185058594,
+            337.44512939453125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      iPosHash := pos('#', sLine); ",
+          "bbox": [
+            53.8800048828125,
+            343.616455078125,
+            284.9692077636719,
+            362.3955078125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      iIssueNr := strToInt(copy(sLine, 1, iPosHash - 1)); ",
+          "bbox": [
+            53.8800048828125,
+            356.0916442871094,
+            436.714111328125,
+            374.8706970214844
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      iPosHash := pos('#', sLine); ",
+          "bbox": [
+            53.8800048828125,
+            381.0420227050781,
+            284.9692077636719,
+            399.8210754394531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      sExpDate := copy(sLine, 1, iPosHash - 1); ",
+          "bbox": [
+            53.8800048828125,
+            393.4068298339844,
+            370.7170104980469,
+            412.1858825683594
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      sCode :=  copy(sLine, iPosHash + 1); ",
+          "bbox": [
+            53.89105224609375,
+            405.88201904296875,
+            337.7956848144531,
+            424.66107177734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "objDigCert := TDigCertificate.Create(sCertHolder,  ",
+          "bbox": [
+            53.89105224609375,
+            493.09796142578125,
+            390.6111145019531,
+            511.87701416015625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      pnlQ2_Buttons.Visible := true; ",
+          "bbox": [
+            53.89104461669922,
+            518.04833984375,
+            298.18408203125,
+            536.827392578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    pnlQ2_Buttons.Visible := false; ",
+          "bbox": [
+            53.89104461669922,
+            567.8387451171875,
+            291.5821533203125,
+            586.6177978515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    ShowMessage(sCertHolder + ' was not found'); ",
+          "bbox": [
+            53.89104461669922,
+            580.3139038085938,
+            377.4072265625,
+            599.0929565429688
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ===================================================================== ",
+          "bbox": [
+            53.89104461669922,
+            630.1043701171875,
+            535.853515625,
+            648.8834228515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ",
+          "bbox": [
+            53.89104461669922,
+            642.2262573242188,
+            73.71888732910156,
+            661.0053100585938
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ===================================================================== ",
+          "bbox": [
+            53.89104080200195,
+            655.0657958984375,
+            535.853515625,
+            673.8448486328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "text": "Information Technology/P1 \n22 \nDBE/November 2017 \n \nNSC – Marking Guidelines \nCopyright reserved \n \nPlease turn over \n \n \n// ===================================================================== \n// Question 2.2.3               (8 marks) \n// ===================================================================== \nprocedure TfrmQuestion2.btnQ2_2_3Click(Sender: TObject); \nvar \n  sAnsw: String; \nbegin \n  if NOT(objDigCert.hasExpired) then \n   begin \n    ShowMessage('Digital certificate has not expired'); \n   end \n  else \n   begin \n    sAnsw := InputBox('Validation', 'Digital certificate has expired.'  \n \n \n+ #13 + 'Do you want to renew your digital certificate  \n \n \n(Y/N)?', 'Y'); \n    if UpperCase(sAnsw) = 'Y' then \n     begin \n      objDigCert.resetExpiryDate; \n      objDigCert.increaseIssueNr; \n      objDigCert.generateSecurityCode; \n     end; \n   end; \n   btnQ2_2_2.Click; \nend; \n \n// ===================================================================== \n// Provided code \n// ===================================================================== \nprocedure TfrmQuestion2.FormCreate(Sender: TObject); \nbegin \n  ShortDateFormat := ('dd/mm/yyyy'); \n  DateSeparator := '/'; \n  sSysDate := FormatDateTime('dd/mm/yyyy', Date); \n  pnlDate.Caption := sSysDate; \n  redOutput.Paragraph.TabCount := 1; \n  redOutput.Paragraph.Tab[0] := 120; \n  pnlQ2_Buttons.Visible := false; \n//pnlDate.Caption := '17/10/2017'; //Set date for test purposes \nend; \n \nprocedure TfrmQuestion2.btnResetClick(Sender: TObject); \nbegin \n  pnlQ2_Buttons.Visible := false; \n  edtCertificateHolder.Clear; \n  edtCertificateHolder.SetFocus; \n  redOutput.Clear; \nend; \n \n// ===================================================================== \nend. \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "// ===================================================================== ",
+          "bbox": [
+            53.880001068115234,
+            81.96814727783203,
+            535.8424682617188,
+            100.7471923828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ",
+          "bbox": [
+            53.880001068115234,
+            94.09009552001953,
+            73.70783996582031,
+            112.869140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ===================================================================== ",
+          "bbox": [
+            53.880001068115234,
+            106.92963409423828,
+            535.8314819335938,
+            125.70867919921875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    sAnsw := InputBox('Validation', 'Digital certificate has expired.'  ",
+          "bbox": [
+            53.8800048828125,
+            243.9362335205078,
+            529.2406005859375,
+            262.71527099609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "+ #13 + 'Do you want to renew your digital certificate  ",
+          "bbox": [
+            125.88287353515625,
+            256.41143798828125,
+            495.6126403808594,
+            275.19049072265625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "(Y/N)?', 'Y'); ",
+          "bbox": [
+            125.88287353515625,
+            268.88665771484375,
+            224.93365478515625,
+            287.66571044921875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    if UpperCase(sAnsw) = 'Y' then ",
+          "bbox": [
+            53.87999725341797,
+            281.36187744140625,
+            284.96917724609375,
+            300.14093017578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ===================================================================== ",
+          "bbox": [
+            53.87999725341797,
+            405.89306640625,
+            535.8424682617188,
+            424.672119140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Provided code ",
+          "bbox": [
+            53.87999725341797,
+            418.3682556152344,
+            166.1346893310547,
+            437.1473083496094
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ===================================================================== ",
+          "bbox": [
+            53.87999725341797,
+            430.84344482421875,
+            535.8424682617188,
+            449.62249755859375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  ShortDateFormat := ('dd/mm/yyyy'); ",
+          "bbox": [
+            53.87999725341797,
+            468.15863037109375,
+            298.17303466796875,
+            486.93768310546875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  DateSeparator := '/'; ",
+          "bbox": [
+            53.87999725341797,
+            480.6338195800781,
+            212.34808349609375,
+            499.4128723144531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sSysDate := FormatDateTime('dd/mm/yyyy', Date); ",
+          "bbox": [
+            53.87999725341797,
+            493.1090087890625,
+            383.99810791015625,
+            511.8880615234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  pnlDate.Caption := sSysDate; ",
+          "bbox": [
+            53.87999725341797,
+            505.584228515625,
+            258.5614929199219,
+            524.36328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  redOutput.Paragraph.TabCount := 1; ",
+          "bbox": [
+            53.87999725341797,
+            518.0593872070312,
+            298.17303466796875,
+            536.8384399414062
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  redOutput.Paragraph.Tab[0] := 120; ",
+          "bbox": [
+            53.87999725341797,
+            530.5345458984375,
+            298.17303466796875,
+            549.3135986328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  pnlQ2_Buttons.Visible := false; ",
+          "bbox": [
+            53.87999725341797,
+            542.8994140625,
+            278.36724853515625,
+            561.678466796875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//pnlDate.Caption := '17/10/2017'; //Set date for test purposes ",
+          "bbox": [
+            53.87999725341797,
+            555.3745727539062,
+            476.35894775390625,
+            574.1536254882812
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  pnlQ2_Buttons.Visible := false; ",
+          "bbox": [
+            53.87998962402344,
+            617.7506103515625,
+            278.3011169433594,
+            636.5296630859375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ===================================================================== ",
+          "bbox": [
+            53.8800048828125,
+            692.4913940429688,
+            535.842529296875,
+            711.2704467773438
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "text": "Information Technology/P1 \n23 \nDBE/November 2017 \n \nNSC – Marking Guidelines \nCopyright reserved \n \nPlease turn over \n \nANNEXURE F:  SOLUTION FOR QUESTION 3 \n \nunit Question3_U; \ninterface \n \nuses \n  Windows, Messages, SysUtils, Variants, Classes, Graphics, Controls, \nForms,Dialogs, StdCtrls, Buttons, ExtCtrls, Grids, ComCtrls; \ntype \n  TfrmQuestion3 = class(TForm) \n    pnlBtn: TPanel; \n    btnClose: TBitBtn; \n    btnQues31: TButton; \n    btnQues33: TButton; \n    btnQues32: TButton; \n    redQues3: TRichEdit; \n    pnlHeading: TPanel; \n    procedure FormCreate(Sender: TObject); \n    procedure btnQues31Click(Sender: TObject); \n    procedure btnQues32Click(Sender: TObject); \n    procedure Display(iStartWeek: integer); \n    procedure WriteToFile(iWeekNumber: integer); \n    procedure btnQues33Click(Sender: TObject); \n  private \n    { Private declarations } \n  public \n    { Public declarations } \n  end; \n \nvar \n  frmQuestion3: TfrmQuestion3; \n \nimplementation \n{$R *.dfm} \n{$R+} \n//====================================================================== \n//Provided code \n//====================================================================== \nvar \n   arrDepartments : array[1..8] of String = ( \n         'PCs &Laptops', 'Tablets & eReaders', 'Software', \n         'Printers, Toners and Ink', 'Cellphones', 'Games & Drones ', \n         'Network equipment', 'Accessories'); \n \narrSales: array [1..8, 1..6] of Real = ( \n  (935.89, 965.99, 4056.77,5023.89, 3802.66, 1146.98), \n  (2667.78, 2491.78, 1989.65, 2647.88,1601.56, 1921.99), \n  (6702.45, 4271.56, 3424.45, 3924.55, 3085.45,3359.77), \n  (6662.34, 6658.45, 8075.43, 2360.66, 2635.44, 7365.69), \n  (16405.33, 9741.37, 13381.56, 18969.76, 8604.55, 20207.56), \n  (10515.29, 7582.66, 9856.56, 7537.68, 9115.67, 8401.55), \n  (7590.99, 9212.65, 9070.98, 6439.99, 7984.88, 8767.45), \n  (9220.65, 8097.99, 10067.44, 9960.87, 10109.56, 6571.66)); \n \niStartWeek: Integer = 1; \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "  TfrmQuestion3 = class(TForm) ",
+          "bbox": [
+            53.880001068115234,
+            184.30909729003906,
+            258.5614929199219,
+            203.088134765625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "{$R *.dfm} ",
+          "bbox": [
+            53.880001068115234,
+            483.38275146484375,
+            126.52320861816406,
+            502.16180419921875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "{$R+} ",
+          "bbox": [
+            53.880001068115234,
+            495.74755859375,
+            93.51360321044922,
+            514.526611328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.880001068115234,
+            508.2227783203125,
+            535.8424682617188,
+            527.0018310546875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//",
+          "bbox": [
+            53.880001068115234,
+            520.3446655273438,
+            67.10591888427734,
+            539.1237182617188
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.880001068115234,
+            533.1842041015625,
+            535.8424682617188,
+            551.9632568359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "   arrDepartments : array[1..8] of String = ( ",
+          "bbox": [
+            53.880001068115234,
+            558.134521484375,
+            357.51312255859375,
+            576.91357421875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "arrSales: array [1..8, 1..6] of Real = ( ",
+          "bbox": [
+            53.8800048828125,
+            620.400146484375,
+            324.5807800292969,
+            639.17919921875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "iStartWeek: Integer = 1; ",
+          "bbox": [
+            53.8800048828125,
+            744.931396484375,
+            218.95001220703125,
+            763.71044921875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "text": "Information Technology/P1 \n24 \nDBE/November 2017 \n \nNSC – Marking Guidelines \nCopyright reserved \n \nPlease turn over \n \n//====================================================================== \n// Question 3.1  \n(7 marks) \n//====================================================================== \nprocedure TfrmQuestion3.btnQ3_1Click(Sender: TObject); \nvar \n  iRow, iCol : Integer; \n  sLine  : String; \nbegin \n  Display(iStartWeek); // Display headings \nend; \n//====================================================================== \n//Procedure Display \n//====================================================================== \nprocedure TfrmQuestion3.Display(iStartWeek: Integer); \nvar \n  sLine: String; \n  iRow, iCol: Integer; \n  I: Integer; \nbegin \n  sLine := 'Department' + #9; \n  for I := iStartWeek to iStartWeek + 5 do \n    sLine := sLine + 'Week ' + IntToStr(I) + #9; \n  redQ3.Lines.Add(sLine); \n  for iRow := 1 to Length(arrDepartments) do \n  begin \n    sLine := arrDepartments[iRow] + #9; \n    for iCol := 1 to 6 do \n    begin \n      sLine := sLine + FloatToStrF(arrSales[iRow, iCol], ffCurrency, 8, \n               2) + #9; \n    end; \n    redQ3.Lines.Add(sLine); \n  end; \nend; \n//====================================================================== \n// Question 3.2  \n(14 marks) \n//====================================================================== \nprocedure TfrmQuestion3.btnQ3_2Click(Sender: TObject); \n \n \n function AvgForWeekX(WeekNr: Integer): Real; \n  // Local function \n  var \n    iRow: Integer; \n    rSum, rAvg: Real; \n  begin \n    rSum := 0; \n    for iRow := 1 to Length(arrDepartments) do \n      rSum := rSum + arrSales[iRow, WeekNr]; \n \n    rAvg := rSum / Length(arrDepartments); \n    Result := rAvg; \n  end; \n \n  var \n   iRow, iCol, iCountWeek : Integer; \n   rAvg : Real; \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.880001068115234,
+            69.49292755126953,
+            535.8424682617188,
+            88.27197265625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//",
+          "bbox": [
+            53.880001068115234,
+            81.61487579345703,
+            67.10591888427734,
+            100.3939208984375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.86895751953125,
+            94.45441436767578,
+            535.8314819335938,
+            113.23345947265625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  Display(iStartWeek); // Display headings ",
+          "bbox": [
+            53.86896514892578,
+            169.19532775878906,
+            337.7294921875,
+            187.974365234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.86897277832031,
+            194.14576721191406,
+            535.8314819335938,
+            212.9248046875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//",
+          "bbox": [
+            53.86897277832031,
+            206.26771545410156,
+            67.09489440917969,
+            225.0467529296875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.86897277832031,
+            219.1072540283203,
+            535.8314819335938,
+            237.88629150390625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sLine := 'Department' + #9; ",
+          "bbox": [
+            53.86897277832031,
+            306.21295166015625,
+            251.94854736328125,
+            324.99200439453125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  for I := iStartWeek to iStartWeek + 5 do ",
+          "bbox": [
+            53.86897277832031,
+            318.68817138671875,
+            337.7735900878906,
+            337.46722412109375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    sLine := sLine + 'Week ' + IntToStr(I) + #9; ",
+          "bbox": [
+            53.86897277832031,
+            331.1633605957031,
+            377.3851623535156,
+            349.9424133300781
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  for iRow := 1 to Length(arrDepartments) do ",
+          "bbox": [
+            53.86897277832031,
+            356.1137390136719,
+            350.9774475097656,
+            374.8927917480469
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    sLine := arrDepartments[iRow] + #9; ",
+          "bbox": [
+            53.86897277832031,
+            381.0641174316406,
+            317.9678039550781,
+            399.8431701660156
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    for iCol := 1 to 6 do ",
+          "bbox": [
+            53.86897277832031,
+            393.4289245605469,
+            225.5408935546875,
+            412.2079772949219
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      sLine := sLine + FloatToStrF(arrSales[iRow, iCol], ffCurrency, 8, ",
+          "bbox": [
+            53.86897277832031,
+            418.3793029785156,
+            529.2295532226562,
+            437.1583557128906
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "               2) + #9; ",
+          "bbox": [
+            53.86897277832031,
+            430.8544921875,
+            212.33706665039062,
+            449.633544921875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.86897277832031,
+            493.12005615234375,
+            535.8314819335938,
+            511.89910888671875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//",
+          "bbox": [
+            53.86897277832031,
+            505.241943359375,
+            67.09489440917969,
+            524.02099609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.86897277832031,
+            518.0814819335938,
+            535.8314819335938,
+            536.8605346679688
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  // Local function ",
+          "bbox": [
+            53.86897277832031,
+            567.871826171875,
+            185.92941284179688,
+            586.65087890625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    rSum := 0; ",
+          "bbox": [
+            53.86897277832031,
+            630.137451171875,
+            152.9198455810547,
+            648.91650390625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    for iRow := 1 to Length(arrDepartments) do ",
+          "bbox": [
+            53.86897277832031,
+            642.6126708984375,
+            364.1813049316406,
+            661.3917236328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      rSum := rSum + arrSales[iRow, WeekNr]; ",
+          "bbox": [
+            53.86897277832031,
+            655.087890625,
+            350.9774475097656,
+            673.866943359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    rAvg := rSum / Length(arrDepartments); ",
+          "bbox": [
+            53.86897277832031,
+            680.038330078125,
+            337.7735900878906,
+            698.8173828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    Result := rAvg; ",
+          "bbox": [
+            53.86897277832031,
+            692.5134887695312,
+            185.92941284179688,
+            711.2925415039062
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "text": "Information Technology/P1 \n25 \nDBE/November 2017 \n \nNSC – Marking Guidelines \nCopyright reserved \n \nPlease turn over \n \n \n begin \n  //Display the underperforming departments per week. \n  redQ3.Clear; \n   \n  redQ3.Lines.Add('Underperforming departments per week:'); \n  for iCol := 1 to 6 do \n  begin \n    rAvg := AvgForWeekX(iCol); \n    redQ3.Lines.Add('Week ' + IntToStr(iCol) \n        + ':  ' + 'Avg sales: ' + FloatToStrF(rAvg, ffCurrency, 8, 2)); \nfor iRow := 1 to Length(arrDepartments) do \n    begin \n      if arrSales[iRow, iCol] < rAvg then \n      begin \n        redQ3.Lines.Add(arrDepartments[iRow] + #9 +  \n        FloatToStrF(arrSales[iRow, iCol], ffCurrency, 8, 2)); \n      end; \n    end; // for iRow \n    redQ3.Lines.Add(' '); \n  end; // for iCol \nend; \n \n//====================================================================== \n// Question 3.3               (16 marks) \n//====================================================================== \nprocedure TfrmQuestion3.btnQ3_3Click(Sender: TObject); \nvar \n  iRow, iCol: Integer; \nbegin \n  WriteToFile(iStartWeek); \n  Inc(iStartWeek); \n  for iRow := 1 to Length(arrDepartments) do \n    for iCol := 1 to 5 do \n      arrSales[iRow, iCol] := arrSales[iRow, iCol + 1]; \n    for iRow := 1 to Length(arrDepartments) do \n      arrSales[iRow, 6] := random(4501) + 500 + random; \n  redQ3.Clear; \n  Display(iStartWeek); \nend; \n \nprocedure TfrmQuestion3.WriteToFile(iWeekNumber: integer); \nvar \n  tFile: TextFile; \n  iRow : Integer; \nbegin \n AssignFile(tFile, 'Week ' + IntToStr(iWeekNumber) + '.txt'); \n Rewrite(tFile); \n for iRow := 1 to Length(arrDepartments) do \n   Writeln(tFile, arrDepartments[iRow]+':'+ \n \n \nFloatToStrF(arrVerkope[iRow, 1],ffCurrency, 6, 2)); \nCloseFile(tFile); \nend; \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "  //Display the underperforming departments per week. ",
+          "bbox": [
+            53.880001068115234,
+            94.44336700439453,
+            410.40582275390625,
+            113.222412109375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  for iCol := 1 to 6 do ",
+          "bbox": [
+            53.880001068115234,
+            144.34425354003906,
+            212.3260040283203,
+            163.123291015625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    rAvg := AvgForWeekX(iCol); ",
+          "bbox": [
+            53.8800048828125,
+            169.1842803955078,
+            258.5614929199219,
+            187.96331787109375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    redQ3.Lines.Add('Week ' + IntToStr(iCol) ",
+          "bbox": [
+            53.8800048828125,
+            181.6595001220703,
+            350.9001770019531,
+            200.43853759765625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        + ':  ' + 'Avg sales: ' + FloatToStrF(rAvg, ffCurrency, 8, 2)); ",
+          "bbox": [
+            53.8800048828125,
+            194.1347198486328,
+            529.2406005859375,
+            212.91375732421875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "for iRow := 1 to Length(arrDepartments) do ",
+          "bbox": [
+            53.8800048828125,
+            206.6099395751953,
+            337.7846374511719,
+            225.38897705078125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        redQ3.Lines.Add(arrDepartments[iRow] + #9 +  ",
+          "bbox": [
+            53.8800048828125,
+            256.400390625,
+            403.8039245605469,
+            275.179443359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    end; // for iRow ",
+          "bbox": [
+            53.8800048828125,
+            293.8260498046875,
+            192.50924682617188,
+            312.6051025390625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  end; // for iCol ",
+          "bbox": [
+            53.87998962402344,
+            318.66607666015625,
+            179.30540466308594,
+            337.44512939453125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.87998962402344,
+            356.0916442871094,
+            535.8424682617188,
+            374.8706970214844
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//",
+          "bbox": [
+            53.87998962402344,
+            368.21356201171875,
+            67.10591125488281,
+            386.99261474609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.8799934387207,
+            381.0530700683594,
+            535.8424682617188,
+            399.8321228027344
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  for iRow := 1 to Length(arrDepartments) do ",
+          "bbox": [
+            53.87998962402344,
+            468.15863037109375,
+            350.98846435546875,
+            486.93768310546875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    for iCol := 1 to 5 do ",
+          "bbox": [
+            53.87998962402344,
+            480.6338195800781,
+            225.55191040039062,
+            499.4128723144531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      arrSales[iRow, iCol] := arrSales[iRow, iCol + 1]; ",
+          "bbox": [
+            53.87998962402344,
+            493.1090087890625,
+            423.60968017578125,
+            511.8880615234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    for iRow := 1 to Length(arrDepartments) do ",
+          "bbox": [
+            53.87998962402344,
+            505.584228515625,
+            364.19232177734375,
+            524.36328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      arrSales[iRow, 6] := random(4501) + 500 + random; ",
+          "bbox": [
+            53.87998962402344,
+            518.0593872070312,
+            423.60968017578125,
+            536.8384399414062
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": " AssignFile(tFile, 'Week ' + IntToStr(iWeekNumber) + '.txt'); ",
+          "bbox": [
+            53.87998962402344,
+            642.590576171875,
+            463.22125244140625,
+            661.36962890625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": " for iRow := 1 to Length(arrDepartments) do ",
+          "bbox": [
+            53.87998962402344,
+            667.541015625,
+            344.38653564453125,
+            686.320068359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "   Writeln(tFile, arrDepartments[iRow]+':'+ ",
+          "bbox": [
+            53.87998962402344,
+            680.0162353515625,
+            344.38653564453125,
+            698.7952880859375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "text": "Information Technology/P1 \n26 \nDBE/November 2017 \n \nNSC – Marking Guidelines \nCopyright reserved \n \n \n \n \n//====================================================================== \n//Provided code \n//====================================================================== \n \nprocedure TfrmQuestion3.FormCreate(Sender: TObject); \nvar \n  iCol : Integer; \nbegin \n  //***  PROVIDED CODE>> DO NOT CHANGE !!!  *** \n{$Region Provided Code} \n  //Setup the columns in the richEdit \n  frmQuestion3.Width := 780; \n  redQues3.Paragraph.TabCount := 6; \n  redQues3.Paragraph.Tab[0]   := 175; \n  for iCol := 1 to 6 do \n     redQues3.Paragraph.Tab[iCol] := 175 + (65*iCol); \n  CurrencyString := 'R '; \n  ThousandSeparator := ' '; \n{$EndRegion} \nend; \n \nend. \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3638916015625,
+            35.22023010253906,
+            538.573486328125,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.880001068115234,
+            81.96814727783203,
+            535.8424682617188,
+            100.7471923828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//",
+          "bbox": [
+            53.880001068115234,
+            94.09009552001953,
+            67.10591888427734,
+            112.869140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.880001068115234,
+            106.92963409423828,
+            535.8424682617188,
+            125.70867919921875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  //***  PROVIDED CODE>> DO NOT CHANGE !!!  *** ",
+          "bbox": [
+            53.87999725341797,
+            181.67054748535156,
+            370.79425048828125,
+            200.4495849609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  //Setup the columns in the richEdit ",
+          "bbox": [
+            53.86897277832031,
+            206.62098693847656,
+            304.6977844238281,
+            225.4000244140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  frmQuestion3.Width := 780; ",
+          "bbox": [
+            53.86895751953125,
+            219.09620666503906,
+            245.34661865234375,
+            237.875244140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  redQues3.Paragraph.TabCount := 6; ",
+          "bbox": [
+            53.86895751953125,
+            231.4610137939453,
+            291.5600891113281,
+            250.24005126953125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  redQues3.Paragraph.Tab[0]   := 175; ",
+          "bbox": [
+            53.86895751953125,
+            243.9362335205078,
+            304.7639465332031,
+            262.71527099609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  for iCol := 1 to 6 do ",
+          "bbox": [
+            53.86895751953125,
+            256.41143798828125,
+            212.31495666503906,
+            275.19049072265625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "     redQues3.Paragraph.Tab[iCol] := 175 + (65*iCol); ",
+          "bbox": [
+            53.86895751953125,
+            268.88665771484375,
+            410.3948059082031,
+            287.66571044921875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  CurrencyString := 'R '; ",
+          "bbox": [
+            53.86895751953125,
+            281.36187744140625,
+            225.54087829589844,
+            300.14093017578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  ThousandSeparator := ' '; ",
+          "bbox": [
+            53.86895751953125,
+            293.83709716796875,
+            238.7447052001953,
+            312.61614990234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

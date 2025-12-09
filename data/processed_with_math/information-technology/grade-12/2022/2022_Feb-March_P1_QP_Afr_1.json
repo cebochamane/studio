@@ -1,0 +1,3417 @@
+{
+  "file": "information-technology\\grade-12\\2022\\2022_Feb-March_P1_QP_Afr_1.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Kopiereg voorbehou \n \nBlaai om asseblief \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nPUNTE:  120 \n \nTYD:  3 uur \n \n \n \n \n \n \n \n \nHierdie vraestel bestaan uit 32 bladsye, 3 bylae en 'n inligtingsblad. \n \n \n \n \nINLIGTINGSTEGNOLOGIE V1 \n \nFEBRUARIE/MAART 2011\nNASIONALE \nSENIOR SERTIFIKAAT\nGRAAD 12\n",
+      "math_regions": [
+        {
+          "text": "FEBRUARIE/MAART 2011",
+          "bbox": [
+            208.67974853515625,
+            439.7474060058594,
+            379.7487487792969,
+            455.34906005859375
+          ],
+          "font": "Arial-BoldMT",
+          "size": 13.979999542236328
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \nBlaai om asseblief \n2\n \n \nINSTRUKSIES EN INLIGTING \n \n \n1. \nDie duur van hierdie eksamen is drie uur.  As gevolg van die aard van hierdie \neksamen is dit belangrik om kennis te neem dat jy nie toegelaat sal word om \ndie eksamenlokaal voor die einde van die eksamensessie te verlaat nie. \n \n \n2. \nBeantwoord ÓF AFDELING A (vir Delphi-programmeerders) ÓF AFDELING B  \n(vir Java-programmeerders). \n \n \n3. \nJy het die onderstaande lys lêers nodig om die vrae te beantwoord.  Dit sal op \n'n stiffie OF 'n CD aan jou verskaf word OF die toesighouer/onderwyser sal vir \njou sê waar om dit op die hardeskyf van die werkstasie wat jy gebruik, te vind \nOF in watter netwerklêergids ('network folder') dit is: \n \nVRAAG 1 \nDelphi:  \nJava:  \ntblAgentskappe.txt  \ntblAgentskappe.txt \ntblKliente.txt  \ntblKliente.txt \nVraag1_P.dpr \nToetsWerwing.java  \nVraag1_P.res \nWerwingDB  \nVraag1_U.dfm \nWerwing.class \nVraag1_U.pas \n  \nWerwingDB  \n \n \nVRAAG 2  \nDelphi:  \nJava:  \nuStad.pas  \nStad.java \nVraag2_P.dpr \nToetsStad.java \nVraag2_P.res \nWerk.txt \nVraag2_U.dfm \n \nVraag2_U.pas \nWerk.txt \n \nVRAAG 3 \nDelphi: \nJava:  \nVraag3_P.dpr \nToetsBesoekers.java \nVraag3_P.res \n \nVraag3_U.dfm \n \nVraag3_U.pas \n \nIndien jy die lêers op 'n skyf (CD of stiffie) ontvang het, skryf jou \neksamennommer op die etiket. \n \n \n4. \nStoor jou werk met gereelde tussenposes as 'n voorsorgmaatreël teen \nkragonderbrekings. \n \n \n5. \nStoor AL jou oplossings in lêergidse ('folders') met die nommer van die vraag \nen jou eksamennommer as die naam van die lêergids, byvoorbeeld \nVraag2_3020160012. \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            34.37159729003906,
+            207.85665893554688,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            34.37159729003906,
+            595.2875366210938,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Beantwoord ÓF AFDELING A (vir Delphi-programmeerders) ÓF AFDELING B  ",
+          "bbox": [
+            104.93278503417969,
+            167.81968688964844,
+            526.0751953125,
+            181.21168518066406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "(vir Java-programmeerders). ",
+          "bbox": [
+            104.94000244140625,
+            181.6196746826172,
+            260.4120178222656,
+            195.0116729736328
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "'n stiffie OF 'n CD aan jou verskaf word OF die toesighouer/onderwyser sal vir ",
+          "bbox": [
+            104.93997192382812,
+            223.01963806152344,
+            522.613037109375,
+            236.41163635253906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \nBlaai om asseblief \n3\n \n \n6. \nTik jou eksamennommer in as 'n kommentaar in die eerste reël van elke \nprogram. \n \n \n7. \nLees AL die vrae aandagtig deur.  Moenie meer doen as wat die vrae vereis \nnie. \n \n \n8. \nGedurende die eksamen mag jy die handleidings wat oorspronklik saam met \ndie apparatuur en programmatuur verskaf is, gebruik.  Jy mag ook die HELP-\nfunksies van die programmatuur gebruik. Java-kandidate mag die Java API-\nlêers gebruik.  Jy mag NIE enige ander hulpbronmateriaal gebruik NIE.   \n \n \n9. \nAan die einde van hierdie eksamensessie moet jy die skyf of CD met al jou \nwerk daarop gestoor, inlewer OF jy moet seker maak dat al jou werk op die \nhardeskyf/netwerk gestoor is, soos deur die toesighouer/onderwyser aan jou \nverduidelik is.  Maak seker dat al die lêers gelees kan word.   \n \n \n10. \nDie toesighouer sal jou inlig of jy drukstukke van die programmeringskode \nvan al die vrae wat jy gedoen het, moet inlewer. \n \n \n11. \nIndien drukwerk vereis word, sal al die drukwerk van die programmeringsvrae \nwat jy gedoen het, binne een uur nadat die eksamen afgehandel is, plaasvind.\n \n \n12. \nVoltooi die inligtingsblad wat aan hierdie vraestel geheg is en lewer dit aan \ndie einde van hierdie eksamensessie in. \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            34.37159729003906,
+            207.85665893554688,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            34.37159729003906,
+            595.2875366210938,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "die apparatuur en programmatuur verskaf is, gebruik.  Jy mag ook die HELP-",
+          "bbox": [
+            104.93997192382812,
+            181.61961364746094,
+            519.39794921875,
+            195.01161193847656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Java-kandidate mag die Java API-",
+          "bbox": [
+            326.219970703125,
+            195.4196014404297,
+            519.4032592773438,
+            208.8115997314453
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "hardeskyf/netwerk gestoor is, soos deur die toesighouer/onderwyser aan jou ",
+          "bbox": [
+            104.93991088867188,
+            264.4195556640625,
+            522.6398315429688,
+            277.8115539550781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \nBlaai om asseblief \n4\n \n \nAFDELING A \n \nBeantwoord AL die vrae in hierdie afdeling slegs as jy Delphi bestudeer het. \n  \n \nSCENARIO \n \nMense is altyd op die uitkyk vir beter werksgeleenthede. Daar is baie \nwerwingsagentskappe, \nsowel \nas \nopleidingsinstansies, \nbetrokke \nin \ndie \nindiensnemingsindustrie. Al hierdie agentskappe en instansies benodig geskikte \nprogrammatuur om doeltreffend te kan funksioneer.  \n  \n \nVRAAG 1:  DELPHI-PROGRAMMERING EN DATABASIS \n \n \n'n Onafhanklike loopbaanmaatskappy hou boek van 'n lys werwingsagentskappe en \ndie besonderhede van hulle kliënte. 'n Databasis met die naam WerwingDB is \nontwikkel om hulle data te stoor. 'n Onvolledige program is ontwikkel om navrae oor \ndie inligting in die gegewe databasis te verwerk. Jou taak sal wees om hierdie program \nte voltooi. \n  \n \nDie databasis met die naam WerwingDB, sowel as 'n onvolledige Delphi-projek met \ndie naam Vraag1_P.dpr,  is in die lêergids ('folder') met die naam Vraag 1 Delphi.   \n  \n \nNOTA: Die ontwerp van die tabelle in die WerwingDB-databasis en die voorbeeld-\ndata vir hierdie vraag kan gesien word in BYLAAG A: Bladsy met \nbeskrywings van tabelle. \n  \n \nNOTA: As jy nie die databasis wat voorsien is, kan gebruik nie, gebruik die instruksies \nin BYLAAG B om die databasis te skep voordat jy enige van VRAAG 1.1 tot \n1.7 beantwoord. \n  \n \nNOTA: Maak 'n kopie van die gegewe WerwingDB-databasis VOORDAT jy met die \noplossing begin. Jy sal 'n kopie van die oorspronklike databasis nodig hê om \njou program deeglik te toets. \n  \n \nDoen die volgende: \n \n• Hernoem die lêergids Vraag 1 Delphi tot Vraag1_X, waar X met jou \neksamennommer vervang moet word.  \n• Maak Delphi oop en maak dan die lêer Vraag1_P.dpr in die Vraag1_X-lêergids \noop. Die program vertoon agt knoppies ('buttons'), sowel as 'n DBGrid wat as 'n \nafvoerkomponent gebruik sal word (sien voorbeeld op die volgende bladsy). \n• Voeg jou eksamennommer aan die regterkant van 'Vraag 1 –' in die opskrif \n('caption') van die vorm by. \n• Gaan na 'File/Save As' … en stoor die eenheid ('unit') as Vraag1_UXXXX (waar \nXXXX met die laaste VIER syfers van jou eksamennommer vervang moet word).  \n• Gaan na 'File/Save Project As' … en stoor die projek as Vraag1_PXXXX (waar \nXXXX met die laaste VIER syfers van jou eksamennommer vervang moet word).  \n• Die program behoort met die databasis WerwingDB te kan koppel. Gebruik die \nstappe wat in BYLAAG C voorsien is om konnektiwiteit met die databasis te \nbewerkstellig wanneer jy VRAAG 1.1 doen (wat op die volgende bladsy volg) en \nagterkom dat die konnektiwiteit nie werk nie. \n  \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            34.37159729003906,
+            207.85665893554688,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            34.37159729003906,
+            595.2875366210938,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "VRAAG 1:  DELPHI-PROGRAMMERING EN DATABASIS",
+          "bbox": [
+            57.0,
+            235.2596893310547,
+            373.0270690917969,
+            248.6516876220703
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": ", sowel as 'n onvolledige Delphi-projek met ",
+          "bbox": [
+            283.62005615234375,
+            345.599609375,
+            522.7151489257812,
+            358.9916076660156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-databasis en die voorbeeld-",
+          "bbox": [
+            361.44000244140625,
+            386.9996032714844,
+            519.2783813476562,
+            400.3916015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-databasis VOORDAT jy met die ",
+          "bbox": [
+            340.61993408203125,
+            497.3995056152344,
+            522.7476806640625,
+            510.79150390625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêergids ",
+          "bbox": [
+            473.219970703125,
+            603.7196044921875,
+            522.7799682617188,
+            617.111572265625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Gaan na 'File/Save As' … en stoor die eenheid ('unit') as ",
+          "bbox": [
+            62.519954681396484,
+            674.2796630859375,
+            395.2786560058594,
+            687.671630859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Gaan na 'File/Save Project As' … en stoor die projek as ",
+          "bbox": [
+            62.51993942260742,
+            702.7196044921875,
+            394.9945068359375,
+            716.111572265625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \nBlaai om asseblief \n5\n \n \nNOTA: As jou program nie met die databasis kan koppel nie, maak seker dat die \ndatabasislêer WerwingDB in dieselfde lêergids as jou program is. Jou \nprogram sal nie werk as die databasislêer in 'n ander lêergids as die program \nis nie. As dit die geval is, kopieer die databasislêer WerwingDB na dieselfde \nlêergids as jou program. \n \n \n \nNOTA:   As jy nog steeds nie konnektiwiteit met die databasis kan bewerkstellig \nwanneer jy die program uitvoer nie, moet jy nogtans die SQL-kode doen en \ndit inlewer om nagesien te word.   \n \nPunte sal slegs toegeken word vir die programmeringskode wat die SQL-\nstellings in die Vraag1_UXXXX-eenheid ('unit') bevat.   \n \nWanneer jy die program uitvoer, sal die koppelvlak hieronder vertoon word. Wanneer \ndie knoppies ('buttons') gekliek word, sal daar 'n fout vertoon word as gevolg van die \nonvolledige SQL-stellings. \n \n \n  \n \nDoen die volgende: \n \nVoltooi die SQL-stellings in Vraag1_UXXXX.pas vir elke knoppie ('button') soos \naangedui in VRAAG 1.1 tot 1.7 hieronder. Die kode om die SQL-stellings uit te voer en \ndie resultate in die DBGrid te vertoon, is aan jou voorsien. Jy moet slegs die SQL-\nstellings en 'n paar toevoerstellings voltooi, soos benodig in die Vraag1_UXXXX-\neenheid. \n  \n \n1.1 \n'n Student moet haar CV by 'n gerespekteerde agentskap plaas. Sy benodig \n'n lys van agentskappe waarop die getal kliënte wat voorheen deur hulle \ngeplaas is, aangedui is, asook ander belangrike inligting oor die maatskappy. \nVoltooi die kode vir die Opsie A-knoppie ('button') deur 'n SQL-stelling te \nformuleer wat al die besonderhede van agentskappe wat in die \ntblAgentskappe-tabel gestoor is, sal vertoon. Vertoon die resultate volgens \ndie AantVorigePlasings-veld in dalende volgorde. \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            34.37159729003906,
+            207.85665893554688,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            34.37159729003906,
+            595.2875366210938,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "wanneer jy die program uitvoer nie, moet jy nogtans die SQL-kode doen en ",
+          "bbox": [
+            104.99996948242188,
+            174.71971130371094,
+            522.7451782226562,
+            188.11170959472656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Punte sal slegs toegeken word vir die programmeringskode wat die SQL-",
+          "bbox": [
+            57.0,
+            213.8997039794922,
+            519.2638549804688,
+            227.2917022705078
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "stellings in die Vraag1_UXXXX-eenheid (",
+          "bbox": [
+            56.99998474121094,
+            227.6396942138672,
+            287.7504577636719,
+            241.0316925048828
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "onvolledige SQL-stellings. ",
+          "bbox": [
+            56.99998474121094,
+            280.49957275390625,
+            199.08236694335938,
+            293.8915710449219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Voltooi die SQL-stellings in ",
+          "bbox": [
+            57.0,
+            607.2597045898438,
+            216.91078186035156,
+            620.6516723632812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "aangedui in VRAAG 1.1 tot 1.7 hieronder. Die kode om die SQL-stellings uit te voer en ",
+          "bbox": [
+            57.000030517578125,
+            621.0596923828125,
+            522.7365112304688,
+            634.45166015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "die resultate in die DBGrid te vertoon, is aan jou voorsien. Jy moet slegs die SQL-",
+          "bbox": [
+            57.000030517578125,
+            634.8597412109375,
+            519.3790893554688,
+            648.251708984375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            515.3400268554688,
+            648.6597290039062,
+            519.3359985351562,
+            662.0516967773438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-knoppie ('button') deur 'n SQL-stelling te ",
+          "bbox": [
+            289.6199951171875,
+            729.1796264648438,
+            522.650634765625,
+            742.5715942382812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-tabel gestoor is, sal vertoon. Vertoon die resultate volgens ",
+          "bbox": [
+            194.87998962402344,
+            756.7796630859375,
+            522.6310424804688,
+            770.171630859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-veld in dalende volgorde. ",
+          "bbox": [
+            237.5999755859375,
+            770.5796508789062,
+            378.3347473144531,
+            783.9716186523438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \nBlaai om asseblief \n6\n \n \n \nVoorbeeld van die afvoer van die eerste sewe rekords: \n \n   \n \n: \n \n \n \n \n \n \n \n \n \n \n(4) \n \n1.2 \n'n Korporatiewe maatskappy wil graag beurse voorsien aan al die deeltydse \nkliënte wat 'n salaris van minder as R15 000 verdien. Voltooi die kode vir die \nOpsie B-knoppie ('button') deur 'n SQL-stelling te formuleer wat die Naam, \nVan en Salaris van al die kliënte wat deeltyds is en wat 'n salaris van minder \nas R15 000 verdien, te vertoon.  \n \nVoorbeeld van die afvoer: \n \n       \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n  \n(4) \n \n1.3 \nKliënte het gekla dat daar te min agentskappe is wat internasionaal werksaam \nis. Die loopbaanmaatskappy moet die kliënte voorsien van die getal \nagentskappe wat internasionaal werksaam is. Voltooi die kode vir die \nOpsie C-knoppie ('button') deur 'n SQL-stelling te formuleer om die aantal \nwerwingsagentskappe te vertoon wat internasionaal werksaam is. \n \nVoorbeeld van die afvoer: \n \n \n \n \n \n \n \n \n \n \n \n(4) \n \n1.4 \n'n Agentskap wat 'n kliënt plaas, ontvang 10% van die kliënt se salaris as \nkommissie. Voltooi die kode vir die Opsie D-knoppie ('button') deur 'n SQL-\nstelling te formuleer wat die Naam, Van, Salaris en 'n berekende veld vir \nkommissie, afgerond tot TWEE desimale plekke, sal vertoon. Noem die \nberekende veld AgentKomm. \n \nVoorbeeld van die afvoer van die eerste sewe rekords (op die volgende \nbladsy): \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            34.37159729003906,
+            207.85665893554688,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            34.37159729003906,
+            595.2875366210938,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "-knoppie ('button') deur 'n SQL-stelling te formuleer wat die ",
+          "bbox": [
+            152.0399169921875,
+            275.6995849609375,
+            481.59942626953125,
+            289.0915832519531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-knoppie",
+          "bbox": [
+            152.5199737548828,
+            526.9796752929688,
+            198.5399627685547,
+            540.3716430664062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "('button') deur 'n SQL-stelling te formuleer om die aantal ",
+          "bbox": [
+            204.11997985839844,
+            526.9796752929688,
+            522.6575927734375,
+            540.3716430664062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-knoppie",
+          "bbox": [
+            347.4599914550781,
+            651.1796875,
+            393.5135192871094,
+            664.5716552734375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "('button') deur 'n SQL-",
+          "bbox": [
+            398.219970703125,
+            651.1796875,
+            519.344482421875,
+            664.5716552734375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \nBlaai om asseblief \n7\n \n \n \n \n: \n \n(5) \n \n1.5 \n'n Nuwe agentskap is op die been gebring. Hierdie agentskap is plaaslik \nwerksaam en bied nie internasionale werksgeleenthede aan kliënte nie. \nVoltooi die kode vir die Opsie E-knoppie ('button') deur 'n SQL-stelling te \nformuleer wat die volgende rekord sal invoeg: \n \nAgentskapNaam: Jobs Unlimited \nProvinsie: Wes-Kaap \nAantVorigePlasings: 0  \n \nVoorbeeld van die afvoer: \n \n \n \nWENK: Voer Opsie A uit om te bevestig dat die rekord ingevoeg is. \n \n \n \n \n \n(4) \n \n1.6 \nDie provinsies van die Wes-Kaap en Gauteng sal graag al die kliënte wat by \nagentskappe in hierdie provinsies geplaas is, wil sertifiseer. Voltooi die kode \nvir die Opsie F-knoppie ('button') deur 'n SQL-stelling te formuleer wat die \nNaam, Van, AgentskapNaam en Provinsie van kliënte wat deur \nagentskappe in hierdie twee provinsies geplaas is, sal vertoon. \n \nVoorbeeld van die afvoer (op die volgende bladsy): \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            34.37159729003906,
+            207.85665893554688,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            34.37159729003906,
+            595.2875366210938,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "-knoppie ('button') deur 'n SQL-stelling te ",
+          "bbox": [
+            289.3200378417969,
+            252.7196502685547,
+            522.6506958007812,
+            266.1116638183594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Provinsie: Wes-Kaap ",
+          "bbox": [
+            104.94004821777344,
+            307.91961669921875,
+            220.35610961914062,
+            321.3116149902344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Die provinsies van die Wes-Kaap en Gauteng sal graag al die kliënte wat by ",
+          "bbox": [
+            104.92080688476562,
+            513.839599609375,
+            522.6622314453125,
+            527.2315673828125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-knoppie ('button') deur 'n SQL-stelling te formuleer wat die ",
+          "bbox": [
+            190.50001525878906,
+            541.4395751953125,
+            522.6630859375,
+            554.83154296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \nBlaai om asseblief \n8\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(6) \n \n1.7 \nDie loopbaanmaatskappy moet in staat wees om lyste van kliënte wat deur \nagentskappe geplaas is voor enige spesifieke afsnydatum, te kan sien. \nVoltooi die kode vir die Opsie G-knoppie ('button') deur die gebruiker te vra \nom die naam van die agentskap en die afsnydatum in te tik. Formuleer 'n \nSQL-stelling wat die Naam, Van en DatumGeplaas van al die kliënte sal \nvertoon wat deur die gespesifiseerde agentskap voor die gespesifiseerde \nafsnydatum geplaas is. \n \nVoorbeeld van die toevoer en afvoer van al die kliënte wat deur Boss \nAgencies voor 30/04/2010 geplaas is: \n \n \n \n \n \n \nNOTA: Enige formaat van die datum sal aanvaar word. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(8) \n \n• Tik jou eksamennommer in as kommentaar in die eerste reёl van die lêer met die \nnaam Vraag1_UXXXX.pas wat die SQL-stellings bevat.  \n• Stoor die eenheid ('unit') Vraag1_UXXXX en die projek Vraag1_PXXXX ('File/Save \nAll').   \n• 'n Drukstuk van die kode van die Vraag1_UXXXX.pas-lêer sal moontlik vereis word \n(sien Instruksie 10 op bladsy 3). \n \n           \n \n \n \n \n[35] \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            34.37159729003906,
+            207.85665893554688,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            34.37159729003906,
+            595.2875366210938,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "-knoppie ('button') deur die gebruiker te vra ",
+          "bbox": [
+            282.8999938964844,
+            374.6396789550781,
+            522.6519165039062,
+            388.03167724609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "SQL-stelling wat die ",
+          "bbox": [
+            104.94001770019531,
+            402.2396545410156,
+            219.90957641601562,
+            415.63165283203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "30/04/2010",
+          "bbox": [
+            188.33999633789062,
+            466.61968994140625,
+            248.33399963378906,
+            480.0116882324219
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": " wat die SQL-stellings bevat.  ",
+          "bbox": [
+            219.77999877929688,
+            710.459716796875,
+            378.6181335449219,
+            723.8516845703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " ('File/Save ",
+          "bbox": [
+            459.41998291015625,
+            725.0997314453125,
+            522.7811889648438,
+            738.49169921875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêer sal moontlik vereis word ",
+          "bbox": [
+            363.5400085449219,
+            753.479736328125,
+            522.710205078125,
+            766.8717041015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \nBlaai om asseblief \n9\n \n \nVRAAG 2:  DELPHI – OBJEK-GEORIËNTEERDE PROGRAMMERING \n \n'n Werwingsagentskap het die behoefte geïdentifiseer waar gegradueerdes van \ntersiêre opleidingsinstansies dikwels wil weet watter stad die beste werksgeleenthede \nvir hulle bied. Hierdie agentskap het elkeen van sy takke in verskillende stede gevra \nom hulle te voorsien van 'n lys met beskikbare werksgeleenthede in hulle stede en die \nsalarisse wat met hierdie werksgeleenthede geassosieer word. \n \nDie agentskap benodig programmatuur wat die gegradueerdes sal toelaat om 'n \nspesifieke stad se werksgeleenthede te analiseer sodat hulle kan besluit of hulle \nbeskikbaar sal wees vir indiensneming in daardie stad. \n \n \nDie agentskap het twee kategorieë van werksgeleenthede vir gegradueerdes \ngeïdentifiseer, naamlik diploma-werksgeleenthede en graad-werksgeleenthede. 'n \nStad is 'n goeie keuse vir 'n gegradueerde indien  \n \n• \ndie getal werksgeleenthede vir hulle kategorie (diploma of graad) hoër is as die \ngetal werksgeleenthede in die ander kategorie; en \n• \ndie gemiddelde maandelikse salaris van al die werksgeleenthede in daardie stad \nhoër is as die maandelikse salaris wat hulle nodig het om gemaklik te lewe.  \n \nVOORBEELD: \n \nJohn is 'n gegradueerde en het 'n graad in ingenieurswese. Hy benodig 'n salaris van \nten minste R10 000 per maand om gemaklik te kan lewe.  \nDurban het vyf diploma- en tien graad-werksgeleenthede. \nDie gemiddelde salaris van die werksgeleenthede in Durban is R12 500 per maand.  \n \nDit maak Durban 'n geskikte stad vir John om vir werk aansoek te doen omdat  \n \n• \ndie getal graad-werksgeleenthede hoër is as die getal diploma-werksgeleenthede; \nEN  \n• \ndie gemiddelde salaris van die werksgeleenthede in Durban hoër is as die salaris \nwat John nodig het. \n \nDie agentskap hanteer slegs die volgende spesifieke beroepe in elke kategorie: \n \nDiploma-werksgeleenthede: \nsekretaresse, \nwerktuigkundige, \nelektrisiën, \nskoonheidsdeskundige, verpleegster, loodgieter  \nGraad-werksgeleenthede:  dokter, programmeerder, argitek, onderwyser, prokureur, \ningenieur \n  \n \nDie tak van die agentskap in elke stad het 'n tekslêer saamgestel met spesifieke \nwerksgeleenthede wat in daardie stad beskikbaar is. Die data wat in die tekslêer met \ndie naam Werk.txt gestoor is, bevat die inligting oor die werksgeleenthede wat \nbeskikbaar is in 'n enkele stad. Die formaat van die inligting in die tekslêer is soos \nvolg (op die volgende bladsy): \n  \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            34.37159729003906,
+            207.85665893554688,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            34.37159729003906,
+            595.2875366210938,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "VRAAG 2:  DELPHI – OBJEK-GEORIËNTEERDE PROGRAMMERING ",
+          "bbox": [
+            57.0,
+            80.51969909667969,
+            444.9239807128906,
+            93.91169738769531
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "diploma-werksgeleenthede",
+          "bbox": [
+            183.83999633789062,
+            262.7996826171875,
+            337.7987365722656,
+            276.1916809082031
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "graad-werksgeleenthede",
+          "bbox": [
+            361.2599792480469,
+            262.7996826171875,
+            501.93829345703125,
+            276.1916809082031
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Durban het vyf diploma- en tien graad-werksgeleenthede. ",
+          "bbox": [
+            56.99992370605469,
+            430.01959228515625,
+            365.8533020019531,
+            443.4115905761719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "die getal graad-werksgeleenthede hoër is as die getal diploma-werksgeleenthede; ",
+          "bbox": [
+            81.00230407714844,
+            499.85955810546875,
+            522.7222900390625,
+            513.2515258789062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Diploma-werksgeleenthede: ",
+          "bbox": [
+            56.999908447265625,
+            597.239501953125,
+            219.7078857421875,
+            610.6314697265625
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Graad-werksgeleenthede:  ",
+          "bbox": [
+            56.999908447265625,
+            624.8395385742188,
+            211.4950714111328,
+            638.2315063476562
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \nBlaai om asseblief \n10\n \n \nNaam van die stad \nNaam van die beroep \nSalaris \nNaam van die beroep \nSalaris \nens. \n  \n \n'n Voorbeeld van die data in die tekslêer is soos volg: \n \nKaapstad \nWerktuigkundige \n6500 \nArgitek \n14500 \nDokter \n25000 \nens.  \n \nJy moet die gegewe program in die lêergids Vraag 2 Delphi voltooi (soos aangedui in \nVRAAG 2.1 en VRAAG 2.2 wat hieronder volg) om EEN tekslêer van 'n enkele stad te \nverwerk. \n \n \n \nDoen die volgende: \n  \n \n• Hernoem die lêergids Vraag 2 Delphi tot Vraag2_X (waar X met jou \neksamennommer vervang moet word).  \n• Maak Delphi oop en maak dan die lêer Vraag2_P.dpr in die lêergids Vraag2_X \noop. \n• Gaan na 'File/Save As …' en stoor die eenheid ('unit') as Vraag2_UXXXX (waar \nXXXX met die laaste VIER syfers van jou eksamennommer vervang moet word).  \n• Maak die eenheid ('unit') uStad.pas oop. \n• Gaan na 'File/Save As …' en stoor die eenheid ('unit') as uStadXXXX.pas (waar \nXXXX met die laaste VIER syfers van jou eksamennommer vervang moet word).  \n• Gaan na 'File/Save Project As …' en stoor die projek as Vraag2_PXXXX (waar \nXXXX met die laaste VIER syfers van jou eksamennommer vervang moet word).   \n  \n \nJy is voorsien van 'n program in die Vraag 2 Delphi-lêergids wat onvolledige kode \nbevat. Maak die program oop en voltooi die kode volgens die volgende instruksies: \n  \n \n2.1 \nDie objekklas met die naam uStadXXXX.pas bevat velde en metodes wat die \nstand van beskikbare werksgeleenthede in 'n enkele stad beskryf. Let op die \nvolgende: \n \n• Al die velde in hierdie klas behoort privaat ('private') en al die metodes \nbehoort publiek ('public') te wees.  \n• Dele van hierdie klas is in kommentaartekens gesit sodat dit gekompileer \nkan word. Verwyder die kommentaartekens van die stellings tydens die \nvoltooiing van die program. \n• Verander die kode in die gegewe metodes en skryf 'n paar addisionele \nmetodes, soos wat op die volgende bladsy beskryf word. \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            34.37159729003906,
+            207.85665893554688,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            34.37159729003906,
+            595.2875366210938,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " Gaan na 'File/Save As",
+          "bbox": [
+            62.5200309753418,
+            464.63970947265625,
+            199.0524139404297,
+            478.0317077636719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Gaan na 'File/Save As",
+          "bbox": [
+            62.52000045776367,
+            507.65966796875,
+            198.5699920654297,
+            521.0516357421875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Gaan na 'File/Save Project As",
+          "bbox": [
+            62.52000045776367,
+            536.0997314453125,
+            243.2099609375,
+            549.49169921875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêergids wat onvolledige kode ",
+          "bbox": [
+            351.89996337890625,
+            577.439697265625,
+            522.725830078125,
+            590.8316650390625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \nBlaai om asseblief \n11\n \n \n \n2.1.1 \nSkep privaat velde met die volgende name om die data van 'n \nstad te hou. Kies geskikte datatipes vir die velde: \n \n• stadNaam – naam van die stad \n• diplomaWerk \n– \ndie \ntotale \ngetal \nbeskikbare \ndiploma-\nwerksgeleenthede in die stad \n• graadWerk \n– \ndie \ntotale \ngetal \nbeskikbare \ngraad-\nwerksgeleenthede in die stad \n• salarisTotaal – die totaal van die salarisse van al die \nbeskikbare graad- en diploma-werksgeleenthede in die stad wat \nbymekaargetel is \n \nNOTA:  Dit is belangrik dat jy die name van die velde gebruik \nwat in vetdruk hierbo gegee is sodat die gegewe kode \nreg werk. \n \n \n \n \n \n \n \n \n \n \n \n \n(3) \n \n \n2.1.2 \nJy is van 'n verstek- ('default') konstruktormetode voorsien. \nSkryf 'n addisionele konstruktormetode wat een parameter vir \ndie naam van die stad ontvang. Inisialiseer die naam-veld deur die \nwaarde van hierdie parameter te gebruik en inisialiseer die ander \nvelde na die waarde nul. \n \nNOTA: \nVoeg die woord 'overload' by die verklaring van beide \nkonstruktors in die 'Interface'-gedeelte van die klas sodra \ndie tweede konstruktor se kode gedoen is, byvoorbeeld: \n \nPublic Create:  overload; \n \n \n \n \n \n \n \n \n \n \n(3) \n \n \n2.1.3 \nJy is van twee metodes (proseduremetodes) voorsien wat geen \ninligting terugstuur nie, met die name telbyDipWerk en \ntelbyGrWerk wat elkeen 'n salaris as 'n parameter ontvang. \nWanneer hierdie metodes geroep word, word die getal diploma- en \ngraad-werksgeleenthede onderskeidelik met een vermeerder en \nword die waarde van die salaris-parameter by die totale salaris- \nveld getel.  \n \nByvoorbeeld, as die telbyGrWerk-metode met 'n parameterwaarde \nvan 2000 geroep word, sal die getal graad-werksgeleenthede in die \nstad met een vermeerder word en sal R2 000 by die salaristotaal \nvan daardie stad getel word. \n \nDoen die volgende: \n \n• \nVerwyder die kommentaartekens uit die kode van elkeen van \nhierdie twee gegewe metodes.  \n• \nSkryf 'n metode (funksiemetode) met die naam gemSalaris \nwat die gemiddelde salaris, afgerond tot TWEE desimale \nplekke, vir die stad bereken en terugstuur. Die gemiddelde \nsalaris word soos volg bereken: \n \n \ntotale salaris/(getal diploma-werksgeleenthede + getal \ngraad-werksgeleenthede) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(5) \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            34.37159729003906,
+            207.85665893554688,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            34.37159729003906,
+            595.2875366210938,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "diploma-",
+          "bbox": [
+            473.28240966796875,
+            137.2797088623047,
+            519.2904052734375,
+            150.6717071533203
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "graad-",
+          "bbox": [
+            484.62225341796875,
+            165.6597137451172,
+            519.2662353515625,
+            179.0517120361328
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "beskikbare graad- en diploma-werksgeleenthede in die stad wat ",
+          "bbox": [
+            175.8599853515625,
+            207.83970642089844,
+            522.787353515625,
+            221.23170471191406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "verstek- ('default') konstruktormetode",
+          "bbox": [
+            240.11996459960938,
+            299.8795166015625,
+            463.3607482910156,
+            313.2715148925781
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "die naam van die stad ontvang. Inisialiseer die naam-veld deur die ",
+          "bbox": [
+            161.63998413085938,
+            327.41949462890625,
+            522.7667846679688,
+            340.8114929199219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "konstruktors in die 'Interface'-gedeelte van die klas sodra ",
+          "bbox": [
+            213.00001525878906,
+            396.41943359375,
+            522.7363891601562,
+            409.8114318847656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Wanneer hierdie metodes geroep word, word die getal diploma- en ",
+          "bbox": [
+            161.63995361328125,
+            506.8192138671875,
+            522.7438354492188,
+            520.211181640625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "graad-werksgeleenthede onderskeidelik met een vermeerder en ",
+          "bbox": [
+            161.6399383544922,
+            520.6192016601562,
+            522.7290649414062,
+            534.0111694335938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "word die waarde van die salaris-parameter by die totale salaris- ",
+          "bbox": [
+            161.6399383544922,
+            534.419189453125,
+            522.7273559570312,
+            547.8111572265625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-metode met 'n parameterwaarde ",
+          "bbox": [
+            342.05999755859375,
+            571.19970703125,
+            522.732177734375,
+            584.5916748046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " geroep word, sal die getal graad-werksgeleenthede in die ",
+          "bbox": [
+            210.9600067138672,
+            584.9996948242188,
+            522.7135620117188,
+            598.3916625976562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "totale salaris/(getal diploma-werksgeleenthede + getal ",
+          "bbox": [
+            183.0023956298828,
+            752.2796020507812,
+            522.8041381835938,
+            765.6715698242188
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "graad-werksgeleenthede)",
+          "bbox": [
+            183.0,
+            766.07958984375,
+            327.6550598144531,
+            779.4715576171875
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \nBlaai om asseblief \n12\n \n \n \n2.1.4 \nSkryf 'n haal-('get'-) metode met die naam getStadNaam om die \nnaam van die stad terug te stuur. \n \n(2) \n \n \n2.1.5 \nSkryf 'n metode (funksiemetode) met die naam isRegteStad wat \n'true' of 'false' sal terugstuur. Hierdie metode moet twee \nparameters ontvang: \n \n• \n'n Getal wat die minimum salaris wat vereis word, aandui \n• \nTeks wat 'n kategorie van werk aandui (''Diploma'' of ''Graad'') \n \nDie metode stuur 'true' terug as BEIDE die volgende voorwaardes \nnagekom is: \n \n• \nDie gemiddelde salaris van die beskikbare werksgeleenthede \nin die stad moet meer wees as die minimum vereiste salaris \nwat deur die salaris-parameter aangedui is. \n• \nDie \nstad \nmoet \nmeer \nwerksgeleenthede \nhê \nin \ndie \nwerkskategorie, \nwat \ndeur \ndie \nwerkskategorie-parameter \naangedui is, as in die ander werkskategorie, byvoorbeeld as \ndie werkskategorie-parameter 'Diploma' is, moet die stad meer \ndiploma- as graad-werksgeleenthede hê. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(5) \n \n \n2.1.6 \nJy is voorsien van 'n metode (funksiemetode) met die naam \ntoString wat 'n string met inligting oor die naam van die stad, die \ntotale getal diploma-werksgeleenthede, die totale getal graad-\nwerksgeleenthede en die gemiddelde salaris in daardie stad \nsaamstel en terugstuur.  Die formaat van die string wat \nteruggestuur word, is egter foutief en die kode is as kommentaar \ningevoeg.  \n \n• \nVerwyder die kommentaartekens uit die gegewe kode. \n• \nVerander die gegewe kode sodat dit die inligting in die \nvolgende formaat terugstuur: \n \nStad : naam \nDiploma-werk : diplomaWerk<tab>Graad-werk : graadWerk \nGemiddelde Salaris : R gemSalaris \n \n \nVoorbeeld van die afvoer: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(4) \n \n2.2 \nJy is voorsien van kode in die Vraag2_UXXXX.pas-lêer (die hoofeenheid) wat \ndie volgende insluit: \n \n• \nTwee string-skikkings wat die name van beroepe in elkeen van die \nwerkskategorieë (diploma en graad) bevat wat die agentskap hanteer  \n• \n'n Metode (funksiemetode) met die naam vindKategorie. Hierdie metode \nontvang die naam van 'n werk as parameter en stuur 'n string (''Diploma'' \nvir 'n diploma-werk en ''Graad'' vir 'n graad-werk) terug wat aandui tot \nwatter kategorie die werk behoort.   \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            34.37159729003906,
+            207.85665893554688,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            34.37159729003906,
+            595.2875366210938,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Skryf 'n haal-('get'-) metode met die naam ",
+          "bbox": [
+            161.65078735351562,
+            75.83970642089844,
+            398.06036376953125,
+            89.23170471191406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "wat deur die salaris-parameter aangedui is. ",
+          "bbox": [
+            183.0,
+            280.61968994140625,
+            416.4644775390625,
+            294.0116882324219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "werkskategorie-parameter ",
+          "bbox": [
+            379.9200439453125,
+            309.0596923828125,
+            522.7394409179688,
+            322.4516906738281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "die werkskategorie-parameter 'Diploma' is, moet die stad meer ",
+          "bbox": [
+            183.00006103515625,
+            336.65966796875,
+            522.7485961914062,
+            350.0516662597656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "diploma- as graad-werksgeleenthede hê. ",
+          "bbox": [
+            183.00006103515625,
+            350.45965576171875,
+            403.7666320800781,
+            363.8516540527344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "totale getal diploma-werksgeleenthede, die totale getal graad-",
+          "bbox": [
+            161.63999938964844,
+            401.0397033691406,
+            519.4051513671875,
+            414.43170166015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Diploma-werk : diplomaWerk<tab>Graad-werk : graadWerk ",
+          "bbox": [
+            161.63999938964844,
+            542.8714599609375,
+            427.38946533203125,
+            554.0537719726562
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "-lêer (die hoofeenheid) wat ",
+          "bbox": [
+            376.5,
+            645.7197265625,
+            522.7581787109375,
+            659.1116943359375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Twee string-skikkings wat die name van beroepe in elkeen van die ",
+          "bbox": [
+            129.0023956298828,
+            687.8997192382812,
+            522.669677734375,
+            701.2916870117188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "vir 'n diploma-werk en ''Graad'' vir 'n graad-werk) terug wat aandui tot ",
+          "bbox": [
+            129.0000457763672,
+            743.8796997070312,
+            522.7694702148438,
+            757.2716674804688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \nBlaai om asseblief \n13\n \n \nVOORBEELD: \n \nMet die parameter ''Werktuigkundige'' sal die metode ''Diploma'' as resultaat \nterugstuur. \nMet die parameter ''Dokter'' sal die metode ''Graad'' as resultaat terugstuur. \n \nDie volgende keuselys sal vertoon word wanneer jy die program uitvoer: \n  \n \n \nDoen die volgende: \n \n• Tik jou eksamennommer in regs van 'Vraag 2 -' in the opskrif ('caption') \nvan die vorm. \n• Skryf kode in die Vraag2_UXXXX.pas-lêer (die hoofeenheid) van die \ngegewe program om die volgende te doen:  \n \n \n \n2.2.1 \nLees inligting uit die tekslêer Werk.txt volgens die stappe \nhieronder. \nDie \nkode \nmoet \nin \ndie \n'OnActivate'-\ngebeurtenishanteerder ('event handler') van die vorm geskryf word. \n \n \n \n \n(a)\n \n \n(b)\n \n \n(c)\n \n \nToets of die tekslêer bestaan. Vertoon 'n geskikte boodskap \nindien die lêer nie bestaan nie en staak die program. \n \nLees die eerste reël uit die tekslêer en stoor dit as die naam \nvan die stad. \n \nSkep 'n enkele objek van tipe TStad. Jy het nie nodig om 'n \nskikking van hierdie objekte te skep nie omdat slegs een stad \nse inligting verwerk sal word elke keer wanneer die program \nuitgevoer word. \n \n \n \n \n(d)\n \n \n \n \n \n \n \n \n \n(e)\n \nGebruik 'n lus om die volgende te doen:  \n \n• \nLees twee reëls teks uit die tekslêer (die werk en sy \nsalaris) elke keer wanneer die lus uitgevoer word. \n• \nGebruik die funksie vindKategorie om die kategorie van \ndie werk te bepaal (''Diploma'' of ''Graad''). \n• \nGebaseer op die resultaat van die vorige stap, roep enige \neen van die volgende metodes in die TStad-klas: \ntelbyDipWerk of telbyGrWerk.  \n \nGebruik \n'n \nteller \nom \nboek \nte \nhou \nvan \nhoeveel \nwerksgeleenthede uit die tekslêer verwerk is. \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            34.37159729003906,
+            207.85665893554688,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            34.37159729003906,
+            595.2875366210938,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " Tik jou eksamennommer in regs van 'Vraag 2 -' in the opskrif ('caption') ",
+          "bbox": [
+            110.52002716064453,
+            284.8197021484375,
+            522.6788940429688,
+            298.2117004394531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêer (die hoofeenheid) van die ",
+          "bbox": [
+            341.46002197265625,
+            313.19970703125,
+            522.7125854492188,
+            326.5917053222656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            515.4600219726562,
+            368.399658203125,
+            519.4559936523438,
+            381.7916564941406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-klas: ",
+          "bbox": [
+            491.03997802734375,
+            660.5994873046875,
+            523.115966796875,
+            673.991455078125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \nBlaai om asseblief \n14\n \n \n \n \n(f) Vertoon die totale aantal werksgeleenthede wat verwerk is, \nsoos hieronder getoon word. \n \n \n \n \n \n \n \n \n \n \n \n \n(20) \n \n \n2.2.2 \nVoltooi die kode soos volg vir Opsie A: \n \nWanneer die gebruiker hierdie keuselys-opsie kies, moet die \nprogram die inligting van die stad vertoon deur die toString-\nmetode van die TStad-klas te roep. \n \nVoorbeeld van die afvoer: \n \n \n \n(2) \n \n \n2.2.3 \nVoltooi die kode soos volg vir Opsie B: \n \nWanneer die gebruiker hierdie opsie kies, moet die program \n \n• die gebruiker vra om in te tik watter tipe kwalifikasie hy/sy het \n(Diploma of Graad); \n• die gebruiker vra om in te tik wat sy/haar minimum vereiste \nsalaris is; \n• die isRegteStad-metode uit die TStad-klas, sowel as die \nwaardes vir die kwalifikasie en salaris wat die gebruiker ingetik \nhet, gebruik om te bepaal of die stad aan die kandidaat se \nwerksoekvereistes (wat in VRAAG 2.1.5 bespreek is) voldoen. \nVertoon gebruikersvriendelike afvoer wat die resultaat sal \naandui.   \n \nVoorbeelde van die toevoer en afvoer (op die volgende bladsy): \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            34.37159729003906,
+            207.85665893554688,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            34.37159729003906,
+            595.2875366210938,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Wanneer die gebruiker hierdie keuselys-opsie kies, moet die ",
+          "bbox": [
+            161.63999938964844,
+            218.3997039794922,
+            522.7702026367188,
+            231.7917022705078
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "toString-",
+          "bbox": [
+            469.3199768066406,
+            232.19969177246094,
+            519.3312377929688,
+            245.59169006347656
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-klas te roep. ",
+          "bbox": [
+            280.3800048828125,
+            245.9996795654297,
+            353.1070861816406,
+            259.3916931152344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " die gebruiker vra om in te tik watter tipe kwalifikasie hy/sy het ",
+          "bbox": [
+            170.52000427246094,
+            419.27972412109375,
+            522.74853515625,
+            432.6717224121094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " die gebruiker vra om in te tik wat sy/haar minimum vereiste ",
+          "bbox": [
+            170.52003479003906,
+            447.7197265625,
+            522.7798461914062,
+            461.1117248535156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-metode uit die ",
+          "bbox": [
+            276.48004150390625,
+            476.0997314453125,
+            368.8367919921875,
+            489.4917297363281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-klas,",
+          "bbox": [
+            406.98004150390625,
+            476.0997314453125,
+            435.635986328125,
+            489.4917297363281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \nBlaai om asseblief \n15\n \n \n \n  \n \n \n \n \n \n \n \n \n \n \n \n \n \nNog 'n voorbeeld van die toevoer en afvoer: \n \n \n \n \n  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(5) \n \n• Maak seker dat jou eksamennommer as kommentaar in die eerste reël van die \nhoofklas Vraag2_UXXXX.pas, sowel as die objekklas uStadXXXX.pas, ingetik is.   \n• Stoor al die lêers ('File/Save All'). \n• Drukstukke van die kode van die klasse Vraag2_UXXXX.pas en uStadXXXX.pas \nsal moontlik vereis word (sien Instruksie 10 op bladsy 3). \n \n           \n \n \n \n[49] \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            34.37159729003906,
+            207.85665893554688,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            34.37159729003906,
+            595.2875366210938,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " Stoor al die lêers ('File/Save All').",
+          "bbox": [
+            62.5199089050293,
+            515.9996948242188,
+            251.06507873535156,
+            529.3916625976562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \nBlaai om asseblief \n16\n \n \nVRAAG 3:  DELPHI – PROGRAMMERING  \n  \n \nLeerders wat vir 'n BSc IT-graad op universiteit wil inskryf, is versoek om hulle name \nen die naam en punt van hulle beste vak per e-pos aan die werwingsagentskap te \nstuur. Die werwingsagentskap sal die inligting volgens voorgeskrewe kriteria verwerk \nen die name van die kandidate wat aan die vereistes voldoen, aan 'n plaaslike \nuniversiteit beskikbaar stel. Die universiteit wil hierdie kandidate uitnooi om 'n dag op \nkampus deur te bring.  \n \n \nJy het 'n onvolledige program ontvang in die lêergids ('folder') met die naam \nVraag 3 Delphi. Die program genereer 'n skikking van 20 stringe wat elkeen die naam \nvan 'n potensiële BSc IT-student, sy/haar beste vak en die punt vir daardie vak in die \nvolgende formaat bevat: \n \nNaam Van, Beste vak: Punt van die beste vak \n \nVoorbeeld van die eerste vyf inskrywings in die skikking: \n \n \narrLeerders [1] := 'Susan Thompson,Wiskunde:77'; \n   \narrLeerders [2] := 'Eric Ntumba,IT:89'; \n   \narrLeerders [3] := 'Sean Franklin,Rekeningkunde:70'; \n   \narrLeerders [4] := 'Mohammed Naidoo,Wiskunde:68'; \n   \narrLeerders [5] := 'Rowan Huntley,IT:77';  \n     : \n  \n \nDoen die volgende: \n \n• Hernoem die lêergids met die naam Vraag 3 Delphi tot Vraag3_X (waar X met jou \neksamennommer vervang moet word). \n• Maak die Delphi-program in hierdie lêergids oop.  \n• Stoor die eenheid ('unit') as ('File/Save As') Besoekers_UXXXX en die projek as \n('File/Save Project As') Besoekers_PXXXX binne die lêergids (XXXX moet met die \nlaaste VIER syfers van jou eksamennommer vervang word).  \n• Voeg jou eksamennommer by aan die regterkant van 'Vraag 3 – ' in die opskrif  \n('caption') van die vorm. \n• Voer die program uit.  'n Keuselys met die volgende opsies sal vertoon word (op die \n volgende bladsy): \n  \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            34.37159729003906,
+            207.85665893554688,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            34.37159729003906,
+            595.2875366210938,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Leerders wat vir 'n BSc IT-graad op universiteit wil inskryf, is versoek om hulle name ",
+          "bbox": [
+            57.0,
+            109.55967712402344,
+            522.7593994140625,
+            122.95167541503906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "en die naam en punt van hulle beste vak per e-pos aan die werwingsagentskap te ",
+          "bbox": [
+            57.00001525878906,
+            123.35966491699219,
+            522.7009887695312,
+            136.7516632080078
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "van 'n potensiële BSc IT-student, sy/haar beste vak en die punt vir daardie vak in die ",
+          "bbox": [
+            56.999969482421875,
+            232.91966247558594,
+            522.7990112304688,
+            246.31166076660156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "arrLeerders [1] := 'Susan Thompson,Wiskunde:77'; ",
+          "bbox": [
+            92.9988021850586,
+            327.0356750488281,
+            445.7411193847656,
+            340.61968994140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "arrLeerders [2] := 'Eric Ntumba,IT:89'; ",
+          "bbox": [
+            92.99639892578125,
+            340.6556701660156,
+            380.9495849609375,
+            354.23968505859375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "arrLeerders [3] := 'Sean Franklin,Rekeningkunde:70'; ",
+          "bbox": [
+            92.99639892578125,
+            354.2156677246094,
+            474.53387451171875,
+            367.7996826171875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "arrLeerders [4] := 'Mohammed Naidoo,Wiskunde:68'; ",
+          "bbox": [
+            92.99639892578125,
+            367.8356628417969,
+            452.9375,
+            381.419677734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "arrLeerders [5] := 'Rowan Huntley,IT:77';  ",
+          "bbox": [
+            92.99639892578125,
+            381.3956604003906,
+            402.54595947265625,
+            394.97967529296875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": " Maak die Delphi-program in hierdie lêergids oop.  ",
+          "bbox": [
+            62.52000045776367,
+            474.5997314453125,
+            340.46392822265625,
+            487.9917297363281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Stoor die eenheid ('unit') as ('File/Save As') ",
+          "bbox": [
+            62.52000045776367,
+            489.23974609375,
+            315.8111877441406,
+            502.6317443847656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "('File/Save Project As') ",
+          "bbox": [
+            74.99996948242188,
+            502.979736328125,
+            199.67520141601562,
+            516.3717041015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \nBlaai om asseblief \n17\n \n \n \n \nDoen die volgende: \n  \n \n3.1 \nLeerders wat aangedui het dat Wiskunde, Wetenskap of IT hulle beste vak is \nen wat 'n punt van 70 of meer vir hierdie vak behaal het, is die suksesvolle \nkandidate en sal genooi word om die universiteit te besoek. Skryf kode in die \nonCreate Eventhandler om name wat voldoen aan die kriteria vir 'n besoek \naan die universiteit uit die gegewe skikking te kies en plaas hierdie name in 'n \nbesoekers-skikking.  \n \nNOTA: Jy kan aanneem dat al die punte uit twee syfers sal bestaan. \n \n \n \n \n \n \n \n(12) \n \n3.2 \nSkryf 'n subprogram om die skikking met die name van uitgesoekte kandidate \nalfabeties te sorteer. Onthou dat hierdie skikking 'n onbekende aantal \nelemente sal bevat.  \n \n \n(6) \n \n3.3 \nSkryf kode vir die Opsie A-knoppie wat 'n alfabeties-gesorteerde lys met die \nname van die uitgesoekte kandidate sal vertoon. Gebruik die subprogram wat \nin VRAAG 3.2 geskryf is om die name alfabeties te sorteer. \n \nVoorbeeld van die afvoer: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(4) \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            34.37159729003906,
+            207.85665893554688,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            34.37159729003906,
+            595.2875366210938,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "besoekers-skikking.  ",
+          "bbox": [
+            104.94000244140625,
+            441.95965576171875,
+            216.95285034179688,
+            455.3516540527344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-knoppie wat 'n alfabeties-gesorteerde lys met die ",
+          "bbox": [
+            250.260009765625,
+            543.1796875,
+            522.9743041992188,
+            556.5716552734375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \nBlaai om asseblief \n18\n \n \n3.4 \nTydelike studentenommers moet vir die leerders wat gekies is om die \nuniversiteit te besoek, gegenereer word. Skryf kode vir die Opsie B-knoppie \nom die volgende te doen: \n \n• \nGebruik die subprogram wat in VRAAG 3.2 geskryf is om die skikking \nmet uitgesoekte name te sorteer. \n• \nGenereer 'n studentenommer vir elke leerder soos volg: \no Kry die eerste drie konsonante uit die naam van die leerder. Die \nstudentenommer mag slegs hoofletters bevat. \n  NOTA: Al die letters van die alfabet, behalwe die klinkers \n \n(A, E, I, O, U), is konsonante. \no Genereer 'n driesyfer- ewekansige getal. \no Voeg die drie konsonante en die ewekansig gegenereerde getal saam \nin 'n string om 'n studentenommer te vorm wat uit ses karakters \nbestaan. \n• \nVertoon die name van die uitgesoekte leerders en hulle tydelike \nstudentenommers. Vertoon 'n geskikte opskrif en subopskrifte.  \n \nVoorbeeld van die afvoer: \n \nNOTA:  Die studentenommers sal verskillend wees elke keer wanneer die \nprogram uitgevoer word omdat die getalle ewekansig gegenereer \nword.  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(14) \n \n• Tik jou eksamennommer in as kommentaar in die eerste reël van die eenheid \n('unit') Besoekers_UXXXX, sowel as enige ander eenhede ('units') wat jy dalk \ngeskep het. \n• Stoor die eenheid ('unit') (of eenhede) en die projek ('File/Save All').       \n• 'n Drukstuk van die kode van die eenheid ('unit') Besoekers_UXXXX, sowel as \nenige ander eenheid ('unit') (of eenhede) wat jy dalk geskep het, sal moontlik vereis \nword (sien Instruksie 10 op bladsy 3). \n \n           \n \n \n \n \n \n[36] \n \n \nTOTAAL AFDELING A:\n 120 \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            34.37159729003906,
+            207.85665893554688,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            34.37159729003906,
+            595.2875366210938,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "-knoppie ",
+          "bbox": [
+            473.3399658203125,
+            94.25968933105469,
+            522.6671142578125,
+            107.65168762207031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Genereer 'n driesyfer- ewekansige getal. ",
+          "bbox": [
+            136.1999053955078,
+            233.8196258544922,
+            366.11285400390625,
+            247.2116241455078
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Stoor die eenheid ('unit') (of eenhede) en die projek ('File/Save All').  ",
+          "bbox": [
+            62.51993942260742,
+            667.7396240234375,
+            440.37811279296875,
+            681.131591796875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \nBlaai om asseblief \n19\n \n \nAFDELING B \n \nBeantwoord AL die vrae in hierdie afdeling slegs as jy Java bestudeer het.  \n  \n \nSCENARIO \n \nMense is altyd op die uitkyk vir beter werksgeleenthede. Daar is baie \nwerwingsagentskappe, \nsowel \nas \nopleidingsinstansies, \nbetrokke \nin \ndie \nindiensnemingsindustrie. Al hierdie agentskappe en instansies benodig geskikte \nprogrammatuur om doeltreffend te kan funksioneer. \n  \n \nVRAAG 1:   JAVA-PROGRAMMERING EN DATABASIS \n  \n \n'n Onafhanklike loopbaanmaatskappy hou boek van 'n lys werwingsagentskappe en \ndie besonderhede van hulle kliënte. 'n Databasis met die naam WerwingDB is \nontwikkel om hulle data te stoor. 'n Onvolledige program is ontwikkel om navrae oor \ndie inligting in die gegewe databasis te verwerk. Jou taak sal wees om hierdie program \nte voltooi. \n  \n \nDie databasis met die naam WerwingDB, sowel as 'n onvolledige Java-program, is \ngestoor in die lêergids met die naam Vraag 1 Java. Die lêergids bevat 'n toetsklas met \ndie naam ToetsWerwing.java en 'n objekklas met die naam Werwing.class wat die \nresultate van die navrae sal vertoon. \n  \n \nNOTA: Die ontwerp van die tabelle in die WerwingDB-databasis en die voorbeeld-\ndata vir hierdie vraag kan gesien word in BYLAAG A: Bladsy met \nbeskrywings van tabelle. \n  \n \nNOTA: As jy nie die databasis wat voorsien is, kan gebruik nie, gebruik die instruksies \nin BYLAAG B om die databasis te skep voordat jy enige van VRAAG 1.1 tot \n1.7 beantwoord. \n  \n \nNOTA: Maak 'n kopie van die gegewe WerwingDB-databasis VOORDAT jy met die \noplossing begin. Jy sal 'n kopie van die oorspronklike databasis nodig hê om \njou program deeglik te toets. \n  \n \nDoen die volgende: \n \n• Hernoem die lêergids Vraag 1 Java tot Vraag1_X, waar X met jou \neksamennommer vervang moet word.   \n• Maak die onvolledige program ToetsWerwing.java in die Vraag1_X-lêergids oop.  \n• Verander die naam van die klas na ToetsWerwingXXXX (waar XXXX met die \nlaaste VIER syfers van jou eksamennommer vervang moet word). \n• Stoor die klas as ToetsWerwingXXXX.java (waar XXXX met die laaste VIER \nsyfers van jou eksamennommer vervang moet word). \n \n                    \nDie konneksiekode, sowel as die kode om die resultate te vertoon, is reeds geskryf as \ndeel van die gegewe kode in die Werwing.class-lêer.  \n \n           \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            34.37159729003906,
+            207.85665893554688,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            34.37159729003906,
+            595.2875366210938,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "VRAAG 1:   JAVA-PROGRAMMERING EN DATABASIS",
+          "bbox": [
+            57.0,
+            235.2596893310547,
+            364.4472961425781,
+            248.6516876220703
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": ", sowel as 'n onvolledige Java-program, is ",
+          "bbox": [
+            285.7799377441406,
+            345.599609375,
+            522.7174682617188,
+            358.9916076660156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-databasis en die voorbeeld-",
+          "bbox": [
+            361.43994140625,
+            414.59954833984375,
+            519.2783203125,
+            427.9915466308594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-databasis VOORDAT jy met die ",
+          "bbox": [
+            340.619873046875,
+            526.0794677734375,
+            522.7476196289062,
+            539.471435546875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêergids oop.  ",
+          "bbox": [
+            437.760009765625,
+            633.479736328125,
+            517.2550659179688,
+            646.8717041015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêer.  ",
+          "bbox": [
+            315.1200256347656,
+            731.6397094726562,
+            349.19049072265625,
+            745.0316772460938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \nBlaai om asseblief \n20\n \n \nNOTA:  As jou program nie met die databasis kan koppel nie, maak seker dat die \ndatabasislêer WerwingDB in dieselfde lêergids as jou program is. As dit nie \ndie geval is nie, kopieer die databasislêer WerwingDB na dieselfde lêergids \nas jou program. Jou program sal nie werk as die databasislêer in 'n ander \nlêergids as jou program is nie.  \n \nNOTA:   As jy nog steeds nie konnektiwiteit met die databasis kan bewerkstellig \nwanneer jy die program uitvoer nie, moet jy nogtans die SQL-kode doen en \ndit inlewer om nagesien te word.   \n \nPunte sal slegs toegeken word vir die programmeringskode wat die SQL-\nstellings in die lêer met die naam ToetsWerwingXXXX.java bevat.   \n \nAs jy die ToetsWerwingXXXX.java-lêer kompileer en uitvoer, sal die keuselys \nhieronder vertoon word. As jy egter enigeen van die opsies (A tot G) intik, sal die \nprogram nie werk nie as gevolg van die onvolledige SQL-stellings. \n \n \n \n \n                    \nDoen die volgende: \n \n \nVoltooi die SQL-stellings in die ToetsWerwingXXXX.java-lêer vir elke opsie op die \nkeuselys, soos aangedui in VRAAG 1.1 tot 1.7 hieronder.  Die kode wat die SQL-\nstellings na die betrokke metodes in die Werwing.class-lêer stuur, is aan jou voorsien. \nJy moet slegs die SQL-stellings en 'n paar invoer-stellings voltooi, soos in die \nToetsWerwingXXXX.java-lêer vereis word. \n  \n \n1.1 \n'n Student moet haar CV by 'n gerespekteerde agentskap plaas. Sy benodig \n'n lys van agentskappe waarop die getal kliënte wat voorheen deur hulle \ngeplaas is, aangedui is, asook ander belangrike inligting oor die maatskappy. \nVoltooi die kode vir Opsie A op die keuselys deur 'n SQL-stelling te formuleer \nwat al die besonderhede van agentskappe wat in die tblAgentskappe-tabel \ngestoor is, sal vertoon. Vertoon die afvoer volgens die AantVorigePlasings-\nveld in dalende volgorde.  \n \nVoorbeeld van die afvoer van die eerste sewe rekords (op die volgende \nbladsy): \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            34.37159729003906,
+            207.85665893554688,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            34.37159729003906,
+            595.2875366210938,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "wanneer jy die program uitvoer nie, moet jy nogtans die SQL-kode doen en ",
+          "bbox": [
+            105.00009155273438,
+            176.99961853027344,
+            522.7453002929688,
+            190.39161682128906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Punte sal slegs toegeken word vir die programmeringskode wat die SQL-",
+          "bbox": [
+            57.000091552734375,
+            218.45957946777344,
+            519.2639770507812,
+            231.85157775878906
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêer kompileer en uitvoer, sal die keuselys ",
+          "bbox": [
+            261.78009033203125,
+            259.799560546875,
+            522.6476440429688,
+            273.1915588378906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "program nie werk nie as gevolg van die onvolledige SQL-stellings. ",
+          "bbox": [
+            57.000091552734375,
+            287.3995361328125,
+            411.243896484375,
+            300.7915344238281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Voltooi die SQL-stellings in die ",
+          "bbox": [
+            57.0,
+            519.0595703125,
+            231.88563537597656,
+            532.4515380859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêer vir elke opsie op die ",
+          "bbox": [
+            374.8800048828125,
+            519.0595703125,
+            522.7941284179688,
+            532.4515380859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "keuselys, soos aangedui in VRAAG 1.1 tot 1.7 hieronder.  Die kode wat die SQL-",
+          "bbox": [
+            57.0,
+            532.859619140625,
+            519.3908081054688,
+            546.2515869140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêer stuur, is aan jou voorsien. ",
+          "bbox": [
+            354.6600036621094,
+            546.6595458984375,
+            522.6838989257812,
+            560.051513671875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Jy moet slegs die SQL-stellings en 'n paar invoer-stellings voltooi, soos in die ",
+          "bbox": [
+            57.0,
+            560.4595947265625,
+            522.7142333984375,
+            573.8515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêer vereis word. ",
+          "bbox": [
+            197.70001220703125,
+            574.259521484375,
+            293.0640563964844,
+            587.6514892578125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " op die keuselys deur 'n SQL-stelling te formuleer ",
+          "bbox": [
+            255.95999145507812,
+            640.979736328125,
+            522.6454467773438,
+            654.3717041015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-tabel ",
+          "bbox": [
+            489.239990234375,
+            654.7797241210938,
+            522.6887817382812,
+            668.1716918945312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            515.2799682617188,
+            668.5797119140625,
+            519.2759399414062,
+            681.9716796875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \nBlaai om asseblief \n21\n \n \n \n \n: \n \n \n \n \n \n \n \n(4) \n \n1.2 \n'n Korporatiewe maatskappy wil graag beurse voorsien aan al die deeltydse \nkliënte wat 'n salaris van minder as R15 000 verdien. Voltooi die kode vir  \nOpsie B op die keuselys deur 'n SQL-stelling te formuleer wat die Naam, Van \nen Salaris van al die kliënte wat deeltyds is en wat 'n salaris van minder as \nR15 000 verdien, vertoon.  \n \nVoorbeeld van die afvoer: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(4) \n \n1.3 \nKliënte het gekla dat daar te min agentskappe is wat internasionaal werksaam \nis. Die loopbaanmaatskappy moet die kliënte voorsien van die getal  \nagentskappe wat internasionaal werksaam is. Voltooi die kode vir Opsie C op \ndie \nkeuselys \ndeur \n'n \nSQL-stelling \nte \nformuleer \nom \ndie \naantal \nwerwingsagentskappe te vertoon wat internasionaal werksaam is. Stoor die \nberekende veld in Tel.  \n \nVoorbeeld van die afvoer: \n \n \n \n \n \n \n \n \n \n \n \n \n(4) \n \n1.4 \n'n Agentskap wat 'n kliënt plaas, ontvang 10% van die kliënt se salaris as \nkommissie. Voltooi die kode vir Opsie D op die keuselys deur 'n SQL-stelling \nte formuleer wat die Naam, Van, Salaris en 'n berekende veld vir \nkommissie, afgerond tot TWEE desimale plekke, sal vertoon. Noem hierdie \nberekende veld AgentKomm. \n \nVoorbeeld van die afvoer van die eerste sewe rekords: \n \n \n \n \n: \n  \n \n \n \n \n \n \n(5) \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            34.37159729003906,
+            207.85665893554688,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            34.37159729003906,
+            595.2875366210938,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " op die keuselys deur 'n SQL-stelling te formuleer wat die ",
+          "bbox": [
+            150.3599853515625,
+            234.53965759277344,
+            457.79852294921875,
+            247.93165588378906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "SQL-stelling ",
+          "bbox": [
+            257.25360107421875,
+            471.65966796875,
+            325.852783203125,
+            485.0516662597656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " op die keuselys deur 'n SQL-stelling ",
+          "bbox": [
+            321.6600036621094,
+            591.23974609375,
+            522.6455078125,
+            604.6317138671875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \nBlaai om asseblief \n22\n \n \n1.5 \n'n Nuwe agentskap is op die been gebring. Hierdie agentskap is plaaslik \nwerksaam en bied nie internasionale werksgeleenthede aan kliënte nie. \nVoltooi die kode vir Opsie E op die keuselys deur 'n SQL-stelling te formuleer \nwat die volgende rekord sal invoeg: \n \nAgentskapNaam: Jobs Unlimited \nProvinsie: Wes-Kaap \nAantVorigePlasings: 0  \n \nVoorbeeld van die afvoer: \n \n                  \n \n \nWENK: Voer Opsie A uit om te bevestig dat die rekord ingevoeg is. \n \n \n \n \n \n \n \n \n \n \n \n \n(4) \n \n1.6 \nDie provinsies van die Wes-Kaap en Gauteng sal graag al die kliënte wat by \nagentskappe in hierdie provinsies geplaas is, wil sertifiseer. Voltooi die kode \nvir die Opsie F-knoppie ('button') deur 'n SQL-stelling te formuleer wat die \nNaam, Van, AgentskapNaam en Provinsie van kliënte wat deur \nagentskappe in hierdie twee provinsies geplaas is, sal vertoon. \n \nVoorbeeld van die afvoer: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(6) \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            34.37159729003906,
+            207.85665893554688,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            34.37159729003906,
+            595.2875366210938,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " op die keuselys deur 'n SQL-stelling te formuleer ",
+          "bbox": [
+            255.60003662109375,
+            108.05967712402344,
+            522.6621704101562,
+            121.45167541503906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Provinsie: Wes-Kaap ",
+          "bbox": [
+            104.94003295898438,
+            163.1996307373047,
+            220.3560791015625,
+            176.5916290283203
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Die provinsies van die Wes-Kaap en Gauteng sal graag al die kliënte wat by ",
+          "bbox": [
+            104.92080688476562,
+            296.87945556640625,
+            522.6622314453125,
+            310.2714538574219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-knoppie",
+          "bbox": [
+            190.50001525878906,
+            324.47943115234375,
+            236.4612274169922,
+            337.8714294433594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "('button') deur 'n SQL-stelling te formuleer wat die ",
+          "bbox": [
+            241.86001586914062,
+            324.47943115234375,
+            522.671142578125,
+            337.8714294433594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \nBlaai om asseblief \n23\n \n \n1.7 \nDie loopbaanmaatskappy moet in staat wees om lyste van kliënte wat deur \nagentskappe geplaas is voor enige spesifieke afsnydatum, te kan sien. \nVoltooi die kode vir Opsie G op die keuselys deur die gebruiker te vra om die \nnaam van die agentskap en die afsnydatum in te tik. Formuleer 'n SQL-\nstelling wat die Naam, Van en DatumGeplaas van al die kliënte sal vertoon \nwat deur die gespesifiseerde agentskap voor die gespesifiseerde afsnydatum \ngeplaas is. \n \nVoorbeeld van die toevoer en afvoer van al die kliënte wat deur Boss \nAgencies voor 30/04/2010 geplaas is: \n \n \n \nNOTA: Enige formaat van die datum sal aanvaar word. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(8) \n \n• Tik jou eksamennommer in as kommentaar in die eerste reёl van die lêer met die \nnaam ToetsWerwingXXXX.java wat die SQL-stellings bevat.  \n• Stoor die ToetsWerwingXXXX.java-lêer. \n• 'n Drukstuk van die kode van die ToetsWerwingXXXX.java-lêer sal moontlik vereis \nword (sien Instruksie 10 op bladsy 3). \n \n           \n \n \n \n[35] \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            34.37159729003906,
+            207.85665893554688,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            34.37159729003906,
+            595.2875366210938,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "naam van die agentskap en die afsnydatum in te tik. Formuleer 'n SQL-",
+          "bbox": [
+            104.94000244140625,
+            121.85966491699219,
+            519.4342651367188,
+            135.2516632080078
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "30/04/2010",
+          "bbox": [
+            188.33999633789062,
+            204.59959411621094,
+            248.33399963378906,
+            217.99159240722656
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "wat die SQL-stellings bevat.  ",
+          "bbox": [
+            252.35997009277344,
+            409.3196716308594,
+            407.8556823730469,
+            422.711669921875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêer.",
+          "bbox": [
+            266.99993896484375,
+            423.9596862792969,
+            294.3299865722656,
+            437.3516845703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêer sal moontlik vereis ",
+          "bbox": [
+            392.99993896484375,
+            438.5396728515625,
+            522.724609375,
+            451.9316711425781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \nBlaai om asseblief \n24\n \n \nVRAAG 2:  JAVA – OBJEK-GEORIËNTEERDE PROGRAMMERING \n  \n \n'n Werwingsagentskap het die behoefte geïdentifiseer waar gegradueerdes van \ntersiêre opleidingsinstansies dikwels wil weet watter stad die beste werksgeleenthede \nvir hulle het. Hierdie agentskap het elkeen van sy takke in verskillende stede gevra om \nhulle te voorsien van 'n lys met beskikbare werksgeleenthede in hulle stede en die \nsalarisse wat met hierdie werksgeleenthede geassosieer word. \n \nDie agentskap benodig programmatuur wat die gegradueerdes sal toelaat om 'n \nspesifieke stad se werksgeleenthede te analiseer sodat hulle kan besluit of hulle \nbeskikbaar sal wees vir indiensneming in daardie stad. \n  \n \nDie agentskap het twee kategorieë van werksgeleenthede vir gegradueerdes \ngeïdentifiseer, naamlik diploma-werksgeleenthede en graad-werksgeleenthede. 'n \nStad is 'n goeie keuse vir 'n gegradueerde indien  \n \n• \ndie getal werksgeleenthede vir hulle kategorie (diploma of graad) hoër is as die \ngetal werksgeleenthede in die ander kategorie; en \n• \ndie gemiddelde maandelikse salaris van al die werksgeleenthede in die stad hoër \nis as die maandelikse salaris wat hulle nodig het om gemaklik te lewe.  \n \nVOORBEELD: \n \nJohn is 'n gegradueerde en het 'n graad in ingenieurswese. Hy benodig 'n salaris van \nten minste R10 000 per maand om gemaklik te lewe.  \nDurban het vyf diploma- en tien graad-werksgeleenthede. \nDie gemiddelde salaris van die werksgeleenthede in Durban is R12 500 per maand.  \n \nDit maak Durban 'n geskikte stad vir John om vir werk aansoek te doen omdat  \n \n• \ndie getal graad-werksgeleenthede hoër is as die getal diploma-werksgeleenthede; \nEN  \n• \ndie gemiddelde salaris van die werksgeleenthede in Durban hoër is as die salaris \nwat John nodig het. \n \nDie agentskap hanteer slegs die volgende spesifieke beroepe in elke kategorie: \n \nDiploma-werksgeleenthede: \nsekretaresse, \nwerktuigkundige, \nelektrisiën, \nskoonheidsdeskundige, verpleegster, loodgieter  \nGraad-werksgeleenthede: dokter, programmeerder, argitek, onderwyser, prokureur, \ningenieur \n \n \nDie tak van die agentskap in elke stad het 'n tekslêer saamgestel met spesifieke \nwerksgeleenthede wat in daardie stad beskikbaar is. Die data wat in die tekslêer met \ndie naam Werk.txt gestoor is, bevat inligting oor die werksgeleenthede wat in 'n \nenkele stad beskikbaar is. Die formaat van die inligting in die tekslêer is soos volg \n(op die volgende bladsy): \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            34.37159729003906,
+            207.85665893554688,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            34.37159729003906,
+            595.2875366210938,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "VRAAG 2:  JAVA – OBJEK-GEORIËNTEERDE PROGRAMMERING ",
+          "bbox": [
+            57.0,
+            80.51969909667969,
+            433.0033874511719,
+            93.91169738769531
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "diploma-werksgeleenthede",
+          "bbox": [
+            183.83999633789062,
+            262.7996826171875,
+            337.7987365722656,
+            276.1916809082031
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "graad-werksgeleenthede",
+          "bbox": [
+            361.2599792480469,
+            262.7996826171875,
+            501.93829345703125,
+            276.1916809082031
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Durban het vyf diploma- en tien graad-werksgeleenthede. ",
+          "bbox": [
+            56.99995422363281,
+            430.01959228515625,
+            365.85333251953125,
+            443.4115905761719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "die getal graad-werksgeleenthede hoër is as die getal diploma-werksgeleenthede; ",
+          "bbox": [
+            81.00233459472656,
+            499.85955810546875,
+            522.7222900390625,
+            513.2515258789062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Diploma-werksgeleenthede: ",
+          "bbox": [
+            56.99993896484375,
+            597.239501953125,
+            219.70791625976562,
+            610.6314697265625
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Graad-werksgeleenthede: ",
+          "bbox": [
+            56.99993896484375,
+            624.8395385742188,
+            206.99270629882812,
+            638.2315063476562
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \nBlaai om asseblief \n25\n \n \nNaam van die stad \nNaam van die beroep \nSalaris \nNaam van die beroep \nSalaris \n \nens. \n \n'n Voorbeeld van die data in die tekslêer is soos volg: \n \nKaapstad \nWerktuigkundige \n6500 \nArgitek \n14500 \nDokter \n25000 \nens.  \n \nJy moet die gegewe program in die lêergids Vraag 2 Java voltooi (soos aangedui in \nVRAAG 2.1 en VRAAG 2.2 wat hieronder volg) om EEN tekslêer van 'n enkele stad te \nverwerk. \n \n \nDoen die volgende: \n \n• Hernoem die lêergids Vraag 2 Java tot Vraag2_X (waar X jou eksamennommer \nvoorstel). \n• Hernoem die Stad.java-lêer in die lêergids Vraag2_X tot StadXXXX.java (waar \nXXXX met die laaste VIER syfers van jou eksamennommer vervang moet word). \n• Maak die StadXXXX.java-lêer oop. \n• Verander die naam van die klas en die konstruktormetode na StadXXXX (waar \nXXXX met die laaste VIER syfers van jou eksamennommer vervang moet word). \n• Voeg jou eksamennommer by as kommentaar in die eerste reël van die \nStadXXXX.java-klas. Stoor die lêer. \n• Hernoem \ndie \nToetsStad.java-lêer \nin \ndie \nlêergids \nVraag2_X \ntot \nToetsStadXXXX.java (waar XXXX met die laaste VIER syfers van jou \neksamennommer vervang moet word). \n• Maak die ToetsStadXXXX.java-lêer oop. \n• Verander die naam van die klas na ToetsStadXXXX (waar XXXX deur die laaste \nVIER syfers van jou eksamennommer vervang moet word). Stoor die lêer. \n  \n \nJy is voorsien van twee lêers in die Vraag 2 Java-lêergids wat onvolledige kode bevat. \nMaak die lêers oop en voltooi die kode volgens die volgende instruksies: \n  \n \n2.1 \nDie objekklas met die naam StadXXXX.java bevat velde en metodes wat die \nstand van beskikbare werksgeleenthede in 'n enkele stad beskryf. Let op die \nvolgende: \n \n• Al die velde in hierdie klas behoort privaat ('private') en al die metodes \nbehoort publiek ('public') te wees.  \n• Dele van hierdie klas is in kommentaartekens gesit sodat dit gekompileer \nkan word. Verwyder die kommentaartekens van die stellings tydens die \nvoltooiing die die program. \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            34.37159729003906,
+            207.85665893554688,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            34.37159729003906,
+            595.2875366210938,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "-lêer in die lêergids ",
+          "bbox": [
+            204.60000610351562,
+            417.8397216796875,
+            316.73052978515625,
+            431.2317199707031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêer oop.",
+          "bbox": [
+            211.6800537109375,
+            446.27972412109375,
+            262.4136657714844,
+            459.6717224121094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-klas. Stoor die lêer. ",
+          "bbox": [
+            159.72006225585938,
+            503.0396728515625,
+            269.90765380859375,
+            516.431640625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêer ",
+          "bbox": [
+            263.5800476074219,
+            517.6796875,
+            290.90399169921875,
+            531.0716552734375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêer oop.",
+          "bbox": [
+            243.6600341796875,
+            559.8597412109375,
+            294.3936767578125,
+            573.251708984375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêergids wat onvolledige kode bevat. ",
+          "bbox": [
+            321.06005859375,
+            615.8397216796875,
+            522.7388916015625,
+            629.231689453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \nBlaai om asseblief \n26\n \n \n \n• \nVerander die kode in die gegewe metodes en skryf addisionele metodes, \nsoos wat hieronder beskryf word. \n  \n \n \n2.1.1 \nSkep privaat velde met die volgende name om die data van 'n \nstad te hou. Kies geskikte datatipes vir die velde: \n \n• stadNaam – naam van die stad \n• diplomaWerk \n– \ndie \ntotale \ngetal \nbeskikbare \ndiploma-\nwerksgeleenthede in die stad \n• graadWerk \n– \ndie \ntotale \ngetal \nbeskikbare \ngraad-\nwerksgeleenthede in die stad \n• salarisTotaal – die totaal van die salarisse van al die \nbeskikbare graad- en diploma-werksgeleenthede in die stad wat \nbymekaargetel is \n \nNOTA:  Dit is belangrik dat jy die name van die velde gebruik \nwat in vetgedruk hierbo gegee is sodat die gegewe kode \nreg werk. \n \n \n \n \n \n \n \n \n \n \n \n \n \n(3) \n \n \n2.1.2 \nJy is van 'n verstek- ('default') konstruktormetode voorsien. \nSkryf 'n addisionele konstruktormetode wat een parameter vir \ndie naam van die stad ontvang. Inisialiseer die naam-veld deur die \nwaarde van hierdie parameter te gebruik en inisialiseer die ander \nvelde na die waarde nul. \n \n \n \n \n(3) \n \n \n2.1.3 \nJy is van twee leë ('void') metodes voorsien met die name \ntelbyDipWerk en telbyGrWerk wat elkeen 'n salaris as 'n \nparameter ontvang. Wanneer hierdie metodes geroep word, word \ndie getal diploma- en graad-werksgeleenthede onderskeidelik met \neen vermeerder en die waarde van die salaris-parameter by die \ntotale salaris-veld getel.  \n \nByvoorbeeld, as die telbyGrWerk-metode met 'n parameterwaarde \nvan 2000 geroep word, sal die aantal graad-werksgeleenthede in \ndie stad met een vermeerder word en sal R2 000 by die \nsalaristotaal van daardie stad getel word. \n \nDoen die volgende: \n \n• \nVerwyder die kommentaartekens uit die kode van elkeen van \nhierdie twee gegewe metodes.  \n• \nSkryf 'n metode met die naam gemSalaris wat die gemiddelde \nsalaris, afgerond tot TWEE desimale plekke, vir die stad \nbereken en terugstuur. Die gemiddelde salaris word soos volg \nbereken: \n \ntotale salaris/(getal beskikbare diploma-werksgeleenthede \n+ getal beskikbare graad-werksgeleenthede) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(5) \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            34.37159729003906,
+            207.85665893554688,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            34.37159729003906,
+            595.2875366210938,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "diploma-",
+          "bbox": [
+            473.2823181152344,
+            181.79966735839844,
+            519.290283203125,
+            195.19166564941406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "graad-",
+          "bbox": [
+            484.6221923828125,
+            210.17967224121094,
+            519.2661743164062,
+            223.57167053222656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "beskikbare graad- en diploma-werksgeleenthede in die stad wat ",
+          "bbox": [
+            175.85992431640625,
+            252.3596649169922,
+            522.7872924804688,
+            265.7516784667969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "verstek- ('default') konstruktormetode",
+          "bbox": [
+            240.1199951171875,
+            342.0597229003906,
+            463.36077880859375,
+            355.45172119140625
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "die naam van die stad ontvang. Inisialiseer die naam-veld deur die ",
+          "bbox": [
+            161.6400146484375,
+            369.6596984863281,
+            522.777587890625,
+            383.05169677734375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "die getal diploma- en graad-werksgeleenthede onderskeidelik met ",
+          "bbox": [
+            161.64004516601562,
+            463.919677734375,
+            522.706787109375,
+            477.3116760253906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "een vermeerder en die waarde van die salaris-parameter by die ",
+          "bbox": [
+            161.64002990722656,
+            477.71966552734375,
+            522.7738647460938,
+            491.1116638183594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "totale salaris-veld getel.  ",
+          "bbox": [
+            161.64004516601562,
+            491.5196533203125,
+            294.4967956542969,
+            504.9116516113281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-metode met 'n parameterwaarde ",
+          "bbox": [
+            342.05999755859375,
+            514.5595703125,
+            522.732177734375,
+            527.9515380859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " geroep word, sal die aantal graad-werksgeleenthede in ",
+          "bbox": [
+            212.5800018310547,
+            528.359619140625,
+            522.7344970703125,
+            541.7515869140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "totale salaris/(getal beskikbare diploma-werksgeleenthede ",
+          "bbox": [
+            183.0,
+            695.5797119140625,
+            522.7509765625,
+            708.9716796875
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "+ getal beskikbare graad-werksgeleenthede)",
+          "bbox": [
+            183.0,
+            709.3796997070312,
+            435.4486389160156,
+            722.7716674804688
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \nBlaai om asseblief \n27\n \n \n \n2.1.4 \nSkryf 'n haal-('get'-)metode met die naam getStadNaam om die \nnaam van die stad terug te stuur. \n \n(2) \n \n \n2.1.5 \nSkryf 'n metode met die naam isRegteStad wat 'true' of 'false' sal \nterugstuur. Hierdie metode moet twee parameters ontvang: \n \n• \n'n Getal wat die minimum salaris wat vereis word, aandui \n• \nTeks wat 'n kategorie van werk aandui (''Diploma'' of ''Graad'') \n \nDie metode stuur 'true' terug as BEIDE die volgende voorwaardes \nnagekom is: \n \n• \nDie gemiddelde salaris van die beskikbare werksgeleenthede \nin die stad moet meer wees as die minimum vereiste salaris \nwat deur die salaris-parameter aangedui is. \n• \nDie \nstad \nmoet \nmeer \nwerksgeleenthede \nhê \nin \ndie \nwerkskategorie, \nwat \ndeur \ndie \nwerkskategorie-parameter \naangedui is, as in die ander werkskategorie, byvoorbeeld as \ndie werkskategorie-parameter 'Diploma' is, moet die stad meer \ndiploma- as graad-werksgeleenthede hê. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(5) \n \n \n2.1.6 \nJy is voorsien van 'n metode met die naam toString wat 'n string \nmet inligting oor die naam van die stad, die totale getal diploma-\nwerksgeleenthede, die totale getal graad-werksgeleenthede en die \ngemiddelde salaris in daardie stad saamstel en terugstuur.  Die \nformaat van die string wat teruggestuur word, is egter foutief en \ndaarom is die kode as kommentaar gegee.  \n \n• \nVerwyder die kommentaartekens uit die gegewe kode. \n• \nVerander die gegewe kode sodat dit die inligting in die \nvolgende formaat terugstuur: \n \nStad : naam \nDiploma-werk : diplomaWerk<tab>Graad-werk : graadWerk \nGemiddelde Salaris : R gemSalaris \n \n \nVoorbeeld van die afvoer: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(4) \n \n2.2 \nJy is voorsien van kode in die ToetsStadXXXX.java-lêer (die hoofklas) wat \ndie volgende insluit: \n \n• \nTwee string-skikkings wat die name van beroepe in elkeen van die \nwerkskategorieë (diploma en graad) bevat wat die agentskap hanteer  \n• \n'n Statiese metode met die naam vindKategorie. Hierdie metode \nontvang die naam van 'n werk as parameter en stuur 'n string (''Diploma'' \nvir 'n diploma-werk en ''Graad'' vir 'n graad-werk) terug wat aandui tot \nwatter kategorie die werk behoort. \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            34.37159729003906,
+            207.85665893554688,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            34.37159729003906,
+            595.2875366210938,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Skryf 'n haal-('get'-)metode met die naam ",
+          "bbox": [
+            161.63279724121094,
+            80.45970153808594,
+            396.0527648925781,
+            93.85169982910156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "wat deur die salaris-parameter aangedui is. ",
+          "bbox": [
+            183.0,
+            266.819580078125,
+            416.4644775390625,
+            280.2115783691406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "werkskategorie-parameter ",
+          "bbox": [
+            379.9200439453125,
+            295.25958251953125,
+            522.7394409179688,
+            308.6515808105469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "die werkskategorie-parameter 'Diploma' is, moet die stad meer ",
+          "bbox": [
+            183.00006103515625,
+            322.85955810546875,
+            522.7485961914062,
+            336.2515563964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "diploma- as graad-werksgeleenthede hê. ",
+          "bbox": [
+            183.00006103515625,
+            336.6595458984375,
+            403.7666320800781,
+            350.0515441894531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "met inligting oor die naam van die stad, die totale getal diploma-",
+          "bbox": [
+            161.63995361328125,
+            378.0596923828125,
+            519.3722534179688,
+            391.4516906738281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "werksgeleenthede, die totale getal graad-werksgeleenthede en die ",
+          "bbox": [
+            161.63995361328125,
+            391.85968017578125,
+            522.7393188476562,
+            405.2516784667969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Diploma-werk : diplomaWerk<tab>Graad-werk : graadWerk ",
+          "bbox": [
+            161.63999938964844,
+            519.8914794921875,
+            427.38946533203125,
+            531.0737915039062
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "-lêer (die hoofklas) wat ",
+          "bbox": [
+            393.0600280761719,
+            629.5197143554688,
+            522.7282104492188,
+            642.9116821289062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Twee string-skikkings wat die name van beroepe in elkeen van die ",
+          "bbox": [
+            129.0023956298828,
+            667.1397094726562,
+            522.669677734375,
+            680.5316772460938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "vir 'n diploma-werk en ''Graad'' vir 'n graad-werk) terug wat aandui tot ",
+          "bbox": [
+            128.99998474121094,
+            723.1197509765625,
+            522.7694091796875,
+            736.51171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \nBlaai om asseblief \n28\n \n \n \nVOORBEELD: \n \nMet die parameter ''Werktuigkundige'' sal die metode ''Diploma'' as resultaat \nterugstuur. \nMet die parameter ''Dokter'' sal die metode ''Graad'' as resultaat terugstuur. \n \nDie volgende keuselys sal vertoon word wanneer jy die program uitvoer: \n \n \n \nDoen die volgende: \n \n• \nTik jou eksamennommer in as kommentaar in die eerste reël van die \nToetsStadXXXX.java-program. \n• \nSkryf kode in die ToetsStadXXXX.java-lêer in die gegewe program om \ndie volgende te doen:  \n \n \n \n \n2.2.1 \nLees inligting uit die tekslêer Werk.txt volgens die volgende \nstappe: \n \n \n \n \n \n(a)\n \n \n(b)\n \n \n(c) \n \n \n \n \n(d)\n \n \n \n \n \n \n \n \n(e)\nToets of die tekslêer bestaan. Vertoon 'n geskikte boodskap \nindien die lêer nie bestaan nie en staak die program.  \n \nLees die eerste reël uit die tekslêer en stoor dit as die naam \nvan die stad. \n \nSkep 'n enkele objek van tipe Stad. Jy het nie nodig om 'n \nskikking van hierdie objekte te skep nie omdat slegs een stad \nse inligting verwerk sal word elke keer wanneer die program \nuitgevoer word. \n \nGebruik 'n lus om die volgende te doen:  \n• \nLees twee reëls teks uit die tekslêer (die werk en sy \nsalaris) elke keer wanneer die lus uitgevoer word. \n• \nGebruik die metode vindKategorie om die kategorie van \ndie werk te bepaal (''Diploma'' of ''Graad''). \n• \nGebaseer op die resultaat van die vorige stap, roep enige \neen van die volgende metodes in die Stad-klas: \ntelbyDipWerk of telbyGrWerk.  \n \nGebruik \n'n \nteller \nom \nboek \nte \nhou \nvan \nhoeveel \nwerksgeleenthede uit die tekslêer verwerk is. \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            34.37159729003906,
+            207.85665893554688,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            34.37159729003906,
+            595.2875366210938,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "-program. ",
+          "bbox": [
+            245.70001220703125,
+            335.75970458984375,
+            301.1304931640625,
+            349.1517028808594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêer in die gegewe program om ",
+          "bbox": [
+            343.1400146484375,
+            350.39971923828125,
+            522.6602783203125,
+            363.7917175292969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-klas: ",
+          "bbox": [
+            491.1000671386719,
+            665.5795288085938,
+            523.1112670898438,
+            678.9714965820312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \nBlaai om asseblief \n29\n \n \n \n \n(f) \nVertoon die totale aantal werksgeleenthede wat verwerk is, \nsoos hieronder getoon word. \n \n \n \n \n \n \n \n(20) \n \n \n2.2.2 \nVoltooi die kode soos volg vir Opsie A: \n \nWanneer die gebruiker hierdie opsie kies, moet die program die \ninligting van die stad vertoon deur die toString-metode van die \nStad-klas te roep. \n \nVoorbeeld van die afvoer: \n \n \n \n \n \n \n \n \n \n \n \n \n(2) \n \n \n2.2.3 \nVoltooi die kode soos volg vir Opsie B: \n \nWanneer die gebruiker hierdie opsie kies, moet die program \n \n• \ndie gebruiker vra om in te tik watter tipe kwalifikasie hy/sy het \n(Diploma of Graad); \n• \ndie gebruiker vra om in te tik wat sy/haar minimum vereiste \nsalaris is. \n• \ndie isRegteStad-metode uit die Stad-klas, sowel as die \nwaardes vir die kwalifikasie en salaris wat die gebruiker ingetik \nhet, gebruik om te bepaal of die stad aan die kandidaat se \nwerksoekvereistes (wat in VRAAG 2.1.5 bespreek is) voldoen. \nVertoon gebruikersvriendelike afvoer wat die resultaat sal \naandui.   \n \nVoorbeeld van die toevoer en afvoer: \n \n \n \nNog 'n voorbeeld van die toevoer en afvoer: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(5) \n \n• Maak seker dat jou eksamennommer as kommentaar in die eerste reël van die klas \nToetsStadXXXX.java, sowel as die objekklas StadXXXX.java, ingetik is.   \n• Stoor al die lêers ('File/Save All'). \n• Drukstukke van die kode van die klasse ToetsStadXXXX.java en StadXXXX.java \nsal moontlik vereis word (sien Instruksie 10 op bladsy 3). \n \n           \n \n \n \n \n[49] \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            34.37159729003906,
+            207.85665893554688,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            34.37159729003906,
+            595.2875366210938,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "-metode van die ",
+          "bbox": [
+            428.1600036621094,
+            192.4796600341797,
+            522.7642822265625,
+            205.8716583251953
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-klas te roep. ",
+          "bbox": [
+            187.62001037597656,
+            206.27964782714844,
+            260.3976135253906,
+            219.67164611816406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "die gebruiker vra om in te tik watter tipe kwalifikasie hy/sy het ",
+          "bbox": [
+            183.00241088867188,
+            364.97967529296875,
+            522.74853515625,
+            378.3716735839844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "die gebruiker vra om in te tik wat sy/haar minimum vereiste ",
+          "bbox": [
+            183.00244140625,
+            393.35968017578125,
+            522.7798461914062,
+            406.7516784667969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-metode uit die ",
+          "bbox": [
+            277.5600280761719,
+            421.7996826171875,
+            371.9568176269531,
+            435.1916809082031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-klas,",
+          "bbox": [
+            403.8000183105469,
+            421.7996826171875,
+            432.5040283203125,
+            435.1916809082031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Stoor al die lêers ('File/Save All').",
+          "bbox": [
+            62.52000045776367,
+            700.6796875,
+            251.06517028808594,
+            714.0716552734375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \nBlaai om asseblief \n30\n \n \nVRAAG 3:  JAVA – PROGRAMMERING  \n  \n \nLeerders wat vir 'n BSc IT-graad op universiteit wil inskryf, is versoek om hulle name \nen die naam en punt van hulle beste vak per e-pos aan die werwingsagentskap te \nstuur. Die werwingsagentskap sal die inligting volgens voorgeskrewe kriteria verwerk \nen die name van die kandidate wat aan die vereistes voldoen, aan 'n plaaslike \nuniversiteit beskikbaar stel. Die universiteit wil hierdie kandidate uitnooi om 'n dag op \nkampus deur te bring. \n \n \nJy het 'n onvolledige program ontvang in die lêergids ('folder') met die naam \nVraag 3 Java. Die program genereer 'n skikking van 20 stringe wat elkeen die naam \nvan 'n potentiële BSc IT-student, sy/haar beste vak en die punt vir daardie vak in die \nvolgende formaat bevat: \n \nNaam Van, Beste vak: Punt van die beste vak \n \nVoorbeeld van die eerste vyf inskrywings in die skikking: \n \n      arrLeerders [0] = \"Susan Thompson,Wiskunde:77\"; \n      arrLeerders [1] = \"Eric Ntumba,IT:89\"; \n      arrLeerders [2] = \"Sean Franklin,Rekeningkunde:70\"; \n      arrLeerders [3] = \"Mohammed Naidoo,Wiskunde:68\"; \n      arrLeerders [4] = \"Rowan Huntley,IT:77\"; \n      : \n  \n \nDoen die volgende: \n \n• Hernoem die lêergids met die naam Vraag 3 Java tot Vraag3_X (waar X met jou \neksamennommer vervang moet word).   \n• Hernoem \ndie \nlêer \nToetsBesoekers.java \nin \nhierdie \nlêergids \ntot \nToetsBesoekersXXXX.java (XXXX moet met die laaste VIER syfers van jou \neksamennommer vervang word). \n• Maak die lêer (onvolledige program) ToetsBesoekersXXXX.java oop. Verander \ndie naam van die klas na ToetsBesoekersXXXX.  \n• Voeg jou eksamennommer as kommentaar in die eerste reël van die program by. \n• Voer die program uit. 'n Keuselys met die volgende opsies sal vertoon word: \n \n \n \nDoen die volgende (op die volgende bladsy): \n  \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            34.37159729003906,
+            207.85665893554688,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            34.37159729003906,
+            595.2875366210938,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Leerders wat vir 'n BSc IT-graad op universiteit wil inskryf, is versoek om hulle name ",
+          "bbox": [
+            57.0,
+            109.55967712402344,
+            522.7593994140625,
+            122.95167541503906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "en die naam en punt van hulle beste vak per e-pos aan die werwingsagentskap te ",
+          "bbox": [
+            57.00001525878906,
+            123.35966491699219,
+            522.7009887695312,
+            136.7516632080078
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "van 'n potentiële BSc IT-student, sy/haar beste vak en die punt vir daardie vak in die ",
+          "bbox": [
+            57.0,
+            232.91966247558594,
+            522.7832641601562,
+            246.31166076660156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "      arrLeerders [0] = \"Susan Thompson,Wiskunde:77\"; ",
+          "bbox": [
+            57.0,
+            327.0356750488281,
+            445.7362976074219,
+            340.61968994140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "      arrLeerders [1] = \"Eric Ntumba,IT:89\"; ",
+          "bbox": [
+            57.0,
+            340.6556701660156,
+            380.9471740722656,
+            354.23968505859375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "      arrLeerders [2] = \"Sean Franklin,Rekeningkunde:70\"; ",
+          "bbox": [
+            57.0,
+            354.2156677246094,
+            474.5314636230469,
+            367.7996826171875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "      arrLeerders [3] = \"Mohammed Naidoo,Wiskunde:68\"; ",
+          "bbox": [
+            57.0,
+            367.8356628417969,
+            452.9350891113281,
+            381.419677734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "      arrLeerders [4] = \"Rowan Huntley,IT:77\"; ",
+          "bbox": [
+            57.0,
+            381.3956604003906,
+            395.3447570800781,
+            394.97967529296875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \nBlaai om asseblief \n31\n \n \n3.1 \n \n \nLeerders wat aangedui het dat Wiskunde, Wetenskap of IT hulle beste vak is \nen wat 'n punt van 70 of meer vir hierdie vak behaal het, is die suksesvolle \nkandidate en sal genooi word om die universiteit te besoek. Skryf kode wat \nuitgevoer moet word voordat die keuselys vertoon word om name wat \nvoldoen aan die kriteria vir 'n besoek aan die universiteit uit die gegewe \nskikking te kies en plaas hierdie name in 'n besoekers-skikking.  \n \nNOTA: Jy kan aanneem dat al die punte uit twee syfers sal bestaan. \n \n \n \n \n \n \n \n \n \n(12) \n \n3.2 \nSkryf 'n metode om die skikking met die name van uitgesoekte kandidate \nalfabeties te sorteer. Onthou dat hierdie skikking 'n onbekende aantal \nelemente sal bevat.  \n \n \n(6) \n \n3.3 \nSkryf kode vir die Opsie A-knoppie wat 'n alfabeties-gesorteerde lys met die \nname van die uitgesoekte kandidate sal vertoon. Gebruik die metode wat in \nVRAAG 3.2 geskryf is om die name alfabeties te sorteer. \n \nVoorbeeld van die afvoer: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(4) \n \n3.4 \nTydelike studentenommers moet vir die leerders wat gekies is om die \nuniversiteit te besoek, gegenereer word. Skryf kode vir die Opsie B-knoppie \nom die volgende te doen: \n \n• \nGebruik die subprogram wat in VRAAG 3.2 geskryf is om die skikking \nmet uitgesoekte leerders te sorteer. \n• \nGenereer 'n studentenommer vir elke leerder soos volg: \no \nKry die eerste drie konsonante uit die naam van die leerder. Die \nstudentenommer mag slegs hoofletters bevat. \n  NOTA: Al die letters van die alfabet, behalwe die klinkers \n \n       (A, E, I, O, U), is konsonante. \no \nGenereer 'n driesyfer- ewekansige getal. \no \nVoeg die drie konsonante en die ewekansig gegenereerde getal \nsaam in 'n string om 'n studentenommer te vorm wat uit ses \nkarakters bestaan. \n• \nVertoon die name van die uitgesoekte leerders en hulle tydelike \nstudentenommers. Vertoon 'n geskikte opskrif en subopskrifte.  \n \nVoorbeeld van die afvoer (op die volgende bladsy): \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            34.37159729003906,
+            207.85665893554688,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            34.37159729003906,
+            595.2875366210938,
+            45.553916931152344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "skikking te kies en plaas hierdie name in 'n besoekers-skikking.  ",
+          "bbox": [
+            104.94000244140625,
+            149.4596405029297,
+            447.3803405761719,
+            162.8516387939453
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-knoppie wat 'n alfabeties-gesorteerde lys met die ",
+          "bbox": [
+            250.260009765625,
+            255.2396697998047,
+            522.9743041992188,
+            268.6316833496094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-knoppie ",
+          "bbox": [
+            473.3399658203125,
+            524.57958984375,
+            522.6671142578125,
+            537.9715576171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Genereer 'n driesyfer- ewekansige getal. ",
+          "bbox": [
+            153.00233459472656,
+            664.1395874023438,
+            372.1128845214844,
+            677.5315551757812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "text": "Inligtingstegnologie/V1                 \n                                                                         DBE/Feb. – Mrt. 2011                    \nNSS \nKopiereg voorbehou                           \n \n \n32\n \n \n \nNOTA:  Die studentenommers sal verskillend wees elke keer wanneer die \nprogram uitgevoer word omdat die getalle ewekansig gegenereer \nword.  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(14) \n \n• Tik jou eksamennommer in as kommentaar in die eerste reël van die klas \nToetsBesoekersXXXX.java, sowel as enige ander klas(se) wat jy met kode \ngeskep het. \n• Stoor die klas(se).       \n• 'n Drukstuk van die kode van die klas ToetsBesoekersXXXX.java, sowel as enige \nander klas(se) wat jy geskep het, sal  moontlik vereis word (sien Instruksie 10 op \nbladsy 3). \n \n           \n \n \n \n \n[36] \n \nTOTAAL AFDELING B:\n 120 \nGROOTTOTAAL:\n 120 \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            60.18000030517578,
+            42.71162414550781,
+            207.85665893554688,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                         DBE/Feb. – Mrt. 2011                   ",
+          "bbox": [
+            239.9927978515625,
+            42.71162414550781,
+            595.2875366210938,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 34,
+      "text": "Inligtingstegnologie/V1                 \n                                                                                   DBE/Feb. – Mrt. 2011                             \n \nNSS \nKopiereg voorbehou                           \n \n \n \n                                                                            \n \n \nBYLAAG A: Bladsy met beskrywings van tabelle \n \nHierdie bladsy toon die datastruktuur en voorbeelddata van die tabelle wat in die WerwingDB-databasis in Vraag 1 gebruik is. \n \ntblAgentskappe-tabel se struktuur \n \n \n \ntblAgentskappe-tabel – Voorbeeld van Data \n \n \n \ntblKliente-tabel se struktuur \n \n \n \ntblKliente-tabel – Voorbeeld van Data  \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            36.17190170288086,
+            640.5789184570312,
+            47.35422134399414,
+            788.1895141601562
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                                   DBE/Feb. – Mrt. 2011                             ",
+          "bbox": [
+            36.17190170288086,
+            -1.1458508968353271,
+            47.35422134399414,
+            404.442626953125
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "-databasis in ",
+          "bbox": [
+            78.77999877929688,
+            219.990478515625,
+            92.1719970703125,
+            291.38946533203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "tblAgentskappe-tabel se struktuur ",
+          "bbox": [
+            101.81999969482422,
+            489.23114013671875,
+            115.21199798583984,
+            687.26953125
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "tblAgentskappe-tabel – Voorbeeld van Data",
+          "bbox": [
+            205.44000244140625,
+            466.1549987792969,
+            218.83200073242188,
+            713.6094970703125
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "tblKliente-tabel se struktuur",
+          "bbox": [
+            101.81999969482422,
+            108.49966430664062,
+            115.21199798583984,
+            267.8695068359375
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "tblKliente-tabel – Voorbeeld van Data",
+          "bbox": [
+            240.60000610351562,
+            82.09063720703125,
+            253.99200439453125,
+            294.20947265625
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 35,
+      "text": "Inligtingstegnologie/V1                 \n                                                                                   DBE/Feb. – Mrt. 2011                             \n \nNSS \nKopiereg voorbehou                           \n \n \n \n                                                                            \n \n \n \n \nBYLAAG B: Instruksies om die databasis WerwingDB.mdb te skep \n \nIndien jy nie die databasis wat voorsien is kan gebruik nie, doen die volgende: \n \n• \nGebruik die twee tekslêers met die name tblAgentskappe en tblKliente wat voorsien is. Skep jou eie databasis met die naam \nWerwingDB met 'n tabel met die naam tblAgentskappe en 'n ander tabel met die naam tblKliente in die Vraag 1 Delphi- of \ndie Vraag 1 Java-lêergids.   \n• \nVerander die datatipes en die groottes van die velde in die twee tabelle volgens die spesifikasies wat hieronder gegee word. \n \n \n \nDie tblAgentskappe-tabel stoor data oor agentskappe wat kliënte werf.  Die velde in die tblAgentskappe-tabel is soos volg \ngedefinieer: \n \nVeldnaam \nTipe \nGrootte \nBeskrywing \nAgentskapNaam  \nText \n30  \n'n Unieke naam vir elke agentskap \nProvinsie  \nText \n30     \nProvinsie waarin die agentskap geleë is \nInternasionaal \nYes/No \n         \n'Yes' beteken dat die agentskap internasionale werksgeleenthede aanbied   \nAantVorigePlasings \nNumber \nLongint \nDie aantal kliente wat voorheen deur die agentskap geplaas is  \n                                                                                        \nSien BYLAAG A vir 'n voorbeeld van die data in die tblAgentskappe-tabel. \n \nDie tblKliente-tabel stoor data oor die kliënte in elke kategorie.  Die velde van die tblKliente-tabel is soos volg gedefinieer: \n \nVeldnaam \n \nTipe \n \nGrootte \nBeskrywing \nKlientNo \n \nAutoNumber Longint  \n'n Unieke nommer wat aan elke klient toegeken is  \nNaam \n \nText \n \n30     \n \nNaam van die klient \nVan \n \nText                 30               Van van die klient     \nDatumGeplaas          \nDate/Time \nShortDate \nDatum waarop die klient geplaas is \nGeplaasDeur            \nText                30              \nNaam van die agentskap wat die klient geplaas het \nSalaris                       \nCurrency                              Salaris wat die klient verdien \nVoltyds                      \nYes/No                                'Yes' as die klient voltyds in diens geneem is                \n \nSien BYLAAG A vir 'n voorbeeld van die data in die tblKliente-tabel. \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                 ",
+          "bbox": [
+            36.17190170288086,
+            640.5789184570312,
+            47.35422134399414,
+            788.1895141601562
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                                   DBE/Feb. – Mrt. 2011                             ",
+          "bbox": [
+            36.17190170288086,
+            -1.1458508968353271,
+            47.35422134399414,
+            404.442626953125
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "-",
+          "bbox": [
+            145.13999938964844,
+            91.91348266601562,
+            158.53199768066406,
+            95.90948486328125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêergids.   ",
+          "bbox": [
+            158.94000244140625,
+            606.6221923828125,
+            172.33200073242188,
+            666.0894165039062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-tabel stoor data oor agentskappe wat kliënte werf.  Die velde in die ",
+          "bbox": [
+            196.55999755859375,
+            276.18072509765625,
+            209.95199584960938,
+            673.76953125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-tabel",
+          "bbox": [
+            196.55999755859375,
+            153.08355712890625,
+            209.95199584960938,
+            183.0894775390625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Yes/No ",
+          "bbox": [
+            279.3600158691406,
+            601.4791259765625,
+            292.75201416015625,
+            644.1846923828125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-tabel. ",
+          "bbox": [
+            320.7599792480469,
+            386.4319763183594,
+            334.1519775390625,
+            423.1495056152344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-tabel stoor data oor die kliënte in elke kategorie.  Die velde van die ",
+          "bbox": [
+            343.7400207519531,
+            351.28131103515625,
+            357.13201904296875,
+            712.1694946289062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-tabel is soos volg gedefinieer: ",
+          "bbox": [
+            343.7400207519531,
+            131.04498291015625,
+            357.13201904296875,
+            296.6094970703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Date/Time ",
+          "bbox": [
+            426.53997802734375,
+            587.7113647460938,
+            439.9319763183594,
+            646.3698120117188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Yes/No                                'Yes' as die klient voltyds in diens geneem is                ",
+          "bbox": [
+            467.93994140625,
+            208.1910400390625,
+            481.3319396972656,
+            646.32666015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-tabel.",
+          "bbox": [
+            495.5399169921875,
+            425.1606750488281,
+            508.9319152832031,
+            458.42950439453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 36,
+      "text": "Inligtingstegnologie/V1                                                                                                    DBE/Feb. – Mrt. 2011                        \n \nNSS \nKopiereg voorbehou \n \n \n \n \nBYLAAG C:  Instruksies om met die databasis te koppel in Delphi \n  \n \nIndien jy nie die databasis kan gebruik wat voorsien word nie, doen die volgende: \n \n• \nKliek op die 'ADOQuery'-komponent met die naam qryWer. \n• \nKliek op die 'Ellipse'-knoppie (drie kolletjies) regs van die 'ConnectionString'-\neienskap in die Objek-inspekteur ('Object Inspector'). \n• \nKliek op die 'Build'-knoppie wat jou na die 'Data Link Properties'-dialoogvenster lei. \n• \nKliek op die 'Provider tab' om die 'Provider tab sheet' oop te maak en kies \n'Microsoft Jet 4.0 OLE DB Provider'. Kliek op 'Next'-knoppie. \n• \nDie 'Connection tab sheet' sal vertoon word. Die eerste opsie op die 'Connection \ntab sheet' voorsien 'n 'Ellipse'-knoppie (drie kolletjies) wat jou toelaat om deur te \nblaai en die WerwingDB-lêer te soek. Jy sal hierdie lêer in die Vraag 1 Delphi-\nlêergids ('folder') kry. Sodra jy dit gekry het, kliek op die WerwingDB-lêer en kliek \ndan op die 'Open'-knoppie.  \n• \nVerwyder die gebruikersnaam ('user name') 'Admin'. \n• \nKliek op die 'Test Connection'-knoppie. \n• \nKliek 'OK' op elkeen van die oop dialoogvenstertjies. \n \n  \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1                                                                                                    DBE/Feb. – Mrt. 2011                       ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            595.73876953125,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Kliek op die 'ADOQuery'-komponent met die naam ",
+          "bbox": [
+            77.8823471069336,
+            138.29966735839844,
+            349.2048645019531,
+            151.69166564941406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Kliek op die 'Ellipse'-knoppie (drie kolletjies) regs van die 'ConnectionString'-",
+          "bbox": [
+            77.8823471069336,
+            152.8796844482422,
+            516.185546875,
+            166.2716827392578
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "eienskap in die Objek-inspekteur ('Object Inspector'). ",
+          "bbox": [
+            77.87994384765625,
+            166.6196746826172,
+            361.9425964355469,
+            180.0116729736328
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Kliek op die 'Build'-knoppie wat jou na die 'Data Link Properties'-dialoogvenster lei. ",
+          "bbox": [
+            77.8823471069336,
+            181.2596893310547,
+            518.6328735351562,
+            194.6516876220703
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "'Microsoft Jet 4.0 OLE DB Provider'. Kliek op 'Next'-knoppie. ",
+          "bbox": [
+            77.87992858886719,
+            209.6396942138672,
+            400.48809814453125,
+            223.0316925048828
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "tab sheet' voorsien 'n 'Ellipse'-knoppie (drie kolletjies) wat jou toelaat om deur te ",
+          "bbox": [
+            77.87994384765625,
+            238.07969665527344,
+            519.6312255859375,
+            251.47169494628906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêer te soek. Jy sal hierdie lêer in die ",
+          "bbox": [
+            214.25994873046875,
+            251.8796844482422,
+            427.5179443359375,
+            265.2716979980469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            512.3399658203125,
+            251.8796844482422,
+            516.3359375,
+            265.2716979980469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêer en kliek ",
+          "bbox": [
+            447.2399597167969,
+            265.6796875,
+            519.691162109375,
+            279.0716857910156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "dan op die 'Open'-knoppie.  ",
+          "bbox": [
+            77.87994384765625,
+            279.47967529296875,
+            227.2451629638672,
+            292.8716735839844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Kliek op die 'Test Connection'-knoppie",
+          "bbox": [
+            77.8823471069336,
+            308.69970703125,
+            281.16961669921875,
+            322.0917053222656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 37,
+      "text": "       Inligtingstegnologie/V1                                                                                                            DBE/Feb. – Mrt. 2011                   \n \n                  NSS \nKopiereg voorbehou \n \n \n \nINLIGTINGSTEGNOLOGIE VRAESTEL 1 \nFEBRUARIE/MAART 2011   \n \nINLIGTINGSBLAD (om deur die kandidaat voltooi te word) \n \nNAAM VAN PROVINSIE ______________________________________________________  \nSENTRUMNOMMER _________________________________________________________  \nEKSAMENNOMMER _________________________________________________________  \nNOMMER VAN WERKSTASIE _________________________________________________  \nDATUM VAN EKSAMEN ______________________________________________________  \n \n \n \n \nNAAM VAN LÊERGIDS _______________________________________________________  \n \nSkryf die naam neer van die lêer wat gebruik is en merk dit af as dit gestoor is. \nVraag-\nnommer \nLêername \nGestoor \n(merk9) \nMaksimum \npunt \nPunt \nbehaal \nNasiener se \nvoorletters/ \nkode \n \n1 \n \n \n35 \n \n \n \n2 \n \n \n49 \n \n \n \n3 \n \n \n36 \n \n \nTOTAAL \n120 \n \n \n \nKommentaar (slegs vir amptelike gebruik) \n__________________________________________________________________________  \n__________________________________________________________________________  \n__________________________________________________________________________  \n__________________________________________________________________________  \n__________________________________________________________________________  \n__________________________________________________________________________  \n \nProgrammeringstaal wat gebruik is \n(Merk die toepaslike blokkie met 'n kruisie (X).) \nDelphi \nJava \n \n \n \n120 \n",
+      "math_regions": [
+        {
+          "text": "       Inligtingstegnologie/V1                                                                                                            DBE/Feb. – Mrt. 2011                  ",
+          "bbox": [
+            28.079999923706055,
+            36.17158508300781,
+            597.7503662109375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "FEBRUARIE/MAART 2011   ",
+          "bbox": [
+            226.50001525878906,
+            86.87968444824219,
+            383.2174377441406,
+            100.27168273925781
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Vraag-",
+          "bbox": [
+            33.720062255859375,
+            384.0594482421875,
+            71.01007080078125,
+            397.4514465332031
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "voorletters/ ",
+          "bbox": [
+            491.2200012207031,
+            390.9596862792969,
+            559.9150390625,
+            404.3516845703125
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

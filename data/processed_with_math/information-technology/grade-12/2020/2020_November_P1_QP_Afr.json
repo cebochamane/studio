@@ -1,0 +1,1141 @@
+{
+  "file": "information-technology\\grade-12\\2020\\2020_November_P1_QP_Afr.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Kopiereg voorbehou  \nBlaai om asseblief \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nPUNTE:  150 \n \nTYD:  3 uur \n \n \n \n \n \n \n \nHierdie vraestel bestaan uit 18 bladsye. \n \n \n \n \nINLIGTINGSTEGNOLOGIE V1 \n \nNOVEMBER 2017 \nNASIONALE \nSENIOR SERTIFIKAAT \nGRAAD 12 \n",
+      "math_regions": []
+    },
+    {
+      "page": 3,
+      "text": "Inligtingstegnologie/V1 \n2  \nDBE/November 2017 \n \nNSS \nKopiereg voorbehou  \n \nBlaai om asseblief \n \n \nINSTRUKSIES EN INLIGTING \n  \n \n1. \nHierdie vraestel is in DRIE afdelings ingedeel. Kandidate moet AL die vrae in \nAL DRIE afdelings beantwoord. \n  \n \n2. \nDie duur van hierdie eksamen is drie uur. As gevolg van die aard van hierdie \neksamen is dit belangrik om daarop te let dat jy nie toegelaat sal word om die \neksamenlokaal voor die einde van die eksamensessie te verlaat nie. \n  \n \n \n  \n3. \nHierdie vraestel is opgestel met programmeringsterme wat kenmerkend vir \nDelphi as programmeringstaal is. \n  \n \n \n  \n4. \nMaak seker dat jy die vrae beantwoord volgens die spesifikasies wat in elke \nvraag gegee word. Punte sal volgens die voorgeskrewe vereistes toegeken \nword.  \n  \n \n \n  \n5. \nBeantwoord slegs wat in elke vraag gevra word. Byvoorbeeld, indien die vraag \nnie datavalidering vra nie, sal geen punte vir datavalidering toegeken word nie. \n  \n \n \n  \n6. \nJou programme moet op só 'n manier gekodeer word dat dit met enige data sal \nwerk en nie net met die voorbeelddata wat verskaf is of enige data-uittreksels \nwat in die vraestel verskyn nie. \n  \n \n \n  \n7. \nRoetines, soos soek, sorteer en seleksie, moet vanuit eerste beginsels \nontwikkel word. Jy mag NIE die ingeboude funksies van Delphi vir enige van \nhierdie roetines gebruik NIE. \n  \n \n \n  \n8. \nAlle datastrukture moet deur jou, die programmeerder, verklaar word, tensy die \ndatastrukture verskaf word. \n  \n \n \n  \n9. \nJy moet jou werk gereeld stoor op die disket/CD/DVD/geheuestokkie wat aan \njou gegee is of op die skyfspasie wat vir hierdie eksamensessie aan jou \ntoegeken is.  \n  \n \n \n  \n10. \nMaak seker dat jou eksamennommer as kommentaar verskyn in elke program \nwat jy kodeer, asook op elke gebeurtenis wat aangedui word. \n  \n \n \n  \n11. \nIndien dit vereis word, druk die programmeringskode van al die programme/ \nklasse wat jy voltooi het. Jy sal ná die eksamensessie 'n halfuur tyd vir \ndrukwerk gegee word.  \n  \n \n \n  \n12. \nAan die einde van hierdie eksamensessie moet jy 'n disket/CD/DVD/ \ngeheuestokkie inlewer met al jou werk daarop gestoor OF jy moet seker maak \ndat al jou werk op die skyfspasie gestoor is wat vir hierdie eksamensessie aan \njou toegeken is. Maak seker dat al die lêers gelees kan word. \n  \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "werk en nie net met die voorbeelddata wat verskaf is of enige data-uittreksels ",
+          "bbox": [
+            94.68000030517578,
+            361.4880065917969,
+            519.5759887695312,
+            377.4599914550781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Jy moet jou werk gereeld stoor op die disket/CD/DVD/geheuestokkie wat aan ",
+          "bbox": [
+            94.68000030517578,
+            499.4880065917969,
+            519.5762329101562,
+            515.4600219726562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Indien dit vereis word, druk die programmeringskode van al die programme/ ",
+          "bbox": [
+            94.68000030517578,
+            596.0879516601562,
+            519.5761108398438,
+            612.0599975585938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Aan die einde van hierdie eksamensessie moet jy 'n disket/CD/DVD/ ",
+          "bbox": [
+            94.68000030517578,
+            651.2879638671875,
+            519.5761108398438,
+            667.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Inligtingstegnologie/V1 \n3  \nDBE/November 2017 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \n13. \nDie lêers wat jy benodig om hierdie vraestel te voltooi, is aan jou gegee op  \n'n disket/CD/DVD/geheuestokkie of op die skyfspasie wat aan jou toegeken is. \nDie lêers word in die vorm van wagwoordbeskermde uitvoerbare lêers verskaf. \n \nLET WEL: \n \nKandidate moet die lêer DataAFRNov2017.exe gebruik. \n \nDoen die volgende: \n \n• \nDubbelklik op die wagwoordbeskermde uitvoerbare lêer. \n• \nKlik op die 'Extract'-knoppie. \n• \nSleutel die volgende wagwoord in: On$LiNe17 \n \nNadat dit onttrek ('extracted') is, sal die volgende lys met lêers in die lêergids \nDataAFRNov2017 beskikbaar wees: \n  \n \nLÊERS WAT VOORSIEN IS \n  \n \nVraag 1: \n  \n \nPict1.png \nPict2.png \nPict3.png \nPict4.png \nPict5.png \nPict6.png \nPict7.png \nPict8.png \nPict9.png \nPict10.png \nVraag1_P.dpr  \nVraag1_P.res \nVraag1_U.dfm \nVraag1_U.pas \n  \n \n \n  \n \nVraag 2: \n  \n \nDSertifikaat_U.pas \nDigitaleSertifikate.txt \nVraag2_P.dpr \nVraag2_P.res \nVraag2_U.dfm \nVraag2_U.pas \n  \n \n \n  \n \nVraag 3: \n  \n \nVraag3_P.dpr  \nVraag3_P.res \nVraag3_U.dfm \nVraag3_U.pas \n  \n \n \n  \n \n \n  \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "'n disket/CD/DVD/geheuestokkie of op die skyfspasie wat aan jou toegeken is. ",
+          "bbox": [
+            94.68000030517578,
+            99.4079818725586,
+            519.5761108398438,
+            115.3799819946289
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Klik op die 'Extract'-knoppie. ",
+          "bbox": [
+            117.60003662109375,
+            238.96791076660156,
+            270.93603515625,
+            254.93991088867188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Inligtingstegnologie/V1 \n4  \nDBE/November 2017 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \nAFDELING A \n  \n \nVRAAG 1: ALGEMENE PROGRAMMERINGSVAARDIGHEDE \n  \n \nDoen die volgende: \n  \n \n• \nMaak die onvolledige program in die Vraag 1-lêergids oop. \n• \nSleutel jou eksamennommer as kommentaar in die eerste reël van die \nVraag1_U.pas-lêer in. \n• \nKompileer en voer die program uit. Die program het tans geen funksionaliteit nie.  \n• \nDie program bevat VYF tabelblaaie ('tab sheets') met verskillende vrae wat nie met \nmekaar verband hou nie. \n• \nVolg die instruksies hieronder om die kode vir ELKE afdeling van VRAAG 1 te \nvoltooi, soos in VRAAG 1.1 tot VRAAG 1.5 beskryf word.  \n  \n \n1.1 \nTabelblad ('Tab sheet') [Vraag 1.1] \n \n \n \n \n \n \n \nSkryf kode in die OnCreate-gebeurtenishanteerder ('event handler') van die \nvorm om die volgende te doen: \n \n• \nVertoon die sin 'IT is PRET!' op die pnlV1_1-paneel wat verskaf is. \n• \nStel die paneel se agtergrondkleur op 'lime'. \n• \nStel die teks se fontgrootte op 15. \n \n \n \n \n \n \n \nVoorbeeld van afvoer wanneer die program uitgevoer word: \n \n \n \n \n \n(3) \n \n \n \n \n1.2 \nTabelblad ('Tab sheet') [Vraag 1.2] \n \n \n \n \n \n \n \n1.2.1 \nKnoppie [1.2.1 – Groter getal] \n \nSkryf kode om die volgende te doen: \n \n• \nOnttrek ('Extract') getal 1 en getal 2, wat deur die gebruiker uit \ndie redigeerblokkies ('edit boxes') wat verskaf is, ingesleutel is. \n• \nBepaal en vertoon die groter getal in die redigeerblokkie \nedtV1_2_1. \n• \nIndien die ingesleutelde getalle dieselfde is, vertoon die woord  \n'Gelyk' in die redigeerblokkie edtV1_2_1. \n \n \n \n \n \n \n \n \n \nVoorbeeld van afvoer vir toevoerwaardes 4 en 9: \n \n \n \n \n \n \n \n \n \n \n \n(4) \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-lêergids oop. ",
+          "bbox": [
+            314.8800048828125,
+            157.7279815673828,
+            390.8160095214844,
+            173.69998168945312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêer in. ",
+          "bbox": [
+            154.8000030517578,
+            186.04798889160156,
+            197.97601318359375,
+            202.01998901367188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-gebeurtenishanteerder ('event handler') van die ",
+          "bbox": [
+            254.63999938964844,
+            305.8080139160156,
+            519.5760498046875,
+            321.7799987792969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Vertoon die sin 'IT is PRET!' op die ",
+          "bbox": [
+            123.4800033569336,
+            344.5679931640625,
+            312.21600341796875,
+            360.53997802734375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-paneel wat verskaf is. ",
+          "bbox": [
+            358.1999816894531,
+            344.5679931640625,
+            480.93597412109375,
+            360.53997802734375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Inligtingstegnologie/V1 \n5  \nDBE/November 2017 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \n1.2.2 \nKnoppie [1.2.2 – Ruil woorde om] \n \nSkryf kode om die volgende te doen: \n \n• \nOnttrek ('Extract') woord 1 en woord 2 wat deur die gebruiker uit \ndie redigeerblokkies ('edit boxes') wat verskaf is, ingesleutel is. \n• \nGebruik die veranderlikes wat verskaf is om hierdie waardes te \nstoor. \n• \nRuil die inhoud van die twee veranderlikes om.  \n• \nVertoon die woorde in die redigeerblokkies nadat dit omgeruil is. \n \n \n \n \n \n \n \n \n \nVoorbeeld van toevoer: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nVoorbeeld van afvoer: \n \n \n \n \n \n \n(5) \n \n \n \n \n1.3 \nTabelblad ('Tab sheet') [Vraag 1.3] \n \nBest Buy Bakkery is 'n klein besigheid wat koeke vir die gemeenskap bak.  \n \nDie kombinasielys ('combo box') cmbGetalKoeke is met getalle van 1 tot 10 \ngevul, wat gebruik word om die getal koeke wat deur die klant bestel is, te \nselekteer. Daar is tien prentlêers in die lêergids om die getal koeke wat bestel \nis, voor te stel. \n \n'n Beeldkomponent ('image component'), imgKoekPic, word gebruik om 'n \nprentjie te laai wat die getal koeke wat bestel is, toon. Voorbeeld: As die getal \nkoeke wat geselekteer is, drie is, sal die naam van die prentlêer Pict3.png \nwees. \n \n \n \n \n1.3.1 \n[Kombinasielys ('Combo box')]  \n \nDie prys van 'n koek word in 'n konstante veranderlike met die naam \nPRYS gestoor, wat die waarde 159.50 bevat. \n \nSkryf kode vir die kombinasielys om die volgende te doen: \n \n• \nOnttrek ('Extract') die getal koeke wat uit die kombinasielys \ngeselekteer is. \n• \nVertoon die prentjie wat die getal koeke voorstel wat geselekteer \nis. \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Inligtingstegnologie/V1 \n6  \nDBE/November 2017 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \n \n \n• \nGebruik die geselekteerde getal koeke en die waarde van die \nkonstante veranderlike (PRYS) om die koste van die getal \ngeselekteerde koeke te bereken. Vertoon die koste deur \ngeldeenheid ('currency') met TWEE desimale plekke te gebruik. \n \n \n \n \n \n \n \n \n \nVoorbeeld van toevoer en afvoer indien vier koeke geselekteer is: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nVoorbeeld van afvoer wanneer die prentlêer Pict4.png gelaai is: \n \n \n \n \n \n \n \n \n \n \n \n(5) \n \n \n \n \n \n \n1.3.2 \nKnoppie [1.3.2 – Bereken die hoeveelheid suiker]  \n \n'n Enkele koek benodig 375 gram suiker. \nSuiker word slegs in hoeveelhede van 1 kg verpak. \n \nSkryf kode om die volgende te doen: \n \n• \nBereken die hoeveelheid suiker in gram wat nodig is om die \ngetal koeke wat geselekteer is, te bak. \n• \nBepaal die getal 1 kg pakke suiker wat aangekoop moet word. \n \nLET WEL: \n1 000 gram = 1 kilogram \n \n• \nVertoon die hoeveelheid suiker wat nodig is in gram, asook die \ngetal 1 kg pakke suiker wat aangekoop moet word. \n \n \n \n \n \n \n \n \n \nVoorbeeld van afvoer vir vier koeke wat geselekteer is: \n \n \n \n \n \n \n \n \n \n \n \n(5) \n \n \n \n \n \n1.4 \nTabelblad ('Tab sheet') [Vraag 1.4] \n \n \n \n \n1.4.1 \nRadiogroep ('Radio group') [Tipe gebruiker] \n \n \n \n \n \n \n \n \n \n'n Wagwoord is nodig vir die eienaar en die personeel by die \nbakkery om die stelsel te gebruik. Die paneel pnlV1_4, waar die \nwagwoord ingesleutel moet word, is nie vir die gebruiker sigbaar nie. \n \n \n \n \n \n \n \n \n \nSkryf kode om die paneel (pnlV1_4) te vertoon as Eienaar of \nPersoneel uit die radiogroep geselekteer word en om die paneel \nweg te steek as Klant geselekteer word.   \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "1 000 gram = 1 kilogram ",
+          "bbox": [
+            245.28001403808594,
+            471.5279846191406,
+            378.33599853515625,
+            487.4999694824219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Inligtingstegnologie/V1 \n7  \nDBE/November 2017 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \n \n \nVoorbeeld \nas \nEienaar \nuit \ndie \nradiogroep \ngeselekteer \nis.  \nDie paneel pnlV1_4 sal sigbaar wees. \n \n \n \n \n \n \n \n \n \n \n(4) \n \n \n \n \n \n \n1.4.2 \nKnoppie [1.4.2 – Valideer wagwoord] \n \n \n \n \n \nSkryf kode om die volgende te doen: \n \n• \nOnttrek ('Extract') die wagwoord uit die redigeerblokkie. \n• \nBepaal of die wagwoord geldig is of nie. 'n Geldige wagwoord \nmoet aan die volgende kriteria voldoen: \n \no \nDit moet uit ten minste ses karakters bestaan. \no \nDie eerste karakter moet 'n hoofletter wees. \no \nDie wagwoord moet twee of meer spesiale karaters bevat. \nDie spesiale karakters moet uit die volgende lys kom:  \n \n$, @, #, &  \n \nKarakters kan herhaal word. (Sien voorbeelde hieronder.) \n                                  \n• \nGebruik 'n dialoogblokkie om 'n boodskap te vertoon wat aandui \nof die wagwoord geldig is of nie. \n• \nMaak die knoppie btnV1_4_3 aktief as 'n geldige wagwoord \ningesleutel is. \n• \nMaak die Wagwoord-redigeerblokkie leeg as die wagwoord \nongeldig is. \n \nVoorbeelde van toevoer en afvoer van geldige en ongeldige \nwagwoorde:  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n  \n \n \n \n \n \n \n \n \n \n(11) \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Maak die Wagwoord-redigeerblokkie leeg as die wagwoord ",
+          "bbox": [
+            172.8000030517578,
+            549.5279541015625,
+            519.5761108398438,
+            565.5
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Inligtingstegnologie/V1 \n8  \nDBE/November 2017 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \n \n1.4.3 \nKnoppie [1.4.3 – Enkripteer wagwoord] \n \n \n \n \n \nSkryf kode om die volgende te doen: \n \n• \nVerander die eerste letter van die geldige wagwoord na die \nvolgende letter in die alfabet, byvoorbeeld as die eerste letter \n'A' is, moet die letter 'B' word. As die eerste letter 'B' is, moet \ndit 'C' word, en so aan. As die eerste letter 'Z' is, moet die letter \n'A' word.  \n• \nVertoon die geënkripteerde wagwoord in die wagwoord- \nredigeerblokkie. \n \n \n \n \n \n \n \n \n \nVoorbeeld van afvoer vir die geldige wagwoord PB#87$:  \n \n \n \n \n \n \n(5) \n \n1.5 \nTabelblad ('Tab sheet') [Vraag 1.5] \n \n \n \n \n1.5.1 \nKnoppie [1.5.1 – Volkome vierkant] \n \n \n \n \n \n'n Volkome vierkant is die resultaat van 'n heelgetalwaarde wat met \nhomself vermenigvuldig word. \n \nSkryf kode om 'n heelgetalwaarde in te sleutel deur 'n \ntoevoerblokkie ('InputBox') te gebruik. Vertoon 'n boodskap in die \nafvoerarea redV1_5_1, wat aandui of die getal wat ingesleutel is, \n'n volkome vierkant is of nie. \n \n \n \n \n \n \n \n \n \nVoorbeelde van toevoer en afvoer: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(6) \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Vertoon die geënkripteerde wagwoord in die wagwoord- ",
+          "bbox": [
+            179.8800048828125,
+            206.80799865722656,
+            519.5759887695312,
+            222.77999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Inligtingstegnologie/V1 \n9  \nDBE/November 2017 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \n \n1.5.2 \nKnoppie [1.5.2 – Reeks getalle] \n \n \n \n \n \n \n \n \n \nGebruik die inligting wat hieronder gegee is en skryf kode om die \nvolgende reeks getalle te vertoon. \n \n \n \n \n \n \n \n \n \n \n• \nDie eerste term in die reeks is altyd 1. \n• \nElke daaropvolgende term in die reeks is gelyk aan die vorige \nterm, vermenigvuldig met 3. \n• \n'n Voorwaardelike lus moet gebruik word en die lus moet \nophou uitvoer sodra die som van die terme in die reeks die \nwaarde van 1 000 oorskry. \n \n(7) \n \n• \nMaak seker dat jou eksamennommer as kommentaar in die eerste reël van die \nprogramlêer ingesleutel is. \n• \nStoor jou program. \n• \nDruk die kode indien dit vereis word. \n \n \n \nTOTAAL AFDELING A:  55 \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Inligtingstegnologie/V1 \n10  \nDBE/November 2017 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \nAFDELING B \n  \n \nVRAAG 2:  OBJEK-GEÖRIENTEERDE PROGRAMMERING  \n  \n \nEasy-Secure is 'n gesagsliggaam (CA) wat digitale sertifikate uitreik. Aanlyn \nhandelaars kan vir 'n digitale sertifikaat aansoek doen. Jy het 'n program nodig om die \ngeldigheid van bestaande digitale sertifikate te toets en inligting op hierdie digitale \nsertifikate op versoek op te dateer. \n  \n \nDoen die volgende: \n  \n \n  \n• \nMaak die onvoltooide program in die Vraag 2-lêergids oop. \n• \nMaak die onvoltooide objekklas DSertifikaat_U.pas oop.  \n• \nSleutel jou eksamennommer as kommentaar in die eerste reël van beide die \nVraag2_U.pas-lêer en die DSertifikaat _U.pas-lêer in. \n• \nKompileer en voer die program uit. Die program het tans geen funksionaliteit nie.  \n \nDie volgende gebruikerskoppelvlak word vertoon: \n  \n \n  \n  \n \n  \n• \nVoltooi die kode vir hierdie program, soos in VRAAG 2.1 en VRAAG 2.2 \ngespesifiseer word. \n  \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "VRAAG 2:  OBJEK-GEÖRIENTEERDE PROGRAMMERING ",
+          "bbox": [
+            53.880001068115234,
+            113.06396484375,
+            384.57623291015625,
+            129.79196166992188
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Easy-Secure is 'n gesagsliggaam (CA) wat digitale sertifikate uitreik. Aanlyn ",
+          "bbox": [
+            53.880001068115234,
+            142.2480010986328,
+            519.5759887695312,
+            158.22000122070312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêergids oop. ",
+          "bbox": [
+            315.4800109863281,
+            241.2480010986328,
+            391.5359802246094,
+            257.2200012207031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêer en die",
+          "bbox": [
+            154.7999725341797,
+            284.2080383300781,
+            214.751953125,
+            300.1800231933594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêer in. ",
+          "bbox": [
+            327.47998046875,
+            284.2080383300781,
+            370.77593994140625,
+            300.1800231933594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Inligtingstegnologie/V1 \n11  \nDBE/November 2017 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n2.1 \nDie onvolledige objekklas (TDigSertifikaat) bevat die verklaring van vier \nattribute wat die DSertifikaat-objek beskryf. \n \n \n \n \nDie attribute vir die DSertifikaat-objek is soos volg verklaar: \n \nNAME VAN ATTRIBUTE \nBESKRYWING \nfSertHouer \nNaam van sertifikaathouer  \nfVervalDatum \nDatum waarop die sertifikaat verval \nfSekuriteitsKode \nSekuriteitskode wat saamgestel is deur \nwillekeurig geselekteerde heksadesimale \nwaardes te gebruik  \nfUitreikNom \nDie huidige uitreiknommer van die digitale \nsertifikaat \n \n \n \n \n \nDie volgende onvoltooide metodes is verskaf: \n \n \nherstelVervalDatum, hetVerval en toString  \n \n \n \n \n \n \n \nLET WEL: \nDie stelseldatum is verskaf en in die stringveranderlike \nsStelselDatum in die formaat 'dd/mm/yyyy' gestoor. \n \n \n \n \n \n \n2.1 \nVoltooi die kode in die objekklas, soos beskryf in VRAAG 2.1.1 tot  \nVRAAG 2.1.6 hieronder. \n \n \n \n \n2.1.1 \nSkryf kode vir 'n konstruktormetode wat die naam van die houer  \nvan die sertifikaat, die vervaldatum, die sekuriteitskode en die \nuitreiknommer \nas \nparameters \nsal \nontvang. \nKen \ndie \nparameterwaardes wat ontvang is, aan die onderskeie attribute toe. \n \n \n \n(4) \n \n \n \n \n \n \n2.1.2 \nSkryf kode vir 'n metode met die naam vermeerderUitreikNom wat \ndie huidige uitreiknommer met 1 sal vermeerder. \n \n(2) \n \n \n \n \n \n \n2.1.3 \nSkryf kode om die metode met die naam herstelVervalDatum te \nvoltooi wat die stelseldatum sal gebruik om die vervaldatum-attribuut \nvan die digitalesertifikaat-objek te herstel. Die vervaldatum moet op \neen jaar van die huidige datum (vandag se datum) af gestel word \naangesien dit slegs vir EEN jaar geldig is. \n \n(4) \n \n \n \n \n \n \n2.1.4 \nSkryf kode om die metode met die naam hetVerval te voltooi wat \ndie stelseldatum sal gebruik om na te gaan of die vervaldatum \nbereik is of nie en 'n Boolese waarde sal terugstuur.  \n \n(5) \n \n \n \n \n \n \n2.1.5 \nSkryf kode vir 'n metode met die naam genereerSekuriteitsKode \nom \n'n \nnuwe \nsekuriteitskode \nsaam \nte \nstel \nwat \naan \ndie \nfSekuriteitsKode-attribuut toegeken sal word. Die kode moet uit  \n10 karakters bestaan wat willekeurig uit die reeks 0–9 en A–F \ngeselekteer is, in pare (twee) gegroepeer en met dubbelpunte \ngeskei. \n \nLET WEL:  Die finale kode sal uit 14 karakters bestaan  \n(10 \nwillekeurig \ngeselekteerde \nkarakters \nen \n4 \ndubbelpunte.) \n \nVoorbeeld van sekuriteitskode: \n \n \n \n9A:D3:23:C6:FA \n \n(10) \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-objek beskryf. ",
+          "bbox": [
+            256.67999267578125,
+            87.8879623413086,
+            337.89599609375,
+            103.8599624633789
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-objek is soos volg verklaar: ",
+          "bbox": [
+            271.9200134277344,
+            112.0079574584961,
+            423.21600341796875,
+            127.9799575805664
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " in die formaat 'dd/mm/yyyy' gestoor. ",
+          "bbox": [
+            257.1600036621094,
+            316.7279968261719,
+            455.135986328125,
+            332.6999816894531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "voltooi wat die stelseldatum sal gebruik om die vervaldatum-attribuut ",
+          "bbox": [
+            151.44000244140625,
+            493.8479919433594,
+            519.5760498046875,
+            509.8199768066406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "van die digitalesertifikaat-objek te herstel. Die vervaldatum moet op ",
+          "bbox": [
+            151.44000244140625,
+            507.6479797363281,
+            519.576171875,
+            523.6199951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-attribuut toegeken sal word. Die kode moet uit  ",
+          "bbox": [
+            246.9600067138672,
+            636.407958984375,
+            522.9359741210938,
+            652.3800048828125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Inligtingstegnologie/V1 \n12  \nDBE/November 2017 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \n \n \n \n \n \n2.1.6 \nSkryf kode om die gegewe toString-metode te voltooi wat 'n string \nmet attribute in die volgende formaat sal terugstuur: \n \nInligting van digitale sertifikaat: \n \nSertifikaathouer: \n \n<Sertifikaathouer> \n \nVervaldatum:  \n \n<Vervaldatum> \n \nSekuriteitskode:  \n \n<Sekuriteitskode> \n \nUitreiknommer: \n \n<Uitreiknommer> \n \n(3) \n \n \n \n \n \n2.2 \n'n Onvoltooide eenheid Vraag2_U is verskaf. Dit bevat kode vir die objekklas \nom toeganklik te wees en het 'n objekveranderlike objDigSert wat reeds \nverklaar is. \n \n \n \n \n'n Tekslêer met die naam DigitaleSertifikate.txt bevat 'n lys van sertifikate \nwat uitgereik is. Die besonderhede van elke sertifikaathouer verskyn in die \nvolgende formaat:  \n \n \n<sertifikaathouer>;<uitreiknommer>#<vervaldatum># \n<sekuriteitskode> \n \nVoorbeeld van die besonderhede van die eerste vier sertifikaathouers in die \ntekslêer: \n \nGG Technologies;5#01/04/2016#9A:D3:23:C6:FA \nJP Scrap Yard;1#01/12/2016#C5:2D:0E:66:A2 \nBright Books;11#01/11/2017#18:7F:4B:CD:AA \nCreative Jobs;5#01/08/2018#E0:53:CB:C4:22 \n \n \n \n \n \n \n \nDie doel van die program is om: \n \n• \nDie inligting van 'n sertifikaathouer in die tekslêer op te spoor \n• \nNa te gaan of die digitale sertifikaat verval het  \n• \nToe te laat dat die digitale sertifikaat hernu word indien die vervaldatum \nbereik is \n \nVolg die instruksies hieronder om die oplossing te kodeer. \n \n \n \n \n2.2.1 \nKnoppie [2.2.1 – Soek sertifikaathouer] \n \n \n \n \n \nDie gebruiker moet die naam van die sertifikaathouer insleutel. Die \nprogram moet die naam van die sertifikaathouer in die tekslêer met \ndie naam DigitaleSertifikate.txt opspoor. \n \nSkryf kode om die volgende te doen: \n \n \n \n• \nGaan na of die tekslêer DigitaleSertifikate.txt bestaan of nie.  \nIndien die tekslêer NIE bestaan NIE, vertoon 'n geskikte \nboodskap en maak die program toe. \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-metode te voltooi wat 'n string ",
+          "bbox": [
+            348.0,
+            80.9280014038086,
+            519.5759887695312,
+            96.9000015258789
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "GG Technologies;5#01/04/2016#9A:D3:23:C6:FA ",
+          "bbox": [
+            101.76000213623047,
+            420.34796142578125,
+            418.5602111816406,
+            443.51995849609375
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "JP Scrap Yard;1#01/12/2016#C5:2D:0E:66:A2 ",
+          "bbox": [
+            101.76000213623047,
+            433.907958984375,
+            404.1601867675781,
+            457.0799560546875
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Bright Books;11#01/11/2017#18:7F:4B:CD:AA ",
+          "bbox": [
+            101.76000213623047,
+            447.46795654296875,
+            404.1601867675781,
+            470.63995361328125
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Creative Jobs;5#01/08/2018#E0:53:CB:C4:22",
+          "bbox": [
+            101.76000213623047,
+            461.1479797363281,
+            396.9601745605469,
+            484.3199768066406
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Inligtingstegnologie/V1 \n13  \nDBE/November 2017 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \n \n \n• \nIndien die tekslêer bestaan, soek die naam van die \nsertifikaathouer in die tekslêer. \n \n \n \no \nIndien die sertifikaathouer se naam in die tekslêer \nopgespoor word: \n \n- \nInstansieer die objDigSert-objek. \n- \nStel die pnlV2_Knoppies sodat dit sigbaar is. \n \n \n \no \nIndien die sertifikaathouer se naam NIE in die tekslêer \nopgespoor word NIE: \n \n- \nVertoon die boodskap: 'Geen digitale sertifikaat is \nvoorheen uitgereik nie'. \n- \nStel die pnlV2_Knoppies sodat dit nie sigbaar is nie. \n \n(19) \n \n \n2.2.2 \nKnoppie [2.2.2 – Vertoon] \n \n \n \n \n \n \n \n \n \nInligting oor die digitalesertifikaat-objek moet in die redAfvoer-area \nvertoon word deur die toString-metode te gebruik. Die afvoerarea \nmoet skoongemaak word voordat die inligting vertoon word. \n \n \n \n \n \n \nVoorbeeld van afvoer indien Bright Books as 'n sertifikaathouer \ningesleutel is: \n \n \n \n \n \n \n(3) \n \n \n \n \n \n \n2.2.3 \nKnoppie [2.2.3 – Toets geldigheid] \n \n \n \n \n \n \n \n \n \nDie digitale sertifikaat is nie geldig as die vervaldatum bereik is nie. \nGebruik die hetVerval-metode wat in VRAAG 2.1.4 geskryf is om te \ntoets of die digitale sertifikaat verval het of nie. \n \n \n \n \n \n \n• \nVertoon 'n geskikte boodskap indien die digitale sertifikaat NIE \nverval het NIE.  \n• \nIndien die digitale sertifikaat verval het, gebruik 'n toevoerblokkie \n('InputBox') om die gebruiker te vra of die sertifikaat hernu moet \nword of nie. Indien die sertifikaat hernu moet word, gebruik die \nobjDigSert-objek se metodes om: \n \no \nDie uitreiknommer-attribuut met 1 te vermeerder \no \n'n Nuwe sekuriteitskode te genereer  \no \nDie vervaldatum na 'n nuwe vervaldatum te herstel \n \n \n \n \n \nVertoon die inligting van die digitalesertifikaat-objek in die \nredAfvoer-komponent deur die toString-metode te gebruik.  \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            195.60000610351562,
+            155.3279571533203,
+            202.89601135253906,
+            171.29995727539062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-objek. ",
+          "bbox": [
+            359.0400390625,
+            155.3279571533203,
+            398.37603759765625,
+            171.29995727539062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            195.60003662109375,
+            169.12794494628906,
+            202.8960418701172,
+            185.09994506835938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            195.60000610351562,
+            231.28797912597656,
+            202.89601135253906,
+            247.25997924804688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            195.60000610351562,
+            258.8879699707031,
+            202.89599609375,
+            274.8599548339844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Inligting oor die digitalesertifikaat-objek moet in die ",
+          "bbox": [
+            151.44000244140625,
+            309.4079895019531,
+            430.5360412597656,
+            325.3799743652344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-area ",
+          "bbox": [
+            488.2799987792969,
+            309.4079895019531,
+            519.5759887695312,
+            325.3799743652344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-metode te gebruik. Die afvoerarea ",
+          "bbox": [
+            323.760009765625,
+            323.2079772949219,
+            519.5760498046875,
+            339.1799621582031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-metode wat in VRAAG 2.1.4 geskryf is om te ",
+          "bbox": [
+            271.08001708984375,
+            551.8079833984375,
+            519.5761108398438,
+            567.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-objek se metodes om: ",
+          "bbox": [
+            233.3999786376953,
+            661.6079711914062,
+            358.17596435546875,
+            677.5800170898438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Die uitreiknommer-attribuut met 1 te vermeerder ",
+          "bbox": [
+            195.59999084472656,
+            686.8079833984375,
+            455.0159912109375,
+            702.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Vertoon die inligting van die digitalesertifikaat-objek in die ",
+          "bbox": [
+            151.44000244140625,
+            737.4479370117188,
+            519.5759887695312,
+            753.4199829101562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-komponent deur die ",
+          "bbox": [
+            208.0800018310547,
+            751.2479858398438,
+            321.6960144042969,
+            767.2200317382812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-metode te gebruik.  ",
+          "bbox": [
+            367.67999267578125,
+            751.2479858398438,
+            477.57598876953125,
+            767.2200317382812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Inligtingstegnologie/V1 \n14  \nDBE/November 2017 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \n \n \nVoorbeeld van afvoer as die digitale sertifikaat van GG Technologies \nverval het en hulle gekies het om NIE hulle sertifikaat te hernu nie: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nVoorbeeld van afvoer as GG Technologies gekies het om hulle \ndigitale sertifikaat te hernu: \n \n \n \n \n \n \n \n \n \n \n \nLET WEL:  Die sekuriteitskode word willekeurig gegenereer  \nen daarom sal die waardes wat deur jou program \nvertoon word, van die waardes in die skermkopieë \n('screenshots') hierbo verskil. \n \n(8) \n \n• \nMaak seker dat jou eksamennommer as kommentaar in die eerste reël van die \nobjekklas en die vormklas ingesleutel is. \n• \nStoor jou program. \n• \nDruk die kode van beide die objekklas en die vorm, indien dit vereis word. \n \n \nTOTAAL AFDELING B:  \n58 \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Inligtingstegnologie/V1 \n15  \nDBE/November 2017 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \nAFDELING C \n  \n \nVRAAG 3: PROBLEEMOPLOSSINGSPROGRAMMERING \n  \n \nSCENARIO \n \nDie webtuiste vir aanlyn inkopies van 'n maatskappy met die naam MajorMax laat \nklante toe om items aanlyn van verskillende afdelings by hulle winkel te koop.  \nDie maatskappy se bestuurder moet hulle weeklikse verkoopsyfers ontleed. \n \nDoen die volgende: \n  \n \n  \n• \nMaak die onvoltooide program in die Vraag 3-lêergids oop. \n• \nSleutel jou eksamennommer as kommentaar in die eerste reël van die  \nVraag3_U.pas-lêer in. \n• \nKompileer en voer die program uit. Die program het tans geen funksionaliteit nie.  \n  \n \nGGK ('GUI') wat voorsien is: \n \n \n \nDie GGK ('GUI') hieronder verteenwoordig die koppelvlak van die program wat deur \nMajorMax gebruik word om op hoogte van hulle weeklikse verkoopsyfers te bly. \n \n \n \n \n \n \n \n \n \n \n• \nVoltooi die kode vir elke vraag, soos in VRAAG 3.1 tot VRAAG 3.3 beskryf word. \n  \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-lêergids oop. ",
+          "bbox": [
+            315.4800109863281,
+            255.04798889160156,
+            391.5359802246094,
+            271.0199890136719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêer in. ",
+          "bbox": [
+            154.8000030517578,
+            283.3680114746094,
+            197.97601318359375,
+            299.3399963378906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Inligtingstegnologie/V1 \n16  \nDBE/November 2017 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \nLET WEL: \n \n \n \n \n \n• \nGoeie programmeringstegnieke en modulêre ontwerp moet in die ontwerp en \nkodering van jou oplossing toegepas word. \n• \nJy mag NIE die kode wat verskaf is, verander NIE.  \n \n \n \n \n \nDie program bevat kode wat twee skikkings, arrAfdelings en arrVerkope, verklaar. \n \n \n \n \n \nDie arrAfdelings-skikking bevat die name van die verskillende afdelings wat produkte \naanlyn verkoop. \n \nKode wat die arrAfdelings-skikking verklaar: \n \n \n \n \n \narrAfdelings: array[1..8] of String = ( \n'PC''s & Skootrekenaars', 'Tablette & eLesers', \n'Sagteware','Drukkers, Drukstof en Ink', 'Selfone', \n'Speletjies & Hommeltuie','Netwerktoerusting', \n'Bykomstighede'); \n \n \n \n \n \nDie arrVerkope-skikking is 'n tweedimensionele skikking wat die verkoopsyfers vir die \neerste ses weke van die jaar vir elke afdeling bevat. Die rye in die skikking \nverteenwoordig die verskillende afdelings en die kolomme verteenwoordig die \nverskillende weke. \n \nKode wat die arrVerkope-skikking verklaar: \n \n \n \narrVerkope: array[1..8, 1..6] of Real = ( \n(935.89,965.99,4056.77,5023.89,3802.66,1146.98), \n(2667.78,2491.78,1989.65,2647.88,1601.56,1921.99), \n(6702.45,4271.56,3424.45,3924.55,3085.45,3359.77), \n(6662.34,6658.45,8075.43,2360.66,2635.44,7365.69), \n(16405.33,9741.37,13381.56,18969.76,8604.55,20207.56), \n(10515.29,7582.66,9856.56,7537.68,9115.67,8401.55), \n(7590.99,9212.65,9070.98,6439.99,7984.88,8767.45), \n(9220.65,8097.99,10067.44,9960.87,10109.56,6571.66));  \n  \n \n3.1 \nKnoppie [3.1 – Verkoopsinligting] \n \n \n \n \n \n \n \nVertoon die inhoud van die arrVerkope-skikking met geskikte opskrifte in die \nafvoerkomponent wat verskaf is. Alle geldwaardes moet in geldeenheid-\nformaat ('currency format') met TWEE desimale plekke vertoon word. \n \n \n \n \n \n \n \nVoorbeeld van afvoer: \n \n \n \n \n \n \n \n \n \n \n(7) \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-skikking bevat die name van die verskillende afdelings wat produkte ",
+          "bbox": [
+            146.52000427246094,
+            186.04798889160156,
+            519.5759887695312,
+            202.01998901367188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-skikking verklaar: ",
+          "bbox": [
+            197.27999877929688,
+            225.16798400878906,
+            296.6159973144531,
+            241.13998413085938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "arrAfdelings: array[1..8] of String = ( ",
+          "bbox": [
+            53.880001068115234,
+            247.0401153564453,
+            317.90399169921875,
+            268.3583679199219
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "-skikking is 'n tweedimensionele skikking wat die verkoopsyfers vir die ",
+          "bbox": [
+            139.32000732421875,
+            324.2879943847656,
+            519.5759887695312,
+            340.2599792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-skikking verklaar: ",
+          "bbox": [
+            189.9600372314453,
+            391.00799560546875,
+            289.2959899902344,
+            406.97998046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "arrVerkope: array[1..8, 1..6] of Real = ( ",
+          "bbox": [
+            53.880001068115234,
+            412.7601623535156,
+            331.10400390625,
+            434.0783996582031
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "-skikking met geskikte opskrifte in die ",
+          "bbox": [
+            314.760009765625,
+            565.2479248046875,
+            519.5760498046875,
+            581.219970703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "afvoerkomponent wat verskaf is. Alle geldwaardes moet in geldeenheid-",
+          "bbox": [
+            101.76000213623047,
+            579.0479736328125,
+            516.3961791992188,
+            595.02001953125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Inligtingstegnologie/V1 \n17  \nDBE/November 2017 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n3.2 \nKnoppie [3.2 – Vertoon afdelings wat onderpresteer] \n \n \n \n \n \n \n \n'n Verslag van al die onderpresterende afdelings per week word benodig.  \n'n Afdeling onderpresteer as sy verkoopsyfer vir daardie week laer as die \ngemiddelde verkoopsyfer vir al die afdelings is. \n \n \n \n \n \n \n \nVertoon die verslag in die afvoerkomponent wat verskaf is, met geskikte \nopskrifte. Alle geldwaardes moet in geldeenheid-formaat ('currency format') \nmet TWEE desimale plekke vertoon word. \n \n \n \n \n \n \n \nVoorbeeld van afvoer vir die eerste drie weke deur die oorspronklike data te \ngebruik: \n \n \n \n \n \n \n \n \n(14) \n \n3.3 \nKnoppie [3.3 – Nuwe week] \n \n \n \n \n \n \n \nDie data in die arrVerkope-skikking verteenwoordig tans die verkoopsyfers vir \ndie eerste ses weke van die jaar. Wanneer die verkoopsyfers vir 'n nuwe \nweek, byvoorbeeld Week 7, ontleed moet word en dus in die skikking vasgelê \nmoet word, moet die huidige data vir Week 1 in die skikking in 'n tekslêer \ngeargiveer word. Die naam van die tekslêer is die nommer van die week  \nvan die verkoopsyfers wat geargiveer is. Voorbeeld: As die verkoopsyfers  \nvir Week 1 in die lêer geargiveer is, dan sal die naam van die tekslêer  \n'Week 1.txt' wees. \n \n \n \n \n \n \n \nWanneer Week 1 se data geargiveer is, moet die data vir Week 2 in die \narrVerkope-skikking na die posisie van Week 1 in die skikking geskuif word, \ndie data vir Week 3 moet na Week 2 geskuif word, en so aan.  \n \n \n \n \nVir toetsdoeleindes moet die verkoopsdata vir die nuwe week willekeurig \nbinne die reeks van R500–R5 000 gegenereer word.  \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "opskrifte. Alle geldwaardes moet in geldeenheid-formaat ('currency format') ",
+          "bbox": [
+            101.76000213623047,
+            168.40797424316406,
+            520.416015625,
+            184.37997436523438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-skikking verteenwoordig tans die verkoopsyfers vir ",
+          "bbox": [
+            245.39999389648438,
+            475.4880065917969,
+            520.4160766601562,
+            491.4599914550781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-skikking na die posisie van Week 1 in die skikking geskuif word, ",
+          "bbox": [
+            165.24002075195312,
+            613.4879760742188,
+            520.4160766601562,
+            629.4600219726562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "Inligtingstegnologie/V1 \n18  \nDBE/November 2017 \n \nNSS \nKopiereg voorbehou \n \n \n \n \n \n \nVoorbeeld van afvoer indien data vir 'n nuwe week by die skikking gevoeg is \nen die data vir die eerste week geargiveer is: \n \n \n \n \n \n \n \n \n \n \nLET WEL:  Die byskrifte wat gebruik word om die weke te vertoon, sal met \nkode opgedateer word om die nommer van die nuwe week wat \nbygevoeg is, te reflekteer. Die data wat jou program vir die nuwe \nweek vertoon, kan van die data in die skermkopie verskil as \ngevolg van willekeurige waardes wat gebruik is. \n \n \n \n \n \n \n \nVoorbeeld van die inhoud van die 'Week 1.txt'-tekslêer: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nVoorbeeld van afvoer indien data vir die volgende nuwe week by die skikking \ngevoeg is en die data vir die tweede week geargiveer is: \n \n \n \n \n \n \n \n \n \nVoorbeeld van die inhoud van die 'Week 2.txt'-tekslêer: \n \n \n \n \n \n \n \n \n(16) \n \n \n \n \n• \nMaak seker dat jou eksamennommer as kommentaar in die eerste reël van die \nprogramlêer ingesleutel is. \n• \nStoor jou program. \n• \nDruk die kode indien dit vereis word. \n \n \n \n \nTOTAAL AFDELING C:  \n37 \n \nGROOTTOTAAL:  \n150 \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3538818359375,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-tekslêer: ",
+          "bbox": [
+            348.3599853515625,
+            304.6080017089844,
+            401.0159912109375,
+            320.5799865722656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-tekslêer: ",
+          "bbox": [
+            348.3599853515625,
+            563.3280029296875,
+            401.0159912109375,
+            579.300048828125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

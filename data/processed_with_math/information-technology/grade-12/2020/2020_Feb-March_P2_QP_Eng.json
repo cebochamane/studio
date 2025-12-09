@@ -1,0 +1,1126 @@
+{
+  "file": "information-technology\\grade-12\\2020\\2020_Feb-March_P2_QP_Eng.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Copyright reserved \n \nPlease turn over \n \n \n \nMARKS:  150 \n \nTIME:  3 hours \n \n \n \n \n \n \n \nThis question paper consists of 19 pages. \n \nINFORMATION TECHNOLOGY P2 \n \nFEBRUARY/MARCH 2017 \nNATIONAL \nSENIOR CERTIFICATE \nGRADE 12 \n",
+      "math_regions": [
+        {
+          "text": "FEBRUARY/MARCH 2017 ",
+          "bbox": [
+            213.75,
+            447.4934997558594,
+            388.71148681640625,
+            467.3580017089844
+          ],
+          "font": "Arial-BoldMT",
+          "size": 14.25
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Information Technology/P2 \n2 \nDBE/Feb.–Mar. 2017 \nNSC \nCopyright reserved \n \nPlease turn over \n \n \nINSTRUCTIONS AND INFORMATION \n  \n \n1. \nThis question paper consists of SIX sections: \n  \n \n \nSECTION A: \nSECTION B: \nSECTION C: \nSECTION D: \nSECTION E: \nSECTION F: \nShort Questions \n \n \n \n \n(15) \nSystems Technologies \n \n \n \n(25) \nCommunication and Network Technologies \n(20) \nData and Information Management \n \n(25) \nSolution Development \n \n \n \n(27) \nIntegrated Scenario  \n \n \n \n(38) \n \n \n \n2. \nRead ALL the questions carefully.   \n  \n \n3. \nAnswer ALL the questions. \n  \n \n4. \nThe mark allocation generally gives an indication of the number of \nfacts/reasons required.  \n  \n \n5. \nNumber the answers correctly according to the numbering system used in \nthis question paper. \n  \n \n6. \nWrite neatly and legibly. \n  \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            55.5,
+            35.191497802734375,
+            175.2104949951172,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.740234375,
+            35.191497802734375,
+            531.4365234375,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "facts/reasons required.  ",
+          "bbox": [
+            102.0,
+            306.6780090332031,
+            230.58599853515625,
+            322.6499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Information Technology/P2 \n3 \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved \n \nPlease turn over \n \n \nSECTION A:  SHORT QUESTIONS \n  \n \nQUESTION 1 \n  \n \n1.1 \nVarious options are provided as possible answers to the following questions. \nWrite down the question number (1.1.1–1.1.10), choose the answer and make \na cross (X) over the letter (A–D) of your choice in the ANSWER BOOK. \n  \n \n \nEXAMPLE: \n \n1.1.11 \nA \n \nB \n \nC \n \nD \n \n  \n \n1.1.1 \nWhich ONE of the following does NOT conform to sound network \netiquette? \n  \n \n \nA \nSend short attachments in e-mails.  \n  \n \nB \nAlways add a subject in the subject line of an e-mail. \n  \n \nC \nAlways perform a spell check on an e-mail before sending. \n  \n \nD \nRespond only to high-priority e-mail messages. \n (1) \n \n1.1.2 \nWhich ONE of the following is a technique that is classified as social \nengineering? \n  \n \n \nA \nAnalysing a password by using a round-robin attack tool  \n  \n \nB \nAcquiring a username by calling a person and posing as a \nsystem administrator \n  \n \nC \nAccessing a system by using software vulnerabilities, such as \nbuffer overflow \n  \n \nD \nUsing a backdoor to gain access to a system to restore data \n (1) \n \n1.1.3 \nWhich ONE of the following has the largest storage capacity?  \n  \n \n \nA \n200 KB folder \n  \n \nB \n32 GB flash disk \n  \n \nC \n2 TB hard drive \n  \n \nD \n740 MB DVD \n (1) \n \n1.1.4 \nWhich ONE of the following represents access speed in descending \norder? \n  \n \n \nA \nCache, RAM, hard disk, magnetic tape \n  \n \nB \nRAM, cache, magnetic tape, hard disk \n  \n \nC \nMagnetic tape, hard disk, RAM, cache \n  \n \nD \nRAM, cache, hard disk, magnetic tape \n (1) \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9530029296875,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.74176025390625,
+            35.191497802734375,
+            531.4380493164062,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "Send short attachments in e-mails.  ",
+          "bbox": [
+            180.0,
+            298.4280090332031,
+            371.58599853515625,
+            314.3999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Always add a subject in the subject line of an e-mail. ",
+          "bbox": [
+            180.0,
+            312.6780090332031,
+            460.83599853515625,
+            328.6499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Always perform a spell check on an e-mail before sending. ",
+          "bbox": [
+            180.0,
+            326.1780090332031,
+            493.08599853515625,
+            342.1499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Respond only to high-priority e-mail messages. ",
+          "bbox": [
+            180.0,
+            340.4280090332031,
+            433.08599853515625,
+            356.3999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Analysing a password by using a round-robin attack tool  ",
+          "bbox": [
+            180.0,
+            409.4280090332031,
+            484.08599853515625,
+            425.3999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Information Technology/P2 \n4 \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n1.1.5 \nA software company requires '1 GB RAM minimum and 2 GB RAM \nrecommended' for its new operating system. Which ONE of the \nfollowing will be the likely outcome of attempting to install the \noperating system on a computer with 1 GB RAM? \n  \n \n \nA \nFiles will fail to save.  \n  \n \nB \nPeripheral devices will not work. \n  \n \nC \nThe computer will not function at its optimum performance. \n  \n \nD \nThe operating system will fail to install. \n (1) \n \n1.1.6 \nThe acronym for the connection on the motherboard between the \nCPU and the RAM is … \n  \n \n \nA \nUSB. \n  \n \nB \nFSB. \n  \n \nC \nZIF. \n  \n \nD \nNIC. \n (1) \n \n1.1.7 \nWhich ONE of the following icons represents a network drive? \n  \n \n \nA \n \n \n  \n \nB \n \n \n  \n \nC \n \n \n  \n \nD \n \n \n \n(1) \n \n1.1.8 \nThe correct conversion of D416 to a decimal number is … \n  \n \n \nA \n212. \n  \n \nB \n228. \n  \n \nC \n77. \n  \n \nD \n3 392. \n (1) \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9530029296875,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.74176025390625,
+            35.191497802734375,
+            531.4380493164062,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Information Technology/P2 \n5 \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n1.1.9 \nWhich ONE of the following logic statements can be used to do a \nsearch for blue cars owned by a person with the surname Thomas \nor Moore? \n  \n \n \nA \n(CarColour = blue OR Surname = Thomas) OR Surname = \nMoore \n  \n \nB \nCarColour = blue OR (Surname = Thomas OR Surname = \nMoore)  \n  \n \nC \nCarColour = blue AND (Surname = Thomas AND Surname = \nMoore) \n  \n \nD \nCarColour = blue AND (Surname = Thomas OR Surname = \nMoore) \n \n(1) \n \n1.1.10 \nWhich ONE of the following statements will calculate the bonus of a \nstaff member correctly, if all staff members get a R100 bonus and a \nfurther 2% of their salary for each year of service? \n  \n \n \nA \nBonus = Salary * 0.02 + YearsOfService + 100 \n  \n \nB \nBonus = (100 + YearsOfService) * Salary * 0.02 \n  \n \nC \nBonus = YearsOfService * Salary + 100 * 0.02 \n  \n \nD \nBonus = 100 + YearsOfService * Salary * 0.02 \n (1) \n \n1.2 \nGive ONE word/term for each of the following descriptions. Write only the \nword/term next to the question number (1.2.1–1.2.5) in the ANSWER BOOK. \n  \n \n \n1.2.1 \nCopyright license that allows you to use, copy and distribute parts of \npublished work for non-profit purposes \n \n(1) \n \n \n \n  \n \n1.2.2 \nAn international community that develops open standards to ensure \nthe long-term growth of the Web \n \n(1) \n \n \n \n  \n \n1.2.3 \nCompanies that pay workers to repeatedly click on website elements \nto artificially increase or boost the status of a product or web page  \n \n(1) \n \n \n \n  \n \n1.2.4 \nIncreasing the speed of the system bus/clock, hence increasing the \nspeed of all components of a computer system to enhance the \nperformance  \n \n(1) \n \n \n \n  \n \n1.2.5 \nThe execution of physical tasks by computer-controlled machines \nrather than by human beings \n \n(1) \n   \nTOTAL SECTION A:  15 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9530029296875,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.74176025390625,
+            35.191497802734375,
+            531.4380493164062,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "(CarColour = blue OR Surname = Thomas) OR Surname = ",
+          "bbox": [
+            180.0,
+            140.92799377441406,
+            520.0082397460938,
+            156.89999389648438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "CarColour = blue OR (Surname = Thomas OR Surname = ",
+          "bbox": [
+            180.0,
+            168.67799377441406,
+            520.0078125,
+            184.64999389648438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "CarColour = blue AND (Surname = Thomas AND Surname = ",
+          "bbox": [
+            180.0,
+            196.42799377441406,
+            520.0921020507812,
+            212.39999389648438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "CarColour = blue AND (Surname = Thomas OR Surname = ",
+          "bbox": [
+            180.0,
+            223.42799377441406,
+            520.0318603515625,
+            239.39999389648438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Bonus = Salary * 0.02 + YearsOfService + 100 ",
+          "bbox": [
+            180.0,
+            320.1780090332031,
+            431.58599853515625,
+            336.1499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Bonus = (100 + YearsOfService) * Salary * 0.02 ",
+          "bbox": [
+            180.0,
+            334.4280090332031,
+            436.83599853515625,
+            350.3999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Bonus = YearsOfService * Salary + 100 * 0.02 ",
+          "bbox": [
+            180.0,
+            347.9280090332031,
+            428.58599853515625,
+            363.8999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Bonus = 100 + YearsOfService * Salary * 0.02 ",
+          "bbox": [
+            180.0,
+            361.4280090332031,
+            428.58599853515625,
+            377.3999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Give ONE word/term for each of the following descriptions. Write only the ",
+          "bbox": [
+            102.0,
+            389.1780090332031,
+            519.8756713867188,
+            405.1499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "word/term next to the question number (1.2.1–1.2.5) in the ANSWER BOOK. ",
+          "bbox": [
+            102.0,
+            403.4280090332031,
+            511.83599853515625,
+            419.3999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "published work for non-profit purposes ",
+          "bbox": [
+            151.5,
+            444.6780090332031,
+            358.08599853515625,
+            460.6499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "the long-term growth of the Web ",
+          "bbox": [
+            151.5,
+            485.9280090332031,
+            326.58599853515625,
+            501.8999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Increasing the speed of the system bus/clock, hence increasing the ",
+          "bbox": [
+            151.5,
+            554.927978515625,
+            519.2819213867188,
+            570.9000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "The execution of physical tasks by computer-controlled machines ",
+          "bbox": [
+            151.5,
+            610.427978515625,
+            519.323974609375,
+            626.4000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Information Technology/P2 \n6 \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved \n \nPlease turn over \n \n \nSCENARIO \n \nThe IT class will be hosting a computer games evening as part of a fundraising \ncampaign for the school. The gamers will be required to bring in their own computers \nand other devices for the evening. The computers and other devices used for the \nevening must meet certain basic hardware and software requirements to be used \neffectively for the selected games. \n  \n \n \nQUESTION 2 \n  \n \n  \n2.1 \nOne of the gamers enquired whether or not his computer had sufficient \ncapacity to be used for a specific game.  \n \nIn the task manager of the computer system the performance of the CPU is \nindicated with the image below. Answer the questions that follow based on \nthe information in the image. \n \n \n \n \n  \n \n \n \n \n \n \n  \n \n2.1.1 \nBriefly explain what 'Threads' refers to in terms of processing when \na program is executed. \n \n(2) \n \n \n \n  \n \n \nSECTION B:  SYSTEMS TECHNOLOGIES \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9530029296875,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.74176025390625,
+            35.191497802734375,
+            531.4380493164062,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Information Technology/P2 \n7 \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \n2.1.2 \nAt the time when the image was captured, the operating system \nmanaged 71 active processes.  \n  \nExplain what process management, as executed by the operating \nsystem, entails. \n \n(2) \n \n \n \n  \n \n2.1.3 \nThe speed of the processor with two cores is 1.58 GHz.  \n \nDoes the presence of two cores mean that tasks will be processed \nat double the speed of the CPU, that is 3.16 GHz? Explain your \nanswer. \n \n(2) \n \n \n \n  \n \n2.1.4 \nThe image indicates the sizes of L1 and L2 cache memory. \n  \n \n \n \n  \n \n \n(a) \nWhat is cache memory? \n (2) \n \n \n \n \n  \n \n \n(b) \nWhat is the purpose of caching? \n (2) \n \n \n \n  \n2.2 \nOne of the gamers asked your opinion on the upgrading of the hard drive of \nhis computer. He wants you to explain the image below, which was part of an \nadvertisement. \n \n \n \n \n \n \n  \n \n2.2.1 \nWhat does the abbreviation SSD stand for? \n (1) \n \n \n \n  \n \n2.2.2 \nExplain why the following will be features of an SSD: \n  \n \n \n \n  \n \n \n(a) \nSilent operation \n (1) \n \n \n \n \n  \n \n \n(b) \nFaster performance \n (1) \n \n \n \n \n  \n \n2.2.3 \nAll the system software, programs, data and more than one TB of \nmusic and videos are saved on the gamer's current hard disk.  \nHe plans to keep the current hard drive and to add an SSD. \n \nSuggest, with reasons, the best way to configure the computer to \nuse the disks optimally. \n \n(4) \n \n \n \n  \n2.3 \nGamers were advised to update the antivirus software on their computers. \n \nWhy is it necessary to always keep the antivirus software up to date? \n \n(2) \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9530029296875,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.74176025390625,
+            35.191497802734375,
+            531.4380493164062,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Information Technology/P2 \n8 \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n2.4 \nThe motherboards of the computers normally used by gamers have  \nhigh-performance video cards slotted into the expansion slots. \n \n \n \n \n  \n \n2.4.1 \nName the expansion slot provided for a video card. \n (1) \n \n \n \n  \n \n2.4.2 \nExplain why most modern laptop computers have a built-in (or \nintegrated) video adaptor as well as a video card. \n \n(2) \n \n \n \n  \n2.5 \nThe performance of a computer used for gaming is important. When opening \nthe performance window, the following is displayed: \n \n \n \n \n \n \n  \n \n2.5.1 \nWhen will the operating system use virtual memory? \n (1) \n \n \n \n  \n \n2.5.2 \nDoes the availability of virtual memory mean that adding more RAM \nto the computer system to improve the performance is no longer \nnecessary? Motivate your answer. \n \n(2) \n \n \n \nTOTAL SECTION B: \n  25 \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9530029296875,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.74176025390625,
+            35.191497802734375,
+            531.4380493164062,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "high-performance video cards slotted into the expansion slots. ",
+          "bbox": [
+            102.0,
+            99.6780014038086,
+            433.83599853515625,
+            115.6500015258789
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Explain why most modern laptop computers have a built-in (or ",
+          "bbox": [
+            153.0,
+            154.42799377441406,
+            519.3179931640625,
+            170.39999389648438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Information Technology/P2 \n9 \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \nSECTION C: COMMUNICATION AND NETWORK TECHNOLOGIES \n \n \n \nQUESTION 3 \n \n \n \nPlayers who registered for the online gaming event can use any device and can play \nfrom any location worldwide. Below is a representation of the different ways \ncommunication could take place while playing the games. \n \n \n \n  \n \n \n \n \n3.1 \nGamers at the school will link their desktop and laptop computers into a LAN \nthat will be set up in the school hall. \n \n \n \n \n \n \n \n3.1.1 \nGive TWO reasons why UTP cables will be the most suitable type of \ncable to connect the computers in the school hall. \n \n(2) \n \n \n \n \n \n \n3.1.2 \nExplain why the school LAN would require both a router and a \nswitch by referring to the function of each device. \n \n(3) \n \n \n \n \n \n \n3.1.3 \nExplain the purpose of TCP/IP in a LAN setup. \n \n(2) \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9530029296875,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.74176025390625,
+            35.191497802734375,
+            531.4380493164062,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "Explain the purpose of TCP/IP in a LAN setup. ",
+          "bbox": [
+            151.5,
+            715.427978515625,
+            400.83599853515625,
+            731.4000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Information Technology/P2 \n10 \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n3.2 \nDifferent types of communication will take place using different types of media \nduring the gaming event. \n \n \n \n \n \n \n \n3.2.1 \nWhat type of network would use a 3G modem? \n \n(1) \n \n \n \n \n \n \n3.2.2 \nOne of the media types used for wireless communication in \nnetworks is radio waves.  \n \nName TWO other types of wireless media used in networks. \n \n(2) \n \n3.3 \nGamers will be required to locate at least one Pokémon \nat some stage during the gaming event. To take part in \nthe Pokémon GO location-based augmented reality \ngame, a mobile device with GPS technology is required. \n  \n \n \n3.3.1 \nWhat does the abbreviation GPS stand for? \n \n(1) \n \n \n \n \n \n \n3.3.2 \nBriefly explain how a GPS can determine your physical position. \n \n(2) \n \n \n \n \n \n3.4 \nOnline media stores, like iTunes and Amazon, that provide the facility of \nmedia repositories, will be used to play music in the school hall during the \nevent. \n \n \n \n \n \n \n \n \n3.4.1 \nExplain what a media repository is in this context. \n \n(2) \n \n \n \n \n \n \n3.4.2 \nWhy is it acceptable to use this type of repository for music files, but \nnot for video files? \n \n(2) \n \n3.5 \nThe IT learners have been tasked to investigate RIA as a possible feedback \nmechanism to evaluate the success of the event. \n \n \n \n \n3.5.1 \nBriefly describe what an RIA is.  \n \n(2) \n \n \n \n \n \n \n3.5.2 \nGive ONE example of a well-known RIA. \n \n(1) \n \n \n \nTOTAL SECTION C:  \n20 \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9530029296875,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.74176025390625,
+            35.191497802734375,
+            531.4380493164062,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "location-based augmented reality ",
+          "bbox": [
+            219.0,
+            250.42799377441406,
+            406.77587890625,
+            266.3999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Give ONE example of a well-known RIA. ",
+          "bbox": [
+            151.5,
+            545.177978515625,
+            368.58599853515625,
+            561.1500244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Information Technology/P2 \n11 \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \nSECTION D:  DATA AND INFORMATION MANAGEMENT  \n \n \n \nQUESTION 4 \n  \n \nA database will be used to store the details of the participants and to keep a record of \nthe games played.  \n  \n \nThe following tables have been designed for the database: \n  \n \n \n \ntblPlayers \nKey \nFieldName DataType \nPlayerID \nText \n \nPName \nText \n \nPSurname \nText \ntblGames \nKey \nFieldName \nDataType \nGameID \nText \n \nGameTitle \nText \n \nGameMaker \nText \ntblGamesPlayed \nKey FieldName \nDataType Description \nGameNumber \nNumber \nA unique number allocated for each game \nplayed in sequence starting from 1 \n \nGameID \nText \nThe ID of the game that was played \n \nPlayerID \nText \nThe ID of the player who played the game \n \nTimePlayed \nDate/Time The starting time of the game  \n \nScore \nNumber \nThe score the player obtained for the game \n \n \nExample of data from the tblPlayers table: \n \nPlayerID \nPName \nPSurname \nX782 \nYeng \nXu \nD901 \nMarilyn \nFredriks \nF566 \nLoyiso \nNkosi \nG639 \nLenny \nGovender \n \n \n \n \n \n \nExample of data from the tblGames table: \n \nGameID \nGameTitle \nGameMaker \nG101 \nArche Adventure \nLee Andrew \nG102 \n3D Electro Sim \nKernal Yen \nG103 \nCar frenzy  \nNey Abramo \nG104 \nShadow Impact  \nJian Shume \n \n \n \n \n \n \nExample of data from the tblGamesPlayed table: \n \nGameNumber \nGameID \nPlayerID \nTimePlayed \nScore \n1 \nG102 \nD901 \n09:45 \n156 \n2 \nG104 \nX782 \n10:06 \n567 \n3 \nG102 \nF566 \n12:57 \n233 \n4 \nG103 \nX782 \n13:23 \n134 \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9530029296875,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.74176025390625,
+            35.191497802734375,
+            531.4380493164062,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "Date/Time The starting time of the game  ",
+          "bbox": [
+            199.5,
+            378.6780090332031,
+            430.08599853515625,
+            394.6499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Information Technology/P2 \n12 \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n4.1 \n4.1.1 \nWhat is the term given to the GameID field in the tblGamesPlayed \ntable? \n \n(1) \n \n \n4.1.2 \nHow many games will each player be able to play per day based on \nthe construction of the database? Choose the answer from the \noptions (A–C) provided below. \n \nA \nOne game per day \nB  Two games per day \nC \nAny number of games per day \n \n(1) \n \n \n4.1.3 \nThe following message is displayed when attempting to delete the \nplayer with PlayerID F566 from the tblPlayers table: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(a) \nExplain why this message is displayed.  \n \n(2) \n \n \n \n \n \n \n \n \n(b) \nState a possible solution to delete a record from the tblPlayers \ntable successfully. \n \n(2) \n \n4.2 \nWrite SQL statements for EACH of the following queries, using the tables \nprovided: \n  \n \n \n4.2.1 \nDisplay all details of the games played from 12:00 to 15:00. \n \n(4) \n \n \n4.2.2 \nThe scores for games with GameID G103 were processed \nincorrectly. All scores for records with this GameID must be \nincreased by 15%.  \n \n(4) \n \n4.3 \nThe following SQL statements were given to the administrator to interpret: \n \n \n4.3.1 \nExplain what will be the output of the following SQL statement: \n  \n \n \n \nSELECT GameID, MAX(Score) as Maximum \nFROM tblGamesPlayed  \nGroup by GameID \nOrder by Max(Score) DESC \n \n(3) \n \n \n4.3.2 \nWrite down the output of the SQL statement given below, using the \ntblPlayers table and the first record from tblGamesPlayed table. \n \n \n \n \n \nSELECT GameNumber, Left(PName,1) & Left(PSurname,1) & \nRight(PSurname,1) & \"-\" & Score AS Reference \nFROM tblPlayers, tblGamesPlayed \nWHERE tblPlayers.PlayerID = tblGamesPlayed.PlayerID  \n \n(4) \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9530029296875,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.74176025390625,
+            35.191497802734375,
+            531.4380493164062,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "Right(PSurname,1) & \"-\" & Score AS Reference ",
+          "bbox": [
+            151.5,
+            702.677978515625,
+            407.5679626464844,
+            718.6500244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "WHERE tblPlayers.PlayerID = tblGamesPlayed.PlayerID  ",
+          "bbox": [
+            151.5,
+            730.427978515625,
+            459.33599853515625,
+            746.4000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Information Technology/P2 \n13 \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n4.4 \nIt has been suggested that an ID number field and a date of birth field should \nbe included in the tblPlayers table.  \n \nExplain why adding the suggested fields to the tblPlayers table will result in \ndata redundancy. \n \n(2) \n \n4.5 \nThe school needs to take measures to ensure that the player and game \ninformation stored in the database will not be compromised. \n \nState TWO ways of preventing an SQL injection attack on the database by \nhackers. \n \n(2) \n \nTOTAL SECTION D:  \n25 \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9530029296875,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.74176025390625,
+            35.191497802734375,
+            531.4380493164062,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Information Technology/P2 \n14 \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \nSECTION E:  SOLUTION DEVELOPMENT \n  \n \nQUESTION 5 \n  \n \nThe IT learners will write application programs to assist with organising the gaming \nevent and processing information. \n  \n \n5.1 \nThe following data structures can be used in the application programs:  \n \n• One-dimensional array  \n• Two-dimensional array \n• Variable \n• Text file \n \nWhich ONE of the data structures above will be the most suitable to use in \nEACH of the following cases?  \n \nNOTE:  Each data structure from the list above can be used once only as an \n answer. \n \n \n \n \n5.1.1 \nA large amount of data about the participants needs to be saved to \nbe used at a later stage.  \n \n(1) \n \n \n5.1.2 \nAn alphabetically-sorted list of names of the organisers is required.  \n (1) \n \n \n5.1.3 \nThe scores of participants need to be stored in rows and columns. \n (1) \n \n \n5.1.4 \nFind the name of the player who achieved the highest score. \n (1) \n \n5.2 \nTwo object classes need to be designed: one for the players and one for the \ngames. \n \n \n \n \n5.2.1 \nObject-orientated programming uses encapsulation. \n \nGive the definition of encapsulation. \n \n(2) \n \n \n5.2.2 \nState TWO advantages of using object-orientated programming \nwhen multiple developers are involved in coding an application. \n \n(2) \n \n \n5.2.3 \nIndicate whether the following statements about object-orientated \nprogramming are TRUE or FALSE. Write down only 'true' or 'false' \nnext to the question number (5.2.3(a) and 5.2.3(b)). \n \n \n \n \n \n(a) \nMore than one object of a class can be instantiated.  \n (1) \n \n \n \n(b) \nThe number of parameters received by a constructor must \nalways be the same as the number of private attributes. \n \n(1) \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9530029296875,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.74176025390625,
+            35.191497802734375,
+            531.4380493164062,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": " One-dimensional array  ",
+          "bbox": [
+            107.25599670410156,
+            210.68397521972656,
+            245.61598205566406,
+            226.65597534179688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Two-dimensional array ",
+          "bbox": [
+            107.27998352050781,
+            225.68397521972656,
+            241.1279754638672,
+            241.65597534179688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "An alphabetically-sorted list of names of the organisers is required.  ",
+          "bbox": [
+            151.5,
+            406.4280090332031,
+            512.5859985351562,
+            422.3999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Object-orientated programming uses encapsulation. ",
+          "bbox": [
+            151.5,
+            530.927978515625,
+            427.83599853515625,
+            546.9000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "State TWO advantages of using object-orientated programming ",
+          "bbox": [
+            151.5,
+            585.677978515625,
+            519.2698974609375,
+            601.6500244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Indicate whether the following statements about object-orientated ",
+          "bbox": [
+            151.5,
+            626.927978515625,
+            519.3359985351562,
+            642.9000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Information Technology/P2 \n15 \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n5.3 \nIn one of the games played, the user needs to enter the number of rows of  \na figure. The figure is made up of a sequential list of numbers starting from \nthe value of 1 and must contain the number of rows that was entered. Each \nrow in the figure will have 2 x (row number) – 1 number of numbers. \n \nExample of output if the value of 5 has been entered.  \n \n \n \nWrite a solution to the problem in the form of pseudocode. \n \nNOTE:  \n \n• The number of numbers per row can be calculated using the formula  \n2 x (row number) – 1. \n• There is one number in row 1, three numbers in row 2, five numbers in \nrow 3 and so on. \n \n(10) \n \n5.4 \nAnother part of the game requires that a random number in the range of 4 to \n50 be generated. Determine whether the number generated randomly is a \nperfect number, or not.  \n \nNOTE: A perfect number is when the number is equal to the sum of the \nfactors of the number, excluding the number itself. \n \n \n \n \n  \n \nExample:  The number 6 was randomly generated.  \n \nThe sum of the factors of 6, excluding 6, is: 1 + 2 + 3 = 6 \n \nThe number 6 is therefore a perfect number. \n \nThe following pseudocode was given to solve the problem: \n \n \n \n \n  \n \nRow \nInstruction \n  \n \n1. \nGenerate a random number (number) in the range 4 to 50 \n  \n \n2. \nsum  0 \n  \n \n3. \nLoop index from 1 to number – 1 \n  \n \n4. \n \nIf number modulus index = 0 \n  \n \n5. \n \nsum  sum + index \n  \n \n6. \nIf number = sum \n  \n \n7. \n \n \nDisplay message 'Perfect number' \n  \n \n \n \nElse \n  \n \n8. \n \n \nDisplay message 'Not a perfect number' \n  \n \n \n  \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9530029296875,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.74176025390625,
+            35.191497802734375,
+            531.4380493164062,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "The sum of the factors of 6, excluding 6, is: 1 + 2 + 3 = 6 ",
+          "bbox": [
+            162.0,
+            480.6780090332031,
+            465.3600158691406,
+            496.6499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "If number modulus index = 0 ",
+          "bbox": [
+            162.0,
+            608.177978515625,
+            317.58599853515625,
+            624.1500244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " sum + index ",
+          "bbox": [
+            219.0,
+            621.677978515625,
+            289.08599853515625,
+            637.6500244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "If number = sum ",
+          "bbox": [
+            162.0,
+            635.177978515625,
+            251.58599853515625,
+            651.1500244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Information Technology/P2 \n16 \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \n5.4.1 \nUse the following headings and complete the trace table with the \nnumber 4 as the randomly generated number. Show EACH step of \nyour trace. \n \nnumber sum \nLoop \nindex \nnumber \nmodulus  \nindex = 0? \nnumber = \nsum? \n \nDisplay \n 4 \n \n \n \n \n \n \n \n(5) \n \n \n  \n \n5.4.2 \nOne of the players presented an alternative solution. The suggestion \nis that line 3 of the solution should read as follows: \n \n3.  Loop index from 1 to num  \n \nIn order to display the same results as in QUESTION 5.4.1, one \nother line in the pseudocode would need to be changed as well. \n \nIndicate the line number and the edited contents of this line to \nprovide the same output as the given solution.    \n \n(2) \n \nTOTAL SECTION E:  27 \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9530029296875,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.74176025390625,
+            35.191497802734375,
+            531.4380493164062,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "index = 0? ",
+          "bbox": [
+            300.0,
+            169.28399658203125,
+            362.58599853515625,
+            186.01199340820312
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "number = ",
+          "bbox": [
+            371.25,
+            141.53399658203125,
+            428.58001708984375,
+            158.26199340820312
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Information Technology/P2 \n17 \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \nSECTION F:  INTEGRATED SCENARIO \n  \n \nQUESTION 6 \n  \n \nThe school will host a website and be a part of a social network to allow for players to \nregister and to play games online.  \n \n \n \n6.1 \nOne of the players sent an e-mail with the following e-mail address to the \norganisers: \n \n \nschoolgaming@windermere.co.za \n \n \n \n \n6.1.1 \nState the domain name of the e-mail. \n \n(1) \n \n \n6.1.2 \nName the e-mail recipients below that will not be disclosed in the  \ne-mail to others. \n \n \n \n(1) \n \n \n \n \n \n \n6.1.3 \nWhat is the general name of malware that refers to the forging of an \ne-mail header, so that the e-mail appears to originate from a \ndifferent source?  \n \n(1) \n \n6.2 \nThe host school has a website with SSL where participants can register and \nmake the required payments.  \n \n \n \n \n \n \n \n6.2.1 \nExplain what SSL is.  \n \n(2) \n \n \n6.2.2 \nA digital certificate will be accessible to the browser to verify the \nwebsite from which the school wants to download the game. \n \nState TWO pieces of information that can be found on a digital \ncertificate. \n \n(2) \n \n6.3 \nThe games administrator wants to archive certain files on the server to free up \ndisk space.  \n \n \n \n \n6.3.1 \nExplain what is meant by archiving files. \n \n(2) \n \n \n \n \n \n \n6.3.2 \nWill more disk space be saved if archived files are moved from a \nphysical server to a virtual server? Motivate your answer.  \n \n(2) \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9530029296875,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.74176025390625,
+            35.191497802734375,
+            531.4380493164062,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "One of the players sent an e-mail with the following e-mail address to the ",
+          "bbox": [
+            102.0,
+            185.17799377441406,
+            520.0740356445312,
+            201.14999389648438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "State the domain name of the e-mail. ",
+          "bbox": [
+            151.5,
+            240.67799377441406,
+            350.58599853515625,
+            256.6499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Name the e-mail recipients below that will not be disclosed in the  ",
+          "bbox": [
+            151.5,
+            268.4280090332031,
+            522.3359985351562,
+            284.3999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "e-mail to others. ",
+          "bbox": [
+            151.5,
+            281.9280090332031,
+            239.60400390625,
+            297.8999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "e-mail header, so that the e-mail appears to originate from a ",
+          "bbox": [
+            151.5,
+            398.1780090332031,
+            519.2037353515625,
+            414.1499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "Information Technology/P2 \n18 \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n6.4 \nAt a previous gaming event gamers complained that too much bandwidth was \nused while streaming games.  \n \n \n \n \n6.4.1 \nFor the current gaming event gamers were informed that they can \nconfigure the settings on their computers to optimise game play.  \n \nExplain what can be done to save bandwidth while streaming. \n \n(1) \n \n \n6.4.2 \nThe gamers want to restrict the websites that can be accessed in \norder to reduce network traffic.  \n \nExplain how a firewall could be used for this purpose.  \n \n(2) \n \n \n6.4.3 \nWhy is it usually quicker to use BitTorrent protocol to download a file \nrather than downloading the file directly from a server?  \n \n(2) \n \n \n6.4.4 \nSomeone mentioned that BitTorrent protocol should be avoided as it \nis illegal to use.  \n \nIs this statement true? Motivate your answer.  \n \n(2) \n \n6.5 \nThe IT learners will make gamers aware of the NFC (near field \ncommunication) feature that is available on their tablets and other hand-held \ndevices. \n \n \n \n \n \n \n6.5.1 \nExplain what near field communication (NFC) means. \n (2) \n \n \n6.5.2 \nNFC originated from a communication standard that uses radio \nwaves. What is this communication standard called? \n \n(1) \n \n6.6 \nSeparate versions of some of the gaming software applications have been \ndeveloped to provide for different operating systems, such as Android and \nIOS. \n \n \n \n \n6.6.1 \nMotivate why the same application needs to be programmed \ndifferently for different operating systems.  \n \n(2) \n \n \n6.6.2 \nAn important feature of an operating system is backward \ncompatibility.  \n \nUse an example to explain the concept of backward compatibility.  \n \n(2) \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9530029296875,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.74176025390625,
+            35.191497802734375,
+            531.4380493164062,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "communication) feature that is available on their tablets and other hand-held ",
+          "bbox": [
+            102.0,
+            389.1780090332031,
+            520.0800170898438,
+            405.1499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "text": "Information Technology/P2 \n19 \nDBE/Feb.–Mar. 2017 \n \nNSC \nCopyright reserved \n \n \n6.7 \nDuring an interview with the author of one of the games, the response to a \nquestion on the features of a successful online game was as follows: \n \n'Scalability, fast response time, security and low cost to set up' \n \n \n \n \n6.7.1 \nWhy is scalability important when designing online games? \n (2) \n \n \n6.7.2 \nWhy will security be a challenge for a peer-to-peer network? \n (1) \n \n6.8 \n'The \"app-ification\" of the Web' has seen many well-known websites \ndeveloping apps that people can use to access the information on their \nwebsites. \n  \n \n \n6.8.1 \nBriefly explain what an app is.  \n \n(1) \n \n \n \n \n \n \n6.8.2 \nGive TWO reasons why gamers wanting to register for the gaming \nevent might prefer to use an app instead of the website. \n \n(2) \n \n6.9 \nOne of the gamers will use the headset in the illustration below. \n \n \n[Source: http://www.bestbuy.com/site/ \nvideo-games-accessories/gaming-headset] \n \n \n \n \n6.9.1 \nMany of these types of devices contain firmware. \n \nExplain what firmware is.  \n \n(2) \n \n \n6.9.2 \n(a) \nThe headset supports plug-ins. Explain what a plug-in is.  \n (1) \n \n \n \n \n  \n \n \n(b) \nHow does the fact that the headset supports plug-ins benefit \nthe gamer? \n \n(1) \n \n \n6.9.3 \nThese types of devices normally contain sensors. \n \nName TWO possible types of sensors found on gaming devices. \n \n(2) \n \n \n6.9.4 \nWhat is the field called when a computer system simulates human \ndecision-making and reacts on the basis of input gained from \nsensors? \n \n(1) \n \nTOTAL SECTION F: \nGRAND TOTAL: \n 38 \n150 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            175.9530029296875,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            435.74176025390625,
+            35.191497802734375,
+            531.4380493164062,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "Why will security be a challenge for a peer-to-peer network? ",
+          "bbox": [
+            151.5,
+            179.17799377441406,
+            472.08599853515625,
+            195.14999389648438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "'The \"app-ification\" of the Web' has seen many well-known websites ",
+          "bbox": [
+            102.0,
+            206.17799377441406,
+            520.0438842773438,
+            222.14999389648438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "[Source: http://www.bestbuy.com/site/ ",
+          "bbox": [
+            234.75,
+            479.1914978027344,
+            403.96051025390625,
+            492.16876220703125
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "video-games-accessories/gaming-headset] ",
+          "bbox": [
+            213.75,
+            491.1914978027344,
+            403.96051025390625,
+            504.16876220703125
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "The headset supports plug-ins. Explain what a ",
+          "bbox": [
+            180.0,
+            567.677978515625,
+            429.28790283203125,
+            583.6500244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "plug-in",
+          "bbox": [
+            429.75,
+            567.7739868164062,
+            466.4219970703125,
+            583.6500244140625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "How does the fact that the headset supports plug-ins benefit ",
+          "bbox": [
+            180.0,
+            594.677978515625,
+            520.0679321289062,
+            610.6500244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "decision-making and reacts on the basis of input gained from ",
+          "bbox": [
+            149.25,
+            701.177978515625,
+            519.9537963867188,
+            717.1500244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

@@ -1,0 +1,1199 @@
+{
+  "file": "information-technology\\grade-12\\2020\\2020_May-June_P2_MEMO_Eng_1.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Copyright reserved \n \nPlease turn over \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nSENIOR CERTIFICATE EXAMINATIONS \n \n \n \n \n \n \n \n \nMARKS:  150 \n \n \n \n \n \n \n \n \nThis memorandum consists of 13 pages. \n \n \nINFORMATION TECHNOLOGY P2 \n \n2016 \n \nMEMORANDUM \n \n",
+      "math_regions": []
+    },
+    {
+      "page": 3,
+      "text": "Information Technology/P2 \n2 \nDBE/2016 \n \nSCE – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nSECTION A:  SHORT QUESTIONS \n \nQUESTION 1 \n  \n \n1.1.1 \nB  \n (1) \n \n1.1.2 \nA  \n (1) \n \n1.1.3 \nC  \n (1) \n \n1.1.4 \nD  \n (1) \n \n1.1.5 \nA  \n (1) \n \n1.2.1 \nCookie  \n (1) \n \n1.2.2 \nPlug and Play /PnP \n (1) \n \n1.2.3 \nSpoofing /Phishing \n (1) \n \n1.2.4 \nSQL injection  \n (1) \n \n1.2.5 \nStreaming  \n (1) \n \n1.2.6 \nArtificial intelligence (AI) \n (1) \n \n1.2.7 \nMediated search  \n (1) \n \n1.2.8 \nDBMS – Database Management Software  \n (1) \n \n1.2.9 \nStatic website  \n (1) \n \n1.2.10 \nPeer-to-peer  \n (1) \n \nTOTAL SECTION A:  15 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1162109375,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/PnP ",
+          "bbox": [
+            188.63999938964844,
+            306.2879943847656,
+            217.89599609375,
+            322.2599792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/Phishing ",
+          "bbox": [
+            162.0,
+            333.88800048828125,
+            214.656005859375,
+            349.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Peer-to-peer ",
+          "bbox": [
+            101.76000213623047,
+            527.0879516601562,
+            172.53599548339844,
+            543.0599975585938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Information Technology/P2 \n3 \nDBE/2016 \n \nSCE – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nSECTION B:  SYSTEM TECHNOLOGIES  \n  \n \nQUESTION 2 \n  \n \n2.1 \n2.1.1(a) \nAny ONE  \nCache is a small amount of high speed memory where data and \ninstructions likely to be used next by the CPU, is stored \neliminating the need to fetch it from the slower RAM. \n \nConcepts: \n• \nSaving time in fetching of instructions \n• \nHigh speed memory \n \n(2) \n \n \n \n  \n \n2.1.1(b) \nCache memory is built in to/not removable  from the processor  \n (1) \n \n \n \n  \n \n2.1.1(c) \nAny TWO  \n• \nFaster at boot up time/faster access time \n• \nNo moving parts so less easily damaged/bigger life/lasts \nlonger/more reliable \n• \nUses less power \n• \nGenerates less heat \n• \nSmaller dimensions \n \n(2) \n \n \n \n  \n \n2.1.2(a) \nAny TWO  \n• Provides a user interface \n• I/O management (Input/output management) \n• Process management \n• Manages system memory \n• File management/Storage management \n• Security \n• Optimises efficiency/speed \n \n(2) \n \n \n \n  \n \n2.1.2(b)(i) \nAndroid: designed for mobile  devices or example of mobile \ndevices \n \n(1) \n \n \n \n  \n \n2.1.2(b)(ii) Unix: designed to be used mostly in a network  or server or \ndesktop environment (not mobile) \n \n(1) \n \n \n \n  \n \n2.1.2(c) \nRecently accessed web pages  are stored locally on the hard \ndrive  and are retrieved faster from cache the next time they are \naccessed rather than from the web server. \n \n(3) \n \n2.2 \n2.2.1 \nAny ONE  \n• Manage/Maintain/Control computer resources.  \n• Add more functionality for specific management tasks  \n \n(1) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1162109375,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Cache memory is built in to/not removable ",
+          "bbox": [
+            166.44000244140625,
+            266.5679626464844,
+            393.9360046386719,
+            282.5399475097656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Faster at boot up time/faster access time ",
+          "bbox": [
+            185.760009765625,
+            308.8080139160156,
+            405.9360046386719,
+            324.7799987792969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "No moving parts so less easily damaged/bigger life/lasts ",
+          "bbox": [
+            185.760009765625,
+            323.447998046875,
+            520.5360717773438,
+            339.41998291015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "longer/more reliable ",
+          "bbox": [
+            184.44000244140625,
+            337.12799072265625,
+            293.85601806640625,
+            353.0999755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " I/O management (Input/output management) ",
+          "bbox": [
+            171.9600067138672,
+            437.8079833984375,
+            425.2560119628906,
+            453.77996826171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " File management/Storage management ",
+          "bbox": [
+            171.9600372314453,
+            481.6080017089844,
+            399.2160339355469,
+            497.5799865722656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Optimises efficiency/speed ",
+          "bbox": [
+            171.9600067138672,
+            510.8879699707031,
+            330.57598876953125,
+            526.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Manage/Maintain/Control computer resources.  ",
+          "bbox": [
+            163.44000244140625,
+            691.1279296875,
+            429.4560546875,
+            707.0999755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Information Technology/P2 \n4 \nDBE/2016 \n \nSCE – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n \n2.2.2 \nAny ONE  \n• \nInternet filters \n• \nSpam blockers \n• \nPop-up blockers \n• \nAnti-spam programs \n• \nPhishing filters  \n• \nAny other acceptable filtering mechanism \n \n(1) \n \n \n \n  \n \n2.2.3 \nAny ONE explained aspect  \n• Programs often share files which are often spread over different \nfolders, making it impossible to manually find all the files. \n• If you delete one of these shared files, another program that \nwas using the file might no longer function correctly \n• \nThe registry also has to be 'notified' that a program no longer \nexists, because that program was associated with certain files \ntypes, etc. \n \n(2) \n \n \n  \n  \n \n2.2.4(a) \n• Backup: makes a copy  of current files and are used for \noperational recoveries/to use if file is lost or damaged  \n• Archiving: moving  less frequently used data/files to another \narea  \n \n(2) \n \n \n \n  \n \n2.2.4(b) \nLossy compression – some insignificant/undetectable portion  of \ndata is sacrificed/lost  when compression takes place. \n \n(2) \n \n2.3 \n2.3.1 \nVirtual memory  \nAlso accept: sector \n \n(1) \n \n \n2.3.2 \nWhen the RAM is full , the operating system  will move data / \ninstructions that are not being used to the hard disk  to free up \nspace in RAM \nConcepts: \n• \nReference to RAM being full/shortage \n• \nMake use of hard drive space \n• \nMemory allocations are split \n \n(3) \n \n2.4 \n \nAny TWO \nOSS: Access to source code \nOSS: Freedom to adapt and change code to own needs \nOSS: Access to community of users/support \n \n(2) \n \nTOTAL SECTION B:  26 \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1162109375,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Pop-up blockers ",
+          "bbox": [
+            181.4400177001953,
+            129.4080352783203,
+            271.5360107421875,
+            145.38003540039062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Anti-spam programs ",
+          "bbox": [
+            181.4400177001953,
+            144.0480499267578,
+            292.7760009765625,
+            160.02005004882812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "operational recoveries/to use if file is lost or damaged  ",
+          "bbox": [
+            175.9199981689453,
+            342.0479736328125,
+            466.0561218261719,
+            358.01995849609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " less frequently used data/files to another ",
+          "bbox": [
+            286.9200134277344,
+            356.68798828125,
+            519.9360961914062,
+            372.65997314453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "area  ",
+          "bbox": [
+            175.9199981689453,
+            370.48797607421875,
+            206.61599731445312,
+            386.4599609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Lossy compression – some insignificant/undetectable portion ",
+          "bbox": [
+            157.9199981689453,
+            398.0879821777344,
+            491.25616455078125,
+            414.0599670410156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "data is sacrificed/lost ",
+          "bbox": [
+            157.9199981689453,
+            411.88800048828125,
+            272.73602294921875,
+            427.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/ ",
+          "bbox": [
+            513.3599853515625,
+            480.7679748535156,
+            519.9359741210938,
+            496.7399597167969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Reference to RAM being full/shortage ",
+          "bbox": [
+            181.44000244140625,
+            536.8079833984375,
+            384.9360046386719,
+            552.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "OSS: Access to community of users/support ",
+          "bbox": [
+            101.76000213623047,
+            648.887939453125,
+            339.8160095214844,
+            664.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Information Technology/P2 \n5 \nDBE/2016 \n \nSCE – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nSECTION C: \nCOMMUNICATION AND NETWORK TECHNOLOGIES \n  \n \nQUESTION 3 \n  \n \n3.1 \nAny TWO  \n• High level of expertise needed to set it up \n• Need a high level of security \n• Malware can spread easily \n• If network develops a problem, no one can work \n• A central problem with server could lead to loss of connection to the \nnetwork/network resources. \n• Cost of hardware \n \n(2) \n \n3.2 \n3.2.1 \n switch/central connection point \n computers/nodes  \n connected separately to the switch \n \n2 Marks for a diagram without labels \n \n \n \n \n \n \n \n \n(3) \n \n \n \n  \n \n3.2.2 \nAny TWO  \n• Easy to troubleshoot \n• Easy to add new nodes \n• Can remove any computer that does not work without affecting \nnetwork/Stability \n• Easy to set up \n• Faster transmission of data to correct computer through a switch \n \n(2) \n \n \n \n \n \n3.3 \n3.3.1 \nAny ONE  \n• Cheap to install \n• Easy to install \n• Flexibility of cables \n• High bandwidth over short distances \n \n(1) \n \n \n \n  \n \n3.3.2 \nAny TWO  \nNot sensible because: \n• Expensive cabling \n• Need expert to install these cables \n• More suited to a backbone network \nOR \nSensible because \n• High bandwidth \n• Many users \n \n(2) \n \n \n \n  \nSwitch \nPC\nPC \nPC \nPC \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1162109375,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "network/network resources. ",
+          "bbox": [
+            119.76000213623047,
+            223.00794982910156,
+            269.8559875488281,
+            238.97994995117188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " switch/central connection point ",
+          "bbox": [
+            160.9199981689453,
+            265.2480163574219,
+            330.9360046386719,
+            281.2200012207031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " computers/nodes  ",
+          "bbox": [
+            160.9199981689453,
+            279.0480041503906,
+            262.89599609375,
+            295.0199890136719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "network/Stability ",
+          "bbox": [
+            169.44000244140625,
+            503.5680236816406,
+            260.135986328125,
+            519.5400390625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Information Technology/P2 \n6 \nDBE/2016 \n \nSCE – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n3.4 \n3.4.1 \nHTTPS  \n (1) \n \n \n \n  \n \n3.4.2 \nMaking voice/audio/video calls over the Internet/network \nOR \nProvides a variety of methods for establishing two-way multimedia \ncommunication over the Internet.  \n \n(1) \n \n3.5 \n3.5.1 \nVideo on Demand  \n (1) \n \n \n3.5.2 \nHotspot  \n (1) \n \n \n3.5.3 \nTo provide Internet access  \nOR \nInternet service provider \n \n(1) \n \n \n3.5.4 \nWi-Fi/Wireless connectivity  \n (1) \n \n \n3.5.5 \nAny ONE \n• Short range \n• Speed of transfer is slow \n• Reduced battery life \n \n(1) \n \n3.6 \n3.6.1 \nGPS  \n (1) \n \n \n3.6.2 \nAny ONE  \n• Marketing/Advertising when in close proximity to the venue \n• Tracking system in the event devices are stolen \n \n(1) \n \n \n \n  \n3.7 \n3.7.1 \nThe server will notify the device that a new message has arrived \nand automatically download  the message to the device \nOR \nE-mail is automatically downloaded to the device without the user \nhaving to check his e-mail \n \nConcepts: \n• Automatic download \n• Notification/no user action \n \n(2) \n \n \n \n  \n \n3.7.2 \nAny TWO  \n• Attachments can use up storage \n• Attachments are not automatically downloaded \n• Limited to the number of messages that can be stored on the \ndevice \n• May not have app to open attachments \n• Not easy to read certain documents because of size of screen \n \n(2) \n \nTOTAL SECTION C:  23 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1162109375,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Making voice/audio/video calls over the Internet/network",
+          "bbox": [
+            151.44000244140625,
+            114.5279769897461,
+            449.63995361328125,
+            130.49996948242188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Provides a variety of methods for establishing two-way multimedia ",
+          "bbox": [
+            151.44000244140625,
+            142.12794494628906,
+            519.5761108398438,
+            158.09994506835938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Wi-Fi/Wireless connectivity ",
+          "bbox": [
+            151.44000244140625,
+            293.9280090332031,
+            297.9360046386719,
+            309.8999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Marketing/Advertising when in close proximity to the venue ",
+          "bbox": [
+            156.9600067138672,
+            435.1679992675781,
+            484.89599609375,
+            451.1399841308594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "E-mail is automatically downloaded to the device without the user ",
+          "bbox": [
+            151.44000244140625,
+            518.8079833984375,
+            519.5762329101562,
+            534.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "having to check his e-mail ",
+          "bbox": [
+            151.44000244140625,
+            532.6079711914062,
+            292.7760009765625,
+            548.5800170898438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Notification/no user action ",
+          "bbox": [
+            156.9600067138672,
+            589.367919921875,
+            310.7760009765625,
+            605.3399658203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Information Technology/P2 \n7 \nDBE/2016 \n \nSCE – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nSECTION D:  DATA AND INFORMATION MANAGEMENT \n  \n \nQUESTION 4 \n  \n \n4.1 \n4.1.1 \nAny TWO  \n• Only 1 option can be selected at a time  \n• Only the valid/specific options are available \n• Saves time – no need to type  \n• Do not have to check spelling, uppercase, etc. \n \n(2) \n \n \n4.1.2 \nAny ONE  \n• Use a mask edit (Delphi) \n• Use 2 combo boxes – one for hours and one for minutes \n• Give an example of time format in the text box \n \n(1) \n \n \n \n  \n \n4.1.3 \n(1 mark for valid with correct example) (1 mark for correct with \ncorrect example)  \n \nValid – adhere to the specifications, e.g. hours must be in the \nrange of 0 to 24 \nCorrect – The data is within the specifications but incorrect based \non the specific information, e.g. instead of entering 10 which is the \ncorrect hour another incorrect but valid hour (e.g. 11) is entered. \nOr any other correct explanation \n \n(2) \n \n4.2 \n4.2.1 \nComputerNumber is the primary key in the tblComputers table  \nand must be placed in the tblUsers table as a foreign key.  The \nComputerNumber field in both tables can used to link the tables.  \nConcepts: \n• Table set up: third table or add field to current table \n• Correct fields connected: primary and foreign keys \n \n(2) \n \n \n \nNOTE: Ignore quote symbols in all SQL statements \n  \n \n \n \n  \n \n4.2.2(a) \nSELECT LogoutTime FROM tblUsers WHERE PaymentMethod = \n'Debit Card' ORDER BY LogoutTime \n \n SELECT LogoutTime \n FROM tblUsers \n WHERE PaymentMethod = 'Debit Card'/ LIKE ‘Debit%’ \n ORDER BY LogoutTime (ASC optional) \nCannot be in descending order (DESC) \n \n(4) \n \n \n4.2.2(b) \nUPDATE tblUsers SET PaymentMethod = 'Credit Card' WHERE \nUserIDNo = '7311017564076' \n \n UPDATE tblUsers \n SET PaymentMethod = 'Credit Card' \n WHERE UserIDNo = '7311017564076'  \n \n(3) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1162109375,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " Only the valid/specific options are available ",
+          "bbox": [
+            164.0399932861328,
+            169.9679718017578,
+            409.29595947265625,
+            185.93997192382812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "SELECT LogoutTime FROM tblUsers WHERE PaymentMethod = ",
+          "bbox": [
+            158.52000427246094,
+            557.447998046875,
+            519.5761108398438,
+            573.4200439453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " WHERE PaymentMethod = 'Debit Card'/ LIKE ‘Debit%’ ",
+          "bbox": [
+            168.00001525878906,
+            626.447998046875,
+            465.57598876953125,
+            642.4200439453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "UPDATE tblUsers SET PaymentMethod = 'Credit Card' WHERE ",
+          "bbox": [
+            158.52000427246094,
+            681.64794921875,
+            519.5759887695312,
+            697.6199951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "UserIDNo = '7311017564076' ",
+          "bbox": [
+            158.52000427246094,
+            695.4479370117188,
+            319.5360107421875,
+            711.4199829101562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " SET PaymentMethod = 'Credit Card' ",
+          "bbox": [
+            167.99998474121094,
+            736.7279663085938,
+            368.2559814453125,
+            752.7000122070312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " WHERE UserIDNo = '7311017564076'  ",
+          "bbox": [
+            168.0,
+            750.5279541015625,
+            383.6159973144531,
+            766.5
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Information Technology/P2 \n8 \nDBE/2016 \n \nSCE – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n \n \n \n \n \n4.2.2(c) \nSELECT Count(tblUsers.UserIDNo) AS CountCashIds \nFROM tblUsers \nWHERE PaymentMethod ='Cash'; \n \n SELECT Count(UserIDNo) \n AS CountCashIds \n FROM tblUsers \n WHERE PaymentMethod='Cash' \n \nNOTE: any field can be used to count the number of users \n \n(4) \n \n \n \n  \n \n4.2.2(d) \nSELECT * FROM tblUsers WHERE (LoginTime > '12:00') AND \n(LoginDate = #2016/02/25#) \n \n SELECT * FROM tblUsers \n WHERE (LoginTime >'12:00')  \n AND  \n (LoginDate = #2016/02/25#) \nAlso accept UserId as the field \n \n(4) \n \n4.3 \nAudit trail – records who makes changes  to the database and when the \nchanges were made  \n \n(2) \n \n4.4 \n4.4.1 \nAny TWO  \n• Using credit card or loyalty card when purchases are made \n• With the completions forms for competitions, etc. \n• Browsing the Internet/selecting webpages \n• When using e-tags \nOr any other correct answer \n \n(2) \n \n \n \n  \n \n4.4.2 \nData mining \n (1) \n \nTOTAL SECTION D:  27 \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1162109375,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "WHERE PaymentMethod ='Cash'; ",
+          "bbox": [
+            158.52001953125,
+            113.20796966552734,
+            343.5360107421875,
+            129.17996215820312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " WHERE PaymentMethod='Cash' ",
+          "bbox": [
+            168.0000457763672,
+            182.20790100097656,
+            349.5360412597656,
+            198.17990112304688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "SELECT * FROM tblUsers WHERE (LoginTime > '12:00') AND ",
+          "bbox": [
+            158.52000427246094,
+            237.40797424316406,
+            519.575927734375,
+            253.37997436523438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "(LoginDate = #2016/02/25#) ",
+          "bbox": [
+            158.52000427246094,
+            251.2079620361328,
+            311.6159973144531,
+            267.1799621582031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " SELECT * FROM tblUsers ",
+          "bbox": [
+            168.0,
+            278.6879577636719,
+            315.33599853515625,
+            294.6599426269531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " (LoginDate = #2016/02/25#) ",
+          "bbox": [
+            167.9999542236328,
+            320.0879211425781,
+            324.3359680175781,
+            336.0599060058594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Browsing the Internet/selecting webpages ",
+          "bbox": [
+            164.0399627685547,
+            442.2480163574219,
+            401.9759826660156,
+            458.2200012207031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " When using e-tags ",
+          "bbox": [
+            164.0399932861328,
+            456.76800537109375,
+            279.9360046386719,
+            472.739990234375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Information Technology/P2 \n9 \nDBE/2016 \n \nSCE – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nSECTION E:  SOLUTION DEVELOPMENT \n  \n \nQUESTION 5 \n  \n \n5.1 \n5.1.1 \nOnce  \n (2) \n \n \n \n  \n \n5.1.2 \nInfinite/Endless loop/Continuously/Never-ending   \n (2) \n \n \n \n  \n5.2 \n5.2.1 \nSpace is created in memory to keep the attributes of the specific \nobject   \nOR  \nThe constructor is used to create an instance of the object class \nOR \nInstantiation is the creation of a real instance or particular \nrealisation of an abstraction or template (such as a class) of an \nobject. \n \n(2) \n \n \n \n  \n \n5.2.2 \n(a) \nAccessor: to get access to private data/field/attribute \n \nvalues \n \n(b) \nMutator: allows field/attribute values to be changed  or set \n \n(1) \n \n(1) \n \n \n \n  \n \n5.2.3 \n get log in minutes \n get log out minutes \n get log in hour \n get log out hour \n calculate the number of hours \n calculate the number of minutes \n convert hours to minutes and add minutes \n multiply with 3 \n \nSolution1: \nloginMin copy the login minutes \nlogoutMin  copy the logout minutes \nloginHr  copy the login hour \nlogoutHr  copy the logout hour \ntotalMinLogin  loginHr*60 + loginMin \ntotalMinLogout  logoutHr * 60 + logoutMin \nnumberofMinutes  totalMinLogout – totalMinLogin \ncost  numberofMinutes x 3 \n \nSolution 2: \nloginMin copy the login minuteslogoutMin  copy the logout \nminutes \nloginHr  copy the login hour \nlogoutHr  copy the logout hour \n    numberof Minutes  (logoutHr – loginHr) *60+logoutMin – \n \nloginMin \ncost  numberofMinutes x 3 \n \nOr any other correct solution \n \n(8) \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1162109375,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Infinite/Endless loop/Continuously/Never-ending ",
+          "bbox": [
+            158.52000427246094,
+            168.40797424316406,
+            417.3360290527344,
+            184.37997436523438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Accessor: to get access to private data/field/attribute ",
+          "bbox": [
+            194.52000427246094,
+            320.0879821777344,
+            476.13592529296875,
+            336.0599670410156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Mutator: allows field/attribute values to be changed ",
+          "bbox": [
+            194.16000366210938,
+            361.48797607421875,
+            467.7359924316406,
+            377.4599609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " loginHr*60 + loginMin ",
+          "bbox": [
+            245.04002380371094,
+            582.2879028320312,
+            366.09600830078125,
+            598.2599487304688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " logoutHr * 60 + logoutMin ",
+          "bbox": [
+            252.47999572753906,
+            596.087890625,
+            394.7760009765625,
+            612.0599365234375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " (logoutHr – loginHr) *60+logoutMin – ",
+          "bbox": [
+            282.96002197265625,
+            720.2879638671875,
+            484.656005859375,
+            736.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Information Technology/P2 \n10 \nDBE/2016 \n \nSCE – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n5.3 \nFound \nIs Found \ntrue? \nrandomNum \nIs randomNum \n= number? \nCounter \nDisplay \n \nFalse \nNo/False \n \n \n \n \n \n \n \n5 \nNo \nxxxx \n \n \n \n \n40 \nYes \n \nxxxxx \n \n1mark first 2 columns initial values \n1 mark to indicate that counter and display will be undefined \n \nErrors \n1 mark initialise counter \n1 mark increment regardless of if statement \n \nCounter has not been initialised before the loop  \n \nIf Counter is set to 0 :  \n \nAdd 1 to Counter before it is displayed  \nOR \nChange the If-statement as follows: \n \nIf number = randomNum then \n  \n \nFound = true \n \nIncrement Counter  \nOR \nAlso including the increment in the else part of the if \nOR \nInitialise counter to 1 (2 marks) \n \n(4) \n \n5.4 \n0 1 0 0  \n0 1 1 1   \n \n(2) \n \nTOTAL SECTION E:  22 \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1062316894531,
+            35.17991638183594,
+            531.4719848632812,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "= number? ",
+          "bbox": [
+            304.55999755859375,
+            98.56126403808594,
+            364.14910888671875,
+            113.9510269165039
+          ],
+          "font": "Arial-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "No/False ",
+          "bbox": [
+            153.72000122070312,
+            111.8879623413086,
+            205.05599975585938,
+            127.8599624633789
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Change the If-statement as follows: ",
+          "bbox": [
+            101.760009765625,
+            320.3279113769531,
+            293.2560119628906,
+            336.2998962402344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "If number = randomNum then ",
+          "bbox": [
+            137.760009765625,
+            334.1278991699219,
+            298.176025390625,
+            350.0998840332031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Found = true ",
+          "bbox": [
+            173.76002502441406,
+            347.9278869628906,
+            245.4960174560547,
+            363.8998718261719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Information Technology/P2 \n11 \nDBE/2016 \n \nSCE – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nSECTION F:  INTEGRATED SCENARIO \n  \n \nQUESTION 6 \n  \n \n6.1 \n6.1.1 \nRadio waves /explanation of how the technology works \n (1) \n \n \n \n \n \n \n6.1.2 \nAny TWO  \n• Item can be tracked \n• Easy to do stock take/can scan tag \n• Don't have to be very close to read the tag \n• Can read more than 1 tag at a time \n• Can read hidden tags \n• Interact with data stored on the tag \n• Use tag to broadcast information (e.g. temperature) about the \nenvironment \nAny other valid example \n \n(2) \n \n6.2 \n6.2.1 \nSpecialised network software skills and knowledge are required to \nmanage the network.  \nAlso accept an example of specialised duties \nDo not accept: maintenance of the network \n \n(1) \n \n \n6.2.2 \nAny TWO  \n• Use a password with many characters \n• Include special characters \n• Do not use common words \n• Do not use your personal details \n• Uppercase and lowercase \n• Avoid patterns/repetitions \n \n(2) \n \n \n \n \n \n \n6.2.3 \nRemote desktop (or suitable example)  uses software to view the \nscreen of the server on the local computer and control the server \nremotely.  \nVPN (or suitable example)  is  a secure connection to the server \nvia the Internet  \n \n(4) \n \n \n \n \n \n \n6.2.4 \nAny ONE  \n• Install a firewall \n• Install anti-virus software \n• Keep anti-virus software up to date \nAny other correct answer \n \n(1) \n \n \n6.2.5 \nAny TWO  \n• Allocating user rights \n• Adding and removing users \n• Making backups \nAny other correct answer \n \nDo NOT accept: issuing passwords and avoiding virus attacks \n \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1062316894531,
+            35.17991638183594,
+            531.4719848632812,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/explanation of how the technology works ",
+          "bbox": [
+            232.9199981689453,
+            129.28797912597656,
+            455.7359924316406,
+            145.25997924804688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Easy to do stock take/can scan tag ",
+          "bbox": [
+            156.9600067138672,
+            183.7680206298828,
+            358.1759948730469,
+            199.74002075195312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Avoid patterns/repetitions ",
+          "bbox": [
+            156.9600067138672,
+            464.0879821777344,
+            308.2560119628906,
+            480.0599670410156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Install anti-virus software ",
+          "bbox": [
+            156.9600067138672,
+            599.0879516601562,
+            304.89605712890625,
+            615.0599975585938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Keep anti-virus software up to date ",
+          "bbox": [
+            156.9600067138672,
+            613.7279663085938,
+            357.6960144042969,
+            629.7000122070312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Information Technology/P2 \n12 \nDBE/2016 \n \nSCE – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n6.3 \n6.3.1 \nUnsolicited  junk/adverts/email sent to many recipients at once \nwith the intention of trying to convince the receiver to purchase a \nproduct or visit a website.  \n \n(2) \n \n \n6.3.2 \nAny TWO  \n• Do not give out personal information on web sites \n• Check that the web site is secure \n• Do not answer bogus e-mails \n \nor any other valid example \n \n(2) \n \n \n6.3.3 \nEncryption  \n (1) \n \n \n6.3.4 \nA \ndigital \ncertificate \nis \nused \nto \nauthenticate \nthe \nwebsite/ \nperson/organisation.  \n \n(1) \n \n \n6.3.5 \nAny TWO  \n• Check whether the author is reputable. \n• Check whether the site is reputable \n• Compare information on the topic on different web sites.  \n• Check the creation date – should not be out dated information. \n \n(2) \n \n \n6.3.6 \nDevices that connect to the Internet  and interact with each other \noften without human interaction/remotely accessible  \n \n(2) \n \n \n6.3.7 \nAny TWO  \n• Change the display setting to dim. \n• Switch off GPS \n• Switch off Bluetooth/Wi-Fi \n• Do not play videos on the device \n• Close unnecessary apps that are running in the background \nAny other correct answer \n \n(2) \n \n \n \n \n \n \n6.3.8 \nCollection of programs designed to gain administrator rights  to \ntake control of the computer at the most basic level \n \n(2) \n \n6.4 \n6.4.1 \nPeer-to-peer protocol/Internet  \n (1) \n \n \n \n \n \n \n6.4.2 \nAny ONE  \n• IP address is open to other users/security of your computer is \ncompromised \n• Downloaded content may be pirated/illegal \n• Up-bandwidth can be used up/Make Internet connection very \nslow due to use of bandwidth \n \n(1) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1062316894531,
+            35.17991638183594,
+            531.4719848632812,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " junk/adverts/email sent to many recipients ",
+          "bbox": [
+            224.8800048828125,
+            80.9280014038086,
+            463.8960876464844,
+            96.9000015258789
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Do not answer bogus e-mails ",
+          "bbox": [
+            156.9600067138672,
+            177.7680206298828,
+            328.1759948730469,
+            193.74002075195312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "website/ ",
+          "bbox": [
+            472.44000244140625,
+            258.1679992675781,
+            519.5759887695312,
+            274.1399841308594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "person/organisation. ",
+          "bbox": [
+            151.44000244140625,
+            271.9679870605469,
+            263.61602783203125,
+            287.9399719238281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "often without human interaction/remotely accessible ",
+          "bbox": [
+            151.44000244140625,
+            394.8479919433594,
+            430.2959899902344,
+            410.8199768066406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Switch off Bluetooth/Wi-Fi ",
+          "bbox": [
+            156.96002197265625,
+            463.968017578125,
+            310.1759948730469,
+            479.94000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Peer-to-peer protocol/Internet",
+          "bbox": [
+            151.44000244140625,
+            571.367919921875,
+            308.97601318359375,
+            587.3399658203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " IP address is open to other users/security of your computer is ",
+          "bbox": [
+            156.9600067138672,
+            611.2079467773438,
+            519.93603515625,
+            627.1799926757812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Downloaded content may be pirated/illegal ",
+          "bbox": [
+            156.9600372314453,
+            639.64794921875,
+            398.97601318359375,
+            655.6199951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Up-bandwidth can be used up/Make Internet connection very ",
+          "bbox": [
+            156.9600067138672,
+            654.2879638671875,
+            519.9361572265625,
+            670.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Information Technology/P2 \n13 \nDBE/2016 \n \nSCE – Memorandum \nCopyright reserved \n \n \n \n \n6.5 \n6.5.1 \nAny TWO  \n• Attachments/files can sometimes be too large to e-mail \nAlso accept any advantage of file-sharing such as:  \n• Collaboration \n• Simultaneous editing of documents is possible \n• Files are always the latest version \n• Accessibility from anywhere \n \n(2) \n \n \n6.5.2 \nFile syncing service: \n• All changes to the files are copied to the cloud service \nautomatically  \n• Have access to all files even if offline   \n• Have access anywhere, anytime to latest version  \n \n(3) \n \n6.6 \nAny THREE   \n• Easy to navigate interface/smaller screen \n• Managing Internet data use \n• Less memory \n• Less storage \n• Less processing capability \n• Dedicated purpose/specifically designed for an organisation \n• Can make use of additional sensors \n \n(3) \n \nTOTAL SECTION E: \nGRAND TOTAL: \n 37 \n150 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1062316894531,
+            35.17991638183594,
+            531.4719848632812,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " Attachments/files can sometimes be too large to e-mail ",
+          "bbox": [
+            156.9600067138672,
+            95.56795501708984,
+            464.2559814453125,
+            111.53995513916016
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Also accept any advantage of file-sharing such as:  ",
+          "bbox": [
+            151.43997192382812,
+            109.3679428100586,
+            425.615966796875,
+            125.3399429321289
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Easy to navigate interface/smaller screen ",
+          "bbox": [
+            107.27999877929688,
+            290.6879577636719,
+            342.5760192871094,
+            306.6599426269531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Dedicated purpose/specifically designed for an organisation ",
+          "bbox": [
+            107.2800064086914,
+            363.64801025390625,
+            440.0159912109375,
+            379.6199951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

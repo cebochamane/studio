@@ -59,3 +59,13 @@ logs/
 data/
 models/
 checkpoints/
+
+# API Keys and Config
+config.py
+.env
+*.env
+.env.local
+my_podcast.*
+podcast_*.json
+podcast_*.md
+example_podcast.*

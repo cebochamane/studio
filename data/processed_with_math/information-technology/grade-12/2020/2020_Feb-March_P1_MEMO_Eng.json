@@ -1,0 +1,5058 @@
+{
+  "file": "information-technology\\grade-12\\2020\\2020_Feb-March_P1_MEMO_Eng.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Copyright reserved \n \nPlease turn over \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nMARKS:  150 \n \n \n \n \n \n \n \n \nThis memorandum consists of 29 pages. \n \n \n \nINFORMATION TECHNOLOGY P1 \n \nFEBRUARY/MARCH 2017  \n \nMEMORANDUM \nNATIONAL \nSENIOR CERTIFICATE \nGRADE12 \n",
+      "math_regions": [
+        {
+          "text": "FEBRUARY/MARCH 2017  ",
+          "bbox": [
+            210.84132385253906,
+            445.9030456542969,
+            387.4223937988281,
+            465.4748229980469
+          ],
+          "font": "Arial-BoldMT",
+          "size": 14.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Information Technology/P1 \n2 \nDBE/Feb.–Mar. 2017  \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nGENERAL INFORMATION: \n  \n \n  \n• These marking guidelines are to be used as the basis for the marking session. \nThey were prepared for use by markers. All markers are required to attend a \nrigorous standardisation meeting to ensure that the guidelines are consistently \ninterpreted and applied in the marking of candidates' work. \n  \n \n  \n• Note that learners who provide an alternate correct solution to that given as \nexample of a solution in the marking guidelines will be given full credit for the \nrelevant solution, unless the specific instructions in the paper were not followed \nor the requirements of the question were not met. \n  \n \n  \n• Annexures A, B and C (pages 3–9) include the marking grid for each question \nfor using either one of the two programming languages.  \n  \n \n  \n• Annexures D, E and F (pages 10–17) contain examples of solutions for Java \nfor QUESTION 1 to QUESTION 3 in programming code. \n  \n \n  \n• Annexures G, H and I (pages 18–29) contain examples of solutions for Delphi \nfor QUESTION 1 to QUESTION 3 in programming code. \n  \n \n  \n• Copies of Annexures A, B and C (pages 3-9) should be made for each learner \nand completed during the marking session. \n  \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017  ",
+          "bbox": [
+            441.9515075683594,
+            35.22023010253906,
+            541.4320068359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " (pages 3-9) should be made for each learner ",
+          "bbox": [
+            272.2799987792969,
+            380.2079772949219,
+            519.5761108398438,
+            396.1799621582031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Information Technology/P1 \n3 \nDBE/Feb.–Mar. 2017  \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nANNEXURE A:  \n \nSECTION A: \n \nQUESTION 1: MARKING GRID- GENERAL PROGRAMMING SKILLS \n \nCENTRE NUMBER:  \nEXAMINATION NUMBER:  \nQUESTION \nDESCRIPTION \nMAX. \nMARKS \nLEARNER'S \nMARKS \n \nA learner must be penalised only once if the same error is \nrepeated. \n \n \n1.1 \nButton - [Question 1_1] \n \nExtract name and surname from textbox \nCheck if space is included in name surname string \nIf no space included \n   Display message indicating no space included  \n \nExtract ID number \nIf ID number textbox is empty \n \nDisplay message indicating the textbox is empty \nIf ID number string does not consist of 13 digits \n \nDisplay message indicating 13 digits was not entered \n \nIf nameSurname string includes a space AND ID number is \nnot empty AND ID number has 13 digits   \n \n(Both conditions tested with AND) \n \nSet Welcome message to visible \n14 \n \n1.2  \nButtons with Icons showing type of Loyalty card \n \nButton Discount: \n \nSet global value to DI  \n \nChange Discount heading to bold  and Charity heading to \nnot bold  \nButton Charity: \n \nSet global value to CH  \n \nChange Charity heading to bold  and Discount heading to \nnot bold  \n \nNOTE: One mark for an attempt to bold the text on button \n            One mark for an attempt to remove bold from the text \n            on button \n6 \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017  ",
+          "bbox": [
+            441.9515075683594,
+            35.22023010253906,
+            541.4320068359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION 1: MARKING GRID- GENERAL PROGRAMMING SKILLS ",
+          "bbox": [
+            53.8800048828125,
+            140.6639404296875,
+            437.3760070800781,
+            157.39193725585938
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Button - [Question 1_1] ",
+          "bbox": [
+            115.91999816894531,
+            252.50396728515625,
+            251.9759979248047,
+            269.2319641113281
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Information Technology/P1 \n4 \nDBE/Feb.–Mar. 2017  \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n1.3 \nButton - [Question 1_3] \n \nExtract purchase amount  from text box and convert to real \nvalue  \nUse type of card code to test (Case/Switch or If): \n \nIf 'DI'  \n \n \nCalculate discount at 1.5%  of amount  \n \nCompile message  amount displayed as currency  \nwith 2 decimal places  \n \nIf 'CH'  \n \n \nCalculate number of R100's * 3  \n \n \nMaking provision for part of R100  \n \n \nCompile message including the amount \nDisplay message in text box  \n15 \n \n1.4 \nButton - [Question 1_4] \nPart 1: \nAssign a default character P to variable  \nIf Business card checked  then assign B to variable  \nExtract first 3 digits from ID number and add to content of  \n \n \n \n \n \n \n \nvariable  \n \nPart 2: \nExtract the last digit of the ID number  \nConvert to integer  \nFind the character at the integer position in given string   \nJoin the character to digit  \n \nDisplay compiles strings in text boxes: \n \nPart 1  \n \nPart 2  \n \nPart 3 (DI/CH)  \n13 \n \n \nTOTAL: \n48 \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017  ",
+          "bbox": [
+            441.9614562988281,
+            35.22023010253906,
+            541.4419555664062,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Button - [Question 1_3] ",
+          "bbox": [
+            115.91999816894531,
+            86.4239501953125,
+            251.9759979248047,
+            103.1519546508789
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Use type of card code to test (Case/Switch or If): ",
+          "bbox": [
+            115.9200210571289,
+            141.76795959472656,
+            377.3759765625,
+            157.73995971679688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " * 3 ",
+          "bbox": [
+            324.35986328125,
+            224.56788635253906,
+            345.6958923339844,
+            240.53988647460938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Button - [Question 1_4] ",
+          "bbox": [
+            115.91999816894531,
+            280.7039794921875,
+            251.9759979248047,
+            297.4319763183594
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Part 3 (DI/CH) ",
+          "bbox": [
+            151.9199981689453,
+            501.6479797363281,
+            231.33599853515625,
+            517.6199951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Information Technology/P1 \n5 \nDBE/Feb.–Mar. 2017  \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nANNEXURE B:  \n \nSECTION B \n \nQUESTION 2: MARKING GRID - OBJECT-ORIENTED PROGRAMMING \n \nCENTRE NUMBER:  \nEXAMINATION NUMBER:  \nQUESTION \nDESCRIPTION \nMAX. \nMARKS \nLEARNER'S \nMARKS \n2.1.1 \nConstructor: \n \nDefinition with three correct parameters  and correct data \ntypes \nAssign parameter values to card number, cellphone number \nand loyalty points  \nInitialise number of visits to 0  \nInitialise healthLevel attribute to S  \n5 \n \n2.1.2 \nMutator method: \n \nsetNumVisits method with parameter no return  \n2 \n \n2.1.3 \nincreaseLoyaltyPoints method: \n \nMethod definition receiving total amount as parameter as real \nvalue \nDetermine loyalty points earned: \nChange total to integer (without rounding  – full rands)  \n \nDivide by 4 \nAdd calculated points to loyalty points attribute \n5 \n \n2.1.4 \nupdateHealthLevel method: \n \nMethod definition receiving health amount and total amount \nas parameters \nCalculate percentage  \nIf percentage is less than 10 \n \nAssign 'S' to healthLevel-attribute  \nIf percentage is 10 or more and less than 40 \n \nAssign 'G' to healthLevel-attribute  \nIf percentage is 40 or more \n \nAssign 'P'' to healthLevel-attribute  \n7 \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017  ",
+          "bbox": [
+            441.9614562988281,
+            35.22023010253906,
+            541.4419555664062,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION 2: MARKING GRID - OBJECT-ORIENTED PROGRAMMING ",
+          "bbox": [
+            53.8800048828125,
+            140.66387939453125,
+            450.57598876953125,
+            157.39187622070312
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": " to healthLevel-attribute ",
+          "bbox": [
+            186.47999572753906,
+            572.8079833984375,
+            315.3360290527344,
+            588.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " to healthLevel-attribute ",
+          "bbox": [
+            187.79998779296875,
+            600.5279541015625,
+            316.656005859375,
+            616.5
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "' to healthLevel-attribute ",
+          "bbox": [
+            186.47999572753906,
+            628.1279296875,
+            317.61602783203125,
+            644.0999755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Information Technology/P1 \n6 \nDBE/Feb.–Mar. 2017  \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n2.1.5 \nisCorrect method: (Method definition provided) \n \nLoop through the digits in the ID number   \n \nremove the 0 digits  from the string \nInitialise variable for sum \nIf even number of digits left in string  \n \nLoop correct number of times  \n \n \nAdd values with 2 digits to sum variable from left hand \n \nside of string  \nIf odd number of digits left in string  \n \nAdd first left hand side digit from string as a one digit \nvalue to sum \n \nLoop correct number of times  \n \n \nAdd two-digits values to sum variable  \nIf sum is equal to access code parameter  \n \nreturn true \nelse  \n \nreturn false \n13 \n \n2.1.6 \nidentifyStarShopper method: \n \nEmpty string variable  - if not Star shopper  \nIf (loyalty points > 2000  AND number of visits > 10) OR  \n(healthLevel is 'P')  \n \nSet variable to string 'STAR shopper' \nReturn string variable \n6 \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017  ",
+          "bbox": [
+            441.9614562988281,
+            35.22023010253906,
+            541.4419555664062,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Add two-digits values to sum variable ",
+          "bbox": [
+            152.87997436523438,
+            265.9678649902344,
+            354.45611572265625,
+            281.9398498535156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Empty string variable  - if not Star shopper ",
+          "bbox": [
+            116.87999725341797,
+            363.5279846191406,
+            344.4959716796875,
+            379.4999694824219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Information Technology/P1 \n7 \nDBE/Feb.–Mar. 2017  \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nQUESTION 2: MARKING GRID – continued \n \n2.2.1 \nButton – [2.2.1 – Check access code] \nExtract the card number from the combo box \nExtract cellphone number from label  \nExtract access code from text box  \nExtract loyalty points from label and convert to integer \nInstantiate object   \n \nsending correct arguments in correct order \n(6) \n \nIf access code is correct \nTest if access code is correct  using isCorrect method   \nRead text file and process data  \n{Delphi:  AssignFile, Reset and CloseFile  \nJava:  Create object to read from file}   \nInitialise variables for counters and sum  \nLoop through file  \n \nRead card number  \n \nRead total amount spent and convert to double data type \n \n \nRead health amount spent and convert to double  \n \nTest if it is correct card number  \n \n \nAdd total amount to sumTotal  \n \n \nAdd health amount to sumHealth  \n \n \nIncrement counter  \n \n \nCall setVisits method  \n \n \nCall increaseLoyaltyPoints method – \n \n \n \nsend sumTotal as argument   \n \n \nCall updateHealthLevel method –  \n \n \n \n send sumTotal and sumHealth as arguments  \nend loop \nEnable button for Q2.2.2  \n \nIf access code is NOT correct \nDisplay message indicating that access code was incorrect  \nClear the access code text box   \n \n \n(18) \n \n24 \n \n2.2.2 \nButton – [2.2.2 - Display card holder details] \n \nDisplay object details using toString  in the output area  \nDisplay shopper status using identifyStarShopper method  \n3 \n \n \nTOTAL: \n65 \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017  ",
+          "bbox": [
+            441.9614562988281,
+            35.22023010253906,
+            541.4419555664062,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Button – [2.2.2 - Display card holder details] ",
+          "bbox": [
+            116.87999725341797,
+            597.5039672851562,
+            370.2959899902344,
+            614.2319946289062
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": " in the output area ",
+          "bbox": [
+            319.20001220703125,
+            622.9679565429688,
+            419.2561340332031,
+            638.9400024414062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Information Technology/P1 \n8 \nDBE/Feb.–Mar. 2017  \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nANNEXURE C:  \n \nSECTION C \n \nQUESTION 3: MARKING GRID – PROBLEM SOLVING \n \nCENTRE NUMBER:  \nEXAMINATION NUMBER:  \nQUESTION \nDESCRIPTION \nMAX. \nMARKS \nLEARNER'S \nMARKS \n3.1 \nButton [3.1 – Display layout] \nOuter loop for rows  \n \nInner loop for columns  \n \n \nDisplay symbol from two dimensional array   \n \n \nIn row  and in column  \n5 \n \n3.2 \nCombo box – Select Restaurants \nExtract shop as character  from combo box  \nInitialise variables for position (row and column ) \nLoop through the rows  \n \nIf the shop is within characters A-E (to the left) \n \n \nSet col for shop to 0 (first column)  \n \n \nSet col for friend to 1 (second column)  \n \nIf the shop is within characters F-J (to the right)  \n \n \nSet col for shop to last col of arrMall  \n \n \nSet col for friend to one less than col for shop  \n \nTest if character at current position in array  equals \n \nselected shop's character  \n \n \nReplace X with #  \n \n \nUpdate display  \nEnd loop \n13 \n \n3.3 \nButton [3.3 - Locate nearest friend(s)] \nInitialise nearest distance to a large value \nOuter loop for rows  \n \nInner loop for columns/if for right hand side  \n \n \nIf character at position is #  \n \n \n \nDetermine difference in row positions  as  \n \n \n \npositive value  \n \n \n \nDetermine difference in column positions  as \n \n \n \npositive value  \n \n \n \nCalculate newDistance  \n \n \n \nIf friend is in A-E or  display shop name   \n \n \n \nIf friend is in F-J  display shop name   \n \n \n \nIf newDistance < = nearest distance  \n \n \n \n \nAdd shop name to output message  \n  \n \n \n \nReplace nearest with newDistance   \n \n \n \n \nDisplayshop name  and distance * 4.5  \n \nDisplay output message indicating nearest friends  \n19 \n \n \nTOTAL: \n37 \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017  ",
+          "bbox": [
+            441.9614562988281,
+            35.22023010253906,
+            541.4419555664062,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "If the shop is within characters A-E (to the left)",
+          "bbox": [
+            143.75997924804688,
+            346.8479309082031,
+            389.1958312988281,
+            362.8199157714844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "If the shop is within characters F-J (to the right) ",
+          "bbox": [
+            143.7599334716797,
+            388.2478942871094,
+            397.2958984375,
+            404.2198791503906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Button [3.3 - Locate nearest friend(s)] ",
+          "bbox": [
+            123.0,
+            499.583984375,
+            339.69598388671875,
+            516.31201171875
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Inner loop for columns/if for right hand side ",
+          "bbox": [
+            143.75999450683594,
+            541.1279296875,
+            374.61614990234375,
+            557.0999755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "If friend is in A-E or  display shop name ",
+          "bbox": [
+            179.7598876953125,
+            637.7279052734375,
+            392.015869140625,
+            653.699951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "If friend is in F-J ",
+          "bbox": [
+            179.75987243652344,
+            651.5279541015625,
+            268.5358581542969,
+            667.5
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "If newDistance < = nearest distance ",
+          "bbox": [
+            179.75978088378906,
+            665.2078857421875,
+            374.0158386230469,
+            681.179931640625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " and distance * 4.5 ",
+          "bbox": [
+            306.5997619628906,
+            706.60791015625,
+            409.29583740234375,
+            722.5799560546875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Information Technology/P1 \n9 \nDBE/Feb.–Mar. 2017  \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nSUMMARY OF LEARNER'S MARKS: \n \nCENTRE NUMBER:  \nEXAMINATION NUMBER:  \n \nSECTION A \nSECTION B \nSECTION C \n \n \nQUESTION 1 \nQUESTION 2 \nQUESTION 3 \nGRAND \nTOTAL \nMAX. MARKS \n48 \n65 \n37 \n150 \nLEARNER'S MARKS \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017  ",
+          "bbox": [
+            441.9614562988281,
+            35.22023010253906,
+            541.4419555664062,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Information Technology/P1 \n10 \nDBE/Feb.–Mar. 2017  \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nANNEXURE D: SOLUTION FOR QUESTION 1: JAVA \n \n// Code provided \n    String typeCard = \"\";     \n    String characters = \"!@#$%]&*^~\"; \n \n//*************************************************************** \n// Question 1.1 \n// *************************************************************** \nprivate void btnQ1_1ActionPerformed(java.awt.event.ActionEvent evt)  \n{                                         \n  String nameSurname = txfNameSurname.getText();   \n  String idNum = txfIDNumber.getText();   \n  boolean nSpace = nameSurname.contains(\" \");   \n  boolean noId = idNum.length() == 0; \n  boolean idLen = idNum.length() != 13;   \n  if (!nSpace) {   \n      JOptionPane.showMessageDialog(rootPane, \"The name-surname field  \n        does not contain a space.\");  \n  } \n  if (noId) {   \n      JOptionPane.showMessageDialog(rootPane, \"An ID number must be  \n        entered.\");   \n  } \n  else \n    if (idLen) {   \n        JOptionPane.showMessageDialog(rootPane, \"The ID number does not  \n           consist of 13 digits.\");   \n    } \n  if (nSpace && !idLen && !noId) {   \n      lblWelcomeMessage.setVisible(true);   \n  }} \n// *************************************************************** \n// Question 1.2 \n// *************************************************************** \nprivate void btn1_2DiscountActionPerformed  \n(java.awt.event.ActionEvent evt)  \n{            \n        typeCard = \"DI\";         \n        lblDiscount.setFont(new java.awt.Font(\"Tahoma\", 1, 12)); \n        lblCharity.setFont(new java.awt.Font(\"Tahoma\", 0, 12));  \n    }                                               \n \n    private void btn1_2CharityActionPerformed  \n(java.awt.event.ActionEvent evt) {                           \n        typeCard = \"CH\";   \n        lblCharity.setFont(new java.awt.Font(\"Tahoma\", 1, 12)); \n        lblDiscount.setFont(new java.awt.Font(\"Tahoma\", 0, 12));  \n    }  \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017  ",
+          "bbox": [
+            441.9614562988281,
+            35.22023010253906,
+            541.4419555664062,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "// Code provided ",
+          "bbox": [
+            53.880001068115234,
+            112.32813262939453,
+            166.1346893310547,
+            131.107177734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    String typeCard = \"\";     ",
+          "bbox": [
+            53.880001068115234,
+            124.69293975830078,
+            251.95956420898438,
+            143.47198486328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    String characters = \"!@#$%]&*^~\"; ",
+          "bbox": [
+            53.880001068115234,
+            137.1681671142578,
+            304.77496337890625,
+            155.94720458984375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//*************************************************************** ",
+          "bbox": [
+            53.880001068115234,
+            162.1186065673828,
+            489.62896728515625,
+            180.89764404296875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 1.1 ",
+          "bbox": [
+            53.880001068115234,
+            174.5938262939453,
+            159.53277587890625,
+            193.37286376953125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.880001068115234,
+            187.0690460205078,
+            496.23089599609375,
+            205.84808349609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  String nameSurname = txfNameSurname.getText();   ",
+          "bbox": [
+            53.880001068115234,
+            224.38429260253906,
+            390.60003662109375,
+            243.163330078125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  String idNum = txfIDNumber.getText();   ",
+          "bbox": [
+            53.880001068115234,
+            236.85951232910156,
+            331.18267822265625,
+            255.6385498046875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  boolean nSpace = nameSurname.contains(\" \");   ",
+          "bbox": [
+            53.880001068115234,
+            249.33473205566406,
+            370.79425048828125,
+            268.11376953125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  boolean noId = idNum.length() == 0; ",
+          "bbox": [
+            53.880001068115234,
+            261.8099365234375,
+            304.77496337890625,
+            280.5889892578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  boolean idLen = idNum.length() != 13;   ",
+          "bbox": [
+            53.880001068115234,
+            274.28515625,
+            331.11651611328125,
+            293.064208984375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      JOptionPane.showMessageDialog(rootPane, \"The name-surname field  ",
+          "bbox": [
+            53.8800048828125,
+            299.12518310546875,
+            522.5281372070312,
+            317.90423583984375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.880008697509766,
+            486.03228759765625,
+            496.2309265136719,
+            504.81134033203125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 1.2 ",
+          "bbox": [
+            53.880008697509766,
+            498.5074768066406,
+            159.5327911376953,
+            517.2864990234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.880008697509766,
+            510.982666015625,
+            496.2309265136719,
+            529.76171875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        typeCard = \"DI\";         ",
+          "bbox": [
+            53.89106750488281,
+            560.7730712890625,
+            271.7763977050781,
+            579.5521240234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        typeCard = \"CH\";   ",
+          "bbox": [
+            53.880001068115234,
+            648.1281127929688,
+            232.15382385253906,
+            666.9071655273438
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Information Technology/P1 \n11 \nDBE/Feb.–Mar. 2017  \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n// *************************************************************** \n// Question 1.3 \n// *************************************************************** \nprivate void btnQ1_3ActionPerformed(java.awt.event.ActionEvent evt) {              \n  double amount = Double.parseDouble(txfAmount.getText()); \n  String message = \"\"; \n  switch (typeCard) { \n     case \"DI\": \n           double discount = amount * 0.015; \n           message = \"1.5% discount on your purchase amount is \" +  \n                   String.format(\"R %.2f\", discount) + \".\"; \n           break; \n     case \"CH\": \n           double contribution = Math.ceil(amount / 100.0) * 3; \n           message = \"An amount of \" + String.format(\"R %.2f\",  \n                   contribution) + \" will be donated to charity.\"; \n           break; \n    } \n   txfQ1_3.setText(message);    }                                       \n} \n \n// *************************************************************** \n// Question 1.4 \n// *************************************************************** \nprivate void btnQ1_4ActionPerformed(java.awt.event.ActionEvent evt) { \n    String bCard = \"P\"; \n   if (chkBusiness.isSelected())     { \n     bCard = \"B\"; \n   } \n   String part1 = bCard + txfIDNumber.getText().substring(0,3); \n   char digit = txfIDNumber.getText().charAt(12);   \n   int pos = Integer.parseInt(digit + \"\");   \n   String part2 = digit + \"\" + characters.charAt(pos) + \"\";   \n \n   txfCode1.setText(part1 + \"\");   \n   txfCode2.setText(part2 + \"\");   \n   txfCode3.setText(typeCard);   \n} \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017  ",
+          "bbox": [
+            441.9614562988281,
+            35.22023010253906,
+            541.4419555664062,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.880001068115234,
+            81.96814727783203,
+            496.2198791503906,
+            100.7471923828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 1.3 ",
+          "bbox": [
+            53.880001068115234,
+            94.44336700439453,
+            159.53277587890625,
+            113.222412109375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.880001068115234,
+            106.91858673095703,
+            496.23089599609375,
+            125.6976318359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  double amount = Double.parseDouble(txfAmount.getText()); ",
+          "bbox": [
+            53.880001068115234,
+            131.8881378173828,
+            443.41546630859375,
+            150.66717529296875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  String message = \"\"; ",
+          "bbox": [
+            53.880001068115234,
+            144.3633575439453,
+            205.7461700439453,
+            163.14239501953125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "           double discount = amount * 0.015; ",
+          "bbox": [
+            53.880001068115234,
+            181.67860412597656,
+            350.98846435546875,
+            200.4576416015625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "           message = \"1.5% discount on your purchase amount is \" +  ",
+          "bbox": [
+            53.880001068115234,
+            194.15382385253906,
+            502.83282470703125,
+            212.932861328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "                   String.format(\"R %.2f\", discount) + \".\"; ",
+          "bbox": [
+            53.880001068115234,
+            206.62904357910156,
+            450.01739501953125,
+            225.4080810546875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "           double contribution = Math.ceil(amount / 100.0) * 3; ",
+          "bbox": [
+            53.880001068115234,
+            243.9442901611328,
+            476.42510986328125,
+            262.72332763671875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "           message = \"An amount of \" + String.format(\"R %.2f\",  ",
+          "bbox": [
+            53.880001068115234,
+            256.41949462890625,
+            476.42510986328125,
+            275.19854736328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "                   contribution) + \" will be donated to charity.\"; ",
+          "bbox": [
+            53.880001068115234,
+            268.89471435546875,
+            496.23089599609375,
+            287.67376708984375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.8800048828125,
+            343.63555908203125,
+            496.2309265136719,
+            362.41461181640625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 1.4 ",
+          "bbox": [
+            53.8800048828125,
+            356.1107482910156,
+            159.4996795654297,
+            374.8898010253906
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.8800048828125,
+            368.5859375,
+            496.2309265136719,
+            387.364990234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    String bCard = \"P\"; ",
+          "bbox": [
+            53.8800048828125,
+            393.4259338378906,
+            212.3480987548828,
+            412.2049865722656
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "     bCard = \"B\"; ",
+          "bbox": [
+            53.8800048828125,
+            418.3763122558594,
+            172.7366180419922,
+            437.1553649902344
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "   String part1 = bCard + txfIDNumber.getText().substring(0,3); ",
+          "bbox": [
+            53.880001068115234,
+            443.3266906738281,
+            476.42510986328125,
+            462.1057434082031
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "   char digit = txfIDNumber.getText().charAt(12);   ",
+          "bbox": [
+            53.880001068115234,
+            455.8018798828125,
+            397.20196533203125,
+            474.5809326171875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "   int pos = Integer.parseInt(digit + \"\");   ",
+          "bbox": [
+            53.880001068115234,
+            468.16668701171875,
+            350.98846435546875,
+            486.94573974609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "   String part2 = digit + \"\" + characters.charAt(pos) + \"\";   ",
+          "bbox": [
+            53.880001068115234,
+            480.6418762207031,
+            463.22125244140625,
+            499.4209289550781
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "   txfCode1.setText(part1 + \"\");   ",
+          "bbox": [
+            53.880001068115234,
+            505.59228515625,
+            284.96917724609375,
+            524.371337890625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "   txfCode2.setText(part2 + \"\");   ",
+          "bbox": [
+            53.880001068115234,
+            518.0674438476562,
+            284.96917724609375,
+            536.8464965820312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Information Technology/P1 \n12 \nDBE/Feb.–Mar. 2017  \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nANNEXURE E: SOLUTION FOR QUESTION 2: JAVA \n   \nSOLUTION FOR QUESTION 2: OBJECT CLASS \n \npackage Question2Package; \n \npublic class CardHolder{ \n    // Code provided \n    private String cardNumber; \n    private String cellNumber; \n    private int numVisits; \n    private int loyaltyPoints; \n    private char healthLevel; \n//********************************************************************** \n//Question 2.1.1 \n//********************************************************************** \npublic CardHolder(String cardNumber, String cellNumber, int \nloyaltyPoints)  \n{           \nthis.cardNumber = cardNumber; \nthis.cellNumber = cellNumber; \nthis.loyaltyPoints = loyaltyPoints;  \nthis.numVisits = 0;  \nthis.healthLevel = 'S';   \n} \n//********************************************************************** \n//Question 2.1.2 \n//********************************************************************** \npublic void setNumVisits(int numVisits) { \n        this.numVisits = numVisits; \n    } \n//********************************************************************** \n//Question 2.1.3 \n//********************************************************************** \npublic void increaseLoyaltyPoints(double total) {  \n        loyaltyPoints = loyaltyPoints + (int) total / 4;   \n    } \n//********************************************************************** \n//Question 2.1.4 \n//********************************************************************** \npublic void updateHealthLevel(double sumHealth, double sumTotal) {   \n        double perc = sumHealth / sumTotal * 100;   \n         \n        healthLevel = 'S';   \n \n        if (perc >= 10 && perc < 40) { \n            healthLevel = 'G';   \n        } \n        if (perc >= 40) { \n            healthLevel = 'P';  \n        } \n    } \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017  ",
+          "bbox": [
+            441.9614562988281,
+            35.22023010253906,
+            541.4419555664062,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "    // Code provided ",
+          "bbox": [
+            53.8800048828125,
+            177.2433624267578,
+            192.5423583984375,
+            196.02239990234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//********************************************************************** ",
+          "bbox": [
+            53.8800048828125,
+            251.98426818847656,
+            535.842529296875,
+            270.7633056640625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//Question 2.1.1 ",
+          "bbox": [
+            53.8800048828125,
+            264.45947265625,
+            166.11260986328125,
+            283.238525390625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//********************************************************************** ",
+          "bbox": [
+            53.8800048828125,
+            276.9346923828125,
+            535.842529296875,
+            295.7137451171875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "this.cardNumber = cardNumber; ",
+          "bbox": [
+            89.88143920898438,
+            326.7251281738281,
+            287.9610290527344,
+            345.5041809082031
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "this.cellNumber = cellNumber; ",
+          "bbox": [
+            89.88143920898438,
+            339.2003173828125,
+            287.9610290527344,
+            357.9793701171875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "this.loyaltyPoints = loyaltyPoints;  ",
+          "bbox": [
+            89.88143920898438,
+            351.6755065917969,
+            334.1745300292969,
+            370.4545593261719
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "this.numVisits = 0;  ",
+          "bbox": [
+            89.88143920898438,
+            364.15069580078125,
+            228.5437469482422,
+            382.92974853515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "this.healthLevel = 'S';   ",
+          "bbox": [
+            89.88143920898438,
+            376.6258850097656,
+            261.5202941894531,
+            395.4049377441406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//********************************************************************** ",
+          "bbox": [
+            53.891021728515625,
+            401.46588134765625,
+            535.853515625,
+            420.24493408203125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//Question 2.1.2 ",
+          "bbox": [
+            53.891021728515625,
+            413.9410705566406,
+            166.1126251220703,
+            432.7201232910156
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//********************************************************************** ",
+          "bbox": [
+            53.89103698730469,
+            426.416259765625,
+            535.853515625,
+            445.1953125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        this.numVisits = numVisits; ",
+          "bbox": [
+            53.89103698730469,
+            451.36663818359375,
+            291.5821533203125,
+            470.14569091796875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//********************************************************************** ",
+          "bbox": [
+            53.89104080200195,
+            476.2066345214844,
+            535.853515625,
+            494.9856872558594
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//Question 2.1.3 ",
+          "bbox": [
+            53.89104080200195,
+            488.68182373046875,
+            166.12364196777344,
+            507.46087646484375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//********************************************************************** ",
+          "bbox": [
+            53.89103698730469,
+            501.156982421875,
+            535.853515625,
+            519.93603515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        loyaltyPoints = loyaltyPoints + (int) total / 4;   ",
+          "bbox": [
+            53.89103698730469,
+            526.107421875,
+            443.426513671875,
+            544.886474609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//********************************************************************** ",
+          "bbox": [
+            53.89104080200195,
+            550.9473876953125,
+            535.853515625,
+            569.7264404296875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//Question 2.1.4 ",
+          "bbox": [
+            53.89104080200195,
+            563.422607421875,
+            166.12364196777344,
+            582.20166015625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//********************************************************************** ",
+          "bbox": [
+            53.89103698730469,
+            575.8977661132812,
+            535.853515625,
+            594.6768188476562
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        double perc = sumHealth / sumTotal * 100;   ",
+          "bbox": [
+            53.89103698730469,
+            600.8482055664062,
+            397.2130126953125,
+            619.6272583007812
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        healthLevel = 'S';   ",
+          "bbox": [
+            53.89103698730469,
+            625.688232421875,
+            245.32460021972656,
+            644.46728515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        if (perc >= 10 && perc < 40) { ",
+          "bbox": [
+            53.891021728515625,
+            650.6386108398438,
+            311.387939453125,
+            669.4176635742188
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "            healthLevel = 'G';   ",
+          "bbox": [
+            53.891021728515625,
+            663.1138305664062,
+            271.72125244140625,
+            681.8928833007812
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        if (perc >= 40) { ",
+          "bbox": [
+            53.89100646972656,
+            688.064208984375,
+            225.56292724609375,
+            706.84326171875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "            healthLevel = 'P';  ",
+          "bbox": [
+            53.89100646972656,
+            700.4290161132812,
+            265.1192932128906,
+            719.2080688476562
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Information Technology/P1 \n13 \nDBE/Feb.–Mar. 2017  \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n//********************************************************************** \n//Question 2.1.5 \n//********************************************************************** \npublic boolean isCorrect(int accessNum) {  //given \n        String cNum = \"\"; \n        for (int cnt = 0; cnt < cellNumber.length(); cnt++) { \n            if (cellNumber.charAt(cnt) != '0')  \n            { \n                cNum = cNum + cellNumber.charAt(cnt);   \n            } \n        } \n        int sum = 0;   \n        if (cNum.length() % 2 == 0) {   \n           for (int cnt = 0; cnt < cNum.length(); cnt = cnt + 2) {   \n             sum = sum + Integer.parseInt(cNum.substring(cnt, cnt + 2));   \n            } \n        } else { \n            sum = Integer.parseInt(cNum.substring(0, 1));  //1 \n            for (int cnt = 1; cnt < cNum.length(); cnt = cnt + 2) {  //1 \n             sum = sum + Integer.parseInt(cNum.substring(cnt, cnt + 2));           \n     } \n        } \n \n        if (sum==accessNum) { \n            return true;   \n        } else { \n            return false;   \n        } \n    } \n \n//********************************************************************** \n//Question 2.1.6 \n//********************************************************************** \npublic String identifyStarShopper() { \n  String star = \"\";  \n  if ((loyaltyPoints > 2000 && numVisits > 10)||(healthLevel == 'P')) {   \n      star = \"STAR shopper\";   \n  } \n  return star;   \n} \n//********************************************************************** \n// Code provided \n//********************************************************************** \n  public String toString() { \n        return cardNumber + \"\\nContact number: \" + cellNumber +  \n\"\\n\\nUpdated number of loyalty points: \" + loyaltyPoints +  \n\"\\nNumber of visits: \" + numVisits + \"\\nHealth evaluation status: \n\" + healthLevel; \n    } \n} \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017  ",
+          "bbox": [
+            441.9614562988281,
+            35.22023010253906,
+            541.4419555664062,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "//********************************************************************** ",
+          "bbox": [
+            53.880001068115234,
+            81.96814727783203,
+            535.8424682617188,
+            100.7471923828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//Question 2.1.5 ",
+          "bbox": [
+            53.880001068115234,
+            94.44336700439453,
+            166.1016082763672,
+            113.222412109375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//********************************************************************** ",
+          "bbox": [
+            53.88002014160156,
+            106.91858673095703,
+            535.842529296875,
+            125.6976318359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "public boolean isCorrect(int accessNum) {  //given ",
+          "bbox": [
+            53.88002014160156,
+            119.39380645751953,
+            390.6000671386719,
+            138.1728515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        String cNum = \"\"; ",
+          "bbox": [
+            53.88002014160156,
+            131.86903381347656,
+            225.55194091796875,
+            150.6480712890625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        for (int cnt = 0; cnt < cellNumber.length(); cnt++) { ",
+          "bbox": [
+            53.88002014160156,
+            144.34425354003906,
+            463.1882019042969,
+            163.123291015625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "            if (cellNumber.charAt(cnt) != '0')  ",
+          "bbox": [
+            53.88002014160156,
+            156.7090606689453,
+            370.71697998046875,
+            175.48809814453125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "                cNum = cNum + cellNumber.charAt(cnt);   ",
+          "bbox": [
+            53.891090393066406,
+            181.6595001220703,
+            423.62078857421875,
+            200.43853759765625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        int sum = 0;   ",
+          "bbox": [
+            53.891090393066406,
+            219.0851593017578,
+            205.75726318359375,
+            237.86419677734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        if (cNum.length() % 2 == 0) {   ",
+          "bbox": [
+            53.891090393066406,
+            231.44996643066406,
+            317.98992919921875,
+            250.22900390625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "           for (int cnt = 0; cnt < cNum.length(); cnt = cnt + 2) {   ",
+          "bbox": [
+            53.891090393066406,
+            243.92518615722656,
+            509.44586181640625,
+            262.7042236328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "             sum = sum + Integer.parseInt(cNum.substring(cnt, cnt + 2));   ",
+          "bbox": [
+            53.891090393066406,
+            256.400390625,
+            549.0574340820312,
+            275.179443359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "            sum = Integer.parseInt(cNum.substring(0, 1));  //1 ",
+          "bbox": [
+            53.891090393066406,
+            293.8260498046875,
+            469.83428955078125,
+            312.6051025390625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "            for (int cnt = 1; cnt < cNum.length(); cnt = cnt + 2) {  //1 ",
+          "bbox": [
+            53.891090393066406,
+            306.19085693359375,
+            535.8535766601562,
+            324.96990966796875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "             sum = sum + Integer.parseInt(cNum.substring(cnt, cnt + 2));           ",
+          "bbox": [
+            53.880001068115234,
+            318.7281494140625,
+            601.8367919921875,
+            337.5072021484375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        if (sum==accessNum) { ",
+          "bbox": [
+            53.87854766845703,
+            368.6336975097656,
+            251.95811462402344,
+            387.4127502441406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//********************************************************************** ",
+          "bbox": [
+            53.878543853759766,
+            455.8496398925781,
+            535.841064453125,
+            474.6286926269531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//Question 2.1.6 ",
+          "bbox": [
+            53.878543853759766,
+            468.2144470214844,
+            166.1001434326172,
+            486.9934997558594
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//********************************************************************** ",
+          "bbox": [
+            53.87855529785156,
+            480.68963623046875,
+            535.841064453125,
+            499.46868896484375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  String star = \"\";  ",
+          "bbox": [
+            53.87855529785156,
+            505.6400146484375,
+            192.54090881347656,
+            524.4190673828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  if ((loyaltyPoints > 2000 && numVisits > 10)||(healthLevel == 'P')) {   ",
+          "bbox": [
+            53.87855529785156,
+            518.115234375,
+            542.3213500976562,
+            536.894287109375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      star = \"STAR shopper\";   ",
+          "bbox": [
+            53.88958740234375,
+            530.5903930664062,
+            258.5710754394531,
+            549.3694458007812
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//********************************************************************** ",
+          "bbox": [
+            53.889591217041016,
+            580.3807983398438,
+            535.8521118164062,
+            599.1598510742188
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Code provided ",
+          "bbox": [
+            53.889591217041016,
+            592.85595703125,
+            166.13323974609375,
+            611.635009765625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//********************************************************************** ",
+          "bbox": [
+            53.889591217041016,
+            605.3311767578125,
+            535.8521118164062,
+            624.1102294921875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        return cardNumber + \"\\nContact number: \" + cellNumber +  ",
+          "bbox": [
+            53.889591217041016,
+            630.1712036132812,
+            482.9815368652344,
+            648.9502563476562
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "\"\\n\\nUpdated number of loyalty points: \" + loyaltyPoints +  ",
+          "bbox": [
+            89.89102172851562,
+            642.6464233398438,
+            486.0284729003906,
+            661.4254760742188
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "\"\\nNumber of visits: \" + numVisits + \"\\nHealth evaluation status: ",
+          "bbox": [
+            89.90206909179688,
+            655.12158203125,
+            525.5848999023438,
+            673.900634765625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "\" + healthLevel; ",
+          "bbox": [
+            89.91311645507812,
+            667.5968017578125,
+            202.1677703857422,
+            686.3758544921875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Information Technology/P1 \n14 \nDBE/Feb.–Mar. 2017  \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nGUI CLASS: QUESTION2_SOLUTION \n \n//********************************************************************** \n// Code provided \n//**********************************************************************  \n \n    CardHolder objCardHolder = null; \n \n    public Question2_Memo() { \n        initComponents(); \n        setLocationRelativeTo(this); \n        btnQues222.setEnabled(false); \n    } \n \n//********************************************************************** \n//Question 2.2.1 \n//**********************************************************************  \nprivate void btnQ221ActionPerformed(java.awt.event.ActionEvent evt) {   \n  String cardNum = \"\" + cmbCardNumbers.getSelectedItem();   \n  String cellNum = lblCellNumber.getText();   \n  int accessNum = Integer.parseInt(txfCode.getText());   \n  int currPoints = Integer.parseInt(lblLoyaltyPoints.getText()); \n  objCardHolder = new CardHolder(cardNum, cellNum, currPoints);  \n  if (objCardHolder.isCorrect(accessNum)) { \n \nJOptionPane.showMessageDialog(rootPane, \"The access code is  \n \n \n \n \n \n \n \n \n \ncorrect.\"); \n   try {   \n     Scanner scFile = new Scanner(new  \nFileReader(\"DataJanuary2017.txt\"));   \n     double sumTotal = 0; \n     double sumHealth = 0; \n     int cnt = 0;   \n     while (scFile.hasNext()) {   \n       String card = scFile.nextLine();  \n       double totalAmount =  \nDouble.parseDouble(scFile.nextLine()); \n       double healthAmount =  \nDouble.parseDouble(scFile.nextLine());   \n       if (card.equalsIgnoreCase(cardNum)) { \n         sumTotal = sumTotal + totalAmount; \n         sumHealth = sumHealth + healthAmount;   \n         cnt++;   \n       } // if \n     } // while \n     objCardHolder.setNumVisits(cnt); \n     objCardHolder.increaseLoyaltyPoints(sumTotal);   \n     objCardHolder.updateHealthLevel(sumHealth, sumTotal);   \n    } catch (FileNotFoundException e) { \n       JOptionPane.showMessageDialog(rootPane, e); \n    } \n    btnQ222.setEnabled(true); \n   } else { \n       JOptionPane.showMessageDialog(rootPane, \"Incorrect access  \n \n \n \n \n \n \n \n \n \ncode.\"); \n  txfCode.setText(\"\"); \n } \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017  ",
+          "bbox": [
+            441.9614562988281,
+            35.22023010253906,
+            541.4419555664062,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "//********************************************************************** ",
+          "bbox": [
+            53.880001068115234,
+            107.64813995361328,
+            535.8424682617188,
+            126.42718505859375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Code provided ",
+          "bbox": [
+            53.880001068115234,
+            120.12335968017578,
+            166.1346893310547,
+            138.90240478515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//**********************************************************************",
+          "bbox": [
+            53.880001068115234,
+            132.5985870361328,
+            529.2405395507812,
+            151.37762451171875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    CardHolder objCardHolder = null; ",
+          "bbox": [
+            53.8800048828125,
+            157.5490264892578,
+            298.1730651855469,
+            176.32806396484375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//********************************************************************** ",
+          "bbox": [
+            53.880008697509766,
+            257.12994384765625,
+            535.842529296875,
+            275.90899658203125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//Question 2.2.1 ",
+          "bbox": [
+            53.880008697509766,
+            269.60516357421875,
+            166.11260986328125,
+            288.38421630859375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//**********************************************************************",
+          "bbox": [
+            53.8800048828125,
+            282.08038330078125,
+            529.2406005859375,
+            300.85943603515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  String cardNum = \"\" + cmbCardNumbers.getSelectedItem();   ",
+          "bbox": [
+            53.8800048828125,
+            307.03082275390625,
+            449.98431396484375,
+            325.80987548828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  String cellNum = lblCellNumber.getText();   ",
+          "bbox": [
+            53.8800048828125,
+            319.5060119628906,
+            357.5904235839844,
+            338.2850646972656
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  int accessNum = Integer.parseInt(txfCode.getText());   ",
+          "bbox": [
+            53.8800048828125,
+            331.8708190917969,
+            430.2116394042969,
+            350.6498718261719
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  int currPoints = Integer.parseInt(lblLoyaltyPoints.getText()); ",
+          "bbox": [
+            53.8800048828125,
+            344.34600830078125,
+            483.0270690917969,
+            363.12506103515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  objCardHolder = new CardHolder(cardNum, cellNum, currPoints);  ",
+          "bbox": [
+            53.8800048828125,
+            356.8211975097656,
+            483.0270690917969,
+            375.6002502441406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "     Scanner scFile = new Scanner(new  ",
+          "bbox": [
+            53.8909912109375,
+            419.0867614746094,
+            311.3879089355469,
+            437.8658142089844
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "     double sumTotal = 0; ",
+          "bbox": [
+            53.8909912109375,
+            444.0371398925781,
+            225.518798828125,
+            462.8161926269531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "     double sumHealth = 0; ",
+          "bbox": [
+            53.8909912109375,
+            456.5123291015625,
+            232.16482543945312,
+            475.2913818359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "     int cnt = 0;   ",
+          "bbox": [
+            53.8909912109375,
+            468.9875183105469,
+            185.95143127441406,
+            487.7665710449219
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "       String card = scFile.nextLine();  ",
+          "bbox": [
+            53.8909912109375,
+            493.8275146484375,
+            324.5917663574219,
+            512.6065673828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "       double totalAmount =  ",
+          "bbox": [
+            53.8909912109375,
+            506.302734375,
+            245.36865234375,
+            525.081787109375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "       double healthAmount =  ",
+          "bbox": [
+            53.8909912109375,
+            531.2530517578125,
+            251.97056579589844,
+            550.0321044921875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "         sumTotal = sumTotal + totalAmount; ",
+          "bbox": [
+            53.8909912109375,
+            568.5682373046875,
+            344.3975524902344,
+            587.3472900390625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "         sumHealth = sumHealth + healthAmount;   ",
+          "bbox": [
+            53.8909912109375,
+            581.04345703125,
+            377.4071960449219,
+            599.822509765625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "         cnt++;   ",
+          "bbox": [
+            53.8909912109375,
+            593.5186767578125,
+            172.7476043701172,
+            612.2977294921875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "       } // if ",
+          "bbox": [
+            53.8909912109375,
+            605.993896484375,
+            152.93081665039062,
+            624.77294921875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "     } // while ",
+          "bbox": [
+            53.90203094482422,
+            618.4691162109375,
+            159.54376220703125,
+            637.2481689453125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Information Technology/P1 \n15 \nDBE/Feb.–Mar. 2017  \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n//********************************************************************** \n//Question 2.2.2 \n//********************************************************************** \nprivate void btnQues222ActionPerformed(java.awt.event.ActionEvent evt)  \n{                                            \n        txaOutput.setText(objCardHolder.toString()); \n        txaOutput.append(\"\\n\" + objCardHolder.identifyStarShopper());    \n}     \n//********************************************************************** \n// Code provided \n//********************************************************************** \npublic void updatePoints() { \n        if (cmbCardNumbers.getSelectedIndex() == 0) { \n            lblLoyaltyPoints.setText(\"2130\"); \n            lblCellNumber.setText(\"0812345678\"); \n        } \n        if (cmbCardNumbers.getSelectedIndex() == 1) { \n            lblLoyaltyPoints.setText(\"5723\"); \n            lblCellNumber.setText(\"0822001100\"); \n        } \n        if (cmbCardNumbers.getSelectedIndex() == 2) { \n            lblLoyaltyPoints.setText(\"12908\"); \n            lblCellNumber.setText(\"0740998877\"); \n        } \n        if (cmbCardNumbers.getSelectedIndex() == 3) { \n            lblLoyaltyPoints.setText(\"500\"); \n            lblCellNumber.setText(\"0720951083\"); \n        } \n        txaOutput.setText(\"\"); \n        txfCode.setText(\"\"); \n        btnQ222.setEnabled(false); \n    } \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017  ",
+          "bbox": [
+            441.9614562988281,
+            35.22023010253906,
+            541.4419555664062,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "//********************************************************************** ",
+          "bbox": [
+            53.880001068115234,
+            81.96814727783203,
+            535.8424682617188,
+            100.7471923828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//Question 2.2.2 ",
+          "bbox": [
+            53.880001068115234,
+            94.44336700439453,
+            166.11260986328125,
+            113.222412109375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//********************************************************************** ",
+          "bbox": [
+            53.8800048828125,
+            106.91858673095703,
+            535.842529296875,
+            125.6976318359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        txaOutput.append(\"\\n\" + objCardHolder.identifyStarShopper());    ",
+          "bbox": [
+            53.8800048828125,
+            156.7090606689453,
+            535.7874145507812,
+            175.48809814453125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//********************************************************************** ",
+          "bbox": [
+            53.8800048828125,
+            181.6595001220703,
+            535.842529296875,
+            200.43853759765625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Code provided ",
+          "bbox": [
+            53.8800048828125,
+            194.1347198486328,
+            166.1236572265625,
+            212.91375732421875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//********************************************************************** ",
+          "bbox": [
+            53.880008697509766,
+            206.6099395751953,
+            535.842529296875,
+            225.38897705078125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        if (cmbCardNumbers.getSelectedIndex() == 0) { ",
+          "bbox": [
+            53.880008697509766,
+            231.44996643066406,
+            410.4058532714844,
+            250.22900390625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        if (cmbCardNumbers.getSelectedIndex() == 1) { ",
+          "bbox": [
+            53.8800048828125,
+            281.350830078125,
+            410.4058532714844,
+            300.1298828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        if (cmbCardNumbers.getSelectedIndex() == 2) { ",
+          "bbox": [
+            53.8800048828125,
+            331.1412658691406,
+            410.4058532714844,
+            349.9203186035156
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        if (cmbCardNumbers.getSelectedIndex() == 3) { ",
+          "bbox": [
+            53.8800048828125,
+            381.0420227050781,
+            410.4058532714844,
+            399.8210754394531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Information Technology/P1 \n16 \nDBE/Feb.–Mar. 2017  \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nANNEXURE F: SOLUTION FOR QUESTION 3: JAVA \n \n//********************************************************************** \n// Code provided \n//**********************************************************************  \nchar[][] arrMall = {{'A', 'X', 'O', '*', 'O', 'X', 'J'}, {'B', 'X', 'O', \n'O', 'O', 'X', 'I'}, {'C', 'X', 'O', 'O', 'O', 'X', 'H'}, {'D', 'X', \n'O', 'O', 'O', 'X', 'G'}, {'E', 'X', 'O', 'O', 'O', 'X', 'F'}}; \n//********************************************************************** \n// Question 3.1 \n//**********************************************************************  \nprivate void btnDisplayActionPerformed(java.awt.event.ActionEvent evt) {           \n        txaQ31.setText(\"\\n\"); \n        for (int r = 0; r < arrMall.length; r++) {   \n            for (int c = 0; c < arrMall[0].length; c++) {   \n                txaQ31.append(String.format(\"%5s\", arrMall[r][c]));   \n            } \n            txaQ31.append(\"\\n\");   \n        } \n    }         \n \n//********************************************************************** \n// Question 3.2 \n//**********************************************************************  \n    private void cmbShopsActionPerformed(java.awt.event.ActionEvent evt) \n{                                          \n        char shop = ((String) cmbShops.getSelectedItem()).charAt(0);   \n        int colShop = 0; \n        int colFriend = 0;                               \n        for (int r = 0; r < arrMall.length; r++) {       \n            if (shop >= 'A' && shop <= 'E') {            \n                colShop = 0; \n                colFriend = 1;                           \n            } else { \n                colShop = arrMall[0].length - 1;         \n                colFriend = colShop - 1;                 \n            } \n            if (arrMall[r][colShop] == shop) {           \n                arrMall[r][colFriend] = '#';             \n            } \n        } \n        btnDisplay.doClick();                            \n    }                   \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017  ",
+          "bbox": [
+            441.9614562988281,
+            35.22023010253906,
+            541.4419555664062,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "//********************************************************************** ",
+          "bbox": [
+            53.880001068115234,
+            110.89295196533203,
+            535.8424682617188,
+            129.6719970703125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Code provided ",
+          "bbox": [
+            53.880001068115234,
+            123.36817169189453,
+            166.1236572265625,
+            142.147216796875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//**********************************************************************",
+          "bbox": [
+            53.880001068115234,
+            135.84339904785156,
+            529.2405395507812,
+            154.6224365234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "char[][] arrMall = {{'A', 'X', 'O', '*', 'O', 'X', 'J'}, {'B', 'X', 'O', ",
+          "bbox": [
+            53.880001068115234,
+            148.32814025878906,
+            535.7871704101562,
+            167.107177734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//********************************************************************** ",
+          "bbox": [
+            54.16729736328125,
+            185.75379943847656,
+            536.1298217773438,
+            204.5328369140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 3.1 ",
+          "bbox": [
+            54.16729736328125,
+            198.1186065673828,
+            159.78695678710938,
+            216.89764404296875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//**********************************************************************",
+          "bbox": [
+            54.15626525878906,
+            210.5938262939453,
+            529.516845703125,
+            229.37286376953125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        for (int r = 0; r < arrMall.length; r++) {   ",
+          "bbox": [
+            53.89103698730469,
+            248.04335021972656,
+            403.81494140625,
+            266.8223876953125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "            for (int c = 0; c < arrMall[0].length; c++) {   ",
+          "bbox": [
+            53.89103698730469,
+            260.5185546875,
+            450.0284423828125,
+            279.297607421875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//********************************************************************** ",
+          "bbox": [
+            53.89103698730469,
+            347.62420654296875,
+            535.853515625,
+            366.40325927734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 3.2 ",
+          "bbox": [
+            53.89103698730469,
+            360.0993957519531,
+            159.5106964111328,
+            378.8784484863281
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//**********************************************************************  ",
+          "bbox": [
+            53.8800048828125,
+            372.5745849609375,
+            542.3006591796875,
+            391.3536376953125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        char shop = ((String) cmbShops.getSelectedItem()).charAt(0);   ",
+          "bbox": [
+            53.8800048828125,
+            410.0001525878906,
+            522.6165771484375,
+            428.7792053222656
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        int colShop = 0; ",
+          "bbox": [
+            53.88001251220703,
+            422.3649597167969,
+            218.95001220703125,
+            441.1440124511719
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        int colFriend = 0;                               ",
+          "bbox": [
+            53.88001251220703,
+            434.84014892578125,
+            430.2116394042969,
+            453.61920166015625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        for (int r = 0; r < arrMall.length; r++) {       ",
+          "bbox": [
+            53.88001251220703,
+            447.3153381347656,
+            430.2116394042969,
+            466.0943908691406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "            if (shop >= 'A' && shop <= 'E') {            ",
+          "bbox": [
+            53.88001251220703,
+            459.79052734375,
+            430.1454162597656,
+            478.569580078125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "                colShop = 0; ",
+          "bbox": [
+            53.891082763671875,
+            472.2657165527344,
+            245.36874389648438,
+            491.0447692871094
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "                colFriend = 1;                           ",
+          "bbox": [
+            53.891082763671875,
+            484.74090576171875,
+            430.22271728515625,
+            503.51995849609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "                colShop = arrMall[0].length - 1;         ",
+          "bbox": [
+            53.891082763671875,
+            509.5809326171875,
+            430.1343688964844,
+            528.3599853515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "                colFriend = colShop - 1;                 ",
+          "bbox": [
+            53.891082763671875,
+            522.0560913085938,
+            430.1565246582031,
+            540.8351440429688
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "            if (arrMall[r][colShop] == shop) {           ",
+          "bbox": [
+            53.902137756347656,
+            547.0064697265625,
+            430.2337646484375,
+            565.7855224609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "                arrMall[r][colFriend] = '#';             ",
+          "bbox": [
+            53.902137756347656,
+            559.481689453125,
+            430.156494140625,
+            578.2607421875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Information Technology/P1 \n17 \nDBE/Feb.–Mar. 2017  \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n//********************************************************************** \n// Question 3.3 \n//**********************************************************************  \n \nprivate void btnLocateNearActionPerformed(java.awt.event.ActionEvent \nevt) {                                               \n        int dist = 0;        \n        int nDist = 100;   \n        String messSentence = \"Your nearest friend(s) is/are at:  \"; \n        String mess = \"\"; \n        char rest = ' ';  \n        txaQ33.setText(\"\"); \n        for (int r = 0; r < arrMall.length; r++) {   \n            for (int c = 0; c < arrMall[0].length; c++) {   \n                if (arrMall[r][c] == '#') {   \n                    int diffR = Math.abs(r - rYou);   \n                    int diffC = Math.abs(c - cYou);   \n                    dist = diffR + diffC +1;   \n                    if (c == 5) {   \n                        rest = arrMall[r][c + 1];   \n                    } else {   \n                        rest = arrMall[r][c - 1];   \n                    }              \n                    txaQ33.append(\"Restaurant \" + rest + \" –  \napproximately \" + (dist*4.5) + \" metres\\n\");   \n                    if (dist <= nDist) {   \n                        nDist = dist;   \n                        mess = mess + \" \" + rest;   \n                   } \n                } \n            } \n        } \n        txaQ33.append(\"\\n\" + messSentence + mess);  \n    }                 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017  ",
+          "bbox": [
+            441.9614562988281,
+            35.22023010253906,
+            541.4419555664062,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "//********************************************************************** ",
+          "bbox": [
+            53.880001068115234,
+            81.96814727783203,
+            535.8424682617188,
+            100.7471923828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 3.3 ",
+          "bbox": [
+            53.880001068115234,
+            94.44336700439453,
+            159.49964904785156,
+            113.222412109375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//**********************************************************************",
+          "bbox": [
+            53.86895751953125,
+            106.91858673095703,
+            529.2295532226562,
+            125.6976318359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        int dist = 0;        ",
+          "bbox": [
+            53.880001068115234,
+            158.15858459472656,
+            245.32456970214844,
+            176.9376220703125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        int nDist = 100;   ",
+          "bbox": [
+            53.8800048828125,
+            170.5233917236328,
+            232.15383911132812,
+            189.30242919921875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        String messSentence = \"Your nearest friend(s) is/are at:  \"; ",
+          "bbox": [
+            53.8800048828125,
+            182.9986114501953,
+            509.31317138671875,
+            201.77764892578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        String mess = \"\"; ",
+          "bbox": [
+            53.8800048828125,
+            195.4738311767578,
+            225.5519256591797,
+            214.25286865234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        char rest = ' ';  ",
+          "bbox": [
+            53.8800048828125,
+            207.9490509033203,
+            225.50782775878906,
+            226.72808837890625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        for (int r = 0; r < arrMall.length; r++) {   ",
+          "bbox": [
+            53.87998962402344,
+            232.8994903564453,
+            403.80389404296875,
+            251.67852783203125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "            for (int c = 0; c < arrMall[0].length; c++) {   ",
+          "bbox": [
+            53.87998962402344,
+            245.26429748535156,
+            450.01739501953125,
+            264.0433349609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "                if (arrMall[r][c] == '#') {   ",
+          "bbox": [
+            53.87998962402344,
+            257.739501953125,
+            357.5131530761719,
+            276.5185546875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "                    int diffR = Math.abs(r - rYou);   ",
+          "bbox": [
+            53.8800048828125,
+            270.2147216796875,
+            410.3175354003906,
+            288.9937744140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "                    int diffC = Math.abs(c - cYou);   ",
+          "bbox": [
+            53.880035400390625,
+            282.68994140625,
+            410.31756591796875,
+            301.468994140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "                    dist = diffR + diffC +1;   ",
+          "bbox": [
+            53.88006591796875,
+            295.1651611328125,
+            364.1151428222656,
+            313.9442138671875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "                    if (c == 5) {   ",
+          "bbox": [
+            53.88006591796875,
+            307.640380859375,
+            291.5711975097656,
+            326.41943359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "                        rest = arrMall[r][c + 1];   ",
+          "bbox": [
+            53.88006591796875,
+            320.00518798828125,
+            397.2020568847656,
+            338.78424072265625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "                        rest = arrMall[r][c - 1];   ",
+          "bbox": [
+            53.88006591796875,
+            344.95556640625,
+            397.11370849609375,
+            363.734619140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "                    txaQ33.append(\"Restaurant \" + rest + \" –  ",
+          "bbox": [
+            53.88006591796875,
+            369.90594482421875,
+            463.11077880859375,
+            388.68499755859375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "approximately \" + (dist*4.5) + \" metres\\n\");   ",
+          "bbox": [
+            197.88583374023438,
+            382.3811340332031,
+            508.12091064453125,
+            401.1601867675781
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "                    if (dist <= nDist) {   ",
+          "bbox": [
+            53.88006591796875,
+            394.8563232421875,
+            337.7846984863281,
+            413.6353759765625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "                        nDist = dist;   ",
+          "bbox": [
+            53.88006591796875,
+            407.22113037109375,
+            317.9789123535156,
+            426.00018310546875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "                        mess = mess + \" \" + rest;   ",
+          "bbox": [
+            53.88006591796875,
+            419.6963195800781,
+            397.2020568847656,
+            438.4753723144531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        txaQ33.append(\"\\n\" + messSentence + mess);  ",
+          "bbox": [
+            53.88007354736328,
+            481.9618835449219,
+            397.157958984375,
+            500.7409362792969
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "Information Technology/P1 \n18 \nDBE/Feb.–Mar. 2017  \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nANNEXURE G: SOLUTION FOR QUESTION 1: DELPHI \n \nunit Question1_U; \n \ninterface \n \nuses \n  Windows, Messages, SysUtils, Variants, Classes, Graphics, Controls, \nForms, Dialogs, StdCtrls, ExtCtrls, pngimage, Math; \n \ntype \n  TfrmQuestion1 = class(TForm) \n    pnlHeading: TPanel; \n    gpbQuestion11: TGroupBox; \n    Label1: TLabel; \n    Label2: TLabel; \n    edtName: TEdit; \n    edtIDNumber: TEdit; \n    Label3: TLabel; \n    btnQuest11: TButton; \n    gpbQuestion12: TGroupBox; \n    Label4: TLabel; \n    lblDiscount: TLabel; \n    lblCharity: TLabel; \n    imgDiscount: TImage; \n    imgCharity: TImage; \n    gpbQuest13: TGroupBox; \n    Label7: TLabel; \n    edtAmount: TEdit; \n    edtDisplay: TEdit; \n    btnQuest13: TButton; \n    gpbQuestion14: TGroupBox; \n    ckbBusiness: TCheckBox; \n    Label9: TLabel; \n    edtPart1: TEdit; \n    Label10: TLabel; \n    edtPart2: TEdit; \n    Label11: TLabel; \n    edtPart3: TEdit; \n    btnQuest14: TButton; \n    lblWelcome: TLabel; \n    Label5: TLabel; \n    procedure btnQuest11Click(Sender: TObject); \n    procedure imgDiscountClick(Sender: TObject); \n    procedure imgCharityClick(Sender: TObject); \n    procedure btnQuest13Click(Sender: TObject); \n    procedure btnQuest14Click(Sender: TObject); \n    procedure FormActivate(Sender: TObject);   \nprivate \n    { Private declarations } \n  public \n    { Public declarations } \n  end; \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017  ",
+          "bbox": [
+            441.9614562988281,
+            35.22023010253906,
+            541.4419555664062,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "  TfrmQuestion1 = class(TForm) ",
+          "bbox": [
+            53.8800048828125,
+            223.0595245361328,
+            258.5614929199219,
+            241.83856201171875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "text": "Information Technology/P1 \n19 \nDBE/Feb.–Mar. 2017  \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \nvar  \n \n  sName,sIdNumber: string; \n \n// *************************************************************** \n// Code provided \n// *************************************************************** \n  frmQuestion1: TfrmQuestion1; \n  typeCard: string; \n  characters: string = '!@#$%]&*^~'; \n   \nimplementation \n \n{$R *.dfm} \n \n// *************************************************************** \n// Question 1.1 \n// *************************************************************** \nprocedure TfrmQuestion1.btnQuest11Click(Sender: TObject); \nvar \n    bNoSpace, bNoID, bIDLen: boolean; \nbegin \n  sName := edtName.Text; \n  bNoSpace := pos(' ',sName) = 0; \n  if bNoSpace then \n      showMessage('The name-surname field does not contain a space.'); \n  sIdNumber := edtIDNumber.Text; \n  bNoID := length(sIDNumber)= 0; \n  bIDLen := length(sIDNumber) <> 13; \n  if bNoID then \n     showMessage('An ID number must be entered.') \n  else if bIDLen then \n     showMessage('The ID number does not consist of 13 digits.'); \n \n  if (bNoSpace = false) AND (bNoID = false) AND (bIDLen = false) then \n      lblWelcome.visible := true; \nend; \n \n// *************************************************************** \n// Question 1.2 \n// *************************************************************** \nprocedure TfrmQuestion1.imgDonationClick(Sender: TObject); \nbegin \n  lblCharity.Font.Name := 'Arial'; \n  lblCharity.Font.Style := [fsBold]; \n  lblDiscount.Font.Style := []; \n  typeCard:='CH'; \nend; \n \nprocedure TfrmQuestion1.imgDiscountClick(Sender: TObject); \nbegin \n  lblDiscount.Font.Name := 'Arial'; \n  lblDiscount.Font.Style := [fsBold]; \n  lblCharity.Font.Style := []; \n  typeCard := 'DI'; \nend; \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017  ",
+          "bbox": [
+            441.9614562988281,
+            35.22023010253906,
+            541.4419555664062,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.880001068115234,
+            119.39380645751953,
+            496.23089599609375,
+            138.1728515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Code provided ",
+          "bbox": [
+            53.880001068115234,
+            131.86903381347656,
+            166.1236572265625,
+            150.6480712890625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.880001068115234,
+            144.34425354003906,
+            496.2198791503906,
+            163.123291015625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  characters: string = '!@#$%]&*^~'; ",
+          "bbox": [
+            53.880001068115234,
+            181.6595001220703,
+            298.1069030761719,
+            200.43853759765625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "{$R *.dfm} ",
+          "bbox": [
+            53.880035400390625,
+            231.44996643066406,
+            126.52324676513672,
+            250.22900390625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.880035400390625,
+            256.400390625,
+            496.23095703125,
+            275.179443359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 1.1 ",
+          "bbox": [
+            53.880035400390625,
+            268.8756103515625,
+            159.5217742919922,
+            287.6546630859375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.88003921508789,
+            281.350830078125,
+            496.23095703125,
+            300.1298828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sName := edtName.Text; ",
+          "bbox": [
+            53.88003921508789,
+            343.616455078125,
+            218.95004272460938,
+            362.3955078125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  bNoSpace := pos(' ',sName) = 0; ",
+          "bbox": [
+            53.88003921508789,
+            356.0916442871094,
+            278.334228515625,
+            374.8706970214844
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      showMessage('The name-surname field does not contain a space.'); ",
+          "bbox": [
+            53.89107131958008,
+            381.0420227050781,
+            522.5170288085938,
+            399.8210754394531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sIdNumber := edtIDNumber.Text; ",
+          "bbox": [
+            53.89105224609375,
+            393.4068298339844,
+            271.7763977050781,
+            412.1858825683594
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  bNoID := length(sIDNumber)= 0; ",
+          "bbox": [
+            53.89105224609375,
+            405.88201904296875,
+            271.7763977050781,
+            424.66107177734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  bIDLen := length(sIDNumber) <> 13; ",
+          "bbox": [
+            53.89105224609375,
+            418.3572082519531,
+            298.1841125488281,
+            437.1362609863281
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  if (bNoSpace = false) AND (bNoID = false) AND (bIDLen = false) then ",
+          "bbox": [
+            53.89105224609375,
+            493.09796142578125,
+            516.0477905273438,
+            511.87701416015625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      lblWelcome.visible := true; ",
+          "bbox": [
+            53.89105224609375,
+            505.5731201171875,
+            278.3783264160156,
+            524.3521728515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.89105224609375,
+            542.8883056640625,
+            496.2309265136719,
+            561.6673583984375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 1.2 ",
+          "bbox": [
+            53.891056060791016,
+            555.363525390625,
+            159.54383850097656,
+            574.142578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.891056060791016,
+            567.8387451171875,
+            496.2419738769531,
+            586.6177978515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  lblCharity.Font.Name := 'Arial'; ",
+          "bbox": [
+            53.891056060791016,
+            605.2643432617188,
+            284.9140930175781,
+            624.0433959960938
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  lblCharity.Font.Style := [fsBold]; ",
+          "bbox": [
+            53.89105224609375,
+            617.739501953125,
+            298.1841125488281,
+            636.5185546875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  lblDiscount.Font.Style := []; ",
+          "bbox": [
+            53.89105224609375,
+            630.1043701171875,
+            265.1744689941406,
+            648.8834228515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  typeCard:='CH'; ",
+          "bbox": [
+            53.89105224609375,
+            642.5795288085938,
+            172.71456909179688,
+            661.3585815429688
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  lblDiscount.Font.Name := 'Arial'; ",
+          "bbox": [
+            53.89105224609375,
+            704.8451538085938,
+            291.5160217285156,
+            723.6242065429688
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  lblDiscount.Font.Style := [fsBold]; ",
+          "bbox": [
+            53.89106750488281,
+            717.3203735351562,
+            304.7860412597656,
+            736.0994262695312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  lblCharity.Font.Style := []; ",
+          "bbox": [
+            53.89106750488281,
+            729.7955322265625,
+            258.57257080078125,
+            748.5745849609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  typeCard := 'DI'; ",
+          "bbox": [
+            53.89106750488281,
+            742.270751953125,
+            185.90737915039062,
+            761.0498046875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "text": "Information Technology/P1 \n20 \nDBE/Feb.–Mar. 2017  \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n// *************************************************************** \n// Question 1.3 \n// *************************************************************** \nprocedure TfrmQuestion1.btnQuest13Click(Sender: TObject); \nvar \n  rDiscount,rDonation: real; \nbegin \n  if typeCard = 'DI' then \n  begin \n    rDiscount := 1.5/100 * StrToFloat(edtAmount.Text); \n    edtDisplay.Text := '1.5% discount on your purchase amount is ' +  \n \n \nFloatToStrF(rDiscount,ffCurrency,6,2) + '.'; \n  end \n  else \n  begin \n    rDonation := Math.Ceil(StrToFloat(edtAmount.Text) / 100)*3; \n    edtDisplay.Text := 'An amount of '+FloatToStrF  \n \n \n(rDonation,ffCurrency,6,2)+' will be donated to charity.'; \n  end \nend; \n// *************************************************************** \n// Question 1.4 \n// *************************************************************** \nprocedure TfrmQuestion1.btnQuest14Click(Sender: TObject); \nvar \n  sSymbol  : string; \n  iPosition: integer; \n  bCard    : char; \nbegin \n  if ckbBusiness.Checked then \n    bCard:='B' \n  else \n    bCard:='P'; \n  iPosition := StrToInt(sIdNumber[length(sIdNumber)]); \n  sSymbol := characters[iPosition+1]; \n  edtPart1.Text := bCard + copy(sIDNumber,1,3); \n  edtPart2.Text := IntToStr(iPosition)+sSymbol; \n  edtPart3.Text := typeCard; \nend; \n \n// *************************************************************** \n// Code provided \n// *************************************************************** \nprocedure TfrmQuestion1.FormActivate(Sender: TObject); \nbegin \n  CurrencyString := 'R'; \nend; \n \nend. \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017  ",
+          "bbox": [
+            441.9614562988281,
+            35.22023010253906,
+            541.4419555664062,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.880001068115234,
+            81.96814727783203,
+            496.23089599609375,
+            100.7471923828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 1.3 ",
+          "bbox": [
+            53.880001068115234,
+            94.44336700439453,
+            159.53277587890625,
+            113.222412109375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.880001068115234,
+            106.91858673095703,
+            496.23089599609375,
+            125.6976318359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  if typeCard = 'DI' then ",
+          "bbox": [
+            53.880001068115234,
+            169.1842803955078,
+            225.5078125,
+            187.96331787109375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    rDiscount := 1.5/100 * StrToFloat(edtAmount.Text); ",
+          "bbox": [
+            53.8800048828125,
+            194.1347198486328,
+            417.0077819824219,
+            212.91375732421875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    edtDisplay.Text := '1.5% discount on your purchase amount is ' +  ",
+          "bbox": [
+            53.8800048828125,
+            206.6099395751953,
+            515.9150390625,
+            225.38897705078125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "FloatToStrF(rDiscount,ffCurrency,6,2) + '.'; ",
+          "bbox": [
+            125.89389038085938,
+            219.0851593017578,
+            422.92510986328125,
+            237.86419677734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    rDonation := Math.Ceil(StrToFloat(edtAmount.Text) / 100)*3; ",
+          "bbox": [
+            53.902069091796875,
+            268.8756103515625,
+            476.44720458984375,
+            287.6546630859375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    edtDisplay.Text := 'An amount of '+FloatToStrF  ",
+          "bbox": [
+            53.902069091796875,
+            281.350830078125,
+            397.13568115234375,
+            300.1298828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "(rDonation,ffCurrency,6,2)+' will be donated to charity.'; ",
+          "bbox": [
+            125.91598510742188,
+            293.8260498046875,
+            515.3410034179688,
+            312.6051025390625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.91314697265625,
+            331.1412658691406,
+            496.2640686035156,
+            349.9203186035156
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 1.4 ",
+          "bbox": [
+            53.91314697265625,
+            343.616455078125,
+            159.53282165527344,
+            362.3955078125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.91314697265625,
+            356.0916442871094,
+            496.2640686035156,
+            374.8706970214844
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    bCard:='B' ",
+          "bbox": [
+            53.91314697265625,
+            455.78277587890625,
+            152.94192504882812,
+            474.56182861328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    bCard:='P'; ",
+          "bbox": [
+            53.91313171386719,
+            480.6227722167969,
+            159.5438232421875,
+            499.4018249511719
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  iPosition := StrToInt(sIdNumber[length(sIdNumber)]); ",
+          "bbox": [
+            53.92414855957031,
+            493.09796142578125,
+            417.0519104003906,
+            511.87701416015625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sSymbol := characters[iPosition+1]; ",
+          "bbox": [
+            53.92414855957031,
+            505.5731201171875,
+            304.8191223144531,
+            524.3521728515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  edtPart1.Text := bCard + copy(sIDNumber,1,3); ",
+          "bbox": [
+            53.92414855957031,
+            518.04833984375,
+            370.8384094238281,
+            536.827392578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  edtPart2.Text := IntToStr(iPosition)+sSymbol; ",
+          "bbox": [
+            53.92414855957031,
+            530.5235595703125,
+            370.8384094238281,
+            549.3026123046875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  edtPart3.Text := typeCard; ",
+          "bbox": [
+            53.92414855957031,
+            542.8883056640625,
+            245.4018096923828,
+            561.6673583984375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.92414855957031,
+            580.3139038085938,
+            496.2750549316406,
+            599.0929565429688
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Code provided ",
+          "bbox": [
+            53.92414855957031,
+            592.7891235351562,
+            166.1678009033203,
+            611.5681762695312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.92415237426758,
+            605.2643432617188,
+            496.2750549316406,
+            624.0433959960938
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  CurrencyString := 'R'; ",
+          "bbox": [
+            53.92415237426758,
+            642.5795288085938,
+            218.96107482910156,
+            661.3585815429688
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "text": "Information Technology/P1 \n21 \nDBE/Feb.–Mar. 2017  \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nANNEXURE H: SOLUTION FOR QUESTION 2: DELPHI \n \nOBJECT CLASS:  \n \nunit CardHolder_U; \n \ninterface \n  uses SysUtils,Math; \ntype \n  TCardHolder = class(TObject) \n  private \n    fCardNumber: string; \n    fCellNumber: string; \n    fNumVisits: integer; \n    fLoyaltyPoints: integer; \n    fHealthLevel: char; \n  public \n  constructor create(sCardNumber,sCellNumber: string; iLoyaltyPoints: \ninteger); \n  procedure setNumVisits(iNumVisits: integer); \n  Procedure increaseLoyaltyPoints(rTotal: real); \n  procedure updateHealthLevel(rHealth,rTotal: real); \n  function isCorrect(sAccessCode:string): boolean; \n  function identifyStarShopper: string; \n  function toString: string; \n  end; \n \nimplementation \n \n{ TCardHolder } \n \n// *************************************************************** \n// Question 2.1.1 \n// *************************************************************** \nconstructor TCardHolder.create(sCardNumber, sCellNumber: string;  \n \n \n \niLoyaltyPoints: integer); \nbegin \n    fCardNumber := sCardNumber; \n    fCellNumber := sCellnumber; \n    fLoyaltyPoints := iLoyaltyPoints; \n    fNumVisits := 0; \n    fHealthLevel := 'S'; \nend; \n \n// *************************************************************** \n// Question 2.1.2 \n// *************************************************************** \nprocedure TCardHolder.setNumVisits(iNumVisits: integer); \nbegin \n  fNumVisits:= iNumVisits; \nend; \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017  ",
+          "bbox": [
+            441.9614562988281,
+            35.22023010253906,
+            541.4419555664062,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "  TCardHolder = class(TObject) ",
+          "bbox": [
+            53.880001068115234,
+            197.98902893066406,
+            258.5614929199219,
+            216.76806640625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.8800048828125,
+            472.0018615722656,
+            496.2309265136719,
+            490.7809143066406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 2.1.1 ",
+          "bbox": [
+            53.8800048828125,
+            484.47705078125,
+            172.7366180419922,
+            503.256103515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.8800048828125,
+            496.9522399902344,
+            496.2198791503906,
+            515.7312622070312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    fCardNumber := sCardNumber; ",
+          "bbox": [
+            53.8800048828125,
+            546.7426147460938,
+            265.1634216308594,
+            565.5216674804688
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    fCellNumber := sCellnumber; ",
+          "bbox": [
+            53.8800048828125,
+            559.2177734375,
+            265.1634216308594,
+            577.996826171875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    fLoyaltyPoints := iLoyaltyPoints; ",
+          "bbox": [
+            53.8800048828125,
+            571.6929931640625,
+            304.7749938964844,
+            590.4720458984375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    fNumVisits := 0; ",
+          "bbox": [
+            53.8800048828125,
+            584.168212890625,
+            192.5423583984375,
+            602.947265625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    fHealthLevel := 'S'; ",
+          "bbox": [
+            53.8800048828125,
+            596.6434326171875,
+            218.90589904785156,
+            615.4224853515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.87998962402344,
+            633.9586181640625,
+            496.23089599609375,
+            652.7376708984375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 2.1.2 ",
+          "bbox": [
+            53.87998962402344,
+            646.433837890625,
+            172.73660278320312,
+            665.212890625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.87998962402344,
+            658.9090576171875,
+            496.23089599609375,
+            677.6881103515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  fNumVisits:= iNumVisits; ",
+          "bbox": [
+            53.8800048828125,
+            696.2242431640625,
+            232.15383911132812,
+            715.0032958984375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "text": "Information Technology/P1 \n22 \nDBE/Feb.–Mar. 2017  \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n// *************************************************************** \n// Question 2.1.3 \n// *************************************************************** \nprocedure TCardHolder.increaseLoyaltyPoints(rTotal: real); \nvar \n  iLoyaltyPoints: integer; \nbegin \n  fLoyaltyPoints := fLoyaltyPoints + trunc(rTotal) div 4; \nend; \n \n// *************************************************************** \n// Question 2.1.4 \n// *************************************************************** \nprocedure TCardHolder.updateHealthLevel(rHealth, rTotal: real); \nvar \n  rPercent: real; \nbegin \n  rPercent := rHealth/rTotal * 100; \n  if rPercent < 10  then \n    fHealthLevel:='S' \n  else \n    if rPercent >= 40 then \n       fHealthLevel := 'P' \n    else \n       fHealthLevel := 'G' \nend; \n \n// *************************************************************** \n// Question 2.1.5 \n// *************************************************************** \n// Provided definition \n \nfunction TCardHolder.isCorrect(sAccessCode: string): boolean;   \nvar \n  a: integer; \n  b,iSum: integer; \n  sCellNumber : string; \nbegin \n  iSum:=0; \n  sCellNumber := fCellNumber; \n  for a := length(sCellNumber) downto 1 do \n    if sCellNumber[a] = '0' then \n      delete(sCellNumber,a,1); \n  if length(sCellNumber) mod 2 = 0  then \n    for b := 1 to (length(sCellNumber) div 2) do \n      iSum := iSum + StrToInt(copy(sCellNumber,2*b-1,2)); \n  if length(sCellNumber) mod 2 <> 0  then \n   begin \n     iSum:=StrToInt(sCellNumber[1]); \n     for b := 1 to (length(sCellNumber) div 2) do \n      iSum := iSum + StrToInt(copy(sCellNumber,2*b,2)); \n   end; \n  if StrToInt(sAccessCode) = iSum then \n    result:=true \n  else \n    result := false; \nend; \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017  ",
+          "bbox": [
+            441.9614562988281,
+            35.22023010253906,
+            541.4419555664062,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.880001068115234,
+            69.49292755126953,
+            496.23089599609375,
+            88.27197265625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 2.1.3 ",
+          "bbox": [
+            53.880001068115234,
+            81.96814727783203,
+            172.73660278320312,
+            100.7471923828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.880001068115234,
+            94.44336700439453,
+            496.23089599609375,
+            113.222412109375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  fLoyaltyPoints := fLoyaltyPoints + trunc(rTotal) div 4; ",
+          "bbox": [
+            53.87999725341797,
+            156.7090606689453,
+            436.81353759765625,
+            175.48809814453125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.87999725341797,
+            194.1347198486328,
+            496.23089599609375,
+            212.91375732421875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 2.1.4 ",
+          "bbox": [
+            53.87999725341797,
+            206.6099395751953,
+            172.73660278320312,
+            225.38897705078125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.87999725341797,
+            219.0851593017578,
+            496.2198486328125,
+            237.86419677734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  rPercent := rHealth/rTotal * 100; ",
+          "bbox": [
+            53.8799934387207,
+            281.350830078125,
+            291.57110595703125,
+            300.1298828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    fHealthLevel:='S' ",
+          "bbox": [
+            53.87998962402344,
+            306.19085693359375,
+            199.11117553710938,
+            324.96990966796875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    if rPercent >= 40 then ",
+          "bbox": [
+            53.891021728515625,
+            331.1412658691406,
+            232.15380859375,
+            349.9203186035156
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "       fHealthLevel := 'P' ",
+          "bbox": [
+            53.891021728515625,
+            343.616455078125,
+            232.12075805664062,
+            362.3955078125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "       fHealthLevel := 'G' ",
+          "bbox": [
+            53.90203857421875,
+            368.56683349609375,
+            232.13177490234375,
+            387.34588623046875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.913055419921875,
+            405.88201904296875,
+            496.26397705078125,
+            424.66107177734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 2.1.5 ",
+          "bbox": [
+            53.913055419921875,
+            418.3572082519531,
+            172.76966857910156,
+            437.1362609863281
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.913055419921875,
+            430.8323974609375,
+            496.26397705078125,
+            449.6114501953125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Provided definition ",
+          "bbox": [
+            53.913055419921875,
+            443.3075866699219,
+            205.75714111328125,
+            462.0866394042969
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  iSum:=0; ",
+          "bbox": [
+            53.913055419921875,
+            542.8883056640625,
+            126.55626678466797,
+            561.6673583984375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sCellNumber := fCellNumber; ",
+          "bbox": [
+            53.913055419921875,
+            555.363525390625,
+            251.9926300048828,
+            574.142578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  for a := length(sCellNumber) downto 1 do ",
+          "bbox": [
+            53.913055419921875,
+            567.8387451171875,
+            337.81768798828125,
+            586.6177978515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    if sCellNumber[a] = '0' then ",
+          "bbox": [
+            53.913055419921875,
+            580.3139038085938,
+            271.7543029785156,
+            599.0929565429688
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  if length(sCellNumber) mod 2 = 0  then ",
+          "bbox": [
+            53.924072265625,
+            605.2643432617188,
+            324.6248474121094,
+            624.0433959960938
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    for b := 1 to (length(sCellNumber) div 2) do ",
+          "bbox": [
+            53.924072265625,
+            617.739501953125,
+            377.4402770996094,
+            636.5185546875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      iSum := iSum + StrToInt(copy(sCellNumber,2*b-1,2)); ",
+          "bbox": [
+            53.924072265625,
+            630.1043701171875,
+            436.7582092285156,
+            648.8834228515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "     iSum:=StrToInt(sCellNumber[1]); ",
+          "bbox": [
+            53.924072265625,
+            667.5299682617188,
+            298.2171325683594,
+            686.3090209960938
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "     for b := 1 to (length(sCellNumber) div 2) do ",
+          "bbox": [
+            53.924072265625,
+            680.005126953125,
+            384.0422058105469,
+            698.7841796875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      iSum := iSum + StrToInt(copy(sCellNumber,2*b,2)); ",
+          "bbox": [
+            53.924072265625,
+            692.4803466796875,
+            423.6537780761719,
+            711.2593994140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  if StrToInt(sAccessCode) = iSum then ",
+          "bbox": [
+            53.924072265625,
+            717.3203735351562,
+            311.4209899902344,
+            736.0994262695312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    result:=true ",
+          "bbox": [
+            53.924072265625,
+            729.7955322265625,
+            166.17877197265625,
+            748.5745849609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    result := false; ",
+          "bbox": [
+            53.924072265625,
+            754.7459716796875,
+            192.58642578125,
+            773.5250244140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "text": "Information Technology/P1 \n23 \nDBE/Feb.–Mar. 2017  \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n// *************************************************************** \n// Question 2.1.6 \n// *************************************************************** \nfunction TCardHolder.identifyStarShopper: string; \nbegin \n  result := ''; \n  if ((fLoyaltyPoints > 2000) AND ( fnumVisits > 10)) OR ( fHealthLevel \n= 'P') then \n     result := 'STAR shopper' \nend; \n \n// *************************************************************** \n// Code provided \n// *************************************************************** \nfunction TCardHolder.toString: string; \nbegin \n  result:= fCardNumber + #13 + 'Contact number: '+ fCellNumber +   \n13+#13+ 'Updated number of loyalty points:  \n+IntToStr(fLoyaltyPoints)+#13+'Number of visits: \n'+IntToStr(fNumVisits)+#13+'Health evaluation status: \n'+fHealthLevel; \nend; \n \nend. \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017  ",
+          "bbox": [
+            441.9614562988281,
+            35.22023010253906,
+            541.4419555664062,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.880001068115234,
+            81.96814727783203,
+            496.2198791503906,
+            100.7471923828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 2.1.6 ",
+          "bbox": [
+            53.880001068115234,
+            94.44336700439453,
+            172.73660278320312,
+            113.222412109375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.880001068115234,
+            106.91858673095703,
+            496.23089599609375,
+            125.6976318359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  result := ''; ",
+          "bbox": [
+            53.880001068115234,
+            144.34425354003906,
+            159.4996795654297,
+            163.123291015625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "= 'P') then ",
+          "bbox": [
+            53.8800048828125,
+            169.1842803955078,
+            133.12513732910156,
+            187.96331787109375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "     result := 'STAR shopper' ",
+          "bbox": [
+            53.891048431396484,
+            181.6595001220703,
+            251.91552734375,
+            200.43853759765625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.89105224609375,
+            219.0851593017578,
+            496.2419738769531,
+            237.86419677734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Code provided ",
+          "bbox": [
+            53.89105224609375,
+            231.44996643066406,
+            166.145751953125,
+            250.22900390625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.89105224609375,
+            243.92518615722656,
+            496.2419738769531,
+            262.7042236328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  result:= fCardNumber + #13 + 'Contact number: '+ fCellNumber +   ",
+          "bbox": [
+            53.89105224609375,
+            281.350830078125,
+            492.5102233886719,
+            300.1298828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "13+#13+ 'Updated number of loyalty points:  ",
+          "bbox": [
+            125.88287353515625,
+            293.8260498046875,
+            416.3785095214844,
+            312.6051025390625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "+IntToStr(fLoyaltyPoints)+#13+'Number of visits: ",
+          "bbox": [
+            125.89390563964844,
+            306.19085693359375,
+            449.3550109863281,
+            324.96990966796875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "'+IntToStr(fNumVisits)+#13+'Health evaluation status: ",
+          "bbox": [
+            125.89390563964844,
+            318.66607666015625,
+            482.3646545410156,
+            337.44512939453125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "'+fHealthLevel; ",
+          "bbox": [
+            125.89387512207031,
+            331.1412658691406,
+            231.54656982421875,
+            349.9203186035156
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "text": "Information Technology/P1 \n24 \nDBE/Feb.–Mar. 2017  \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nMAIN FORM UNIT: QUESTION2_U.PAS \n \nunit Question2_U; \n \ninterface \n \nuses \n  Windows, Messages, SysUtils, Variants, Classes, Graphics, Controls, \nForms, Dialogs, StdCtrls, ExtCtrls, ComCtrls, CardHolder_U; \n \ntype \n  TfrmQuestion2 = class(TForm) \n    Panel1: TPanel; \n    gbpQuestion2_1: TGroupBox; \n    gpbQuestion2_2: TGroupBox; \n    Label1: TLabel; \n    lblCardNumber: TLabel; \n    cmbCardNumbers: TComboBox; \n    Panel2: TPanel; \n    Label2: TLabel; \n    lblLoyaltyPoints: TLabel; \n    lblCellNumber: TLabel; \n    Panel3: TPanel; \n    Label3: TLabel; \n    edtCode: TEdit; \n    btnQuest221: TButton; \n    redOutput: TRichEdit; \n    btnQuest222: TButton; \n    procedure cmbCardNumbersChange(Sender: TObject); \n    procedure btnQuest221Click(Sender: TObject); \n    procedure btnQuest222Click(Sender: TObject); \n  private \n    { Private declarations } \n  public \n    { Public declarations } \n  end; \n \nvar \n  frmQuestion2: TfrmQuestion2; \n  objCardholder : TCardHolder; \n  myFile:Textfile; \n \nimplementation \n \n{$R *.dfm} \n \n// *************************************************************** \n// Question 2.2.1 \n// *************************************************************** \nprocedure TfrmQuestion2.btnQuest221Click(Sender: TObject); \nvar \n  sCardHolder: string; \n  sCellNumber: string; \n  sLoyaltyPoints: string; \n  sAccess: string; \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017  ",
+          "bbox": [
+            441.9614562988281,
+            35.22023010253906,
+            541.4419555664062,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "  TfrmQuestion2 = class(TForm) ",
+          "bbox": [
+            53.880001068115234,
+            223.0595245361328,
+            258.5614929199219,
+            241.83856201171875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "{$R *.dfm} ",
+          "bbox": [
+            53.87999725341797,
+            634.1890869140625,
+            126.52320861816406,
+            652.9681396484375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.87999725341797,
+            659.0291137695312,
+            496.2198486328125,
+            677.8081665039062
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 2.2.1 ",
+          "bbox": [
+            53.8799934387207,
+            671.5042724609375,
+            172.73660278320312,
+            690.2833251953125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.8799934387207,
+            683.9794921875,
+            496.23089599609375,
+            702.758544921875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "text": "Information Technology/P1 \n25 \nDBE/Feb.–Mar. 2017  \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n  sLineOne, sLineTwo, sLineThree: string; \n   \n  rTotalSpent, rTotalHealth: real; \n  iVisits: integer; \nbegin \n  sCardHolder := cmbCardNumbers.items[cmbCardNumbers.ItemIndex]; \n  sCellNumber := lblCellNumber.Caption; \n  sLoyaltyPoints := lblLoyaltyPoints.Caption; \n \n  objCardholder := TCardHolder.create(sCardHolder, sCellNumber, \n    StrToInt(sLoyaltyPoints)); \n  sAccess := edtCode.Text; \n  if objCardholder.isCorrect(sAccess) then \n  begin \n    showMessage('The access code is correct.'); \n    rTotalSpent := 0; \n    rTotalHealth := 0; \n    iVisits := 0; \n    assignFile(myFile, 'DataJanuary2017.txt'); \n    reset(myFile); \n    while not eof(myFile) do \n    begin \n      readln(myFile, sLineOne); \n      readln(myFile, sLineTwo); \n      readln(myFile, sLineThree); \n      if sLineOne = sCardHolder then \n      begin \n        rTotalSpent := rTotalSpent + StrToFloat(sLineTwo); \n        rTotalHealth := rTotalHealth + StrToFloat(sLineThree); \n        inc(iVisits); \n      end; // end if \n    end; // end while \n    closeFile(myFile); \n \n    objCardholder.increaseLoyaltyPoints(rTotalSpent); \n    objCardholder.setNumVisits(iVisits); \n    objCardholder.updateHealthLevel(rTotalHealth, rTotalSpent); \n    btnQuest222.Enabled := true; \n  end // end isCorrect \n  else \n  begin \n    showMessage('Incorrect access code.'); \n    edtCode.Clear; \n  end; \nend; \n \n// *************************************************************** \n// Question 2.2.2 \n// *************************************************************** \n \nprocedure TfrmQuestion2.btnQuest222Click(Sender: TObject); \nbegin \n  redOutput.Clear; \n  redOutput.Lines.Add(objCardholder.toString); \n  redOutput.Lines.Add(objCardholder.identifyStarShopper); \nend; \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017  ",
+          "bbox": [
+            441.9614562988281,
+            35.22023010253906,
+            541.4419555664062,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "  sCardHolder := cmbCardNumbers.items[cmbCardNumbers.ItemIndex]; ",
+          "bbox": [
+            53.880001068115234,
+            131.86903381347656,
+            483.02703857421875,
+            150.6480712890625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sCellNumber := lblCellNumber.Caption; ",
+          "bbox": [
+            53.880001068115234,
+            144.34425354003906,
+            317.97882080078125,
+            163.123291015625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sLoyaltyPoints := lblLoyaltyPoints.Caption; ",
+          "bbox": [
+            53.880001068115234,
+            156.7090606689453,
+            357.59039306640625,
+            175.48809814453125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  objCardholder := TCardHolder.create(sCardHolder, sCellNumber, ",
+          "bbox": [
+            53.880001068115234,
+            181.6595001220703,
+            476.42510986328125,
+            200.43853759765625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sAccess := edtCode.Text; ",
+          "bbox": [
+            53.880001068115234,
+            206.6099395751953,
+            232.15382385253906,
+            225.38897705078125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    rTotalSpent := 0; ",
+          "bbox": [
+            53.880035400390625,
+            256.400390625,
+            199.14430236816406,
+            275.179443359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    rTotalHealth := 0; ",
+          "bbox": [
+            53.880035400390625,
+            268.8756103515625,
+            205.7462158203125,
+            287.6546630859375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    iVisits := 0; ",
+          "bbox": [
+            53.880035400390625,
+            281.350830078125,
+            172.7366485595703,
+            300.1298828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      if sLineOne = sCardHolder then ",
+          "bbox": [
+            53.89105224609375,
+            381.0420227050781,
+            298.1841125488281,
+            399.8210754394531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        rTotalSpent := rTotalSpent + StrToFloat(sLineTwo); ",
+          "bbox": [
+            53.89105224609375,
+            405.88201904296875,
+            443.4265441894531,
+            424.66107177734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        rTotalHealth := rTotalHealth + StrToFloat(sLineThree); ",
+          "bbox": [
+            53.89105224609375,
+            418.3572082519531,
+            469.8342590332031,
+            437.1362609863281
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      end; // end if ",
+          "bbox": [
+            53.89105224609375,
+            443.3075866699219,
+            192.55340576171875,
+            462.0866394042969
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    end; // end while ",
+          "bbox": [
+            53.89105224609375,
+            455.78277587890625,
+            199.1553192138672,
+            474.56182861328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    btnQuest222.Enabled := true; ",
+          "bbox": [
+            53.89105224609375,
+            530.5235595703125,
+            271.7763977050781,
+            549.3026123046875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  end // end isCorrect ",
+          "bbox": [
+            53.89105224609375,
+            542.8883056640625,
+            205.75723266601562,
+            561.6673583984375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.89105224609375,
+            642.5795288085938,
+            496.2419738769531,
+            661.3585815429688
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 2.2.2 ",
+          "bbox": [
+            53.89105224609375,
+            655.0547485351562,
+            172.74766540527344,
+            673.8338012695312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.89105224609375,
+            667.5299682617188,
+            496.2419738769531,
+            686.3090209960938
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "text": "Information Technology/P1 \n26 \nDBE/Feb.–Mar. 2017  \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n// *************************************************************** \n// Code provided \n// *************************************************************** \n \nprocedure TfrmQuestion2.cmbCardNumbersChange(Sender: TObject); \nbegin \n  edtCode.Clear; \n  redOutput.Clear; \n  btnQuest222.Enabled := false; \n  case cmbCardNumbers.ItemIndex of \n    0: \n      begin \n        lblLoyaltyPoints.Caption := '2130'; \n        lblCellNumber.Caption := '0812345678'; \n      end; \n \n    1: \n      begin \n        lblLoyaltyPoints.Caption := '5723'; \n        lblCellNumber.Caption := '0822001100'; \n      end; \n \n    2: \n      begin \n        lblLoyaltyPoints.Caption := '12908'; \n        lblCellNumber.Caption := '0740998877'; \n      end; \n \n    3: \n      begin \n        lblLoyaltyPoints.Caption := '500'; \n        lblCellNumber.Caption := '0720951083'; \n      end; \n  end; \n \nend. \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017  ",
+          "bbox": [
+            441.9614562988281,
+            35.22023010253906,
+            541.4419555664062,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.880001068115234,
+            81.96814727783203,
+            496.2198791503906,
+            100.7471923828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Code provided ",
+          "bbox": [
+            53.880001068115234,
+            94.44336700439453,
+            166.11260986328125,
+            113.222412109375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.86895751953125,
+            106.91858673095703,
+            496.2198791503906,
+            125.6976318359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  btnQuest222.Enabled := false; ",
+          "bbox": [
+            53.86895751953125,
+            181.6595001220703,
+            265.1523742675781,
+            200.43853759765625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        lblLoyaltyPoints.Caption := '2130'; ",
+          "bbox": [
+            53.86895751953125,
+            231.44996643066406,
+            344.2982482910156,
+            250.22900390625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        lblCellNumber.Caption := '0812345678'; ",
+          "bbox": [
+            53.86895751953125,
+            243.92518615722656,
+            364.0929870605469,
+            262.7042236328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        lblLoyaltyPoints.Caption := '5723'; ",
+          "bbox": [
+            53.868988037109375,
+            306.19085693359375,
+            344.29827880859375,
+            324.96990966796875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        lblCellNumber.Caption := '0822001100'; ",
+          "bbox": [
+            53.868988037109375,
+            318.66607666015625,
+            364.0929870605469,
+            337.44512939453125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        lblLoyaltyPoints.Caption := '12908'; ",
+          "bbox": [
+            53.868988037109375,
+            381.0420227050781,
+            350.9001770019531,
+            399.8210754394531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        lblCellNumber.Caption := '0740998877'; ",
+          "bbox": [
+            53.8800048828125,
+            393.4068298339844,
+            364.1040344238281,
+            412.1858825683594
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        lblLoyaltyPoints.Caption := '500'; ",
+          "bbox": [
+            53.880035400390625,
+            455.78277587890625,
+            337.7073974609375,
+            474.56182861328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        lblCellNumber.Caption := '0720951083'; ",
+          "bbox": [
+            53.88006591796875,
+            468.1475830078125,
+            364.1040954589844,
+            486.9266357421875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "text": "Information Technology/P1 \n27 \nDBE/Feb.–Mar. 2017  \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nANNEXURE I: SOLUTION FOR QUESTION 3: DELPHI \n \nunit Question3_U; \n \ninterface \n \nuses \n  Windows, Messages, SysUtils, Variants, Classes, Graphics, Controls, \nForms, Dialogs, StdCtrls, ComCtrls, ExtCtrls, Grids; \n \ntype \n  TfrmQuestion3 = class(TForm) \n    GroupBox1: TGroupBox; \n    Panel1: TPanel; \n    btnQuest31: TButton; \n    btnQuest33: TButton; \n    cmbShops: TComboBox; \n    GroupBox2: TGroupBox; \n    redOutput: TRichEdit; \n    Label1: TLabel; \n    redGrid: TRichEdit; \n    procedure btnQuest31Click(Sender: TObject); \n    procedure cmbShopsChange(Sender: TObject); \n    procedure btnQuest33Click(Sender: TObject); \n  private \n    { Private declarations } \n  public \n    { Public declarations } \n  end; \n \nvar \n  frmQuestion3: TfrmQuestion3; \n \n//********************************************************************** \n// Provided code \n//**********************************************************************  \n \n  arrMall:array[1..5,1..7] of string \n=(('A','X','O','*','O','X','J'),('B','X','O','O','O','X','I'),('C','X','\nO','O','O','X','H'),('D','X','O','O','O','X','G'),('E','X','O','O','O','\nX','F')); \n \n  arrPlace: array[1..10] of string; \nimplementation \n{$R *.dfm} \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017  ",
+          "bbox": [
+            441.9614562988281,
+            35.22023010253906,
+            541.4419555664062,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "  TfrmQuestion3 = class(TForm) ",
+          "bbox": [
+            53.880001068115234,
+            224.38429260253906,
+            258.5614929199219,
+            243.163330078125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//********************************************************************** ",
+          "bbox": [
+            53.879974365234375,
+            498.5074768066406,
+            535.8424682617188,
+            517.2864990234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Provided code ",
+          "bbox": [
+            53.879974365234375,
+            510.982666015625,
+            166.13467407226562,
+            529.76171875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//**********************************************************************  ",
+          "bbox": [
+            53.879974365234375,
+            523.3474731445312,
+            542.3006591796875,
+            542.1265258789062
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "=(('A','X','O','*','O','X','J'),('B','X','O','O','O','X','I'),('C','X','",
+          "bbox": [
+            53.8800048828125,
+            560.7730712890625,
+            529.2073974609375,
+            579.5521240234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "{$R *.dfm} ",
+          "bbox": [
+            54.10125732421875,
+            635.5138549804688,
+            126.74446868896484,
+            654.2929077148438
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "text": "Information Technology/P1 \n28 \nDBE/Feb.–Mar. 2017  \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n// *************************************************************** \n// Question 3.1 \n// *************************************************************** \nprocedure TfrmQuestion3.btnQuest31Click(Sender: TObject); \nvar \n  iRow, iCol: integer; \n  sRow      : string; \nbegin \n  redGrid.Lines.clear; \n  redGrid.Lines.add(' '); \n \n  for iRow := 1 to 5 do \n   begin \n   sRow := '   '; \n    for iCol := 1 to 7 do \n      sRow := sRow + arrMall[iRow,iCol] + #9; \n    redGrid.Lines.add(sRow); \n    redGrid.Lines.add(' '); \n   end; \nend; \n \n// *************************************************************** \n// Question 3.2 \n// *************************************************************** \nprocedure TfrmQuestion3.cmbShopsChange(Sender: TObject); \nvar \n  iRowChange:integer; \nbegin \n  if cmbShops.Items[cmbShops.ItemIndex][1] in ['A'..'E'] then \n    begin \n     iRowChange:=cmbShops.ItemIndex + 1; \n     arrMall[iRowchange,2]:='#' \n    end \n  else \n    begin \n     iRowChange:=10-cmbShops.ItemIndex ; \n     arrMall[iRowchange,6]:='#'; \n    end; \n  btnQuest31.Click; \nend; \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017  ",
+          "bbox": [
+            441.9614562988281,
+            35.22023010253906,
+            541.4419555664062,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.880001068115234,
+            81.96814727783203,
+            496.2198791503906,
+            100.7471923828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 3.1 ",
+          "bbox": [
+            53.880001068115234,
+            94.44336700439453,
+            159.53277587890625,
+            113.222412109375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.880001068115234,
+            106.91858673095703,
+            496.23089599609375,
+            125.6976318359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  for iRow := 1 to 5 do ",
+          "bbox": [
+            53.87998962402344,
+            219.0851593017578,
+            212.34808349609375,
+            237.86419677734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "   sRow := '   '; ",
+          "bbox": [
+            53.8799934387207,
+            243.92518615722656,
+            172.6924591064453,
+            262.7042236328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    for iCol := 1 to 7 do ",
+          "bbox": [
+            53.86894226074219,
+            256.400390625,
+            225.52981567382812,
+            275.179443359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      sRow := sRow + arrMall[iRow,iCol] + #9; ",
+          "bbox": [
+            53.86893844604492,
+            268.8756103515625,
+            357.579345703125,
+            287.6546630859375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.86893081665039,
+            343.616455078125,
+            496.20880126953125,
+            362.3955078125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 3.2 ",
+          "bbox": [
+            53.86893081665039,
+            356.0916442871094,
+            159.52171325683594,
+            374.8706970214844
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.86893081665039,
+            368.56683349609375,
+            496.2198486328125,
+            387.34588623046875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "     iRowChange:=cmbShops.ItemIndex + 1; ",
+          "bbox": [
+            53.879974365234375,
+            455.78277587890625,
+            324.58074951171875,
+            474.56182861328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "     arrMall[iRowchange,2]:='#' ",
+          "bbox": [
+            53.879974365234375,
+            468.1475830078125,
+            265.1082763671875,
+            486.9266357421875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "     iRowChange:=10-cmbShops.ItemIndex ; ",
+          "bbox": [
+            53.87995910644531,
+            518.04833984375,
+            324.5476379394531,
+            536.827392578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "     arrMall[iRowchange,6]:='#'; ",
+          "bbox": [
+            53.87995910644531,
+            530.5235595703125,
+            271.710205078125,
+            549.3026123046875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "text": "Information Technology/P1 \n29 \nDBE/Feb.–Mar. 2017  \n \nNSC – Memorandum \nCopyright reserved \n \n \n \n \n// *************************************************************** \n// Question 3.3 \n// *************************************************************** \nprocedure TfrmQuestion3.btnQuest33Click(Sender: TObject); \nvar \n  iRow,a: integer; \n  iCol,iCounter: integer; \n  rDistance,rLowest: real; \n  sPlace:string; \nbegin \n  redOutput.Clear; \n  rLowest:=100; \n  iCounter:=1; \n  sPlace:=''; \n  for iRow := 1 to 5 do \n   begin \n    if arrMall[iRow,2] = '#' then \n       begin \n         rDistance:= 4.5*(iRow+1)+4.5; \n         if rDistance <= rLowest then \n            begin \n             inc(iCounter); \n             rLowest:=rDistance; \n              arrPlace[iCounter]:=arrMall[iRow,1]; \n            end; \n         redOutput.Lines.Add('Restaurant '+ arrMall[iRow,1]+' –  \n \n \napproximately '+FloatToStrF(rDistance,ffFixed,4,1)+ '  \n \n \nmetres'); \n       end; \n       if arrMall[iRow,6] = '#' then \n       begin \n         rDistance:= 4.5*(iRow+1)+4.5; \n         if rDistance <= rLowest then \n            begin \n             inc(iCounter); \n             rLowest:=rDistance; \n              arrPlace[iCounter]:=arrMall[iRow,7]; \n            end; \n         redOutput.Lines.Add('Restaurant '+ arrMall[iRow,7]+' –  \n \n \napproximately '+FloatToStrF(rDistance,ffFixed,4,1)+ '   \n \n \nmetres'); \n       end; \n   end; \n     for a := 1 to iCounter do \n       sPlace := sPlace + ' '  +arrPlace[a]; \n \n redOutput.Lines.Add(' '); \n redOutput.Lines.Add('Your nearest friend(s) is/are at: '+ sPlace); \nend; \n \nend. \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017  ",
+          "bbox": [
+            441.9515075683594,
+            35.22023010253906,
+            541.4320068359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.880001068115234,
+            81.96814727783203,
+            496.23089599609375,
+            100.7471923828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Question 3.3 ",
+          "bbox": [
+            53.880001068115234,
+            94.44336700439453,
+            159.53277587890625,
+            113.222412109375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// *************************************************************** ",
+          "bbox": [
+            53.880001068115234,
+            106.91858673095703,
+            496.23089599609375,
+            125.6976318359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  rLowest:=100; ",
+          "bbox": [
+            53.880001068115234,
+            219.0851593017578,
+            159.53277587890625,
+            237.86419677734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  iCounter:=1; ",
+          "bbox": [
+            53.880001068115234,
+            231.44996643066406,
+            152.9308624267578,
+            250.22900390625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sPlace:=''; ",
+          "bbox": [
+            53.880001068115234,
+            243.92518615722656,
+            146.30686950683594,
+            262.7042236328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  for iRow := 1 to 5 do ",
+          "bbox": [
+            53.87999725341797,
+            256.400390625,
+            212.34808349609375,
+            275.179443359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    if arrMall[iRow,2] = '#' then ",
+          "bbox": [
+            53.87999725341797,
+            281.350830078125,
+            278.3121643066406,
+            300.1298828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "         rDistance:= 4.5*(iRow+1)+4.5; ",
+          "bbox": [
+            53.87998962402344,
+            306.19085693359375,
+            311.3327941894531,
+            324.96990966796875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "         if rDistance <= rLowest then ",
+          "bbox": [
+            53.87998962402344,
+            318.66607666015625,
+            304.77496337890625,
+            337.44512939453125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "             rLowest:=rDistance; ",
+          "bbox": [
+            53.87998962402344,
+            356.0916442871094,
+            271.76531982421875,
+            374.8706970214844
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "              arrPlace[iCounter]:=arrMall[iRow,1]; ",
+          "bbox": [
+            53.87998962402344,
+            368.56683349609375,
+            390.60003662109375,
+            387.34588623046875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "         redOutput.Lines.Add('Restaurant '+ arrMall[iRow,1]+' –  ",
+          "bbox": [
+            53.87998962402344,
+            393.4068298339844,
+            482.91650390625,
+            412.1858825683594
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "approximately '+FloatToStrF(rDistance,ffFixed,4,1)+ '  ",
+          "bbox": [
+            125.8939208984375,
+            405.88201904296875,
+            488.93328857421875,
+            424.66107177734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "       if arrMall[iRow,6] = '#' then ",
+          "bbox": [
+            53.91310119628906,
+            443.3075866699219,
+            298.15106201171875,
+            462.0866394042969
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "         rDistance:= 4.5*(iRow+1)+4.5; ",
+          "bbox": [
+            53.924163818359375,
+            468.1475830078125,
+            311.42108154296875,
+            486.9266357421875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "         if rDistance <= rLowest then ",
+          "bbox": [
+            53.924163818359375,
+            480.6227722167969,
+            304.81915283203125,
+            499.4018249511719
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "             rLowest:=rDistance; ",
+          "bbox": [
+            53.924163818359375,
+            518.04833984375,
+            271.80950927734375,
+            536.827392578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "              arrPlace[iCounter]:=arrMall[iRow,7]; ",
+          "bbox": [
+            53.924163818359375,
+            530.5235595703125,
+            390.64422607421875,
+            549.3026123046875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "         redOutput.Lines.Add('Restaurant '+ arrMall[iRow,7]+' –  ",
+          "bbox": [
+            53.924163818359375,
+            555.363525390625,
+            482.9606628417969,
+            574.142578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "approximately '+FloatToStrF(rDistance,ffFixed,4,1)+ '   ",
+          "bbox": [
+            125.93807983398438,
+            567.8387451171875,
+            492.57647705078125,
+            586.6177978515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "     for a := 1 to iCounter do ",
+          "bbox": [
+            53.95726013183594,
+            617.739501953125,
+            258.6387634277344,
+            636.5185546875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "       sPlace := sPlace + ' '  +arrPlace[a]; ",
+          "bbox": [
+            53.95726013183594,
+            630.1043701171875,
+            351.0106201171875,
+            648.8834228515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": " redOutput.Lines.Add('Your nearest friend(s) is/are at: '+ sPlace); ",
+          "bbox": [
+            53.957244873046875,
+            667.5299682617188,
+            502.7995910644531,
+            686.3090209960938
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

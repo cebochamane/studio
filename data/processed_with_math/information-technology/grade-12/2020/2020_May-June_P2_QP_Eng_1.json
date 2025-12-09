@@ -1,0 +1,892 @@
+{
+  "file": "information-technology\\grade-12\\2020\\2020_May-June_P2_QP_Eng_1.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Copyright reserved \n \nPlease turn over \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nSENIOR CERTIFICATE EXAMINATIONS \n \n \n \n \n \n \n \n \nMARKS:  150 \n \nTIME:  3 hours \n \n \n \n \n \n \n \n \nThis question paper consists of 15 pages. \n \n \nINFORMATION TECHNOLOGY P2 \n \n2016 \n \n",
+      "math_regions": []
+    },
+    {
+      "page": 3,
+      "text": "Information Technology/P2 \n2 \nDBE/2016 \nSCE \nCopyright reserved \n \nPlease turn over \n \n \nINSTRUCTIONS AND INFORMATION \n  \n \n1. \nThis question paper consists of SIX sections: \n  \n \n \nSECTION A: \nSECTION B: \nSECTION C: \nSECTION D: \nSECTION E: \nSECTION F: \nShort questions \n \n(15) \nSystem Technologies \n \n(26) \nCommunication and Network Technologies \n \n(23) \nData and Information Management \n \n(27) \nSolution Development \n \n(22) \nIntegrated Scenario \n \n(37) \n \n \n \n2. \nRead ALL the questions carefully.   \n  \n \n3. \nAnswer ALL the questions. \n  \n \n4. \nStart EACH question on a NEW page. \n  \n \n5. \nThe mark allocation generally gives an indication of the number of \nfacts/reasons required.  \n  \n \n6. \nNumber the answers correctly according to the numbering system used in this \nquestion paper. \n  \n \n7. \nWrite neatly and legibly. \n  \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.12615966796875,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "facts/reasons required.  ",
+          "bbox": [
+            94.68000030517578,
+            333.88800048828125,
+            223.41600036621094,
+            349.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Information Technology/P2 \n3 \nDBE/2016 \nSCE \nCopyright reserved \n \nPlease turn over \n \n \nSECTION A:  SHORT QUESTIONS  \n  \n \nQUESTION 1  \n  \n \n1.1 \nVarious options are provided as possible answers to the following questions. \nChoose the answer and write only the letter (A–D) next to the question \nnumber (1.1–1.5) in the ANSWER BOOK, FOR EXAMPLE 1.1.6 E. \n  \n \n1.1.1 \nA file with a .dll extension is … \n  \n \n \nA \nused to implement direct links to LAN servers. \n  \n \nB \na dynamic link library file. \n  \n \nC \nused to provide communication to peripheral devices. \n  \n \nD \nthe source code for a database management system. \n (1) \n \n1.1.2 \n… is a protocol used to retrieve messages on an Internet/Intranet \ne-mail server. \n  \n \n \nA \nPOP3 \n  \n \nB \nHTTPS \n  \n \nC \nHTTP \n  \n \nD \nSMTP \n (1) \n \n1.1.3 \nA 64-bit processor refers to the … \n  \n \n \nA \nprocessing speed of the processor. \n  \n \nB \nnumber of basic instructions the processor can recognise. \n  \n \nC \nsize of the registers inside the processor. \n  \n \nD \nsize of level 1 cache memory inside the processor. \n (1) \n \n1.1.4 \nThe licence under which most freeware is distributed is known  \nas … \n  \n \n \nA \nEULA. \n  \n \nB \nFTP. \n  \n \nC \nAUP. \n  \n \nD \nGNU. \n (1) \n \n1.1.5 \nWorking away from the company's standard workplace and using \nthe Internet to communicate with the office is known as … \n  \n \n \nA \ntelecommuting. \n  \n \nB \ncloud computing. \n  \n \nC \npiggybacking. \n  \n \nD \noutsourcing. \n (1) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.12615966796875,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "… is a protocol used to retrieve messages on an Internet/Intranet ",
+          "bbox": [
+            158.52000427246094,
+            291.4079895019531,
+            519.5760498046875,
+            307.3799743652344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "e-mail server. ",
+          "bbox": [
+            158.52000427246094,
+            305.2079772949219,
+            234.5760040283203,
+            321.1799621582031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "A 64-bit processor refers to the … ",
+          "bbox": [
+            158.52000427246094,
+            401.8079833984375,
+            341.97601318359375,
+            417.77996826171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Information Technology/P2 \n4 \nDBE/2016 \nSCE \nCopyright reserved \nPlease turn over \n \n \n1.2 \nGive the correct computer term for each of the following descriptions.  \nWrite only the term next to the question number (1.2.1–1.2.10) in the \nANSWER BOOK. \n  \n \n \n1.2.1 \nA text file which stores customised settings for a website on your \nlocal computer \n \n(1) \n \n \n \n  \n \n1.2.2 \nA technology that automates the configuration process of a device \nbefore it can be used \n \n(1) \n \n \n \n  \n \n1.2.3 \nA general term for conning techniques used to make electronic \ncommunication appear to originate from a legitimate source \n \n(1) \n \n \n \n  \n \n1.2.4 \nA practice where queries are entered in data fields which then allow \nunauthorised access to the database \n \n(1) \n \n \n \n  \n \n1.2.5 \nThe immediate and real-time delivery of media content to a receiving \ndevice over the Internet starting from the time the media file is \nopened \n \n(1) \n \n \n \n  \n \n1.2.6 \nSimulation of human decision-making processes by a computer \nsystem that is programmed to react on the basis of input gained from \nsensors \n \n(1) \n \n \n \n  \n \n1.2.7 \nA type of search that is managed by humans rather than by reliance \non algorithms \n \n(1) \n \n \n \n  \n \n1.2.8 \nThe general term for software that allows you to work with electronic \ndatabases \n \n(1) \n \n \n \n  \n \n1.2.9 \nA type of website that displays the same information to the user \nevery time it is accessed \n \n(1) \n \n \n \n  \n \n1.2.10 \nLocal area network in which resources are shared among \nworkstations without using a dedicated server \n \n(1) \n \n \n \n  \nTOTAL SECTION A:  15 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.12615966796875,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "The immediate and real-time delivery of media content to a receiving ",
+          "bbox": [
+            149.27999877929688,
+            306.2879943847656,
+            519.5760498046875,
+            322.2599792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Simulation of human decision-making processes by a computer ",
+          "bbox": [
+            149.27999877929688,
+            361.48797607421875,
+            519.5760498046875,
+            377.4599609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Local area network in which resources are shared among ",
+          "bbox": [
+            149.27999877929688,
+            540.887939453125,
+            519.5761108398438,
+            556.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Information Technology/P2 \n5 \nDBE/2016 \nSCE \nCopyright reserved \n \nPlease turn over \n \n \nSECTION B:  SYSTEM TECHNOLOGIES  \n  \n \nQUESTION 2 \n  \n \nA group of IT friends have decided to start a small business. They want to run an \nInternet café at the local community centre. \n  \n \n2.1 \nThe friends are considering the use of a notebook computer to run their \nbusiness. \n \n \n \n \n \n  \n \n2.1.1 \nThe notebook that is being considered contains a 2.16 GHz \nprocessor with 2 MB cache memory and a 500 GB HDD. \n \n \n \n \n \n  \n \n \n(a) \nBriefly explain why the use of cache memory inside a \nprocessor enhances the performance of the system. \n \n(2) \n \n \n \n \n  \n \n \n(b) \nWhy would it not be possible to upgrade the 2 MB cache \nmemory in the CPU of the notebook? \n \n(1) \n \n \n \n \n  \n \n \n(c) \nGive TWO reasons why a notebook with an SSD would be \na better option than one that contains a conventional HDD. \n \n(2) \n \n \n \n \n  \n \n2.1.2 \nThe notebook will be issued with the Windows 10 PRO operating \nsystem. \n \n \n \n \n \n \n  \n \n \n(a) \nThe management of caching and networking capabilities \nare some of the functions of an operating system. \n \nName TWO other primary functions of an operating \nsystem. \n \n(2) \n \n \n \n \n  \n \n \n(b) \nBesides the Windows operating systems, there is a range \nof other operating systems. \n \nBriefly state what area of application each of the following  \noperating systems were primarily designed for: \n \n \n \n \n \n \n  \n \n \n \n(i) \nAndroid \n (1) \n \n \n \n \n \n  \n \n \n \n(ii) \nUnix \n (1) \n \n \n \n \n \n  \n \n \n(c) \nFast access to the Internet is important for their business.  \n  \n \n \n \n \n \n  \n \n \n \nExplain how web caching is applied to enhance the \nprocess of browsing the Internet. \n \n(3) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.12615966796875,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Briefly state what area of application each of the following  ",
+          "bbox": [
+            201.0,
+            557.68798828125,
+            522.93603515625,
+            573.6600341796875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Information Technology/P2 \n6 \nDBE/2016 \nSCE \nCopyright reserved \nPlease turn over \n \n \n2.2 \nSystem software consists of operating systems and utility software. \n  \n \n \n2.2.1 \nExplain the general purpose of utility software. \n (1) \n \n \n2.2.2 \n \nName ONE type of utility software that is used to avoid other \nwindows from appearing on the screen while you are browsing the \nInternet. \n \n(1) \n \n \n \n  \n \n2.2.3 \nWhy is it better to uninstall a program instead of just deleting the \nprogram folder? \n \n(2) \n \n \n \n  \n \n2.2.4 \nFiles are normally compressed before they are archived. \n  \n \n \n \n  \n \n \n(a) \nExplain the difference between archiving files and backing \nup files. \n \n(2) \n \n \n \n \n  \n \n \n(b) \nExplain lossy compression. \n (2) \n \n2.3 \nStudy the diagram below and answer the questions that follow. \n  \n \n \n  \n \n \n  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n2.3.1 \n \n \n \n \n \n \n \n \n \n \n \n \n \nWhat is the segment on the hard disk, indicated by the black arrow \nin the diagram above, called? \n \n(1) \n \n \n2.3.2 \nExplain the concept of the process that is illustrated in the diagram \nabove. \n \n(3) \n \n2.4 \nAlthough freeware and open-source software are normally provided free  \nof charge, it has been suggested that the learners should rather use open-\nsource software. Motivate this suggestion by giving TWO valid arguments. \n \nTOTAL SECTION B: \n  \n \n(2) \n \n26 \nHARD DRIVE \nAddress space on     \nthe hard disk \nAddress space        \nin RAM \nLogical address space of \naddresses implemented \nRAM \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.12615966796875,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Although freeware and open-source software are normally provided free        ",
+          "bbox": [
+            101.76000213623047,
+            650.927978515625,
+            542.9758911132812,
+            666.9000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "of charge, it has been suggested that the learners should rather use open-",
+          "bbox": [
+            101.76000213623047,
+            664.7279663085938,
+            516.2759399414062,
+            680.7000122070312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Information Technology/P2 \n7 \nDBE/2016 \nSCE \nCopyright reserved \nPlease turn over \n \n \nSECTION C: \nCOMMUNICATION AND NETWORK TECHNOLOGIES \n  \n \nQUESTION 3 \n  \n \n3.1 \nAlthough networking has many advantages in a business environment there \nmay be some challenges from a set-up and management point of view. \n \nName TWO of these challenges. \n \n(2) \n \n3.2 \nStar topology is a popular choice for the set-up of networks for businesses. \n  \n \n \n  \n \n3.2.1 \nDraw a simple diagram to illustrate a star topology. \n (3) \n \n \n \n  \n \n3.2.2 \nState TWO advantages of using a star topology. \n (2) \n \n \n \n  \n3.3 \nThe learners will use UTP cables to set up the computers at the business. \n  \n \n \n \n  \n \n3.3.1 \nGive ONE advantage of using UTP cables. \n (1) \n \n \n \n  \n \n3.3.2 \nWould it be sensible to use fibre-optic cables for the Internet café? \n \nState TWO arguments to motivate your answer. \n \n(2) \n \n3.4 \nData transmission is governed by protocols. \n  \n \n \n \n  \n \n3.4.1 \nWhich protocol is used for a secure website? \n (1) \n \n \n \n  \n \n3.4.2 \nWhat is the function of the VoIP? \n (1) \n \n \n \n  \n3.5 \nStudy the representation of a network below that can be used by a small \nbusiness. \n \n \n \n \n \n  \n \n \n \n \n \n \n3.5.1 \nWhat does VOD stand for? \n (1) \n \n \n3.5.2 \nWhat is the name given to the physical location in a public area \nwhere users may be granted Wi-Fi access to connect wirelessly to \nthe Internet on their mobile devices? \n \n(1) \nTablet \nCellphone \nRouter \nQUESTION 3.5.4 \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.12615966796875,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "may be some challenges from a set-up and management point of view. ",
+          "bbox": [
+            101.76000213623047,
+            152.2079620361328,
+            482.0159606933594,
+            168.17996215820312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Star topology is a popular choice for the set-up of networks for businesses. ",
+          "bbox": [
+            101.76000213623047,
+            205.12794494628906,
+            501.9360046386719,
+            221.09994506835938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Would it be sensible to use fibre-optic cables for the Internet café? ",
+          "bbox": [
+            158.52000427246094,
+            337.36798095703125,
+            513.4559936523438,
+            353.3399658203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "What is the name given to the physical location in a public area ",
+          "bbox": [
+            158.52000427246094,
+            706.8479614257812,
+            519.5759887695312,
+            722.8200073242188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "where users may be granted Wi-Fi access to connect wirelessly to ",
+          "bbox": [
+            158.52000427246094,
+            720.64794921875,
+            519.5760498046875,
+            736.6199951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Information Technology/P2 \n8 \nDBE/2016 \nSCE \nCopyright reserved \nPlease turn over \n \n \n \n \n  \n \n3.5.3 \nWhat is the function of an ISP? \n (1) \n \n \n \n  \n \n3.5.4 \nWhat does the symbol indicated by the black arrow in the diagram \nrepresent? \n \n(1) \n \n \n \n  \n \n3.5.5 \nBluetooth technology could be used by a cellphone to share its \nInternet access. \n \nState ONE disadvantage of using Bluetooth to share access. \n \n(1) \n \n3.6 \nLocation-based computing requires the technology to send the location from  \na device to the computer that is processing it. \n  \n \n \n3.6.1 \nWhich technology is generally used for location-based computing? \n (1) \n \n \n3.6.2 \nSuggest ONE advantage for the Internet café owners if they use \nlocation-based computing. \n \n(1) \n \n3.7 \nThe learners will use their mobile devices to send and receive e-mail while \nthey are running their business. \n  \n \n \n3.7.1 \nExplain how push technology will keep learners up to date with \nnew e-mails. \n \n(2) \n \n \n3.7.2 \nState TWO shortcomings when e-mail is received on a mobile \ndevice. \n \n(2) \n \nTOTAL SECTION C:  23 \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.12615966796875,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Location-based computing requires the technology to send the location from   ",
+          "bbox": [
+            101.76000213623047,
+            223.6079864501953,
+            526.1759643554688,
+            239.57998657226562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Which technology is generally used for location-based computing? ",
+          "bbox": [
+            158.52000427246094,
+            265.0079650878906,
+            514.176025390625,
+            280.9799499511719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "location-based computing. ",
+          "bbox": [
+            158.52000427246094,
+            306.2879943847656,
+            301.89599609375,
+            322.2599792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "The learners will use their mobile devices to send and receive e-mail while ",
+          "bbox": [
+            101.76000213623047,
+            333.88800048828125,
+            519.5760498046875,
+            349.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "new e-mails. ",
+          "bbox": [
+            158.52000427246094,
+            389.0879821777344,
+            229.17599487304688,
+            405.0599670410156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "State TWO shortcomings when e-mail is received on a mobile ",
+          "bbox": [
+            158.52000427246094,
+            416.68798828125,
+            519.5760498046875,
+            432.65997314453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Information Technology/P2 \n9 \nDBE/2016 \nSCE \nCopyright reserved \n \nPlease turn over \n \n \nSECTION D:  DATA AND INFORMATION MANAGEMENT  \n  \n \nQUESTION 4 \n  \n \nThe Internet café must keep records of the users and be able to charge users for the \ntime that they were logged onto the Internet. A database for this purpose has been \ndesigned for the Internet café. \n \n \n \n4.1 \nThe GUI of the software system for the Internet café users is shown below. \n  \n \n \n \n  \n \n \n4.1.1 \nMotivate the choice of radio buttons for the Gender option. \n (2) \n \n \n4.1.2 \nWithout changing the label, suggest ONE way in which the GUI \ncould be changed to indicate the format in which the user should \nenter the time. \n \n(1) \n \n \n \n  \n \n4.1.3 \nThe integrity of data is always a problem. \n \nExplain the difference between valid data and correct data by using \nthe information in the GUI above. \n \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.12615966796875,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Information Technology/P2 \n10 \nDBE/2016 \nSCE \nCopyright reserved \nPlease turn over \n \n \n4.2 \nTwo tables, tblComputers and tblUsers, have been created for the \ndatabase. \n \ntblComputers: Keeps data on the computers used at the Internet café. \ntblUsers: Keeps data on the clients who use the computers at the Internet \ncafé. \n \n  \n \nThe structure of the tblComputers table is shown below. \n  \n \n \n \n \n \nThe structure of the tblUsers table is shown below. \n \n  \n \n \n \n \n \nExample of the content in the tblUsers table. \n \n \n  \n \n \n4.2.1 \nIndicate how the tables above could be linked so that a  \none-to-many relationship can be formed. \n \n(2) \n \n \n4.2.2 \nWrite SQL code for the questions below. \n  \n \n \n \n(a) \nDisplay the logout time of the users who paid with debit cards \nin sequential order. \n \n(4) \n \n \n \n \n \n \n \n \n(b) \nChange the payment method for 7311017564076 to 'Credit \nCard'. \n \n(3) \n \n \n \n \n \n \n \n \n(c) \nDisplay the number of users who paid with cash. The number \nof users must be displayed in a field called CountCashIds. \n \n(4) \n \n \n \n \n \n \n \n \n(d) \nDisplay a list of users who logged in after 12:00 on \n2016/02/25. \n \n(4) \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1162109375,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "one-to-many relationship can be formed. ",
+          "bbox": [
+            158.52000427246094,
+            584.8079833984375,
+            377.3760070800781,
+            600.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "2016/02/25. ",
+          "bbox": [
+            186.83999633789062,
+            757.2479248046875,
+            253.53599548339844,
+            773.219970703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Information Technology/P2 \n11 \nDBE/2016 \nSCE \nCopyright reserved \nPlease turn over \n \n \n4.3 \nAn audit trail was set up to maintain the integrity of the database. \n \nState the basic information that is captured during an audit trail. \n \n(2) \n \n \n  \n4.4 \nLarge amounts of data, for research and marketing purposes, are collected in  \na data warehouse.   \n \n \n \n \n  \n \n4.4.1 \nSome of the data is collected by means of invisible data capturing. \n \nIndicate TWO ways in which data is captured invisibly. \n \n(2) \n \n \n \n  \n \n4.4.2 \nSophisticated software is used to determine significant patterns \nbetween the data items statistically. \n \nWhat is this process called?  \n \n(1) \n \nTOTAL SECTION D:  27 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1162109375,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Information Technology/P2 \n12 \nDBE/2016 \nSCE \nCopyright reserved \n \nPlease turn over \n \n \nSECTION E:  SOLUTION DEVELOPMENT  \n  \n \nQUESTION 5 \n  \n \nThe group of IT friends are writing customised programs for their business.  \n  \n \nAnswer the questions that follow to help them with their problem-solving skills. \n  \n \n5.1 \nIndicate how many times each of the following loops will be executed: \n \n \n \n \n5.1.1 \nk  1 \nrepeat \n… instructions to be executed \nuntil k = 1 \n \n(2) \n \n \n5.1.2 \nk 0 \nwhile k >= 0 \n  begin \n   …instructions to be executed \n    increment k \n  end \n \n(2) \n \n5.2 \nEach user will log onto the system and an object called User will be \ninstantiated with the following layout: \n \n \nUser \nFields \nMethods \n-Name:string \n-Surname:string \n-ContactDetails:string \n-LoginTime:DateTime \n+constructor create() \n+GetName() \n+GetSurname() \n+SetLoginTime(LoginTime) \n+CalculateCost(LogoutTime) \n \n \n \n \n5.2.1 \nWhat does it mean to instantiate an object? \n (2) \n \n \n5.2.2 \nExplain the purpose of:  \n \n(a) \nAn accessor method  \n \n(b) \nA mutator method \n \n(1) \n \n(1) \n \n \n \n  \n \n5.2.3 \nThe cost to use an Internet connection is R3,00 per minute.  \nThe login and logout time is entered using the 24-hour clock \nsystem. For example, the login time is entered as 15:25 and the \nlogout time as 16:05. \n \nWrite an algorithm for the CalculateCost(LogoutTime) method in \npseudocode to determine the cost for the amount of time that the \nuser was logged onto the Internet. \n \n(8) \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1162109375,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Answer the questions that follow to help them with their problem-solving skills. ",
+          "bbox": [
+            53.880001068115234,
+            171.40797424316406,
+            470.8559875488281,
+            187.37997436523438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "until k = 1 ",
+          "bbox": [
+            158.52000427246094,
+            268.0079650878906,
+            213.5760040283203,
+            283.9799499511719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "while k >= 0 ",
+          "bbox": [
+            158.52000427246094,
+            309.2879943847656,
+            225.93600463867188,
+            325.2599792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-Name:string ",
+          "bbox": [
+            155.0399932861328,
+            466.9679870605469,
+            227.0159912109375,
+            482.9399719238281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-Surname:string ",
+          "bbox": [
+            155.0399932861328,
+            480.7679748535156,
+            243.6959991455078,
+            496.7399597167969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-ContactDetails:string ",
+          "bbox": [
+            155.04000854492188,
+            494.5679626464844,
+            273.09600830078125,
+            510.5399475097656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-LoginTime:DateTime ",
+          "bbox": [
+            155.04000854492188,
+            508.3679504394531,
+            273.8160095214844,
+            524.3399658203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+constructor create() ",
+          "bbox": [
+            298.79998779296875,
+            466.9679870605469,
+            413.135986328125,
+            482.9399719238281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+GetName() ",
+          "bbox": [
+            298.79998779296875,
+            480.7679748535156,
+            368.4959716796875,
+            496.7399597167969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+GetSurname() ",
+          "bbox": [
+            298.79998779296875,
+            494.5679626464844,
+            385.1759948730469,
+            510.5399475097656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+SetLoginTime(LoginTime) ",
+          "bbox": [
+            298.79998779296875,
+            508.3679504394531,
+            447.21600341796875,
+            524.3399658203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+CalculateCost(LogoutTime) ",
+          "bbox": [
+            298.79998779296875,
+            522.16796875,
+            455.2560119628906,
+            538.1400146484375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "The login and logout time is entered using the 24-hour clock ",
+          "bbox": [
+            158.52000427246094,
+            675.407958984375,
+            519.5760498046875,
+            691.3800048828125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Information Technology/P2 \n13 \nDBE/2016 \nSCE \nCopyright reserved \nPlease turn over \n \n \n5.3 \nFor one of the games on the computer the user must enter any integer value \nbetween 0 and 100. The computer must generate random numbers until the \ngenerated number is the same as the one the user entered. The number of \nvalues that were randomly generated must be displayed. \n \n \n \n \n  \n \nAn algorithm to solve this problem is given below.   \n  \n \n \n1   Enter number (for example user enters the number 40) \n2   Found  false \n3   While not found do \n4 \nrandomNum  Generate a random number in the range 0 to 100 \n5 \nIf randomNum <> number then  \n6 \n   Increment Counter \n7 \nElse \n8 \n   Found  true \n9   End of loop \n10 Display the Counter value \n \n \n \n \n  \n \nThis algorithm contains errors. Copy and complete the trace table to indicate \nthe line numbers where the errors occur. Indicate how the errors may be \ncorrected. \n \nFound Is Found \ntrue? \nrandomNum \nIs randomNum \n= number? \nCounter \nDisplay \n \n \n \n \n \n \n \n \n(4) \n \n5.4 \nStudy the pseudocode segment below. \n \nX  0 \nY  1 \nLoop Z from 0 to 1 \n  Begin \n      answer  (X = 1) OR (NOT (Y = 1) OR (Z = 1)) \n      If answer is true then  \n         output  1  \n      else \n         output  0 \n      Display X, Y, Z and output \n  End loop \n \nWrite down the values that will be displayed each time the loop is executed. \n \n(2) \n \nTOTAL SECTION E:  22 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1162109375,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "= number? ",
+          "bbox": [
+            293.3999938964844,
+            404.447998046875,
+            354.45599365234375,
+            420.41998291015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " (X = 1) OR (NOT (Y = 1) OR (Z = 1)) ",
+          "bbox": [
+            207.1199951171875,
+            532.1879272460938,
+            473.5203552246094,
+            552.5999145507812
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Information Technology/P2 \n14 \nDBE/2016 \nSCE \nCopyright reserved \nPlease turn over \n \n \nSECTION F:  INTEGRATED SCENARIO \n  \n \nQUESTION 6 \n  \n \nThe IT learners are going to run an Internet café from the local community centre \nwhere they have been allocated one room. The venue must be set up to allow the \ncomputers to connect in a LAN so that community members can have access to \nvarious computer facilities. \n \n \n \n6.1 \nAll hardware in the Internet café will be fitted with an RFID tag. \n  \n \n \n6.1.1 \nWhich technology do RFID tags use? \n (1) \n \n \n6.1.2 \nGive TWO advantages of having an RFID tag on the hardware. \n (2) \n \n6.2 \nOne of the learners will be the network administrator. \n  \n \n \n6.2.1 \nMotivate the need for a network administrator. \n (1) \n \n \n6.2.2 \nAll users will be issued a once-off password which must be \nchanged when they log onto the computer system. \n \nBesides using letters and digits, state TWO other requirements so \nthat passwords will be strong. \n \n(2) \n \n \n6.2.3 \nThe network administrator will need remote access to the server. \n \nName and briefly discuss TWO types of remote access technology. \n \n(4) \n \n \n6.2.4 \nHow can the administrator safeguard the computers against virus \nattacks? \n \n(1) \n \n \n6.2.5 \nBesides issuing passwords and avoiding virus attacks, state TWO \nother responsibilities of the network administrator. \n \n(2) \n \n6.3 \nA helpdesk facility is part of the service provided by the learners. The \ncommunity members are encouraged to ask questions about computers, \nethics and security. \n \nAnswer the following questions. \n  \n \n \n6.3.1 \nWhat is spam e-mail? \n (2) \n \n \n6.3.2 \nSuggest TWO ways in which a user may avoid identity theft. \n (2) \n \n \n6.3.3 \nWhich technique is used to ensure that Skype calls are secure? \n (1) \n \n \n6.3.4 \nSome websites have a digital certificate. \n \nWhat is the purpose of a digital certificate? \n \n(1) \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1162109375,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "All users will be issued a once-off password which must be ",
+          "bbox": [
+            157.55999755859375,
+            350.68798828125,
+            519.696044921875,
+            366.65997314453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "spam e-mail",
+          "bbox": [
+            201.9600067138672,
+            654.2639770507812,
+            267.14398193359375,
+            670.1400146484375
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Information Technology/P2 \n15 \nDBE/2016 \nSCE \nCopyright reserved \n \n \n \n6.3.5 \nState TWO practical ways in which users can check the validity of \nthe information that they find on the web when they do research. \n \n(2) \n \n \n6.3.6 \nExplain the concept Internet of Things. \n (2) \n \n \n6.3.7 \nSome people complained that the batteries in their always-on \ndevices were not lasting very long. \n \nGive them TWO ideas to improve the battery life of their devices. \n \n(2) \n \n \n \n  \n \n6.3.8 \nStudy the information below. \n \n \n \n \n \n \n \nExplain what a rootkit is. \n \n(2) \n \n6.4 \nUsers will be able to download movies at the Internet café. Some users would \nlike to use BitTorrent to download movies. \n \n \n \n \n \n  \n \n6.4.1 \nWhat type of network is supported by BitTorrent? \n (1) \n \n \n \n  \n \n6.4.2 \nOne disadvantage of using BitTorrent is the distribution of malware. \n \nState ONE other disadvantage of using BitTorrent. \n \n(1) \n \n6.5 \nThere are many services, such as Google Drive, which allow users to share \ndata and other services which offer file syncing. \n  \n \n \n6.5.1 \nMotivate using a file-sharing service instead of sending a document \nby e-mail. \n \n(2) \n \n \n6.5.2 \nList THREE benefits that a file-syncing service offers users. \n (3) \n \n6.6 \nThe learners want to start a business to develop apps for mobile devices. \n \nState THREE aspects to consider when designing apps for users of mobile \ndevices. \n \n(3) \n \nTOTAL SECTION F:  \nGRAND TOTAL: \n 37 \n150 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1162109375,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Some people complained that the batteries in their always-on ",
+          "bbox": [
+            158.52000427246094,
+            154.6079864501953,
+            519.5759887695312,
+            170.57998657226562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Motivate using a file-sharing service instead of sending a document ",
+          "bbox": [
+            158.52000427246094,
+            540.887939453125,
+            519.576171875,
+            556.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "by e-mail. ",
+          "bbox": [
+            158.52000427246094,
+            554.68798828125,
+            213.8159942626953,
+            570.6600341796875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "List THREE benefits that a file-syncing service offers users. ",
+          "bbox": [
+            158.52000427246094,
+            582.2879638671875,
+            477.45599365234375,
+            598.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

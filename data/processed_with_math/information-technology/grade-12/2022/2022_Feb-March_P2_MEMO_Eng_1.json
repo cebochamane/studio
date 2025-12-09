@@ -1,0 +1,760 @@
+{
+  "file": "information-technology\\grade-12\\2022\\2022_Feb-March_P2_MEMO_Eng_1.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Copyright reserved \n \n         Please turn over \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nMARKS:  180 \n \nTIME:  3 hours \n \n \n \n \n \n \nThis memorandum consists of 13 pages. \n \n \nINFORMATION TECHNOLOGY P2  \n \nFEBRUARY/MARCH 2011  \n \nMEMORANDUM\nNATIONAL \nSENIOR CERTIFICATE\nGRADE 12 \nGRADE 12\n",
+      "math_regions": [
+        {
+          "text": "FEBRUARY/MARCH 2011  ",
+          "bbox": [
+            220.14053344726562,
+            423.78753662109375,
+            396.688232421875,
+            439.3891906738281
+          ],
+          "font": "Arial-BoldMT",
+          "size": 13.979999542236328
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Information Technology \n2 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n \nSECTION A:  MULTIPLE-CHOICE QUESTIONS  \n  \n \nQUESTION 1  \n  \n \n1.1 \nB9 decentralised \n(1) \n \n1.2 \nA9 pdf \n(1) \n \n1.3 \nA9 a dynamic-link library file \n(1) \n \n1.4 \nB9  where employees never enter a physical office, but rather conduct their \n \nbusiness via the Internet. \n(1) \n \n1.5 \nC9 Cookies \n(1) \n \n1.6 \nD9 Zombie \n(1) \n \n1.7 \nC9 KeyLogger \n(1) \n \n1.8 \nA9 Striping \n(1) \n \n1.9 \nC9 Hot Spot \n(1) \n \n1.10 \nB9 Pipelining \n(1) \n \nTOTAL SECTION A:\n 10 \n \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.21923828125,
+            36.17158508300781,
+            531.5525512695312,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "SECTION A:  MULTIPLE-CHOICE QUESTIONS",
+          "bbox": [
+            53.880001068115234,
+            86.87968444824219,
+            314.6099548339844,
+            100.27168273925781
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": " a dynamic-link library file",
+          "bbox": [
+            119.93985748291016,
+            197.21958923339844,
+            261.70306396484375,
+            210.61158752441406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Information Technology \n3 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n \nSECTION B:  HARDWARE AND SOFTWARE  \n  \n \nQUESTION 2 \n  \n \n2.1 \n2.1.1 \nA or B (no mark for the choice itself)  \nAny TWO appropriate answers    99     \nA:  \nLess Expensive,  \n         Has all the features required to operate in a youth centre, \n         No need for gaming software \nOR \nAny TWO appropriate answers \nB:  \nHas more up to date hardware features \n \nLater version of Windows \n         More software installed \n         Faster \n         Will need to be upgraded later than computer A. \n \n \n \n \n \n \n \n \n \n \n \n(2) \n \n \n2.1.2 \n(a)  \n \n(b) \n \nConnects higher speed devices to the motherboard. 99 \n \nPCI express bus is an expansion bus that doubles the speed   \nof the original PCI bus.99 \n(2) \n \n \n(2) \n \n \n2.1.3 \nAny ONE 99 \nImproves the speed at which graphics, 3-D graphics and video \ntransmit.  \nProvides a faster, dedicated interface between the video card and \nCPU. \n \n \n \n \n(2) \n \n \n2.1.4 \n(a)  \n \n \n(b) \n \n \n \n \n(c)  \n \nDRAM stores data using electrical charges9 while \nMRAM stores data using magnetic charges (fields)9 \n \nVirtual memory: A section (area) of the hard disk9 that the \noperating system uses as an extension of RAM (or memory). \n9 It creates the impression that the computer has more RAM \nthan it actually has. \n \n(i)  Paging - A technique for implementing virtual memory,  \nwhere the virtual address space is divided into fixed-sized \nblocks called pages, each of which can be moved into primary \nmemory when space is available99 \n \n(ii) Thrashing – refers to excessive paging in a virtual memory. \nThrashing is generally caused by too many processes \ncompeting for scarce memory resources. 99 \n \n(2) \n \n \n \n(2) \n \n \n \n \n \n(2) \n \n \n \n \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.21923828125,
+            36.17158508300781,
+            531.5525512695312,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Improves the speed at which graphics, 3-D graphics and video ",
+          "bbox": [
+            158.45999145507812,
+            404.21923828125,
+            493.257568359375,
+            417.6112365722656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Virtual memory: A section (area) of the hard disk",
+          "bbox": [
+            183.3599853515625,
+            514.6190185546875,
+            440.7409362792969,
+            528.010986328125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "(i)  Paging - A technique for implementing virtual memory,  ",
+          "bbox": [
+            183.36004638671875,
+            583.6189575195312,
+            496.2093505859375,
+            597.0109252929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "where the virtual address space is divided into fixed-sized ",
+          "bbox": [
+            183.36004638671875,
+            597.4189453125,
+            519.8234252929688,
+            610.8109130859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Information Technology \n4 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n \n \n2.1.5 \n(a)  \n \n \n(b) \n \nParallel   – transmitting more than one bit at a time9 \nSerial \n– transmitting one bit at a time. 9 \n \nEach device has its own interrupt line. 9 Can use its IRQ to \nrequest the CPU to interrupt what it is busy with and first \nallocate processing time to the request of this device9 \n \n(2) \n \n \n \n(2) \n \n \n2.1.6 \nDual-core: Consists of two complete execution cores in one \nphysical processor.9 \nQuad-core: Consists of four complete execution cores in one \nphysical processor.9  \n \n \n \n(2) \n \n \n2.1.7 \nUniversal serial bus9 \n(1) \n \n \n2.1.8 \n \n \n \n \n(a) \n \n \n(b)  \n \nExtra instructions designed to speed up the processing of \ngraphics, audio and video functions. 99 \n \nRISC - Single instruction specifies single operation9 \nCISC -  Single instruction specifies multiple operations9 \n \n(2) \n \n \n(2) \n \n \n2.1.9 \nAny TWO99 \nInstallation of other programs/software might request the original \noperating system \n \nIn the event of the computer crashing, the operating system might \nneed to be re-installed \n \nProof that the software installed on the computer is legal \n \n \n \n \n \n \n \n(2) \n \n \n2.1.10 \n \n \n \n \n \n \n(a) \n \n \n \n \n(b)  \nAny TWO99 \nManages hardware and software \nManages memory space and tasks \nProvides a user interface \n \n(i) Any TWO99 \nAdvantages: Often Free, Can add to code, Often available for \nmultiple platforms. \n(ii) Any TWO99 \nDisadvantages: Limited Support, Not always fully debugged \nand tested \n \n \n \n(2) \n \n \n \n(2) \n \n \n(2) \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.21923828125,
+            36.17158508300781,
+            531.5525512695312,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Parallel   – transmitting more than one bit at a time",
+          "bbox": [
+            183.36000061035156,
+            86.81962585449219,
+            449.3399353027344,
+            100.21162414550781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Dual-core: Consists of ",
+          "bbox": [
+            158.42893981933594,
+            183.4194793701172,
+            289.8697814941406,
+            196.8114776611328
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Quad-core: Consists of ",
+          "bbox": [
+            158.4601287841797,
+            211.0194549560547,
+            292.6850280761719,
+            224.4114532470703
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "RISC - Single instruction specifies single operation",
+          "bbox": [
+            183.36012268066406,
+            321.419189453125,
+            452.0964660644531,
+            334.8111877441406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "CISC -  Single instruction specifies multiple operations",
+          "bbox": [
+            183.36016845703125,
+            335.21917724609375,
+            471.3456726074219,
+            348.6111755371094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Installation of other programs/software might request the original ",
+          "bbox": [
+            158.46018981933594,
+            376.61907958984375,
+            504.007568359375,
+            390.0110778808594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "need to be re-installed ",
+          "bbox": [
+            158.46017456054688,
+            431.81903076171875,
+            280.55535888671875,
+            445.2110290527344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Proof that the software installed on the computer is legal ",
+          "bbox": [
+            158.46017456054688,
+            459.41900634765625,
+            460.5267028808594,
+            472.8110046386719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Information Technology \n5 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n \n2.2 \n2.2.1 \n \n \n \n \n \n \n \n \n \n \n \n \nAny THREE 999 \n• Sharing of software OR any example implying this aspect \n• Faster distribution of information OR any example implying \nthis aspect \n• Can apply security control OR administrator can monitor \nactivities of users OR access can be restricted etc \n• Centralisation of data – data only in one place – reliable – \nnot many versions \n• Improved communication – Or any example implying this \ne.g. messages can be sent to the users or users can \ncommunicate electronically \n• Entertainment – Can organise computer LAN parties where \nusers play computer games against each other \n \nNB – Saves time is not acceptable – must indicate why it saves \ntime such as faster distribution of information, quicker to install \nsoftware on all the computers, etc. \nNB – Each advantage must focus on a different aspect. Guard \nagainst the same advantage being mentioned in different ways- \nsuch as three examples implying the same advantage. Only one \nmark in this case  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(3) \n \n \n2.2.2 \n(a)  \n \n \n(b) \n \nBuffer: A special storage location in RAM9 used to hold data \nbeing sent to the printer. 9 \n \nSpooler: A program9 that places jobs in a queue in a spooling \nfile9 (or space on hard disk), sends these files to the buffer \nwhen ready 9 \n \n(2) \n \n \n \n(3) \n \n \n2.2.3 \n(a)  \n \n \n \n \n \n(b) \n \nNetwork Interface Cards: \nUsed to link the network cable to the PC – supplies the port 9 \nand to convert the outgoing data to the format 9that the cable \nwill be able to carry 9and vice versa to transform the incoming \ndata into a format that the computer can work with. \n \nSwitch or hub: \nControls the send and receive9 of data 9 OR any explanation \nthat implies this fact \n \n \n \n \n(3) \n \n \n \n(2) \n \n \n2.2.4 \nUTP is cheap9, easily installed. 9  \n(2) \n \n \n2.2.5 \n \n \n(a) \n \n(b) \nPeer to Peer9 \n \nSecurity is managed better. 9 \nData can be distributed easily. 9 \n(1) \n \n \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.21923828125,
+            36.17158508300781,
+            531.5525512695312,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "against the same advantage being mentioned in different ways- ",
+          "bbox": [
+            158.46002197265625,
+            335.45965576171875,
+            498.7106018066406,
+            348.8516540527344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Information Technology \n6 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n \n \n2.2.6 \n \n \n \n \n \n \n \n \n(a)  \n \n \n \n \n(b) \n \n \n \nNetwork administrator: \nANY TWO 99 \nNetwork layout planning, User setup/control of rights, \ninstallation and testing of new network software, BackUps \n \nNetwork technician: \nANY TWO99 \nFixing faulty printers and computers, testing/repair of cabling, \ninstallation of new equipment, installation of drivers for new \nequipment etc. \n \n \n \n(2) \n \n \n \n \n \n(2) \n \n2.3 \n2.3.1  \nDetermine the correct and most efficient (or fasters)  \npath to transmit data9 Reduce traffic9 \n \n(2) \n \n \n2.3.2  \nAny TWO99 \nCan be used in remote areas \nCables are not reliable – get stolen or damages \nEasy to add new centres to the WAN – no physical cable required. \n \n \n \n(2) \n \nTOTAL SECTION B:\n 61 \n \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.21923828125,
+            36.17158508300781,
+            531.5525512695312,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Network layout planning, User setup/control of rights, ",
+          "bbox": [
+            183.3000030517578,
+            114.41972351074219,
+            519.8733520507812,
+            127.81172180175781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Fixing faulty printers and computers, testing/repair of cabling, ",
+          "bbox": [
+            183.29998779296875,
+            183.41966247558594,
+            519.8555908203125,
+            196.81166076660156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Information Technology \n7 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n \nSECTION C:  APPLICATIONS AND IMPLICATIONS  \n  \n \nQUESTION 3:  e-COMMUNICATION \n  \n \n3.1 \n3.1.1 \n \n \nAny TWO99 \nInstant Messaging \nInternet Relay Chat (IRC) \nForums \nBlogs  \nSocial networking website such as Facebook or Twitter \n \n \n \n \n \n(2) \n \n \n3.1.2 \n \n \n \n \n \nAny TWO99 \nResearch \nOn-line banking \nOn-line shopping \nEntertainment \n(NOT communication or any example of communication mentioned \ne.g. as mentioned in Question 3.1.1) \n \n \n \n \n \n \n(2) \n \n \n3.1.3 \n \n \n \n \n \n \n \n \n(a)  \n \n \n \n(b)  \n \n \n \nAny ONE9 \nShare ideas, photos etc \nCheap and fast way of communicating \n \nAny TWO99 \nNot much physical contact with humans \nCan become addictive \nLoose track of time \nCan communicate with strangers - can be dangerous \n \n \n(1) \n \n \n \n \n \n(2) \n \n3.2 \nAny TWO99 \nMust be from a reliable and well-known source (Well known author) \nCompare information from different websites \nMust be from authors who are frequently cited by other authors in the field. \nAny other useful advice         \n \n \n \n \n(2) \n \n \n  \n  \n[9] \n \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.21923828125,
+            36.17158508300781,
+            531.5525512695312,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "QUESTION 3:  e-COMMUNICATION ",
+          "bbox": [
+            53.880001068115234,
+            117.95970153808594,
+            255.96719360351562,
+            131.35169982910156
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "On-line banking ",
+          "bbox": [
+            158.45999145507812,
+            270.839599609375,
+            245.75753784179688,
+            284.2315979003906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "On-line shopping ",
+          "bbox": [
+            158.45999145507812,
+            284.63958740234375,
+            252.42233276367188,
+            298.0315856933594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Can communicate with strangers - can be dangerous ",
+          "bbox": [
+            183.3599853515625,
+            463.97930908203125,
+            468.02166748046875,
+            477.3713073730469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Must be from a reliable and well-known source (Well known author) ",
+          "bbox": [
+            101.81999206542969,
+            506.57958984375,
+            462.7138366699219,
+            519.9715576171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Information Technology \n8 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n \nQUESTION 4:  SOCIAL AND ETHICAL ISSUES  \n  \n \n4.1 \nComputer Ethics: The moral guidelines9 that govern the use of computers \nand information systems9. The conduct that specifies the standard for the \nethical use of computers and information systems. \n \n \n(2) \n \n4.2 \n4.2.1 \n \n \n4.2.2 \nCopyright: Exclusive rights given to authors and artists to duplicate, \npublish and sell their work. 9  \n \nPlagiarism: A person invades the exclusive rights of the author by \nduplicating articles without the author’s permission. 9 \n \n(1) \n \n \n(1) \n \n4.3 \n4.3.1 \n \n \n \n4.3.2 \n \nIdentity theft  \nA perpetrator uses another person’s identity as his/her own in order \nto gain financially and/or in other ways. 9 \n \nPhishing \nA scam in which a perpetrator attempts to obtain your personal \ninformation. 9 \n \n \n(1) \n \n \n \n(1) \n \n4.4 \n4.4.1 \nOnline advertising9 OR any example implying online advertising. \n(1) \n \n \n4.4.2 \nWise to have a blog on the website? \n \n     Yes 9 (also accept No if motivation is correct) \n \nAny ONE 9 \n• \nSites that have blogs have a high hit rate.  Blogs are a \nreal attraction on any website. \n• \nObtain different perspective on issues   \n \n(2) \n \n4.5 \nAny TWO99 \nRead documents electronically (instead of printing documents to read) \nEdit data on the screen before printing \nUse both sides of the paper \nSave files instead of printing and filing printouts \nUse low power devices \nUse screen savers \nOr any acceptable answer \n \n \n \n \n \n \n \n(2) \n [11] \n \nTOTAL SECTION C:\n 20 \n \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.21923828125,
+            36.17158508300781,
+            531.5525512695312,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "A perpetrator uses another person’s identity as his/her own in order ",
+          "bbox": [
+            158.45999145507812,
+            268.4996337890625,
+            519.6195068359375,
+            281.8916320800781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "to gain financially and/or in other ways. ",
+          "bbox": [
+            158.45999145507812,
+            282.29962158203125,
+            368.57293701171875,
+            295.6916198730469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Information Technology \n9 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n \nSECTION D:  PROGRAMMING AND SOFTWARE DEVELOPMENT  \n  \n \nQUESTION 5:  ALGORITHMS AND PLANNING \n  \n \n5.1 \n5.1.1 \n59  \n(1) \n \n \n5.1.2 \nIt provides the field names9 and order in which the rest of the data \nappears in each line of text in the file9 \n \n(2) \n \n \n5.1.3 \nSpreadsheets9 \nDatabases9 \n \n(2) \n \n \n5.1.4 \n#  ~ ^ 9 These characters are not commonly used in human-\nreadable data 9 \n \n(1) \n \n5.2 \n5.2.1 \nGive the format of the name of the file as part of the message9 \n(1) \n \n \n5.2.2 \nAny ONE9 \nFile Not Found \nIO error OR Device IO error OR cannot read from disk  \n \n \n(1) \n \n \n5.2.3 \nAny TWO 99 \nDisplay an error message and quit the action \nAllow the user to re-enter the filename \n \n \n(2) \n \n \n5.2.4 \nThe number of lines in the file are unknown 9 and a conditional \nloop can execute until the end of the file is reached 9 \n \n(2) \n \n \n5.2.5 \nString/Text9 \nNeed to retain the leading zero and/or spaces of the contact \nnumber which a numerical data type would not9  \n \n \n(2) \n \n \n5.2.6 \nSo that the file is not locked9 \nPreventing other applications/users from changing it after the \nprogram has used it9 \n \n \n(2) \n \n5.3 \n5.3.1 \nAny TWO99 \nDevelopers can work on separate modules of the software \nindependently – save time – get the project done faster  \nCode can be written once and re-used \nCode can be debugged more easily since modules where the error \noccurs can be identified more easily. Less code to work through. \n \n \n \n \n \n(2) \n \n \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.21923828125,
+            36.17158508300781,
+            531.5525512695312,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "#  ~ ^ ",
+          "bbox": [
+            158.45875549316406,
+            252.41954040527344,
+            199.83355712890625,
+            265.8115539550781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " These characters are not commonly used in human-",
+          "bbox": [
+            212.15994262695312,
+            252.41954040527344,
+            516.0430297851562,
+            265.8115539550781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Allow the user to re-enter the filename ",
+          "bbox": [
+            158.4599609375,
+            404.2193908691406,
+            364.5325012207031,
+            417.61138916015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "String/Text",
+          "bbox": [
+            158.4107666015625,
+            473.21929931640625,
+            216.34677124023438,
+            486.6112976074219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Need to retain the leading zero and/or spaces of the contact ",
+          "bbox": [
+            158.45997619628906,
+            487.019287109375,
+            519.5890502929688,
+            500.4112854003906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Preventing other applications/users from changing it after the ",
+          "bbox": [
+            158.45999145507812,
+            542.21923828125,
+            519.6212768554688,
+            555.6112060546875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Code can be written once and re-used ",
+          "bbox": [
+            158.45997619628906,
+            625.0791625976562,
+            365.2103271484375,
+            638.4711303710938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Information Technology \n10 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n \n \n5.3.2 \nEither of the following: 99 \nThe grouping together of data and its associated operations in a \nsingle unit/class \n \nOR \n \nRestricting \naccess \n(making \nprivate) \nto \na \nclass’s \nattributes/properties \n \n \n \n \n \n \n \n(2) \n \n \n5.3.3 \n \n \n(a) \n \n(b) \n \n(c) \nFalse9  \n \nTrue9  \n \nFalse9 \n(1) \n \n(1) \n \n(1) \n \n \n5.3.4 \nRewrites code using proper indentation 99 variable names 99 \nE.g \n \nLINE \n1 \ncounter Å 0 \n2 \nsearchText Å \"Career\" \n3 \nLOOP UNTIL counter <= 10 \n4 \n \n \nIF res [counter] EQUALS searchText \n5 \n \n DISPLAY res[counter] \n6 \n \n \nEND IF \n7 \n \n \ncounter Å counter + 1  \n8 \n \nEND LOOP \n \n \n \n \n \n \n \n \n \n \n \n(4) \n \n \n5.3.5 \nFor debugging-purposes – temporarily excluding non-working \nsections of code 9 \nDocument their code for other programmers to easily determine \nwhat the section of code does9 \n \n \n \n(2) \n \n5.4 \n5.4.1 \n \n \n(a) \n \n(b) \n \n(c) \nTrue9  \n \nFalse9 \n \nTrue99 \n(1) \n \n(1) \n \n(2) \n \n \n5.4.2 \nAny correct answer e.g.: \n \nif   ((Grade = 12) AND (visits <= 5)) 9 OR ((Grade <> 12) AND \n(visits <= 20)) 9 \nAnother possible answer: \nif   ((Grade = 12) AND NOT(visits > 5)) OR ((Grade <> 12) AND \nNOT(visits > 20)) \n \n \n \n \n \n \n(2) \n \n5.5 \n5.5.1 \nAny TWO99 \nScalable \nEasy to query \nHandles multiple access \nEasy to create relationships between data \n \n \n \n \n(2) \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.21722412109375,
+            36.17158508300781,
+            531.550537109375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "single unit/class ",
+          "bbox": [
+            160.13998413085938,
+            105.23966979980469,
+            248.12159729003906,
+            118.63166809082031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "attributes/properties ",
+          "bbox": [
+            160.13998413085938,
+            174.23960876464844,
+            269.4696350097656,
+            187.63160705566406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "LOOP UNTIL counter <= 10 ",
+          "bbox": [
+            243.53773498535156,
+            364.2955322265625,
+            423.5087585449219,
+            377.8795471191406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": " counter + 1  ",
+          "bbox": [
+            331.08013916015625,
+            419.4355163574219,
+            431.86444091796875,
+            433.01953125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "For debugging-purposes – temporarily excluding non-working ",
+          "bbox": [
+            160.13279724121094,
+            458.0997009277344,
+            519.606201171875,
+            471.49169921875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "if   ((Grade = 12) AND (visits <= 5)) ",
+          "bbox": [
+            158.4600067138672,
+            632.8796997070312,
+            363.716552734375,
+            646.2716674804688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "(visits <= 20)) ",
+          "bbox": [
+            158.4600372314453,
+            646.6796875,
+            234.5232391357422,
+            660.0716552734375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "if   ((Grade = 12) AND NOT(visits > 5)) OR ((Grade <> 12) AND ",
+          "bbox": [
+            158.4600372314453,
+            674.2797241210938,
+            519.5855102539062,
+            687.6716918945312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Information Technology \n11 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n \n \n5.5.2 \nThe value for each record/row is not unique 9 OR \nThere are duplicate values in the field9 \n \n(1) \n \n \n5.5.3 \n \n \n(a) \n \n(b) \nValidation Rule 99 \n \nChange the data type to a lookup field (combo box) 9 \n(2) \n \n(1) \n \n \n5.5.4 \nThe maximum number of characters that can be entered in this \nfield is 255 characters9 \n \n(1) \n \n \n5.5.5 \n \n \n(a) \n \n \n \n \n(b) \n \n \n \n \n(c) \ntblCounsellors – CounsellorID, CounsellorName, Speciality, \nAvailability9 \n \ntblLearners – LearnerID, LearnerName, CounsellorID9  \n \ntblCounsellors – CounsellorID9, CounsellorName, Speciality, \nAvailability \n \ntblLearners – LearnerID9, LearnerName, CounsellorID \n \n(i)  Foreign key: CounsellorID9  \n(ii) tblLearners table9 \n \n \n \n(2) \n \n \n \n \n(2) \n \n(1) \n(1) \n \nTOTAL SECTION D:\n 48 \n \n \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.21722412109375,
+            36.17158508300781,
+            531.550537109375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "The value for each record/row is not unique ",
+          "bbox": [
+            158.4228057861328,
+            86.81968688964844,
+            392.4322509765625,
+            100.21168518066406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Information Technology \n12 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n \nSECTION E:  INTEGRATED SCENARIO  \n  \n \nQUESTION  6 \n  \n \n6.1 \n6.1.1 \nWeb-server software9 \n(1) \n \n \n6.1.2 \nHyperText Transfer Protocol99 \n(2) \n \n \n6.1.3 \nAn ISP would still be required to provide a connection to the \nInternet 9 \n \n(1) \n \n \n6.1.4 \nAdvantage of ADSL: \nSupports a faster rate when receiving data 9than when sending \ndata. 9 Most Internet users download more information from the \nInternet than they upload. \n \n \n(2) \n \n \n6.1.5 \n \n \n(a) \n \n(b) \nBandwidth: The total volume of data that can be transmitted \nfrom one point to another during a given time. 99 \nHost videos on an external website (e.g. Youtube)9 and \nembed (or put a link to) the video on the centre’s website 9 \n \n(2) \n \n(2) \n \n6.2 \n6.2.1 \nHTTPS is a secure protocol9 used for encrypting information such \nas passwords on websites9 \n \n(2) \n \n \n6.2.2 \nHe can use the same domain name for both9 as long as the centre \nowns the domain name and the e-mail server is set up correctly 9 \n \n(2) \n \n \n6.2.3 \nComputers use IP addresses to communicate but users will find it \neasier to type in a URL – that is in words 9 9 \n \n(2) \n \n6.3 \n6.3.1 \nPopup:  \nA website or part of a website that appears in a new window9 \n \n(No mark for indicating that popups are always advertising) \n \n \n \n(1) \n \n \n6.3.2 \nAny TWO99 Why should popups be blocked: \nPopups can be used maliciously \nCan be used for unwanted advertising \nWeb-browser block them for security reasons  \n(2) \n \n \n \n6.3.3 \nWhy pop-ups are recommend:  \nPopups are a way of displaying additional information9  \nTo avoid having too much information on a screen 9– keep \ninterface simple \n \n \n \n(2) \n \n6.4 \n6.4.1 \nIt should state how the website/organisation will make use of your \npersonal information and how it will be kept private99 \n \n(2) \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.21722412109375,
+            36.17158508300781,
+            531.550537109375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Web-server software",
+          "bbox": [
+            158.4720001220703,
+            142.01963806152344,
+            269.2272033691406,
+            155.41163635253906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "owns the domain name and the e-mail server is set up correctly ",
+          "bbox": [
+            158.46002197265625,
+            431.81927490234375,
+            498.6339416503906,
+            445.2112731933594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Web-browser block them for security reasons  ",
+          "bbox": [
+            158.4600372314453,
+            611.2191162109375,
+            413.8370361328125,
+            624.611083984375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Why pop-ups are recommend:  ",
+          "bbox": [
+            158.44683837890625,
+            638.7591552734375,
+            326.5849304199219,
+            652.151123046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "It should state how the website/organisation will make use of your ",
+          "bbox": [
+            158.39517211914062,
+            707.7597045898438,
+            519.5590209960938,
+            721.1516723632812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Information Technology \n13 \nDBE/Feb. – Mar. 2011 \n \nNSC – Memorandum \nCopyright reserved \n \n \n \n \n \n6.4.2 \nWiki: \nWeb-based software/website9 that allows users to create and edit \ninformation collectively9 \n \n \n(2) \n \n \n6.4.3 \nNo9 \nTeenagers have a lot of misconceptions about sex and HIV/AIDs \nand a wiki that anyone could edit might contain incorrect \ninformation and the result is too risky 99 \n \nDo NOT accept Yes as an answer. \n \n \n \n \n \n(3) \n \n \n6.4.4 \nOnly usernames9 \nThe information might be of a sensitive nature and the user might \nnot want his/her full name published. 9 \nOR \nFull names \nPeople who abuse the forums or partake in cyber bullying can be \neasily tracked and dealt with.  \n \n \n \n \n \n \n(2) \n \n6.5 \nThe message is broken up into smaller units called packets. 9 Packets are \nnumbered indicating the position of the packet in the message. \nThe packets are sent individually9 to the destination via different 9available \nroutes. The packets are assembled at the destination into the original \nmessage. 9 \n \n \n \n \n(4) \n \n6.6 \nAny TWO 99 \nUsers are overwhelmed by too much information. \nDifficult to distinguish between useful information and garbage \nInformation can be contradictory and then may confuse learners. \nCan waste time looking for real facts amongst all the useless information  \n(2) \n \n6.7 \n6.7.1 \nDoing business over the Internet9 \n(1) \n \n \n6.7.2 \nAny TWO99 \nMany clients – world wide \nLess expensive – no hiring of buildings, office equipment etc \nDoes not have to keep much stock \nCan do business 24 hours a day.  \n \n \n \n \n(2) \n \n \n6.7.3 \nAny TWO99 \nUsers must take the delivery cost into account to calculate the final \ncost of the product \nDelivery of items may take long \nIt might be difficult to get advice on products because of lack of \nhuman interaction \nCredit cards details on the Internet – prone to abuse, etc.  \n \n \n \n \n \n \n(2) \n \nTOTAL SECTION E:\n 41 \nGRAND TOTAL:\n 180 \n \n",
+      "math_regions": [
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            429.21722412109375,
+            36.17158508300781,
+            531.550537109375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Web-based software/website",
+          "bbox": [
+            158.4600067138672,
+            86.81968688964844,
+            313.202392578125,
+            100.21168518066406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Teenagers have a lot of misconceptions about sex and HIV/AIDs ",
+          "bbox": [
+            158.4600372314453,
+            142.01963806152344,
+            519.5303344726562,
+            155.41163635253906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "not want his/her full name published. ",
+          "bbox": [
+            158.4600372314453,
+            252.4194793701172,
+            356.5620422363281,
+            265.8114929199219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

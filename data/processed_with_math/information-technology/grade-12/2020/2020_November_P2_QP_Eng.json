@@ -1,0 +1,1058 @@
+{
+  "file": "information-technology\\grade-12\\2020\\2020_November_P2_QP_Eng.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Copyright reserved  \nPlease turn over \n \n \n \nMARKS:  150 \n \nTIME:  3 hours \n \n \n \n \n \n \n \nThis question paper consists of 17 pages. \n \n \nINFORMATION TECHNOLOGY P2 \n \nNOVEMBER 2017 \nNATIONAL \nSENIOR CERTIFICATE \nGRADE 12 \n",
+      "math_regions": []
+    },
+    {
+      "page": 3,
+      "text": "Information Technology/P2 \n2 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nINSTRUCTIONS AND INFORMATION \n  \n \n1. \nThis question paper consists of SIX sections: \n  \n \n \nSECTION A: \nSECTION B: \nSECTION C: \nSECTION D: \nSECTION E: \nSECTION F: \nShort Questions \n \n \n \n \n \n(15) \nSystems Technologies \n \n \n \n \n(27) \nCommunication and Network Technologies \n \n(22) \nData and Information Management \n \n \n(20) \nSolution Development \n \n \n \n \n(25) \nIntegrated Scenario  \n \n \n \n \n(41) \n \n \n \n2. \nRead ALL the questions carefully.   \n  \n \n3. \nAnswer ALL the questions. \n  \n \n4. \nThe mark allocation generally gives an indication of the number of \nfacts/reasons required.  \n  \n \n5. \nNumber the answers correctly according to the numbering system used in this \nquestion paper. \n  \n \n6. \nWrite neatly and legibly. \n  \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.1688690185547,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.28228759765625,
+            35.22023010253906,
+            531.4918823242188,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "facts/reasons required.  ",
+          "bbox": [
+            94.68000030517578,
+            306.2879943847656,
+            223.41600036621094,
+            322.2599792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Information Technology/P2 \n3 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nSECTION A:  SHORT QUESTIONS  \n  \n \nQUESTION 1 \n  \n \n1.1 \nVarious options are provided as possible answers to the following questions. \nChoose the answer and write only the letter (A–D) next to the question \nnumber (1.1.1–1.1.5) in the ANSWER BOOK, for example 1.1.6 D. \n  \n \n1.1.1 \nAltering the sender's address and other parts of an e-mail header to \nappear as if the e-mail originated from a different source is called … \n  \n \n \nA \nspoofing. \n  \n \nB \npharming. \n  \n \nC \nhoaxing. \n  \n \nD \nspamming. \n (1) \n \n1.1.2 \nWhich ONE of the following does NOT refer to an attribute of ROM? \n  \n \n \nA \nSmaller capacity than RAM \n  \n \nB \nCan be programmed \n  \n \nC \nPermanent memory \n  \n \nD \nMore ROM can be plugged into slots on the motherboard \n (1) \n \n1.1.3 \nThe following are computer file management techniques: \n  \n \n \n(i) \nFile compression \n  \n \n(ii) \nFile conversion \n  \n \n(iii) File archiving \n  \n \n \nWhich combination of computer file management techniques is used \nwhen an image file is changed from bmp format into jpeg format \nusing image software? \n  \n \n \n  \n \nA \n(i) and (ii) \n  \n \nB \n(i) and (iii) \n  \n \nC \n(ii) and (iii) \n  \n \nD \n(i), (ii) and (iii) \n (1) \n \n1.1.4 \nThe communication standard most commonly used to connect \ncellphones to hands-free car kits is … \n  \n \n \nA \ninfrared. \n  \n \nB \n802.11g wireless. \n  \n \nC \nBluetooth. \n  \n \nD \na USB cable. \n (1) \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.1688690185547,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.28228759765625,
+            35.22023010253906,
+            531.4918823242188,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Altering the sender's address and other parts of an e-mail header to ",
+          "bbox": [
+            151.44000244140625,
+            196.00794982910156,
+            519.5760498046875,
+            211.97994995117188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "appear as if the e-mail originated from a different source is called … ",
+          "bbox": [
+            151.44000244140625,
+            209.80799865722656,
+            515.0159912109375,
+            225.77999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "cellphones to hands-free car kits is … ",
+          "bbox": [
+            151.44000244140625,
+            623.8079833984375,
+            354.9360046386719,
+            639.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Information Technology/P2 \n4 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n  \n1.1.5 \nThe following Delphi statements appear in code that has been \nexecuted: \n \nsLine :='We love the Delphi programming language'; \nsAnswer := copy(sLine, pos('l', sLine), 4); \n  \n \n \n  \n \nWhat will be the content of the sAnswer variable? \n  \n \n \nA \nWe l \n  \n \nB \nlove \n  \n \nC \nlphi  \n  \n \nD \nlang \n (1) \n \n1.2 \nGive ONE word/term for each of the following descriptions. Write only the \nword/term next to the question number (1.2.1–1.2.10) in the ANSWER BOOK. \n  \n \n \n1.2.1 \nAn area typically found at airports and in coffee shops where \nwireless network connectivity is available to the public \n \n(1) \n \n \n \n  \n \n1.2.2 \nThe ability to plug in or remove a device from a computer without \nswitching off the computer \n \n(1) \n \n \n \n  \n \n1.2.3 \nMalware that spreads itself over networks, normally by mailing itself \nto all the contacts in a user's address book \n \n(1) \n \n \n \n  \n \n1.2.4 \nA network of computers that are remotely controlled by malware and \nthen used by criminals to install and run software as they need it \n \n(1) \n \n \n \n  \n \n1.2.5 \nA web application that allows people to add and modify content on \nan online knowledge resource \n \n(1) \n \n \n \n  \n \n1.2.6 \nHardware and/or software that monitors the traffic between  \na computer and the Internet for safeguarding against breaches in \nsecurity \n \n(1) \n \n \n \n  \n \n1.2.7 \nThe type of error that may occur in a database when a change in \ndata necessitates the same data to be altered in multiple records in \na table \n \n(1) \n \n \n \n  \n \n1.2.8 \nA technology used by devices to automatically download e-mail after \nreceiving a notification from the mail server \n \n(1) \n \n \n \n  \n \n1.2.9 \nA set of programs designed to fraudulently use administrator rights \nto gain control of a computer to perform illegal activities \n \n(1) \n \n \n \n  \n \n1.2.10 \nAn error condition that occurs when there are not enough bits \navailable to represent an integer value accurately \n \n(1) \n \nTOTAL SECTION A:  15 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.1688690185547,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.28228759765625,
+            35.22023010253906,
+            531.4918823242188,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "sLine :='We love the Delphi programming language'; ",
+          "bbox": [
+            151.44000244140625,
+            126.10798645019531,
+            518.640380859375,
+            146.51998901367188
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "sAnswer := copy(sLine, pos('l', sLine), 4);",
+          "bbox": [
+            151.44000244140625,
+            139.66798400878906,
+            461.0400695800781,
+            160.07998657226562
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "Give ONE word/term for each of the following descriptions. Write only the ",
+          "bbox": [
+            101.76000213623047,
+            264.5279846191406,
+            519.5763549804688,
+            280.4999694824219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "word/term next to the question number (1.2.1–1.2.10) in the ANSWER BOOK. ",
+          "bbox": [
+            101.76000213623047,
+            278.3279724121094,
+            518.6160278320312,
+            294.2999572753906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "An area typically found at airports and in coffee shops where ",
+          "bbox": [
+            151.44000244140625,
+            305.9280090332031,
+            519.5760498046875,
+            321.8999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Hardware and/or software that monitors the traffic between  ",
+          "bbox": [
+            151.44000244140625,
+            512.927978515625,
+            522.8159790039062,
+            528.9000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "A technology used by devices to automatically download e-mail after ",
+          "bbox": [
+            151.44000244140625,
+            623.3279418945312,
+            519.5761108398438,
+            639.2999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Information Technology/P2 \n5 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nSECTION B:  SYSTEMS TECHNOLOGIES \n  \n \nQUESTION 2 \n  \n \nA school purchased a desktop computer with the specifications below for \nadministrative purposes. Study the specifications and package details and answer the \nquestions that follow. \n  \n \n \n  \nIntel Axom X5-Z8350 Quad Core processor – 2 MB cache memory \n10.1 LED touch screen  \n4 GB RAM \n500 GB HDD \nWindows 10 \n24-month contract, 2 GB data price plan and an LTE Wi-Fi router \nOffice 365 Home – one-year subscription for five PCs \n10 GB of OneDrive storage space \n4x USB 3.0 ports \n  \n \n \n2.1 \nAll computer systems have an operating system. \n  \n \n \n \n  \n \n2.1.1 \nIdentify the operating system installed on the computer system \nabove. \n \n(1) \n \n \n \n  \n \n2.1.2 \nState THREE functions of an operating system in general. \n (3) \n \n \n \n  \n \n2.1.3 \nOperating systems support a variety of processing techniques.  \n \nBriefly explain EACH of the following processing techniques:  \n \n \n \n \n \n  \n \n \n(a) \nMultitasking \n (2) \n \n \n \n  \n \n \n(b) \nMultithreading \n (2) \n \n \n \n  \n2.2 \nWhat does Quad Core refer to in the processor description in the computer \nsystem? \n \n(1) \n \n \n \n  \n2.3 \nGive TWO reasons why the amount of RAM in a computer is limited and is \nnormally less than the amount of secondary storage space. \n \n(2) \n \n \n \n  \n2.4 \nThe package includes a router. \n  \n \n \n \n  \n \n2.4.1 \nWhat is the function of a router? \n (1) \n \n \n \n  \n \n2.4.2 \nWhat wireless communication technology is provided as part of the \npackage? \n \n(1) \n \n \n \n  \n2.5 \nExplain why the use of a dedicated video card results in increased processing \nspeed of a computer system. \n \n(2) \n \n \n \n  \n2.6 \nWhy does cache memory improve the performance of the CPU in a computer \nsystem? \n \n(2) \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.1688690185547,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.28228759765625,
+            35.22023010253906,
+            531.4918823242188,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Intel Axom X5-Z8350 Quad Core processor – 2 MB cache memory ",
+          "bbox": [
+            53.880001068115234,
+            195.16798400878906,
+            411.33599853515625,
+            211.13998413085938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "24-month contract, 2 GB data price plan and an LTE Wi-Fi router ",
+          "bbox": [
+            53.8800048828125,
+            264.1679382324219,
+            401.3759765625,
+            280.1399230957031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Office 365 Home – one-year subscription for five PCs ",
+          "bbox": [
+            53.879974365234375,
+            277.9679260253906,
+            340.656005859375,
+            293.9399108886719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Information Technology/P2 \n6 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n2.7 \nWhen a device, such as a flash drive or a printer, is plugged into a USB port, \na message is often displayed indicating it is a plug-and-play device. \n \n \n \n \n2.7.1 \nBriefly explain the plug-and-play process. \n (2) \n \n \n \n  \n \n2.7.2 \nWhen a device such as a flash drive or a printer is used, how does it \nindicate that it requires the attention of the CPU?  \n \n(1) \n \n \n \n  \n2.8 \nOneDrive is an example of an online storage service that allows the \nsynchronisation of files. \n \nWhat is the advantage of file synchronising services? \n \n(2) \n \n \n \n  \n2.9 \nIndexing of files can be applied by an operating system if instructed to do so.  \n \nBriefly explain what indexing of files means AND state the benefit of applying \nthis feature. \n \n(2) \n \n \n \n  \n2.10 \nThe school wants to buy a laptop computer or a tablet to provide mobile \nfacilities when required. \n \n \n \n \n  \n \n2.10.1 \nWhere is the operating system on a mobile device stored? \n (1) \n \n \n \n  \n \n2.10.2 \nState TWO factors to take into account when developing software \nfor mobile devices. \n \n(2) \n \n \nTOTAL SECTION B:  27 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.1688690185547,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.28228759765625,
+            35.22023010253906,
+            531.4918823242188,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "a message is often displayed indicating it is a plug-and-play device. ",
+          "bbox": [
+            101.76000213623047,
+            99.4079818725586,
+            462.57598876953125,
+            115.3799819946289
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "plug-and-play process",
+          "bbox": [
+            249.60000610351562,
+            126.98396301269531,
+            367.67999267578125,
+            142.85995483398438
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Information Technology/P2 \n7 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nSECTION C:  COMMUNICATION AND NETWORK TECHNOLOGIES \n  \n \nQUESTION 3 \n  \n \nNetwork technologies are applied in many areas of everyday life.  \n  \n \n3.1 \nComputers used for administrative tasks are normally connected in a network. \nAn Ethernet LAN could be used for this purpose. \n  \n \n \n3.1.1 \nName ONE type of cable that is commonly used in an Ethernet \nnetwork.  \n \n(1) \n \n \n \n  \n \n3.1.2 \nWhich topology allows every computer to be connected with its own \ncable to a switch? \n \n(1) \n \n \n3.1.3 \nWhich network protocol would be used to:  \n  \n \n \n \n  \n \n \n(a) \nAccess the Internet \n (1) \n \n \n \n \n  \n \n \n(b) \nBrowse web pages \n (1) \n \n \n  \n3.2 \nWhat is the benefit of using a virtual private network (VPN)? \n (2) \n \n3.3 \nWhen an Internet transaction is done, data can be captured without the user's \nknowledge or consent. \n \n \n \n \n  \n \n3.3.1 \nWhat is this type of data capturing called? \n (1) \n \n \n \n  \n \n3.3.2 \nGive ONE example of a real-life situation in which this type of data \ncapturing takes place AND name the type of information that can be \ncaptured. \n \n(2) \n \n \n \n  \n \n3.3.3 \nThe captured data is often used for user profiling purposes. \n \nWhat is user profiling mostly used for? \n \n(1) \n \n \n \n  \n3.4 \nAn essential part of making websites interactive is to include programming \ncode to be executed. \n \nName THREE types of code a website can implement to provide interactivity. \n \n(3) \n \n \n  \n3.5 \nA warning about the use of cookies is displayed when connecting to a \nwebsite.  \n \n \n \n \n \n  \n \n3.5.1 \nWhat is a cookie? \n (2) \n \n \n \n  \n \n3.5.2 \nWhat is the effect of deleting cookies for the user? \n (1) \n \n \n \n  \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.1688690185547,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.28228759765625,
+            35.22023010253906,
+            531.4918823242188,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Give ONE example of a real-life situation in which this type of data ",
+          "bbox": [
+            151.55999755859375,
+            471.88800048828125,
+            519.5759887695312,
+            487.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Information Technology/P2 \n8 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n3.6 \nVoIP can be used to make telephone calls over the Internet. \n \nState TWO disadvantages of using VoIP. \n \n(2) \n \n \n  \n3.7 \nMost mobile devices include a GPS.  \n \nWhat is the purpose of a GPS? \n \n(1) \n \n \n  \n3.8 \nDigital rights management (DRM) is a controversial topic in the IT industry. \n  \n \n \n \n  \n \n3.8.1 \nExplain what DRM software is. \n (2) \n \n \n \n  \n \n3.8.2 \nName ONE area of application of DRM software. \n (1) \n \nTOTAL SECTION C:  22 \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.1688690185547,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.28228759765625,
+            35.22023010253906,
+            531.4918823242188,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Name ONE area of application of DRM software. ",
+          "bbox": [
+            151.44000244140625,
+            251.2079620361328,
+            413.4960021972656,
+            267.1799621582031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Information Technology/P2 \n9 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n \nSECTION D:  DATA AND INFORMATION MANAGEMENT  \n  \n \nQUESTION 4 \n  \n \n4.1 \nThe supervisor of the maintenance team at the school needs assistance with \na database for the employees. The two tables below were created to save the \ninformation of the employees and the maintenance jobs that had been \nassigned to them. \n \n \n \n \n \n \n \ntblEmployees \n \ntblJobCards \n \n \n \n \nID \n \n JobCardNumber \n \n \n \n \nEmployeeName \n \n \nDateStarted  \n \n \n \n \nEmployeeSurname \n \n \nDateCompleted \n \n \n \n \nGender \n \n \nNumDaysTaken \n \n \n \n \nAge \n \n \nDescription \n \n \n \n \n4.1.1 \nIn the tblEmployees table the ID field is intended to save the \nidentity number of the employee, for example 0210255017084. \n \nGive ONE reason why it would be incorrect for this field to be an \ninteger data type. \n \n(1) \n \n \n \n  \n \n4.1.2 \nThe JobCardNumber field is selected as the primary key in the \ntblJobCards table.  \n \nExplain why none of the other fields in this table would be a suitable \nprimary key. \n \n(1) \n \n \n \n  \n \n4.1.3 \nThe NumDaysTaken field indicates how many days it took to \ncomplete the job. It has been suggested that the NumDaysTaken \nfield in the tblJobCards table should be removed because it is \nunnecessary. \n \nMotivate this suggestion. \n \n(1) \n \n \n \n  \n \n4.1.4 \nThe manager wants to view a list of jobs that have been assigned to \na specific employee. A relationship must be created between the \ntwo tables to be able to generate the list. \n \nA field must be added to one of the tables for a relationship to be \ncreated.  \n \nIndicate the name of:  \n \n(a) The field that must be added  \n \n(b) The table this field must be added to \n \n(2) \n \n4.2 \nInformation must always be verifiable.  \n \nWhat does verifying information entail? \n \n(1) \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.1688690185547,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.28228759765625,
+            35.22023010253906,
+            531.4918823242188,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Information Technology/P2 \n10 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n4.3 \nThe gender of an employee was entered in an edit box. The format of the \ninput data (gender) was not specified, which resulted in the following input \ndata being entered by different users: \n \nMale; M; Female; F; m; female \n \nExplain how the programmer can ensure, by using code, that only valid data \nitems ('M' or 'F') will be available for use in the rest of the program.  \n \nNOTE:  Validity must be ensured using code; NOT with the use of any \nspecific GUI components. \n \n(2) \n \n4.4 \nEach year the teachers order cleaning equipment for their classrooms.  \n \nThe tblEquipment table contains all the orders for cleaning equipment placed \nby teachers for the past two years.  \n \nThe structures of the tblEquipment table and the tblClassroom table are \nshown below.  \n \nStructure of tblEquipment: \n \nField name \nData type \nSize \nOrderNum \nText \n4 \nDescription \nText \n50 \nOrderDate \nDate/Time \nShort date in the format yyyy/mm/dd \nRoomNumber \nNumber \nValue between 1 and 50 (inclusive) \nDelivered \nBoolean \ntrue/false \n \nStructure of tblClassroom: \n \nField name \nData type \nSize \nRoomNumber \nNumber \nValue between 1 and 50 (inclusive) \nTeacher \nText \n25 \n \nExamples of the records of the two tables above are shown below. \n \nTable: tblEquipment \n \n \n  \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.1688690185547,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.28228759765625,
+            35.22023010253906,
+            531.4918823242188,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Date/Time ",
+          "bbox": [
+            215.63999938964844,
+            423.0479736328125,
+            274.2959899902344,
+            439.01995849609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Short date in the format yyyy/mm/dd ",
+          "bbox": [
+            300.7200012207031,
+            423.0479736328125,
+            496.7760009765625,
+            439.01995849609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "true/false ",
+          "bbox": [
+            300.7200012207031,
+            451.6080017089844,
+            353.3760070800781,
+            467.5799865722656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Information Technology/P2 \n11 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \nTable: tblClassroom \n  \n \n \n  \n \n \n \n \n \n \n \n  \n \nWrite SQL statements to perform EACH of the following tasks: \n  \n \n \n \n  \n \n4.4.1 \nDisplay the OrderNum, Description and OrderDate of all orders that \nwere placed in 2016 and not delivered yet.  \n \n(4) \n \n \n \n  \n \n4.4.2 \nAll the brooms that were ordered have been delivered. \n \nChange the content of the tblEquipment table to indicate that there \nare no outstanding deliveries for brooms. \n \n(3) \n \n \n \n  \n \n4.4.3 \nDisplay the names of the teachers who placed orders AND the total \nnumber of orders placed by each teacher. Store the calculated value \nin a new field called numOrders.  \n \n(5) \n \nTOTAL SECTION D:  20 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.1688690185547,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.28228759765625,
+            35.22023010253906,
+            531.4918823242188,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Information Technology/P2 \n12 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nSECTION E:  SOLUTION DEVELOPMENT  \n  \n \nQUESTION 5 \n  \n \n5.1 \nProcedures and functions are used to enhance modularity in programs.  \n  \n \n \n \n  \n \n5.1.1 \nState TWO advantages of modular programming. \n (2) \n \n \n \n  \n \n5.1.2 \nDistinguish between a private function and a public function. \n (2) \n \n5.2 \nThe variables x, y and z have been initialised as follows: \n \nx := false;  \ny := 4;  \nz := 4; \n  \n \n \n  \n \nDetermine the result of the Boolean variable, bAnswer, in EACH of the \nfollowing statements: \n  \n \n \n  \n \n5.2.1 \nbAnswer :=  y  =  z;  \n (1) \n \n \n \n  \n \n5.2.2 \nIf  (NOT (x))  AND (y <> 4) then  \n   bAnswer := true \nelse  \n   bAnswer := false; \n \n(2) \n \n5.3 \nA palindrome is a word that reads the same forwards and backwards,  \nfor example noon. \n  \n \n \n  \n \nComplete the missing block of the pseudocode below to construct the word \nthat was entered in reverse format in the reverseWord variable to determine \nwhether the word is a palindrome, or not. \n  \n \n \n \n  \n \n \nInput word \n  \n \n \nreverseWord  empty string \n  \n \n \n     \n \n \n \n \n \n \n \nIf word = reverseWord then \n  \n \n \n        Output 'Word is a palindrome'  \n  \n \n \nelse \n  \n \n \n        Output 'Word is NOT a palindrome' \n (4) \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.1688690185547,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.28228759765625,
+            35.22023010253906,
+            531.4918823242188,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "x := false;  ",
+          "bbox": [
+            101.76000213623047,
+            247.90797424316406,
+            195.35997009277344,
+            268.3199768066406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "y := 4;  ",
+          "bbox": [
+            101.76000213623047,
+            261.58795166015625,
+            166.5599822998047,
+            281.9999694824219
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "z := 4;",
+          "bbox": [
+            101.76000213623047,
+            275.14794921875,
+            152.1599884033203,
+            295.5599670410156
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "bAnswer :=  y  =  z;  ",
+          "bbox": [
+            151.44000244140625,
+            343.907958984375,
+            309.84002685546875,
+            364.3199768066406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "   bAnswer := true ",
+          "bbox": [
+            151.44000244140625,
+            385.0679626464844,
+            288.2400207519531,
+            405.47998046875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "   bAnswer := false; ",
+          "bbox": [
+            151.44000244140625,
+            412.3079528808594,
+            302.6400146484375,
+            432.719970703125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "If word = reverseWord then ",
+          "bbox": [
+            151.44000244140625,
+            618.887939453125,
+            299.8559875488281,
+            634.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Information Technology/P2 \n13 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n5.4 \nThe diagram below uses a 5 x 5 two-dimensional array called arrLightBulbs \nto store the total number of light bulbs that has been replaced in each block of \nthe school building (A, B, C, D, E) on each day of the week for the past year. \n \narrLightBulbs is declared as follows: \n \narrLightBulbs : array[1..5, 1..5] of integer; \n \nNOTE:   The labels are NOT part of the content of the array. \n \n  \n \n \n \n  \n \n5.4.1 \nThe values in the array indicated in the diagram (left diagonal area) \nmust be added to find a total value. \n  \n \n \n \n  \n \n \nExample of correct solution: \n  \n \n \n \n  \n \n \niSum := 0; \niRows:= 5; \niColumns := 5; \nfor r := 1 to iRows do \n  for c := 1 to iColumns do \n     if r = c then \n        iSum := iSum + arrLightBulbs[r,c]; \n \n \n \n \n \n  \n \n \nCopy and complete line 4 of the following alternative solution that \nuses a single loop to achieve the same result: \n \n \n \n \n \n  \n \n \n1  iSum := 0; \n2  iRows := 5; \n3  for loop := 1 to iRows do \n4    iSum := ...   \n \n(4) \n \n \n \n  \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.1688690185547,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.28228759765625,
+            35.22023010253906,
+            531.4918823242188,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "The diagram below uses a 5 x 5 two-dimensional array called ",
+          "bbox": [
+            101.76000213623047,
+            85.60799407958984,
+            437.0160827636719,
+            101.57999420166016
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "The values in the array indicated in the diagram (left diagonal area) ",
+          "bbox": [
+            151.44000244140625,
+            412.48797607421875,
+            519.5759887695312,
+            428.4599609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "iSum := 0; ",
+          "bbox": [
+            151.44000244140625,
+            482.14794921875,
+            230.63999938964844,
+            502.5599670410156
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "iRows:= 5; ",
+          "bbox": [
+            151.44000244140625,
+            495.7079772949219,
+            230.6399688720703,
+            516.1199951171875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "iColumns := 5; ",
+          "bbox": [
+            151.44000244140625,
+            509.26800537109375,
+            259.4399719238281,
+            529.6799926757812
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "for r := 1 to iRows do ",
+          "bbox": [
+            151.44000244140625,
+            522.9479370117188,
+            317.0400695800781,
+            543.3599243164062
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "  for c := 1 to iColumns do ",
+          "bbox": [
+            151.44000244140625,
+            536.5079956054688,
+            353.0401306152344,
+            556.9199829101562
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "     if r = c then ",
+          "bbox": [
+            151.44000244140625,
+            550.0679321289062,
+            288.2400207519531,
+            570.4799194335938
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "        iSum := iSum + arrLightBulbs[r,c]; ",
+          "bbox": [
+            151.44000244140625,
+            563.7479858398438,
+            461.0400085449219,
+            584.1599731445312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "1  iSum := 0; ",
+          "bbox": [
+            151.44000244140625,
+            635.5079956054688,
+            252.239990234375,
+            655.9199829101562
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "2  iRows := 5; ",
+          "bbox": [
+            151.44000244140625,
+            649.0679321289062,
+            259.4399719238281,
+            669.4799194335938
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "3  for loop := 1 to iRows do ",
+          "bbox": [
+            151.44000244140625,
+            662.6279907226562,
+            360.2401428222656,
+            683.0399780273438
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "4    iSum := ...   ",
+          "bbox": [
+            151.44000244140625,
+            676.3079833984375,
+            288.2400207519531,
+            696.719970703125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Information Technology/P2 \n14 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n5.4.2 \nSome of the mistakes that were made while coding are listed below.  \n \nIndicate in EACH case the type of error (syntax/runtime/logical) that \noccurred as a result of the incorrect statement. \n \n \n \n \n        \n  \n \n \n(a) \narrLightBulbs(5, 3) := 7;   \n (1) \n \n \n \n \n  \n \n \n(b) \narrLightBulbs[2, 3] := -2;   \n (1) \n \n \n \n \n  \n \n \n(c) \narrLightBulbs[6, 5] := 3; \n (1) \n \n \n \n \n  \n \n5.4.3 \nCode must be added to save the data in a text file.  \n \nDistinguish between the file handling tasks performed by the  \nReset statement and the Rewrite statement. \n \n(2) \n \n5.5 \nA software program has been designed to use the class TSchool, as shown \nin the UML diagram below. \n  \n \n \n  \n \n \n \nTSchool \n-fSchoolName  \n-fNumberLearners \n-fNumberTeachers \n+constructor create(SchoolName:String; Learners:Integer) \n  \n \n \n  \n \n5.5.1 \nAs part of the testing phase, attempts were made to instantiate \nobjSchool objects using incorrect statements.  \n \nIdentify AND briefly explain the error(s) in EACH statement below. \n  \n \n \n \n \n  \n \n \n(a) \nobjSchool.create('MySchool',500); \n (1) \n \n \n \n \n  \n \n \n(b) \nobjSchool:= TSchool.create(805,'MySchool'); \n (1) \n \n \n \n \n  \n \n \n(c)   objSchool:= TSchool.create('MySchool','745'); \n (1) \n \n \n \n \n  \n \n5.5.2 \nMethods have to be added to the TSchool class. \n \nChoose the appropriate method type from the list of available \nmethod types (Accessor, Mutator, Auxiliary, Constructor) to perform \nEACH of the following tasks:  \n \n \n \n \n \n  \n \n \n(a) \nChange the number of learners from 1150 to 1200. \n (1) \n \n \n \n \n  \n \n \n(b) \nCalculate the ratio of the number of learners per teacher. \n (1) \n \nTOTAL SECTION E:  25 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.1688690185547,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.28228759765625,
+            35.22023010253906,
+            531.4918823242188,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " (syntax/runtime/logical) that ",
+          "bbox": [
+            366.1199951171875,
+            113.20796966552734,
+            519.575927734375,
+            129.17996215820312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "arrLightBulbs(5, 3) := 7;  ",
+          "bbox": [
+            179.75999450683594,
+            153.7079620361328,
+            374.1600341796875,
+            174.11996459960938
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "arrLightBulbs[2, 3] := -2;   ",
+          "bbox": [
+            179.75999450683594,
+            181.30799865722656,
+            388.55999755859375,
+            201.72000122070312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "arrLightBulbs[6, 5] := 3; ",
+          "bbox": [
+            179.75999450683594,
+            208.90797424316406,
+            366.96002197265625,
+            229.31997680664062
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "-fSchoolName  ",
+          "bbox": [
+            151.1999969482422,
+            364.48797607421875,
+            233.8560028076172,
+            380.4599609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-fNumberLearners ",
+          "bbox": [
+            151.1999969482422,
+            378.2879943847656,
+            251.8560028076172,
+            394.2599792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-fNumberTeachers ",
+          "bbox": [
+            151.1999969482422,
+            392.0879821777344,
+            254.61599731445312,
+            408.0599670410156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+constructor create(SchoolName:String; Learners:Integer) ",
+          "bbox": [
+            151.1999969482422,
+            406.48797607421875,
+            463.7760009765625,
+            422.4599609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "objSchool:= TSchool.create(805,'MySchool');",
+          "bbox": [
+            179.75999450683594,
+            531.2279663085938,
+            489.3600158691406,
+            551.6399536132812
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "objSchool:= TSchool.create('MySchool','745');",
+          "bbox": [
+            179.75999450683594,
+            558.8279418945312,
+            503.760009765625,
+            579.2399291992188
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Information Technology/P2 \n15 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nSECTION F:  INTEGRATED SCENARIO \n  \n \nQUESTION 6 \n  \n \nYour school is launching a major drive to embrace the digital era. The expansion of \ntheir network, linked with increased Internet availability, has made it possible for them \nto better utilise new technologies and ICT. Apart from all the benefits, the increased \nuse of computers and online services pose challenges in terms of providing improved \nhardware and educating users. \n  \n \n6.1 \nName TWO IT-related jobs that will be created when setting up and \nexpanding the network. \n \n(2) \n \n6.2 \nAccess to the server room must be controlled. \n  \n \n \n6.2.1 \nThe administrative staff members use biometrics to gain access to \nthe server room. \n \n \n \n \n \n \n  \n \n \n(a) \nExplain the term biometrics. \n (1) \n \n \n \n \n  \n \n \n(b) \nGive a suitable example of biometrics to be used in this \nscenario. \n \n(1) \n \n \n6.2.2 \nIt has been suggested that the other staff members use RFID cards \nto gain access to the server room. \n \nState TWO disadvantages of using RFID cards for this application. \n \n(2) \n \n6.3 \nLearners complain that their computers become very slow quickly when they \nopen more applications. It has been suggested that they may be using too \nmuch virtual memory. \n \n \n \n \n  \n \n6.3.1 \nWhat is virtual memory?  \n (2) \n \n \n \n \n \n \n6.3.2 \nWhich software implements and manages virtual memory in  \na computer system? \n \n(1) \n \n \n \n  \n \n6.3.3 \nHow can the use of virtual memory be limited? \n (1) \n \n6.4 \nFile compression techniques can be used to reduce the size of files. \n \nDistinguish between the results when a file is compressed using lossless \ncompression and lossy compression. \n \n(2) \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.1688690185547,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.28228759765625,
+            35.22023010253906,
+            531.4918823242188,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Name TWO IT-related jobs that will be created when setting up and ",
+          "bbox": [
+            101.76000213623047,
+            223.12794494628906,
+            519.5760498046875,
+            239.09994506835938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Information Technology/P2 \n16 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n6.5 \nSome of the teachers requested that the SMT protocol settings be provided  \nto them. \n  \n \n \n6.5.1 \nExplain what a protocol is. \n (2) \n \n \n \n  \n \n6.5.2 \nWhat is the SMT protocol used for? \n (1) \n \n6.6 \nThe school uses a school management system that uses a distributed \ndatabase system. \n \n \n \n \n6.6.1 \nWhat is a distributed database? \n (2) \n \n \n \n  \n \n6.6.2 \nState TWO advantages of using a distributed database. \n (2) \n \n6.7 \nThe development of the Web from version 1.0 into various other versions has \ngreatly improved the value of the Web. \n \n \n \n \n6.7.1 \nBriefly describe the main feature of Web 1.0. \n (2) \n \n \n6.7.2 \nWeb 3.0 is often referred to as the Semantic Web.  \n  \n \n \n \n  \n \n \n(a) \nExplain why Web 3.0 is referred to as the Semantic Web. \n (2) \n \n \n \n \n  \n \n \n(b) \nWeb 3.0 allows a range of interrelated computing devices to be \nconnected to the Internet which enables them to independently \ncommunicate with one another.  \n \nWhat is this feature called? \n \n(1) \n \n6.8 \nWhile searching for instructional videos on the Internet, a staff member saw  \na link to a webinar on education. \n \n \n \n \n \n  \n \n6.8.1 \nWhat is a webinar? \n (1) \n \n \n \n  \n \n6.8.2 \nState ONE way in which the staff member may benefit from signing \nup for the webinar. \n \n(1) \n \n6.9 \nA logical effect of the improvements at the school has been an increase in the \nuse of cloud computing and SaaS. \n \n \n \n \n6.9.1 \nWhat does the acronym SaaS stand for? \n (1) \n \n \n \n  \n \n6.9.2 \nCloud computing includes cloud software services, such as \nOffice365. \n \nExplain how cloud applications work in general. \n \n(2) \n \n \n \n  \n \n6.9.3 \nState TWO disadvantages of using online software services. \n (2) \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.1688690185547,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.28228759765625,
+            35.22023010253906,
+            531.4918823242188,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Information Technology/P2 \n17 \nDBE/November 2017 \n \nNSC \nCopyright reserved \n \n \n6.10 \nTeachers can subscribe to websites that publish educational articles.  \nThese websites also provide RSS (really simple syndication) services. \n \nExplain what an RSS service is.  \n \n(2) \n \n6.11 \nParents/Custodians are concerned about learners' exposure to social \nnetworking sites and cybercrime. \n  \n \n \n6.11.1 \nSuggest TWO ways of using social networking sites responsibly. \n (2) \n \n \n \n  \n \n6.11.2 \nGive TWO reasons why cybercrime is prevalent. \n (2) \n \n \n \n  \n \n6.11.3 \nA general crime people commit is using unsecured Wi-Fi Internet \nconnections without permission.  \n \nWhat term is used to describe this crime? \n \n(1) \n \n6.12 \nThe IT learners are considering constructing a drone as part of an awareness \ndrive for new technology. A 3D printer will be used to print the parts of the \ndrone.  \n \n \n \n \n6.12.1 \nWhat is a drone? \n (1) \n \n \n \n  \n \n6.12.2 \nState TWO possible benefits of using a 3D printer for printing the \nparts of the drone. \n \n(2) \n \nTOTAL SECTION F:  \nGRAND TOTAL: \n 41 \n150 \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.1688690185547,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.28228759765625,
+            35.22023010253906,
+            531.4918823242188,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Parents/Custodians are concerned about learners' exposure to social ",
+          "bbox": [
+            101.76000213623047,
+            154.6079864501953,
+            519.5760498046875,
+            170.57998657226562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "A general crime people commit is using unsecured Wi-Fi Internet ",
+          "bbox": [
+            158.52000427246094,
+            251.2079620361328,
+            519.5760498046875,
+            267.1799621582031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

@@ -1,0 +1,859 @@
+{
+  "file": "information-technology\\grade-12\\2020\\2020_May-June_P2_QP_Eng.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Copyright reserved \n \nPlease turn over \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nSENIOR CERTIFICATE EXAMINATIONS \n \n \n \n \n \n \n \nINFORMATION TECHNOLOGY P2 \n \n2017 \n \n \n \nMARKS:  150 \n \nTIME:  3 hours \n \n \n \n \n \n \n \n \n \nThis question paper consists of 15 pages. \n \n \n",
+      "math_regions": []
+    },
+    {
+      "page": 3,
+      "text": "Information Technology/P2 \n2 \nDBE/2017 \n \nSCE \nCopyright reserved \n \nPlease turn over \n \n \nINSTRUCTIONS AND INFORMATION \n  \n \n1. \nThis question paper consists of SIX sections: \n  \n \n \nSECTION A: \nSECTION B: \nSECTION C: \nSECTION D: \nSECTION E: \nSECTION F: \nShort Questions \n \n \n \n \n(15) \nSystems Technologies \n \n \n \n(25) \nCommunication and Network Technologies \n(20) \nData and Information Management \n \n(25) \nSolution Development \n \n \n \n(27) \nIntegrated Scenario  \n \n \n \n(38) \n \n \n \n2. \nRead ALL the questions carefully.   \n  \n \n3. \nAnswer ALL the questions. \n  \n \n4. \nThe mark allocation generally gives an indication of the number of \nfacts/reasons required.  \n  \n \n5. \nNumber the answers correctly according to the numbering system used in \nthis question paper. \n  \n \n6. \nWrite neatly and legibly. \n  \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.12615966796875,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "facts/reasons required.  ",
+          "bbox": [
+            101.76000213623047,
+            306.2879943847656,
+            230.49600219726562,
+            322.2599792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Information Technology/P2 \n3 \nDBE/2017 \n \nSCE \nCopyright reserved \nPlease turn over \n \n \nSECTION A:  SHORT QUESTIONS \n  \n \nQUESTION 1 \n  \n \n1.1 \nVarious options are provided as possible answers to the following questions. \nWrite down the question number (1.1.1–1.1.5), choose the answer and make \na cross (X) over the letter (A–D) of your choice in the ANSWER BOOK. \n  \n \n \nEXAMPLE: \n \n1.1.6 \nA \n \nB \n \nC \n \nD \n \n  \n \n1.1.1 \nThe result of the expression  7 MOD 5 + 10 DIV 3: \n  \n \n \nA \n2 \n  \n \nB \n3 \n  \n \nC \n4 \n  \n \nD \n5 \n (1) \n \n1.1.2 \nA digital signature is used … \n  \n \n \nA \nwhen someone signs an electronic document. \n  \n \nB \nto identify the sender of an electronic message. \n  \n \nC \nas the default signature that is added to an e-mail address. \n  \n \nD \nfor trusted communication of sensitive information. \n (1) \n \n1.1.3 \nA Trojan virus is designed to … \n  \n \n \nA \ndelete all system data. \n  \n \nB \ngain access to administrator privileges. \n  \n \nC \ncause minor annoying problems when spreading itself over the \nnetwork.  \n  \n \nD \nappear useful, but to do harm. \n (1) \n \n1.1.4 \nA technique used to make electronic communication appear to \noriginate from a legitimate source is known as … \n  \n \n \nA \nspamming. \n  \n \nB \nspoofing. \n  \n \nC \nspying. \n  \n \nD \nstreaming. \n (1) \n \n1.1.5 \nTo establish a relationship between two tables in a database, a link \nmust be made from the … \n  \n \n \nA \npublic key to private key. \n  \n \nB \nforeign key to private key. \n  \n \nC \nprimary key to public key. \n  \n \nD \nprimary key to foreign key.  \n (1) \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.12615966796875,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "7 MOD 5 + 10 DIV 3",
+          "bbox": [
+            306.3599853515625,
+            260.3879699707031,
+            435.8400573730469,
+            283.5599670410156
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "as the default signature that is added to an e-mail address. ",
+          "bbox": [
+            179.75999450683594,
+            415.6080017089844,
+            495.33599853515625,
+            431.5799865722656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Information Technology/P2 \n4 \nDBE/2017 \n \nSCE \nCopyright reserved \nPlease turn over \n \n \n1.2 \nGive ONE word/term for each of the following descriptions. Write only the \nword/term next to the question number (1.2.1–1.2.10) in the ANSWER BOOK. \n  \n \n \n1.2.1 \nThe amount of data an ISP allows a user to upload and download in \na particular time period \n \n(1) \n \n \n \n  \n \n1.2.2 \nA website that is regularly updated with news and events in \nchronological order \n \n(1) \n \n \n \n  \n \n1.2.3 \nA person who breaks into a system to steal data electronically or to \nmake unauthorised changes to electronic data \n \n(1) \n \n \n \n  \n \n1.2.4 \nAn Internet service that translates a domain name to an IP address, \ne.g. www.abcd.com translates to 169.15.100.123 \n \n(1) \n \n \n \n  \n \n1.2.5 \nThe protocol used for secure encrypted transfer of data on the \nInternet \n \n(1) \n \n \n \n  \n \n1.2.6 \nThe process whereby the existing firmware is wiped and replaced by \nan updated version \n \n(1) \n \n \n \n  \n \n1.2.7 \nAn Internet-based alternative to text messaging, in which multimedia \ncan be exchanged in real time via applications, such as WhatsApp \n \n(1) \n \n \n \n  \n \n1.2.8 \nA common format for storing digital music by combining efficient \ncompression techniques and good sound quality \n \n(1) \n \n \n \n  \n \n1.2.9 \nGaining unauthorised access to and making use of a connection in \nan unsecured Wi-Fi network \n \n(1) \n \n \n \n  \n \n1.2.10 \nStart-up test performed to ensure that all essential hardware is \npresent and in working order \n \n(1) \n \nTOTAL SECTION A:  15 \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.12615966796875,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Give ONE word/term for each of the following descriptions. Write only the ",
+          "bbox": [
+            101.76000213623047,
+            85.60799407958984,
+            519.5763549804688,
+            101.57999420166016
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "word/term next to the question number (1.2.1–1.2.10) in the ANSWER BOOK. ",
+          "bbox": [
+            101.76000213623047,
+            99.4079818725586,
+            518.6160278320312,
+            115.3799819946289
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "An Internet-based alternative to text messaging, in which multimedia ",
+          "bbox": [
+            151.44000244140625,
+            375.2879943847656,
+            519.5761108398438,
+            391.2599792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "an unsecured Wi-Fi network ",
+          "bbox": [
+            151.44000244140625,
+            471.88800048828125,
+            304.1759948730469,
+            487.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Start-up test performed to ensure that all essential hardware is ",
+          "bbox": [
+            151.44000244140625,
+            499.48797607421875,
+            519.5762329101562,
+            515.4599609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Information Technology/P2 \n5 \nDBE/2017 \n \nSCE \nCopyright reserved \nPlease turn over \n \n \nSCENARIO \n \nA travel agency in the local shopping complex requires the help of the IT learners with \nrefurbishing the IT infrastructure on their premises. \n  \n \nSECTION B:  SYSTEMS TECHNOLOGIES \n  \n \nQUESTION 2 \n  \n \nThe travel agency has a LAN in the office building. All agents will need a computer at \ntheir work stations. \n  \n \n2.1 \nA choice has to be made between purchasing fat- or thin-client computers. \n \nMotivate the use of thin-client computers for the office. \n \n(2) \n \n2.2 \nWhen a computer is switched on, the processor executes the BIOS program. \n  \n \n \n2.2.1 \nWhere is the BIOS found? \n (1) \n \n \n2.2.2 \nState TWO functions of the BIOS. \n (2) \n \n2.3 \nMany factors influence the performance of a computer system. \n  \n \n \n2.3.1 \nWhat term is used to describe the technique where more than one \nCPU core works on separate applications at the same time?  \n \n(1) \n \n \n \n  \n \n2.3.2 \nCaching is used in a variety of situations in a computer system. \n  \n \n \n \n  \n \n \n(a) \nWhat is the main aim of caching, irrespective of where it \noccurs? \n \n(2) \n \n \n \n \n  \n \n \n(b) \nExplain how disk caching improves the performance of a \ncomputer.  \n \n(2) \n \n \n \n  \n \n2.3.3 \nExcept for caching, name ONE other factor that can improve the \nperformance of a computer system AND explain how it will improve \nperformance. \n \n(2) \n \n2.4 \nState the common task that is executed by both an interpreter and a compiler.  (2) \n \n2.5 \nUpgrading computer hardware and software can be considered as an \nalternative to replacing computers. \n \nSuggest TWO aspects that need to be considered when deciding to upgrade \nhardware or software. \n \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.12615966796875,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "A choice has to be made between purchasing fat- or thin-client computers. ",
+          "bbox": [
+            101.76000213623047,
+            254.2079620361328,
+            500.135986328125,
+            270.1799621582031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Motivate the use of thin-client computers for the office. ",
+          "bbox": [
+            101.76000213623047,
+            281.6879577636719,
+            393.21600341796875,
+            297.6599426269531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Information Technology/P2 \n6 \nDBE/2017 \n \nSCE \nCopyright reserved \nPlease turn over \n \n \n2.6 \nThere are many economic considerations when using the computers in the \ntravel agency. \n  \n \n \n2.6.1 \nBesides switching off all computers at night, state TWO other ways \nin which the electricity usage of computing devices can be \ndecreased. \n \n(2) \n \n \n \n  \n \n2.6.2 \nExplain TWO ways in which the use of computers will be financially \nbeneficial for the travel agency. \n \n(2) \n \n2.7 \nAn incorrect statement was made that the use of an effective backup \nmaintenance program will prevent the hard drive from becoming fragmented. \n \n \n \n \n  \n \n2.7.1 \nDescribe TWO aspects of an effective backup maintenance \nprogram. \n \n(2) \n \n \n \n  \n \n2.7.2 \nDefine the term disk fragmentation. \n (1) \n \n \n \n  \n2.8 \nA solid-state drive (SSD) is used for storage in some devices. \n \nGive TWO reasons why SSDs are more suitable for use in portable devices. \n \n(2) \n \n \n \n  \nTOTAL SECTION B:  25 \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.12615966796875,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "A solid-state drive (SSD) is used for storage in some devices. ",
+          "bbox": [
+            101.76000213623047,
+            333.88800048828125,
+            431.2560119628906,
+            349.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Information Technology/P2 \n7 \nDBE/2017 \n \nSCE \nCopyright reserved \n \nPlease turn over \n \n \nSECTION C:  COMMUNICATION AND NETWORK TECHNOLOGIES \n  \n \nQUESTION 3 \n  \n \nThe shopping complex will use a cabled network to connect all the shops. \n  \n \n3.1 \nThe cabled LAN in the shopping complex will have access to the Internet. \n  \n \n \n \n  \n \n \n \n \n \n  \n \n3.1.1 \nGive TWO reasons to motivate the use of UTP cables for the \nnetwork in the shopping complex. \n \n(2) \n \n \n \n  \n \n3.1.2 \nWhich hardware device (Device A) will be used so that the LAN will \nhave Internet access? \n \n(1) \n \n \n \n  \n \n3.1.3 \nSuggest a suitable topology for the LAN. \n (1) \n \n3.2 \nThe travel agency uses a client-server network. \n \nState TWO advantages of using a client-server network rather than a  \npeer-to-peer network. \n \n(2) \n \n3.3 \nThe system administrator for the travel agency will make sure that software is \nregularly updated. \n \n \n \n \n3.3.1 \nSuggest ONE reason for keeping software up to date. \n (1) \n \n \n3.3.2 \nState TWO other responsibilities of the system administrator. \n (2) \n \n3.4 \nSecurity of client data is essential in the travel industry. Malware can attack a \ncomputer through the network. \n \n \n \n \n3.4.1 \nExplain what role password protection plays in the security of data.  \n (1) \n \n \n \n  \n \n3.4.2 \nDefine the term malware. \n (2) \n \n \n \n  \n \n3.4.3 \nExplain how a firewall assists in providing security to computers on  \na network. \n \n(2) \n \nLAN \n \n \n \nDevice A \nInternet \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.12615966796875,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "The travel agency uses a client-server network. ",
+          "bbox": [
+            101.76000213623047,
+            386.927978515625,
+            356.4960021972656,
+            402.89996337890625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "State TWO advantages of using a client-server network rather than a  ",
+          "bbox": [
+            101.76000213623047,
+            414.5279846191406,
+            522.8159790039062,
+            430.4999694824219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "peer-to-peer network. ",
+          "bbox": [
+            101.76000213623047,
+            428.3279724121094,
+            219.8159942626953,
+            444.2999572753906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Information Technology/P2 \n8 \nDBE/2017 \n \nSCE \nCopyright reserved \nPlease turn over \n \n \n3.5 \nThe travel agency advertises their products on a website. Some web pages \nare dynamically generated. \n \n \n \n \n \n  \n \n3.5.1 \nSome websites make use of cookies. What is a cookie in computing \nterms? \n \n(2) \n \n \n \n  \n \n3.5.2 \nExplain what a dynamic web page is. \n (2) \n \n \n \n  \n \n3.5.3 \nHow are CSSs (cascading style sheets) used in developing a  \nweb page? \n \n(2) \n \n \n \n  \n \n3.5.4 \nA digital certificate is attached to the company's website. \n  \n \n \n \n  \n \n \n(a) \nWhy is it recommended that the company's website have a \ndigital certificate? \n \n(1) \n \n \n \n \n  \n \n \n(b) \nState TWO details that are found on the digital certificate. \n (2) \n \nTOTAL SECTION C:  23 \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.12615966796875,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Information Technology/P2 \n9 \nDBE/2017 \n \nSCE \nCopyright reserved \n \nPlease turn over \n \n \nSECTION D:  DATA AND INFORMATION MANAGEMENT  \n  \n \nQUESTION 4 \n  \n \nThe tour company requires the use of a database management system to store details \nof tours and tour guides. \n  \n \n4.1 \nWhich ONE of the following is an example of a DBMS? \n  \n \n \n  \n \n• Oracle \n• MS Excel \n• FireFox \n• Delphi \n \n(1) \n \n4.2 \nName TWO aspects of database design that should be addressed to ensure \neffective functionality. \n \n(2) \n \n4.3 \nA record of the tours and the agent responsible for each tour is stored in a \ntable, tblTours. The first five records of the tblTours table are given below. \n  \n \n \ntblTours \nTourDestination \nStartDate \nEndDate \nTourGuide \nGuideTelNum \nKruger National \nPark \n2017-07-01 \n2017-07-06 \nSenzo Dladla \n0812345678 \nDrakensberg \n2017-07-20 \n2017-07-24 \nMeredith Peters \n0731112223 \nCape Town \n2017-08-14 \n2017-08-24 \nKajal Singh \n0619988772 \nSun City \n2017-08-22 \n2017-08-30 \nSenzo Dladla \n0812345678 \nMozambique \n2017-08-23 \n2017-09-03 \nKajal Singh \n0619988772 \n \n  \n \n \n4.3.1 \nExplain what a record in a database is. \n \n(1) \n \n \n \n \n \n \n4.3.2 \nAll the data types have been set to text. \n \nIdentify ONE field where the data type needs to be changed AND \nsuggest a more suitable data type.  \n \n(2) \n \n \n \n \n \n \n4.3.3 \nThe design of the tblTours table allows anomalies to occur.  \n \n \n \n \n \n \n \n \n \n \n(a) \nExplain what an update anomaly is, using the tour guide \nKajal Singh as an example. \n \n(2) \n \n \n \n \n \n \n \n \n(b) \nExplain the basic steps that should be followed when the \ntblTours table has to be normalised. \n \n(3) \n \n \n \n \n \n \n \n4.3.4 \nThe following SQL statement is executed: \n \nDELETE FROM tblTours \n \nWhat is the result after executing this statement? \n \n(2) \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.12615966796875,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "2017-07-01 ",
+          "bbox": [
+            201.0,
+            389.5802001953125,
+            254.8888702392578,
+            402.83697509765625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "2017-07-06 ",
+          "bbox": [
+            272.8800048828125,
+            389.5802001953125,
+            326.7688903808594,
+            402.83697509765625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "2017-07-20 ",
+          "bbox": [
+            201.0,
+            412.980224609375,
+            254.8888702392578,
+            426.2369689941406
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "2017-07-24 ",
+          "bbox": [
+            272.8800048828125,
+            412.980224609375,
+            326.7688903808594,
+            426.2369689941406
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "2017-08-14 ",
+          "bbox": [
+            201.0,
+            424.980224609375,
+            254.8888702392578,
+            438.2369689941406
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "2017-08-24 ",
+          "bbox": [
+            272.8800048828125,
+            424.980224609375,
+            326.7688903808594,
+            438.2369689941406
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "2017-08-22 ",
+          "bbox": [
+            201.0,
+            436.980224609375,
+            254.8888702392578,
+            450.2369689941406
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "2017-08-30 ",
+          "bbox": [
+            272.8800048828125,
+            436.980224609375,
+            326.7688903808594,
+            450.2369689941406
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "2017-08-23 ",
+          "bbox": [
+            201.0,
+            448.980224609375,
+            254.8888702392578,
+            462.2369689941406
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "2017-09-03 ",
+          "bbox": [
+            272.8800048828125,
+            448.980224609375,
+            326.7688903808594,
+            462.2369689941406
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Information Technology/P2 \n10 \nDBE/2017 \n \nSCE \nCopyright reserved \nPlease turn over \n \n \n4.4 \nParallel data sets can be used to safely store data. \n \nBriefly explain how the use of parallel data sets prevents loss of data. \n \n(2) \n \n4.5 \nThe data in the database can be used for data mining. \n \nExplain what data mining is. \n \n(2) \n \n \n  \n4.6 \nSQL queries are used to obtain information from the database.  \n \nExplain how SQL injection can be used as a hacking tool. \n \n(2) \n \n4.7 \nThe travel agency uses a distributed database. \n  \n \n \n  \n \n4.7.1 \nGive TWO reasons why distributed databases are used. \n (2) \n \n \n \n  \n \n4.7.2 \nName the TWO models for distributed databases that are used to \nensure that data on various servers remain up to date and \nsynchronised. \n \n(2) \n \nTOTAL SECTION D:  23 \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.1162109375,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Parallel data sets can be used to safely store data. ",
+          "bbox": [
+            101.76000213623047,
+            85.60799407958984,
+            373.89599609375,
+            101.57999420166016
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Briefly explain how the use of parallel data sets prevents loss of data. ",
+          "bbox": [
+            101.76000213623047,
+            113.20796966552734,
+            472.656005859375,
+            129.17996215820312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Information Technology/P2 \n11 \nDBE/2017 \n \nSCE \nCopyright reserved \n \nPlease turn over \n \n \nSECTION E:  SOLUTION DEVELOPMENT  \n  \n \nQUESTION 5 \n  \n \n5.1 \nThe travel agency uses the interface below as a booking form for holiday \naccommodation. The different types of available accommodation can be \ncategorised as 'campsite', '4-bedroom house', 'B&B' and 'hotel'. \n  \n \n \n \n  \n \n5.1.1 \n \n \n \n \n \n \n(a) \nNumbers 1–3 indicate that edit boxes are used for data input. \nIn each case (numbers 1–3) indicate a more appropriate input \ncomponent to ensure that valid data is entered. \n \nNOTE: You are not allowed to use a specific component for \n \nmore than one answer. \n \n(3) \n \n \n \n \n  \n \n \n(b) \nSuggest TWO possible details that should also be included in \nthe booking form above. \n \n(2) \n \n \n \n  \n \n5.1.2 \nThe data entered using the changed form must be validated and \nverified. \n \n \n \n \n \n  \n \n \n(a) \nExplain the following concepts: \n  \n \n \n \n \n \n  \n \n \n \n(i) \nValid data \n (1) \n \n \n \n \n \n  \n \n \n \n(ii) \nVerified data \n (1) \n \n \n \n \n  \n \n \n(b) \nExplain how the component suggested for data input (1) in \nQUESTION 5.1.1 will ensure that valid data is entered.  \n \n(1) \n \n1 \n2 \n3 \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.1162109375,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "categorised as 'campsite', '4-bedroom house', 'B&B' and 'hotel'. ",
+          "bbox": [
+            101.63999938964844,
+            168.40797424316406,
+            440.135986328125,
+            184.37997436523438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Information Technology/P2 \n12 \nDBE/2017 \n \nSCE \nCopyright reserved \nPlease turn over \n \n \n5.2 \nThe two-dimensional array, arrVisitors, represented in the table below, \nstores the number of visitors to a fun park and an animal park. The calculated \ntotals of visitors for each month will also be stored in the same array. \n \nNOTE:  Only the shaded information in the table is stored in the array. \n \n \n \n \n \n \n \n \nNumber of visitors \n \n \nFun park \nAnimal park \nTotal \nJanuary \n1112 \n1321 \n \nFebruary \n1943 \n2312 \n \nMarch \n1721 \n1233 \n \nApril \n1512 \n2312 \n \nMay \n1412 \n1345 \n \nJune \n1121 \n1453 \n \nJuly \n2121 \n1732 \n \nAugust \n1211 \n1998 \n \nSeptember \n1211 \n2012 \n \nOctober \n2142 \n2901 \n \nNovember \n2132 \n2132 \n \nDecember \n2111 \n2987 \n \n \n \n \n \n \nThe algorithm below has been compiled to determine the total number of \nvisitors to the two parks for each month and then to store it in the array.  \n \nStudy the algorithm to answer QUESTION 5.2.1 and QUESTION 5.2.2:  \n \n1. Load values into the arrVisitors array for the first two columns \n2. For counter1 ← 1 to 12 \n3. \ntotal ← 0 \n4.     For counter2 ←1 to 2 \n5.                total ← total + arrVisitors [counter1,counter2] \n6.     End inner loop \n7. End outer loop  \n \n \n \n \nThe given algorithm is missing a statement that causes a logical error. \n  \n \n \n \n \n \n \n5.2.1 \nExplain what is meant by a logical error. \n (2) \n \n \n \n \n \n \n5.2.2 \nTo solve the logical error, the total number of visitors for each month \nmust be stored in the 2D array, using the following statement: \n \n \narrVisitors[ x , y ]  ← total \n \n \n \n \n \n(a) \nReplace x and y in the statement, so that the total for each \nmonth will be correctly stored in the 2D array. \n \n(2) \n \n \n \n(b) \nWhich ONE of the statements (A–C) below describes the \nposition in the algorithm where this statement must be inserted \nCORRECTLY? \n \n \n \n \n \n \n \n \n \n \n \n \nA \nBetween lines 6 and 7 \n  \n \n \n \nB \nBetween lines 3 and 4 \n  \n \n \n \nC \nAdded as line 8 \n (1) \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.1162109375,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "The two-dimensional array, ",
+          "bbox": [
+            101.76000213623047,
+            76.36800384521484,
+            258.6960144042969,
+            92.34000396728516
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "5.                total ← total + arrVisitors",
+          "bbox": [
+            103.44001007080078,
+            481.8479309082031,
+            306.3600769042969,
+            497.8199157714844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Information Technology/P2 \n13 \nDBE/2017 \n \nSCE \nCopyright reserved \nPlease turn over \n \n \n \n \n \n  \n \n5.2.3 \nIndicate the changes that need to be made in lines 2 to 5 of the \ngiven algorithm if the sum of the columns must be determined, \ninstead of the sum of the rows.  \n \nNOTE:   You do not have to save the sum of the columns in the array. \n \n \n(2) \n \n \n \n  \n \n5.2.4 \nTwo values in the array have been captured incorrectly. The values \nfor 'Fun park' and 'Animal park' for May must be swapped. \n \nWrite pseudocode to swap the two values in the array. \n \n(3) \n \n5.3 \nThe incomplete UML diagram below represents a Booking class in OOP. \n  \n \n \n \n \n \n \n \n \nBooking \n- accommodationType \n- numAdults \n- numChildren \n- startDate \n- endDate \n- numberOfDays \n+ constructor(accommodationType, numAdults, numChildren,  \n                      startDate, endDate) \n+ getAccommodationType() \n+ setStartDate(startDate) \n- calcDays() \n+ toString() \n \n \n \n5.3.1 \nWhat does the abbreviation OOP refer to? \n (1) \n \n \n \n  \n \n5.3.2 \nWhat is the purpose of a constructor method in a class? \n (1) \n \n \n \n  \n \n5.3.3 \nMotivate why it is NOT necessary to have the field numberOfDays \nas an attribute of the class. \n \n(1) \n \n \n \n  \n \n5.3.4 \nWhat is the implication of declaring the method calcDays() as a \nprivate method? \n \n(1) \n \n \n \n  \n \n5.3.5 \nThe starting date of the booking has been initialised in the \nconstructor. Explain why a setStartDate() method may still be \nrequired? \n \n(2) \n \n \n \n  \n \n5.3.6 \nExplain the purpose of a toString() method. \n (2) \n \nTOTAL SECTION E:  26 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.1162109375,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "- accommodationType ",
+          "bbox": [
+            157.0800018310547,
+            282.6479797363281,
+            279.09600830078125,
+            298.6199645996094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- numAdults ",
+          "bbox": [
+            157.0800018310547,
+            296.4479675292969,
+            224.49600219726562,
+            312.4199523925781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- numChildren ",
+          "bbox": [
+            157.0800018310547,
+            310.2479553222656,
+            235.7760009765625,
+            326.2199401855469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- startDate ",
+          "bbox": [
+            157.0800018310547,
+            324.0479431152344,
+            216.4560089111328,
+            340.0199279785156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- endDate ",
+          "bbox": [
+            157.08001708984375,
+            337.8479309082031,
+            213.0960235595703,
+            353.8199157714844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- numberOfDays",
+          "bbox": [
+            157.0800018310547,
+            351.6479797363281,
+            245.16001892089844,
+            367.6199645996094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+ constructor(accommodationType, numAdults, numChildren,  ",
+          "bbox": [
+            157.0800018310547,
+            365.927978515625,
+            490.2959899902344,
+            381.89996337890625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+ getAccommodationType() ",
+          "bbox": [
+            157.0800018310547,
+            393.5279846191406,
+            308.135986328125,
+            409.4999694824219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+ setStartDate(startDate) ",
+          "bbox": [
+            157.07998657226562,
+            407.3279724121094,
+            294.2159729003906,
+            423.2999572753906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- calcDays() ",
+          "bbox": [
+            157.07998657226562,
+            421.1279602050781,
+            224.37599182128906,
+            437.0999450683594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+ toString()",
+          "bbox": [
+            157.0800018310547,
+            434.927978515625,
+            216.75601196289062,
+            450.89996337890625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Information Technology/P2 \n14 \nDBE/2017 \n \nSCE \nCopyright reserved \nPlease turn over \n \n \nSECTION F:  INTEGRATED SCENARIO \n  \n \nQUESTION 6 \n  \n \nThe travel agents must be able to conduct business from their office building or by \nusing their mobile office. Internet access is required as most of the business is \nconducted online. \n \n \n \n6.1 \nThe agents will be able to use their smartphones to access the company's \nnetwork when working away from the office. \n \n \n \n \n  \n \n6.1.1 \nExcept for making calls and accessing the network, state ONE way \nin which a smartphone can be useful as a business tool. \n \n(1) \n \n \n \n  \n \n6.1.2 \nDiscuss TWO disadvantages of doing business using a smartphone.  (2) \n \n \n \n  \n \n6.1.3 \nWhich online service is used to ensure that travel agents will have \naccess to the latest versions of their documents on all of their \ndevices at all times? \n \n(1) \n \n6.2 \nThere is a need for access control at the travel agent's office building. \n \nState TWO methods that the agency can use to control access to the building \nelectronically. \n \n(2) \n \n6.3 \nThe travel agency's AUP prohibits the use of social networking sites on the \nagency's computers. \n \n \n \n \n6.3.1 \nWrite out the abbreviation AUP in full. \n (1) \n \n \n \n  \n \n6.3.2 \nExcept for the example already given, name TWO other aspects that \nshould be included in the travel agency's AUP. \n \n(2) \n \n \n \n  \n \n6.3.3 \nMotivate TWO reasons why the prohibition of social networking sites \nat work is justified. \n \n(2) \n \n6.4 \nThe agents will also need access to the company's intranet. \n  \n \n \n6.4.1 \nWhat is an intranet? \n (2) \n \n \n \n  \n \n6.4.2 \nSuggest a way in which the travel agents could gain access to the \ntravel agency's intranet securely when working on their tablet \ncomputers from home. \n \n(1) \n \n6.5 \nAn Ethernet connection with MAC address 20-89-84-DE-C9-F4 refers to the \nNIC of a computer at the office. \n \n \n \n \n  \n \n6.5.1 \nWhat is the function of an NIC? \n (1) \n \n \n \n  \n \n6.5.2 \nWhat is the purpose of a MAC address? \n (1) \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.1162109375,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "20-89-84-DE-C9-F4",
+          "bbox": [
+            338.760009765625,
+            695.5440063476562,
+            444.7919921875,
+            712.2720336914062
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Information Technology/P2 \n15 \nDBE/2017 \n \nSCE \nCopyright reserved \n \n \n6.6 \nA multifunction printer has been ordered for the office and will be accessible \non the cabled network. \n  \n \n \n6.6.1 \nIt has been argued that the image scanner function is a waste of \nmoney. \n \nSuggest another way in which travel documents can be captured as \nimages to be saved on the computer system. \n \n(1) \n \n \n \n \n \n \n6.6.2 \nBesides sharing of the printer, give TWO other reasons for the \nnetworking of devices. \n \n(2) \n \n \n \n \n \n \n6.6.3 \nA client has succeeded in sending a document from his tablet to  \nthe printer.  \n \nWhich technology will allow a user, not connected to a cabled \nnetwork, to print on the printer? \n \n(1) \n \n6.7 \nThe administration and accounting side of the travel agency will be run on \ncloud applications. \n \n \n \n \n \n \n \n6.7.1 \nWhat software is needed to run cloud applications? \n (1) \n \n \n6.7.2 \nSaaS (Software as a Service) can be provided as an integrated \nproduct, for example Office 365. \n \nState TWO advantages of using SaaS as an integrated product. \n \n(2) \n \n \n6.7.3 \nExplain how cloud computing uses virtualisation to provide powerful \nonline services. \n \n(2) \n \n \n \n \n \n \n6.7.4 \nBriefly describe TWO disadvantages of cloud computing.  \n (2) \n \n6.8 \nCustomers will be able to book and pay online, using the digital currency \nBitCoin. \n \n \n \n \n6.8.1 \nOnline transactions are encrypted. Explain the term encryption. \n (2) \n \n \n6.8.2 \nOnline security methods include the use of public key encryption. \nBriefly explain the public key encryption method. \n \n(2) \n \n \n \n \n \n \n6.8.3 \nState ONE disadvantage of using BitCoin to pay online. \n (1) \n \n6.9 \nBitTorrent software is blocked on the network in the office. \n  \n \n \n \n \n \n6.9.1 \nWhat is BitTorrent? \n (2) \n \n \n \n \n \n \n6.9.2 \nState TWO benefits of using BitTorrent. \n (2) \n \n6.10 \nDownloading software may sometimes be considered as software piracy. \n \nGive TWO examples when downloading software will not be regarded as \npiracy. \n \n(2) \n \nTOTAL SECTION F:  \nGRAND TOTAL: \n 38 \n150 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.1162109375,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

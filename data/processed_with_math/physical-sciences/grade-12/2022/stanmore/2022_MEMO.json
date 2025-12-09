@@ -1,0 +1,2693 @@
+{
+  "file": "physical-sciences\\grade-12\\2022\\stanmore\\2022_MEMO.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": " \n \n1 \n \n \nGERT SIBANDE DISTRICT \nMSTA SUB HUB \nPHYSICAL SCIENCES TOPIC TEST \nTOPIC: ELECTROCHEMICAL REACTIONS \nJULY 2022 \nQUESTION PAPER \nGRADE 12 \n \nThis question paper consists of 9 pages including the data sheets \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": " \n2  \n  \nINSTRUCTIONS  \n1. Attempt ALL questions  \n2. Round off your final answers to a minimum of TWO decimal places.  \n3. You’re advised to use the attached data sheet.              \n4. \nWrite neatly and legibly.  \n \nQUESTION 1 \n \nFour options (A – D) are given as possible answers to the following questions. \nChoose the answer and write only the letter (A – D) next to the question \nnumber (1.1 – 1.3).  \n \n1.1 \nConsider the reaction represented by the balanced equation below:  \n         \n  \n \n \nIn the above reaction, \n is the …   \n \n \n \nA \noxidising agent and is reduced.  \n \n \nB \noxidising agent and is oxidized. \n \n \nC \nreducing agent and is reduced.   \n \n \nD \nreducing agent and is oxidized.  \n(2) \n \n1.2 \nConsider the electrochemical cell with the following cell notation:  \n  \n  \nPt ǀ H2 ǀ H+(aq) (1 mol·dm-3) ǁ Fe3+(aq)(1 mol·dm-3) ǀ Fe2+(aq) ǀ Pt  \n  \nWhich ONE of the following equations represents the cathode half-cell \nreaction?  \n \n \n \nA \nFe3+(aq) + e-    →  Fe2+(aq)  \n \n \nB \nFe2+(aq)  →   Fe3+(aq) + e-     \n \n \nC \nH2(g)     →    2H+(aq) +2 e-     \n \n \nD \n2H+(aq) + 2e-   → H2(g)  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(2) \n \n \n \n \n \n \n \n \n \n \n \ndownloaded f rom st anmorephysics.com\nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "+",
+          "bbox": [
+            172.33990478515625,
+            408.4099426269531,
+            177.03526306152344,
+            416.4499206542969
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-3",
+          "bbox": [
+            255.76998901367188,
+            408.4099426269531,
+            262.8804626464844,
+            416.4499206542969
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "3+",
+          "bbox": [
+            292.4898681640625,
+            408.4099426269531,
+            301.6252746582031,
+            416.4499206542969
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-3",
+          "bbox": [
+            376.9898681640625,
+            408.4099426269531,
+            384.100341796875,
+            416.4499206542969
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "2+",
+          "bbox": [
+            411.91015625,
+            408.4099426269531,
+            421.0455627441406,
+            416.4499206542969
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "Which ONE of the following equations represents the cathode half-cell ",
+          "bbox": [
+            97.22418975830078,
+            440.3966979980469,
+            500.22418212890625,
+            452.3966979980469
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "3+",
+          "bbox": [
+            143.6602020263672,
+            481.87005615234375,
+            152.7956085205078,
+            489.9100341796875
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "(aq) + e",
+          "bbox": [
+            152.78012084960938,
+            484.3165283203125,
+            194.34829711914062,
+            496.3165283203125
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            194.419921875,
+            481.87005615234375,
+            197.0972442626953,
+            489.9100341796875
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "2+",
+          "bbox": [
+            243.2898406982422,
+            481.87005615234375,
+            252.4252471923828,
+            489.9100341796875
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "2+",
+          "bbox": [
+            143.6602020263672,
+            496.75006103515625,
+            152.7956085205078,
+            504.7900390625
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "3+",
+          "bbox": [
+            216.88992309570312,
+            496.75006103515625,
+            226.0253143310547,
+            504.7900390625
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "(aq) + e",
+          "bbox": [
+            226.01023864746094,
+            499.196533203125,
+            267.5783996582031,
+            511.196533203125
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            267.6500244140625,
+            496.75006103515625,
+            270.32733154296875,
+            504.7900390625
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "+",
+          "bbox": [
+            214.85006713867188,
+            512.830078125,
+            219.54542541503906,
+            520.8700561523438
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "(aq) +2 e",
+          "bbox": [
+            219.5301513671875,
+            515.2765502929688,
+            267.8061218261719,
+            527.2765502929688
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            267.88995361328125,
+            512.830078125,
+            270.5672607421875,
+            520.8700561523438
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "+",
+          "bbox": [
+            144.98019409179688,
+            534.7896728515625,
+            149.67555236816406,
+            542.8296508789062
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "(aq) + 2e",
+          "bbox": [
+            149.6602783203125,
+            537.236572265625,
+            197.97216796875,
+            549.236572265625
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            198.05006408691406,
+            534.7896728515625,
+            200.72738647460938,
+            542.8296508789062
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": " \n3  \n  \n1.3 \nThe simplified diagram below shows the experimental set-up used to purify \ncopper. \n   \n  \nWhich ONE of the following is CORRECT? \n \n \n \n \nELECTRODE X \nELECTRODE Y \nELECTROLYTE  \nA  \n Pure Copper \n    Impure copper \n𝐶𝑢𝑆𝑂4  \nB  \nImpure copper \n  Impure copper \nNi𝑂4  \nC  \nPure Copper \n  Pure Copper   \n𝑁𝑖𝑆𝑂4  \nD  \nImpure copper \n    Pure copper   \nCu𝑆𝑂4  \n \n \n \n \n \n(2) \n[6] \nQUESTION 2 \n \nA standard electrochemical cell is set up using nickel (Ni) and electrode Z as \nshown in the diagram below.   \n \n \n2.1 \nWhen this cell is operated under standard conditions, nickel electrode \ndecreases in mass and the cell potential is found to be 1,07 V. Write down: \n \n \n \n \n2.1.1 The energy conversion that takes place in this cell.  \n(1) \n \n \n2.1.2 ONE standard condition required for the cell operation \n(1) \n \n \n2.2.3 ONE function of the salt bridge.  \n(1) \n \n \n2.1.4 The NAME or FORMULA of solution X.  \n(1) \n \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n        Solution  X  \n  \n \n  \n  \nV  \n   Ni   \nSalt bridge    \nElectrode Z   \n    \n  \n     Electrode X  \nElectrode Y \ndownloaded f rom st anmorephysics.com\nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "The simplified diagram below shows the experimental set-up used to purify ",
+          "bbox": [
+            92.06410217285156,
+            58.84654235839844,
+            500.145751953125,
+            70.84654235839844
+          ],
+          "font": "Arial",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": " \n4  \n  \n \n2.1.5 The oxidation half reaction for this cell.  \n(2) \n \n2.2 \nUse a calculation to show that electrode Z is silver.  \n(4) \n \n2.3 \nAt which half-cell, Ni or Z, are electrons released into the external circuit?   \n(1) \n[11] \n \nQUESTION 3 \n \n \n3.1 \nThe cell notation of a galvanic cell is written below.  \n  \nMg(s) I Mg2+(aq) (1mol.dm-3) II Co2+ (aq) (1mol.dm-3) I Co(s)  \n \n \n3.1.1 Define oxidising agent in terms of electron transfer.  \n(2) \n \n \n3.1.2 What does the double line(II) represent?  \n(1) \n \n \n3.1.3 \nWrite down the FORMULA of the substance which is oxidising \nagent.  \n(1) \n \n3.1.4 Calculate the initial emf of this cell under standard conditions.  \n(3) \n \n3.2 \nThe redox reaction below is used to construct an electrochemical cell. \n \n \n \nFe2+(aq) + Ag+(aq) → Ag(s) + Fe3+(aq) \n \n \n \n3.2.1 Define oxidation in terms of oxidation number.  \n(2) \n \n \n3.2.2 Name a substance that should be used as electrode in the anode \n \n \n \nhalf-cell \n(1) \n \n \n3.2.3 Write down the NAME or FORMULA of the oxidizing agent. \n(1) \n \n \n3.2.4 Write down the cell notation of the cell.  \n(3) \n[14] \n \nQUESTION 4 \n \n \nThe diagram below shows the electrolysis of concentrated sodium chloride solution \nusing graphite electrodes. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n       \n       \n  \nElectrode Y \n  \n      \nHydrogen gas \n  \n \nElectrode X \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "At which half-cell, ",
+          "bbox": [
+            92.06410217285156,
+            118.38652038574219,
+            188.83999633789062,
+            130.3865203857422
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "2+",
+          "bbox": [
+            176.90020751953125,
+            204.61985778808594,
+            186.0355987548828,
+            212.6598663330078
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-3",
+          "bbox": [
+            261.05023193359375,
+            204.61985778808594,
+            268.1603088378906,
+            212.6598663330078
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "2+",
+          "bbox": [
+            300.7701110839844,
+            204.61985778808594,
+            309.905517578125,
+            212.6598663330078
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-3",
+          "bbox": [
+            388.0302429199219,
+            204.61985778808594,
+            395.14031982421875,
+            212.6598663330078
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "2+",
+          "bbox": [
+            143.6602020263672,
+            345.7700500488281,
+            152.7956085205078,
+            353.8100280761719
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "(aq) + Ag",
+          "bbox": [
+            152.78012084960938,
+            348.2165222167969,
+            202.40017700195312,
+            360.2165222167969
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            202.3699188232422,
+            345.7700500488281,
+            207.06527709960938,
+            353.8100280761719
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "(aq) → Ag(s) + Fe",
+          "bbox": [
+            207.0500030517578,
+            345.0619812011719,
+            303.349609375,
+            361.41796875
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "3+",
+          "bbox": [
+            303.41021728515625,
+            345.7700500488281,
+            312.5456237792969,
+            353.8100280761719
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "half-cell ",
+          "bbox": [
+            129.6199951171875,
+            418.4365234375,
+            174.3560028076172,
+            430.4365234375
+          ],
+          "font": "Arial",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": " \n5  \n  \n4.1 \nDefine the term electrolysis.  \n(2) \n4.2 \nIs the reaction in this cell EXOTHERMIC or ENDOTHERMIC?  \n(1) \n4.3 \nGive ONE reason why graphite is used as electrodes in this cell.  \n(1) \n4.4 \nWrite down:   \n \n \n4.4.1 The FORMULA of the electrolyte used in this cell.  \n(1) \n \n4.4.2 \nThe half reaction to show how hydrogen gas  is formed at electrode \nX \n \n(2) \n \n4.4.3 The half reaction that occurs at the electrode Y.  \n(2) \n \n4.5 \nRefer to the Table of Standard Reduction Potentials to explain why \nhydrogen gas, and not sodium, is formed at electrode X. \n \n \n(2) \n4,6 \nGive a reason why at the end of the reaction, the solution in the cell is  \nalkaline(basic). \n \n(1) \n[12] \n \nQUESTION 5  \nThe simplified diagram below represents an electrolytic cell used to electroplate \niron (Fe) sphere with silver (Ag). \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n5.1 \nWhich component in the diagram indicates that this is an electrolytic cell? \n(1) \n5.2 \nWrite down the NAME or FORMULA of the electrolyte X. \n(1) \n5.3 \nWrite down the balanced equation of the half-reaction that takes place at \nthe silver electrode.  \n \n(2) \n5.4 \nDuring the reaction, o,3 mole of electrons are transferred from anode to \ncathode. Calculate the increase in mass of the cathode electrode. \n \n(3) \n[7] \n \n                                                                                                       TOTAL: 50 \n \n \n    Iron sphere \nSilver electrode \n Electrolyte X \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Write down the balanced equation of the half-reaction that takes place at ",
+          "bbox": [
+            92.06410217285156,
+            634.2265625,
+            500.048828125,
+            646.2265625
+          ],
+          "font": "Arial",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": " \n6  \n  \n                                                 \n \n           TABLE 1:  FORMULAE  \n  \nEө\ncell = Eө\n(cathode) − Eө\n(anode) \nEө\ncell = E \n(reduction) − Eө\n(oxidation) \nEө\ncell = Eө\n(oxidising agent) − Eө\n(reducing agent) \n          n =   \n \n  \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "= ",
+          "bbox": [
+            124.94000244140625,
+            119.58653259277344,
+            135.2360076904297,
+            131.58653259277344
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " − ",
+          "bbox": [
+            181.46026611328125,
+            116.43196105957031,
+            195.1160430908203,
+            132.7879638671875
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "= ",
+          "bbox": [
+            345.42999267578125,
+            119.58653259277344,
+            355.7259826660156,
+            131.58653259277344
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " − ",
+          "bbox": [
+            404.1100158691406,
+            116.43196105957031,
+            417.7657775878906,
+            132.7879638671875
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "= ",
+          "bbox": [
+            119.77999877929688,
+            147.0665740966797,
+            130.0760040283203,
+            159.0665740966797
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " − ",
+          "bbox": [
+            201.28976440429688,
+            143.91200256347656,
+            214.82591247558594,
+            160.26800537109375
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "=   ",
+          "bbox": [
+            348.19000244140625,
+            153.13999938964844,
+            366.58245849609375,
+            167.17999267578125
+          ],
+          "font": "Times-Roman",
+          "size": 14.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": " \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": []
+    },
+    {
+      "page": 8,
+      "text": " \n \n                                        TABLE 4A: STANDARD REDUCTION POTENTIALS \nHalf-reactions/Halfreaksies \nθ\nE\n (V) \nF2(g) + 2e \n⇌ \n2F \n+ 2,87 \nCo3+ + e \n⇌ \nCo2+ \n+ 1,81 \nH2O2 + 2H+ +2e \n⇌ \n2H2O \n+1,77 \nMnO \n4  + 8H+ + 5e \n⇌ \nMn2+ + 4H2O \n+ 1,51 \nCℓ2(g) + 2e \n⇌ \n2Cℓ \n+ 1,36 \nCr2O\n\n2\n7\n + 14H+ + 6e \n⇌ \n2Cr3+ + 7H2O \n+ 1,33 \nO2(g) + 4H+ + 4e \n⇌ \n2H2O \n+ 1,23 \nMnO2\n + 4H+ + 2e \n⇌ \nMn2+ + 2H2O \n+ 1,23 \nPt2+ + 2e \n⇌ \nPt \n+ 1,20 \nBr2(ℓ) + 2e \n⇌ \n2Br \n+ 1,07 \nNO \n3  + 4H+ + 3e \n⇌ \nNO(g) + 2H2O \n+ 0,96 \nHg2+ + 2e \n⇌ \nHg(ℓ) \n+ 0,85 \nAg+ + e \n⇌ \nAg \n+ 0,80 \nNO \n3  + 2H+ + e \n⇌ \nNO2(g) + H2O \n+ 0,80 \nFe3+ + e \n⇌ \nFe2+ \n+ 0,77 \nO2(g) + 2H+ + 2e \n⇌ \nH2O2 \n+ 0,68 \nI2 + 2e \n⇌ \n2I \n+ 0,54 \nCu+ + e \n⇌ \nCu \n+ 0,52 \nSO2 + 4H+ + 4e \n⇌ \nS + 2H2O \n+ 0,45 \n2H2O + O2 + 4e \n⇌ \n4OH \n+ 0,40 \nCu2+ + 2e \n⇌ \nCu \n+ 0,34 \nSO\n\n2\n4\n + 4H+ + 2e \n⇌ \nSO2(g) + 2H2O \n+ 0,17 \nCu2+ + e \n⇌ \nCu+ \n+ 0,16 \nSn4+ + 2e \n⇌ \nSn2+ \n+ 0,15 \nS + 2H+ + 2e  \n⇌ \nH2S(g) \n+ 0,14 \n2H+ + 2e \n⇌ \nH2(g) \n0,00 \nFe3+ + 3e \n⇌ \nFe \n 0,06 \nPb2+ + 2e \n⇌ \nPb \n 0,13 \nSn2+ + 2e \n⇌ \nSn \n 0,14 \nNi2+ + 2e \n⇌ \nNi \n 0,27 \nCo2+ + 2e \n⇌ \nCo \n 0,28 \nCd2+ + 2e \n⇌ \nCd \n 0,40 \nCr3+ + e \n⇌ \nCr2+ \n 0,41 \nFe2+ + 2e \n⇌ \nFe \n 0,44 \nCr3+ + 3e \n⇌ \nCr \n 0,74 \nZn2+ + 2e \n⇌ \nZn \n 0,76 \n2H2O + 2e \n⇌ \nH2(g) + 2OH \n 0,83 \nCr2+ + 2e \n⇌ \nCr \n 0,91 \nMn2+ + 2e \n⇌ \nMn \n 1,18 \nAℓ3+ + 3e \n⇌ \nAℓ \n 1,66 \nMg2+ + 2e \n⇌ \nMg \n 2,36 \nNa+ + e \n⇌ \nNa \n 2,71 \nCa2+ + 2e \n⇌ \nCa \n 2,87 \nSr2+ + 2e \n⇌ \nSr \n 2,89 \nBa2+ + 2e \n⇌ \nBa \n 2,90 \nCs+ + e- \n⇌ \nCs \n- 2,92 \nK+ + e \n⇌ \nK \n 2,93 \nLi+ + e \n⇌ \nLi \n 3,05 \nIncreasing oxidising ability/Toenemende oksiderende vermoë \nIncreasing reducing ability/Toenemende reduserende vermoë \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Half-reactions/",
+          "bbox": [
+            213.88999938964844,
+            105.26000213623047,
+            269.526123046875,
+            113.30000305175781
+          ],
+          "font": "Arial,Bold",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "(g) + 2e",
+          "bbox": [
+            242.57008361816406,
+            125.2032699584961,
+            263.5220642089844,
+            131.20326232910156
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+ 2,87 ",
+          "bbox": [
+            435.94000244140625,
+            125.2032699584961,
+            454.407958984375,
+            131.20326232910156
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "3+",
+          "bbox": [
+            248.68968200683594,
+            134.82659912109375,
+            253.16249084472656,
+            138.78659057617188
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + e",
+          "bbox": [
+            253.12991333007812,
+            136.24330139160156,
+            263.2940673828125,
+            142.24330139160156
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "2+ ",
+          "bbox": [
+            315.7896728515625,
+            134.70660400390625,
+            321.4507141113281,
+            138.66659545898438
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": "+ 1,81 ",
+          "bbox": [
+            435.94000244140625,
+            136.12330627441406,
+            454.407958984375,
+            142.12330627441406
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": " + 2H",
+          "bbox": [
+            234.64991760253906,
+            147.1632843017578,
+            249.17605590820312,
+            153.1632843017578
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            249.16981506347656,
+            145.74658203125,
+            251.48245239257812,
+            149.70657348632812
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " +2e",
+          "bbox": [
+            251.44989013671875,
+            147.1632843017578,
+            263.41986083984375,
+            153.1632843017578
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+1,77 ",
+          "bbox": [
+            436.6600036621094,
+            147.1632843017578,
+            453.5678405761719,
+            153.1632843017578
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": " + 8H",
+          "bbox": [
+            232.97000122070312,
+            165.1632843017578,
+            247.4961395263672,
+            171.1632843017578
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            247.48989868164062,
+            163.74658203125,
+            249.8025360107422,
+            167.70657348632812
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 5e",
+          "bbox": [
+            249.7699737548828,
+            165.1632843017578,
+            263.30010986328125,
+            171.1632843017578
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "2+",
+          "bbox": [
+            316.3896789550781,
+            162.18658447265625,
+            320.8623046875,
+            166.14657592773438
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 4H",
+          "bbox": [
+            320.82989501953125,
+            163.60328674316406,
+            335.4759521484375,
+            169.60328674316406
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+ 1,51 ",
+          "bbox": [
+            435.94000244140625,
+            163.60328674316406,
+            454.407958984375,
+            169.60328674316406
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "(g) + 2e",
+          "bbox": [
+            242.4499969482422,
+            179.9232940673828,
+            263.4019775390625,
+            185.9232940673828
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+ 1,36 ",
+          "bbox": [
+            435.94000244140625,
+            179.9232940673828,
+            454.407958984375,
+            185.9232940673828
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": " + 14H",
+          "bbox": [
+            229.72999572753906,
+            197.9232940673828,
+            247.6100311279297,
+            203.9232940673828
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            247.61009216308594,
+            196.506591796875,
+            249.9227294921875,
+            200.46658325195312
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 6e",
+          "bbox": [
+            249.88978576660156,
+            197.9232940673828,
+            263.419921875,
+            203.9232940673828
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "3+",
+          "bbox": [
+            317.82989501953125,
+            194.82659912109375,
+            322.3025207519531,
+            198.78659057617188
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 7H",
+          "bbox": [
+            322.2697448730469,
+            196.24330139160156,
+            336.7958679199219,
+            202.24330139160156
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+ 1,33 ",
+          "bbox": [
+            435.94000244140625,
+            196.24330139160156,
+            454.407958984375,
+            202.24330139160156
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "(g) + 4H",
+          "bbox": [
+            225.64984130859375,
+            212.56324768066406,
+            247.59783935546875,
+            218.56324768066406
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            247.61004638671875,
+            211.14654541015625,
+            249.9226837158203,
+            215.10653686523438
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 4e",
+          "bbox": [
+            249.88973999023438,
+            212.56324768066406,
+            263.41986083984375,
+            218.56324768066406
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+ 1,23 ",
+          "bbox": [
+            435.94000244140625,
+            212.56324768066406,
+            454.407958984375,
+            218.56324768066406
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+ 4H",
+          "bbox": [
+            234.530029296875,
+            223.60328674316406,
+            247.37608337402344,
+            229.60328674316406
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            247.4898223876953,
+            222.18658447265625,
+            249.80245971679688,
+            226.14657592773438
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 2e",
+          "bbox": [
+            249.7698974609375,
+            223.60328674316406,
+            263.3000183105469,
+            229.60328674316406
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "2+",
+          "bbox": [
+            316.3896789550781,
+            222.18658447265625,
+            320.8623046875,
+            226.14657592773438
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 2H",
+          "bbox": [
+            320.82989501953125,
+            223.60328674316406,
+            335.4759521484375,
+            229.60328674316406
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+ 1,23 ",
+          "bbox": [
+            435.94000244140625,
+            223.60328674316406,
+            454.407958984375,
+            229.60328674316406
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "2+",
+          "bbox": [
+            245.33023071289062,
+            233.256591796875,
+            249.80282592773438,
+            237.21658325195312
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 2e",
+          "bbox": [
+            249.7700653076172,
+            234.6732940673828,
+            263.3002014160156,
+            240.6732940673828
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+ 1,20 ",
+          "bbox": [
+            435.94000244140625,
+            234.31324768066406,
+            454.407958984375,
+            240.31324768066406
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "(ℓ) + 2e",
+          "bbox": [
+            243.8897705078125,
+            244.13600158691406,
+            263.4075622558594,
+            252.31399536132812
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+ 1,07 ",
+          "bbox": [
+            435.94000244140625,
+            245.71327209472656,
+            454.407958984375,
+            251.71327209472656
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": " + 4H",
+          "bbox": [
+            233.08999633789062,
+            263.7132873535156,
+            247.6161346435547,
+            269.7132873535156
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            247.61029052734375,
+            262.29656982421875,
+            249.9229278564453,
+            266.2565612792969
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 3e",
+          "bbox": [
+            249.88998413085938,
+            263.7132873535156,
+            263.42010498046875,
+            269.7132873535156
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "NO(g) + 2H",
+          "bbox": [
+            308.1099853515625,
+            262.5132751464844,
+            339.05792236328125,
+            268.5132751464844
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+ 0,96 ",
+          "bbox": [
+            435.94000244140625,
+            262.5132751464844,
+            454.407958984375,
+            268.5132751464844
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "2+",
+          "bbox": [
+            245.330078125,
+            278.0165710449219,
+            249.80267333984375,
+            281.9765625
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 2e",
+          "bbox": [
+            249.76991271972656,
+            279.43328857421875,
+            263.300048828125,
+            285.43328857421875
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+ 0,85 ",
+          "bbox": [
+            435.94000244140625,
+            279.43328857421875,
+            454.407958984375,
+            285.43328857421875
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            250.84991455078125,
+            289.05657958984375,
+            253.1625518798828,
+            293.0165710449219
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + e",
+          "bbox": [
+            253.12998962402344,
+            290.4732971191406,
+            263.2941589355469,
+            296.4732971191406
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+ 0,80 ",
+          "bbox": [
+            435.94000244140625,
+            290.4732971191406,
+            454.407958984375,
+            296.4732971191406
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": " + 2H",
+          "bbox": [
+            236.4499969482422,
+            308.4732971191406,
+            250.97613525390625,
+            314.4732971191406
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            250.9698944091797,
+            307.05657958984375,
+            253.28253173828125,
+            311.0165710449219
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + e",
+          "bbox": [
+            253.24996948242188,
+            308.4732971191406,
+            263.41412353515625,
+            314.4732971191406
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "(g) + H",
+          "bbox": [
+            319.2697448730469,
+            307.2732849121094,
+            337.8635559082031,
+            313.2732849121094
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+ 0,80 ",
+          "bbox": [
+            435.94000244140625,
+            307.2732849121094,
+            454.407958984375,
+            313.2732849121094
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "3+",
+          "bbox": [
+            248.81007385253906,
+            322.7765808105469,
+            253.2826690673828,
+            326.736572265625
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + e",
+          "bbox": [
+            253.24990844726562,
+            324.19329833984375,
+            263.4140625,
+            330.19329833984375
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "2+ ",
+          "bbox": [
+            315.1896667480469,
+            322.7765808105469,
+            320.7308044433594,
+            326.736572265625
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": "+ 0,77 ",
+          "bbox": [
+            435.94000244140625,
+            324.19329833984375,
+            454.407958984375,
+            330.19329833984375
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "(g) + 2H",
+          "bbox": [
+            225.64984130859375,
+            335.2333068847656,
+            247.59783935546875,
+            341.2333068847656
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            247.61004638671875,
+            333.81658935546875,
+            249.9226837158203,
+            337.7765808105469
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 2e",
+          "bbox": [
+            249.88973999023438,
+            335.2333068847656,
+            263.41986083984375,
+            341.2333068847656
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+ 0,68 ",
+          "bbox": [
+            435.94000244140625,
+            335.11328125,
+            454.407958984375,
+            341.11328125
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": " + 2e",
+          "bbox": [
+            249.88986206054688,
+            346.1532897949219,
+            263.41998291015625,
+            352.1532897949219
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+ 0,54 ",
+          "bbox": [
+            435.94000244140625,
+            346.1532897949219,
+            454.407958984375,
+            352.1532897949219
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            250.97007751464844,
+            355.7765808105469,
+            253.28271484375,
+            359.736572265625
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + e",
+          "bbox": [
+            253.25015258789062,
+            357.19329833984375,
+            263.414306640625,
+            363.19329833984375
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+ 0,52 ",
+          "bbox": [
+            435.94000244140625,
+            357.19329833984375,
+            454.407958984375,
+            363.19329833984375
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": " + 4H",
+          "bbox": [
+            232.97000122070312,
+            368.2333068847656,
+            247.4961395263672,
+            374.2333068847656
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            247.48989868164062,
+            366.81658935546875,
+            249.8025360107422,
+            370.7765808105469
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 4e",
+          "bbox": [
+            249.7699737548828,
+            368.2333068847656,
+            263.30010986328125,
+            374.2333068847656
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "S + 2H",
+          "bbox": [
+            308.1099853515625,
+            368.2333068847656,
+            326.5962829589844,
+            374.2333068847656
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+ 0,45 ",
+          "bbox": [
+            435.94000244140625,
+            368.2333068847656,
+            454.407958984375,
+            374.2333068847656
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "O + O",
+          "bbox": [
+            231.41024780273438,
+            379.2732849121094,
+            247.58023071289062,
+            385.2732849121094
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": " + 4e",
+          "bbox": [
+            249.77001953125,
+            379.2732849121094,
+            263.3001403808594,
+            385.2732849121094
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+ 0,40 ",
+          "bbox": [
+            435.94000244140625,
+            379.2732849121094,
+            454.407958984375,
+            385.2732849121094
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "2+",
+          "bbox": [
+            245.330078125,
+            388.91656494140625,
+            249.80267333984375,
+            392.8765563964844
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 2e",
+          "bbox": [
+            249.76991271972656,
+            390.3332824707031,
+            263.300048828125,
+            396.3332824707031
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+ 0,34 ",
+          "bbox": [
+            435.94000244140625,
+            390.3332824707031,
+            454.407958984375,
+            396.3332824707031
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": " + 4H",
+          "bbox": [
+            232.97000122070312,
+            408.3332824707031,
+            247.4961395263672,
+            414.3332824707031
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            247.48989868164062,
+            406.91656494140625,
+            249.8025360107422,
+            410.8765563964844
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 2e",
+          "bbox": [
+            249.7699737548828,
+            408.3332824707031,
+            263.30010986328125,
+            414.3332824707031
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "(g) + 2H",
+          "bbox": [
+            318.90997314453125,
+            406.6532897949219,
+            340.85791015625,
+            412.6532897949219
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+ 0,17 ",
+          "bbox": [
+            435.94000244140625,
+            406.6532897949219,
+            454.407958984375,
+            412.6532897949219
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "2+",
+          "bbox": [
+            248.68968200683594,
+            421.55657958984375,
+            253.1622772216797,
+            425.5165710449219
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + e",
+          "bbox": [
+            253.12991333007812,
+            422.9732971191406,
+            263.2940673828125,
+            428.9732971191406
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            315.7896728515625,
+            421.55657958984375,
+            318.1023254394531,
+            425.5165710449219
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": "+ 0,16 ",
+          "bbox": [
+            435.94000244140625,
+            422.9732971191406,
+            454.407958984375,
+            428.9732971191406
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "4+",
+          "bbox": [
+            245.3299102783203,
+            432.5965881347656,
+            249.80250549316406,
+            436.55657958984375
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 2e",
+          "bbox": [
+            249.76974487304688,
+            434.0133056640625,
+            263.29986572265625,
+            440.0133056640625
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "2+ ",
+          "bbox": [
+            315.4299011230469,
+            432.5965881347656,
+            321.090576171875,
+            436.55657958984375
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": "+ 0,15 ",
+          "bbox": [
+            435.94000244140625,
+            434.0133056640625,
+            454.407958984375,
+            440.0133056640625
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "S + 2H",
+          "bbox": [
+            229.1300048828125,
+            445.05328369140625,
+            247.61630249023438,
+            451.05328369140625
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            247.610107421875,
+            443.6365661621094,
+            249.92274475097656,
+            447.5965576171875
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 2e",
+          "bbox": [
+            249.88980102539062,
+            445.05328369140625,
+            263.419921875,
+            451.05328369140625
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+ 0,14 ",
+          "bbox": [
+            435.94000244140625,
+            445.05328369140625,
+            454.407958984375,
+            451.05328369140625
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            247.61007690429688,
+            454.55657958984375,
+            249.92271423339844,
+            458.5165710449219
+          ],
+          "font": "Arial,Bold",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 2e",
+          "bbox": [
+            249.8897705078125,
+            455.9732971191406,
+            263.4198913574219,
+            461.9732971191406
+          ],
+          "font": "Arial,Bold",
+          "size": 6.0
+        },
+        {
+          "text": "3+",
+          "bbox": [
+            245.4500732421875,
+            465.7165832519531,
+            249.92266845703125,
+            469.67657470703125
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 3e",
+          "bbox": [
+            249.88990783691406,
+            467.13330078125,
+            263.4200439453125,
+            473.13330078125
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "2+",
+          "bbox": [
+            245.3299102783203,
+            476.7565612792969,
+            249.80250549316406,
+            480.716552734375
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 2e",
+          "bbox": [
+            249.76974487304688,
+            478.17327880859375,
+            263.29986572265625,
+            484.17327880859375
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "2+",
+          "bbox": [
+            245.3299102783203,
+            487.79656982421875,
+            249.80250549316406,
+            491.7565612792969
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 2e",
+          "bbox": [
+            249.76974487304688,
+            489.2132873535156,
+            263.29986572265625,
+            495.2132873535156
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "2+",
+          "bbox": [
+            245.45016479492188,
+            498.8365783691406,
+            249.92276000976562,
+            502.79656982421875
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 2e",
+          "bbox": [
+            249.88999938964844,
+            500.2532958984375,
+            263.4201354980469,
+            506.2532958984375
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "2+",
+          "bbox": [
+            245.330078125,
+            509.8765869140625,
+            249.80267333984375,
+            513.8366088867188
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 2e",
+          "bbox": [
+            249.76991271972656,
+            511.2933044433594,
+            263.300048828125,
+            517.2932739257812
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "2+",
+          "bbox": [
+            245.330078125,
+            520.7965698242188,
+            249.80267333984375,
+            524.756591796875
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 2e",
+          "bbox": [
+            249.76991271972656,
+            522.2132568359375,
+            263.300048828125,
+            528.2132568359375
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "3+",
+          "bbox": [
+            248.6897735595703,
+            531.8366088867188,
+            253.16236877441406,
+            535.796630859375
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + e",
+          "bbox": [
+            253.1300048828125,
+            533.2532958984375,
+            263.2941589355469,
+            539.2532958984375
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "2+",
+          "bbox": [
+            314.4697570800781,
+            531.8366088867188,
+            318.9423828125,
+            535.796630859375
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": "2+",
+          "bbox": [
+            245.4500732421875,
+            542.9065551757812,
+            249.92266845703125,
+            546.8665771484375
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 2e",
+          "bbox": [
+            249.88990783691406,
+            544.3232421875,
+            263.4200439453125,
+            550.3232421875
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "3+",
+          "bbox": [
+            245.3301544189453,
+            553.9465942382812,
+            249.80274963378906,
+            557.9066162109375
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 3e",
+          "bbox": [
+            249.76998901367188,
+            555.36328125,
+            263.30010986328125,
+            561.36328125
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "2+",
+          "bbox": [
+            245.4500732421875,
+            564.986572265625,
+            249.92266845703125,
+            568.9465942382812
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 2e",
+          "bbox": [
+            249.88990783691406,
+            566.4032592773438,
+            263.4200439453125,
+            572.4032592773438
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "O + 2e",
+          "bbox": [
+            245.21023559570312,
+            577.4432373046875,
+            263.4141845703125,
+            583.4432373046875
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "(g) + 2OH",
+          "bbox": [
+            314.58966064453125,
+            577.4432373046875,
+            341.2055969238281,
+            583.4432373046875
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "2+",
+          "bbox": [
+            245.3301544189453,
+            587.0665893554688,
+            249.80274963378906,
+            591.026611328125
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 2e",
+          "bbox": [
+            249.76998901367188,
+            588.4832763671875,
+            263.30010986328125,
+            594.4832763671875
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "2+",
+          "bbox": [
+            245.330078125,
+            598.1065673828125,
+            249.80267333984375,
+            602.0665893554688
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 2e",
+          "bbox": [
+            249.76991271972656,
+            599.5232543945312,
+            263.4199523925781,
+            605.5232543945312
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "3+",
+          "bbox": [
+            245.330078125,
+            609.0265502929688,
+            249.92266845703125,
+            612.986572265625
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 3e",
+          "bbox": [
+            249.8898468017578,
+            610.4432373046875,
+            263.41998291015625,
+            616.4432373046875
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "2+",
+          "bbox": [
+            245.330078125,
+            620.0665893554688,
+            249.80267333984375,
+            624.026611328125
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 2e",
+          "bbox": [
+            249.76991271972656,
+            621.4832763671875,
+            263.4199523925781,
+            627.4832763671875
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            250.97007751464844,
+            631.1065673828125,
+            253.28271484375,
+            635.0665893554688
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + e",
+          "bbox": [
+            253.25015258789062,
+            632.5232543945312,
+            263.414306640625,
+            638.5232543945312
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "2+",
+          "bbox": [
+            245.330078125,
+            642.1465454101562,
+            249.80267333984375,
+            646.1065673828125
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 2e",
+          "bbox": [
+            249.76991271972656,
+            643.563232421875,
+            263.300048828125,
+            649.563232421875
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "2+ ",
+          "bbox": [
+            245.92999267578125,
+            653.1865844726562,
+            251.461669921875,
+            657.1466064453125
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": "+ 2e",
+          "bbox": [
+            251.4499053955078,
+            654.603271484375,
+            263.2999572753906,
+            660.603271484375
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "2+",
+          "bbox": [
+            245.3299102783203,
+            664.2265625,
+            249.80250549316406,
+            668.1865844726562
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + 2e",
+          "bbox": [
+            249.76974487304688,
+            665.6432495117188,
+            263.29986572265625,
+            671.6432495117188
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            251.81031799316406,
+            675.0265502929688,
+            254.12295532226562,
+            678.986572265625
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + e",
+          "bbox": [
+            254.0900115966797,
+            676.4432373046875,
+            264.2541809082031,
+            682.4432373046875
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            264.2900085449219,
+            675.0265502929688,
+            265.60870361328125,
+            678.986572265625
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": "- 2,92 ",
+          "bbox": [
+            436.6600036621094,
+            676.4432373046875,
+            453.6877136230469,
+            682.4432373046875
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            250.85015869140625,
+            685.8265991210938,
+            253.1627960205078,
+            689.78662109375
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + e",
+          "bbox": [
+            253.13023376464844,
+            687.2432861328125,
+            263.2944030761719,
+            693.2432861328125
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            251.08999633789062,
+            696.8867797851562,
+            253.4026336669922,
+            700.8468017578125
+          ],
+          "font": "Arial",
+          "size": 3.9600000381469727
+        },
+        {
+          "text": " + e",
+          "bbox": [
+            253.3700714111328,
+            698.303466796875,
+            263.53424072265625,
+            704.303466796875
+          ],
+          "font": "Arial",
+          "size": 6.0
+        },
+        {
+          "text": "Increasing oxidising ability/",
+          "bbox": [
+            73.75067138671875,
+            488.3809814453125,
+            85.75067138671875,
+            645.8200073242188
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "Increasing reducing ability/",
+          "bbox": [
+            497.7679443359375,
+            463.7334289550781,
+            509.79193115234375,
+            619.1799926757812
+          ],
+          "font": "Arial,Bold",
+          "size": 12.02400016784668
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": " \n \n \nGrade 12  \n  \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": []
+    },
+    {
+      "page": 10,
+      "text": "Physical sciences  \nGrade 12  \nJuly topic-test  \n1  \n  \n \n               GERT SIBANDE DISTRICT \nMSTA SUB HUB \nGRADE 12 \nPHYSICAL SCIENCES TOPIC TEST \nTOPIC: ELECTROCHEMICAL REACTIONS \nJULY 2022 \nMEMORANDUM \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "July topic-test  ",
+          "bbox": [
+            481.06048583984375,
+            38.08659362792969,
+            561.0963134765625,
+            50.08658981323242
+          ],
+          "font": "Arial",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Physical sciences  \nGrade 12  \nJuly topic-test  \n2  \n  \nQUESTION 1  \n  \n  \n1.1  \nD  \n  \n1.2  \nA  \n  \n1.3  \nD  \n[6]  \n  \n  \n  \nQUESTION 2  \n  \n  \n2.1.1  \nChemical to electrical.  \n(1)  \n2.1.2          Temperature of 25℃  /  298 K.   \n  \n                         Concentration of 1mol.dm-3 of the solutions.  \n  \n \n           [ Any one correct: 1 mark]  \n(1)  \n2.1.3 To complete the circuit/Provides path for movement of ions/ \n  \n             Ensures electrical neutrality in the cell/ restores charge balance  \n(1)  \n2.1.4  \nNickel sulphate / NiSO4   or  Nickel nitrate /Ni(NO3)2   \n(1)  \n2.1.5  \nNi                       Ni2+ + 2e-  \n(2)  \n2.2  \n (OR: \n \n               1,07 V   \n   \n  \n \n  \n =  +0,8 V     ( E0 = +0,8 V  is  silver )  \n(4)  \n2.3  \nNi  \n(1)  \n  \n  \n[11]  \n  \n  \n  \nQUESTION 3  \n  \n  \n3.1.1  \nA substance that gains electrons.   \n(2)  \n3.1.2  \nSalt bridge  \n(1)  \n3.1.3  \nCo2+  \n(1)  \n3.1.4       \n( OR:  𝐸o 𝑐𝑒𝑙𝑙 = 𝐸0𝑟𝑒𝑑𝑢𝑐𝑡𝑖𝑜n – 𝐸0𝑜𝑥𝑖𝑑𝑎𝑡𝑖𝑜𝑛 )    \n  \n                    E0     = (-0,28) - (-2,36)   \n  \n                    E0     = +2,08 V  \n(3)  \n3.2.1  \nIs the increase in oxidation number.   \n(2)  \n3.2.2  \nPlatinum/Pt  \n(1)  \n3.2.3  \nAg+  \n(1)  \n3.2.4  \nPt (s) I Fe2+ (aq), Fe3+ (aq) II Ag2+ (aq) I Ag (s)  \n(3)  \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "July topic-test  ",
+          "bbox": [
+            481.06048583984375,
+            38.08659362792969,
+            561.0963134765625,
+            50.08658981323242
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "25℃  /  298 K",
+          "bbox": [
+            203.2099609375,
+            213.25979614257812,
+            273.6379699707031,
+            225.25979614257812
+          ],
+          "font": "CambriaMath",
+          "size": 12.0
+        },
+        {
+          "text": "-3",
+          "bbox": [
+            257.3302001953125,
+            227.93016052246094,
+            264.4402770996094,
+            235.9701690673828
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "/",
+          "bbox": [
+            217.61000061035156,
+            262.2965393066406,
+            220.9459991455078,
+            274.2965393066406
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "Provides path for movement of ions/ ",
+          "bbox": [
+            220.9697723388672,
+            262.2965393066406,
+            416.4761047363281,
+            274.2965393066406
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Ensures electrical neutrality in the cell/ restores charge balance  ",
+          "bbox": [
+            90.0237808227539,
+            279.45672607421875,
+            432.7961120605469,
+            291.45672607421875
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Nickel sulphate / NiSO",
+          "bbox": [
+            107.78005981445312,
+            295.5368347167969,
+            227.8031463623047,
+            307.5368347167969
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "   or  Nickel nitrate /Ni(NO",
+          "bbox": [
+            232.24961853027344,
+            295.5368347167969,
+            368.8454895019531,
+            307.5368347167969
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "2+ ",
+          "bbox": [
+            207.29002380371094,
+            310.4900817871094,
+            218.52163696289062,
+            318.5300598144531
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "+ 2e",
+          "bbox": [
+            218.57012939453125,
+            312.9365539550781,
+            242.27023315429688,
+            324.9365539550781
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            242.330322265625,
+            310.4900817871094,
+            245.0076446533203,
+            318.5300598144531
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " =  +0,8 V",
+          "bbox": [
+            176.21029663085938,
+            380.63653564453125,
+            227.35418701171875,
+            392.63653564453125
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " = +0,8 V  is  silver )  ",
+          "bbox": [
+            274.85003662109375,
+            380.6365661621094,
+            387.5257873535156,
+            392.6365661621094
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "2+",
+          "bbox": [
+            124.820068359375,
+            527.8780517578125,
+            130.52346801757812,
+            532.9180297851562
+          ],
+          "font": "Arial",
+          "size": 5.039999961853027
+        },
+        {
+          "text": " = ",
+          "bbox": [
+            338.9501037597656,
+            552.5064697265625,
+            352.4859313964844,
+            564.5064697265625
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "     = (-0,28) - (-2,36)",
+          "bbox": [
+            119.90034484863281,
+            569.9064331054688,
+            228.29010009765625,
+            581.9064331054688
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "     = +2,08 V",
+          "bbox": [
+            119.90016174316406,
+            590.9065551757812,
+            188.46826171875,
+            602.9065551757812
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Platinum/Pt",
+          "bbox": [
+            107.7802734375,
+            630.7468872070312,
+            169.16041564941406,
+            642.7468872070312
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            123.38015747070312,
+            650.30810546875,
+            126.32351684570312,
+            655.3480834960938
+          ],
+          "font": "Arial",
+          "size": 5.039999961853027
+        },
+        {
+          "text": "2+ ",
+          "bbox": [
+            160.5799560546875,
+            666.2200927734375,
+            171.8115692138672,
+            674.2600708007812
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "3+",
+          "bbox": [
+            213.8897705078125,
+            666.2200927734375,
+            223.02516174316406,
+            674.2600708007812
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "2+",
+          "bbox": [
+            297.7899475097656,
+            666.2200927734375,
+            306.92535400390625,
+            674.2600708007812
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Physical sciences  \nGrade 12  \nJuly topic-test  \n3  \n  \n  \n  \n                                                                                                             [14] \nQUESTION 4  \n  \n4.1     Is the chemical process in which electrical energy is converted to chemical \nenergy.   \n  \n \nOR: Is the use of electrical energy to produce a chemical change.   \n(2)  \n 4.2    ENDOTHERMIC                                                                                            (1)  \n4.3        It is inert / inactive / Does not take part in the reaction.  \n        \n             It is a good conductor of electricity.  \n  \n         It does not affect the discharge of ions in the electrolyte.    \n        It has a very high melting point. [ Any one correct: 1 mark]   \n        \n4.4.1   NaCl  \n                                                                                                    (1)  \n4.4.2   2H2O (l) + 2e-                       H2(g) + 2OH- \n(aq)                                             (2)  \n 4.4.3     2Cl- (aq)                       Cl2 (g) + 2e-                                                                (2)  \n4.5 \nH2O is a stronger oxidising agent  than Na+and will be reduced to H2.  \n4.6 \nNaOH / OH- is formed  \n                                                                      \n                                                                                                                                  [12]  \n  \n  \n  \nQUESTION 5   \n                                     \n5.1  Battery/cell                                                                                                        (1)  \n5.2   silver nitrate/AgNO3                                                                         (1) \n5.3     Ag                                                                                                                              (2)  \n5.4     n(e-) : n(Ag+) = 1:1        \n          n(Ag) = 0,3 mol \n           n(Ag+) = \n \n  \n \n           0,3   = \n \n    \n        m(Ag+) = 32,4g                                                                                              (3) \n                                                                                                                                    [7]  \n                                                                                                                TOTAL: 50  \n \n \n \n \n \n \n \n \n (1) \n (2) \n  (1) \n[12] \nAg+ + e- \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "July topic-test  ",
+          "bbox": [
+            481.06048583984375,
+            38.08659362792969,
+            561.0963134765625,
+            50.08658981323242
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            154.45928955078125,
+            181.74656677246094,
+            157.7952880859375,
+            193.74656677246094
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            205.00926208496094,
+            181.74656677246094,
+            208.3452606201172,
+            193.74656677246094
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": " + 2e",
+          "bbox": [
+            138.61993408203125,
+            270.5763854980469,
+            165.68020629882812,
+            282.5763854980469
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            165.73983764648438,
+            268.12994384765625,
+            168.4171600341797,
+            276.169921875
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " + 2OH",
+          "bbox": [
+            278.810302734375,
+            270.5765686035156,
+            317.1981506347656,
+            282.5765686035156
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            317.2301940917969,
+            268.130126953125,
+            322.1051330566406,
+            276.17010498046875
+          ],
+          "font": "Arial,Bold",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-",
+          "bbox": [
+            122.42008972167969,
+            288.290283203125,
+            125.097412109375,
+            296.33026123046875
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " + 2e",
+          "bbox": [
+            243.7701416015625,
+            290.73675537109375,
+            270.7225646972656,
+            302.73675537109375
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            270.7701416015625,
+            288.290283203125,
+            273.44744873046875,
+            296.33026123046875
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "+",
+          "bbox": [
+            332.1101379394531,
+            305.4498596191406,
+            336.8055114746094,
+            313.4898376464844
+          ],
+          "font": "Arial,Bold",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "/",
+          "bbox": [
+            143.78021240234375,
+            325.296142578125,
+            147.1162109375,
+            337.296142578125
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            168.50013732910156,
+            322.84967041015625,
+            171.17745971679688,
+            330.8896484375
+          ],
+          "font": "Arial,Bold",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "5.1  Battery/cell",
+          "bbox": [
+            57.623626708984375,
+            391.19696044921875,
+            140.2789764404297,
+            403.19696044921875
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "5.2   silver nitrate/AgNO",
+          "bbox": [
+            57.623992919921875,
+            409.1965637207031,
+            185.0158233642578,
+            421.1965637207031
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            108.38020324707031,
+            445.39007568359375,
+            111.05752563476562,
+            453.4300537109375
+          ],
+          "font": "Arial,Bold",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "+",
+          "bbox": [
+            150.3802490234375,
+            445.39007568359375,
+            155.0756072998047,
+            453.4300537109375
+          ],
+          "font": "Arial,Bold",
+          "size": 8.039999961853027
+        },
+        {
+          "text": ") = 1:1        ",
+          "bbox": [
+            155.06033325195312,
+            447.8365478515625,
+            216.0260009765625,
+            459.8365478515625
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "          n(Ag) = 0,3 mol ",
+          "bbox": [
+            57.62403106689453,
+            464.03656005859375,
+            176.66627502441406,
+            476.03656005859375
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            119.66033172607422,
+            481.6298828125,
+            124.3556900024414,
+            489.66986083984375
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": ") = ",
+          "bbox": [
+            124.34001922607422,
+            484.07635498046875,
+            141.9561004638672,
+            496.07635498046875
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "           0,3   = ",
+          "bbox": [
+            57.623992919921875,
+            511.3168029785156,
+            131.4000701904297,
+            523.3168334960938
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            121.82009887695312,
+            532.7498168945312,
+            126.51545715332031,
+            540.789794921875
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": ") = 32,4g",
+          "bbox": [
+            126.50017547607422,
+            535.2263793945312,
+            174.29598999023438,
+            547.2263793945312
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "+ ",
+          "bbox": [
+            228.5301971435547,
+            430.9900817871094,
+            235.4453887939453,
+            439.0300598144531
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "+ e",
+          "bbox": [
+            235.48995971679688,
+            433.4365539550781,
+            252.45809936523438,
+            445.4365539550781
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            252.5301513671875,
+            430.9900817871094,
+            255.2074737548828,
+            439.0300598144531
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

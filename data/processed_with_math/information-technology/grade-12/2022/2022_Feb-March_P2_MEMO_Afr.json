@@ -1,0 +1,1797 @@
+{
+  "file": "information-technology\\grade-12\\2022\\2022_Feb-March_P2_MEMO_Afr.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Kopiereg voorbehou \n \nBlaai om asseblief \n \n \n \nPUNTE:  180 \n \n \n \n \n \n \n \nHierdie memorandum bestaan uit 19 bladsye. \n \n \nINLIGTINGSTEGNOLOGIE V2 \n \nFEBRUARIE/MAART 2014 \n \nMEMORANDUM \nNASIONALE \nSENIOR SERTIFIKAAT \nGRAAD 12 \n",
+      "math_regions": [
+        {
+          "text": "FEBRUARIE/MAART 2014 ",
+          "bbox": [
+            206.8800048828125,
+            445.7872619628906,
+            382.02899169921875,
+            465.3590393066406
+          ],
+          "font": "Arial-BoldMT",
+          "size": 14.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Inligtingstegnologie/V2 \n2 \n DBE/Feb.–Mrt. 2014 \n \nNSS – Memorandum \n \n \nKopiereg voorbehou \n \nBlaai om asseblief \nAFDELING A:  MEERVOUDIGEKEUSE-VRAE \n  \n \nVRAAG 1  \n  \n \n1.1 \nC  \n (1) \n \n1.2 \nA  \n (1) \n \n1.3 \nD  \n (1) \n \n1.4 \nC  \n (1) \n \n1.5 \nB  \n (1) \n \n1.6 \nC  \n (1) \n \n1.7 \nD  \n (1) \n \n1.8 \nD  \n (1) \n \n1.9 \nC  \n (1) \n \n1.10 \nD  \n (1) \n \nTOTAAL AFDELING A:  10 \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            157.44456481933594,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            434.87042236328125,
+            35.22023010253906,
+            531.5919799804688,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "AFDELING A:  MEERVOUDIGEKEUSE-VRAE ",
+          "bbox": [
+            54.119998931884766,
+            80.78399658203125,
+            310.0559997558594,
+            97.51200103759766
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Inligtingstegnologie/V2 \n3 \n DBE/Feb.–Mrt. 2014 \n \nNSS – Memorandum \n \n \nKopiereg voorbehou \n \nBlaai om asseblief \n \nAFDELING B:  APPARATUUR EN PROGRAMMATUUR \n  \n \nVRAAG 2 \n  \n \n2.1 \n2.1.1 \n'n Register tree op as tydelike stoor om data en instruksies te hou \nwat deur die SVE uitgevoer moet word. \n \n(2) \n \n \n2.1.2 \nEnige TWEE redes waarom instruksies in kasgeheue vinniger as \ninstruksies in geheue verwerk word : \n• Kasgeheue \nis \nbeter \nkwaliteit/vinniger \ntipe \ngeheue/kasgeheue is statiese RAM in vergelyking met \ndinamiese RAM \n• Kasgeheue word op die SVE geplaas/kasgeheue is nader \naan die SVE en dus vinniger om instruksies te gaan haal \n• Data in RAM moet d.m.v. busse na die SVE vervoer word \nvoordat dit verwerk kan word/Haal van instruksies uit \nkasgeheue word nie beperk deur die stadige spoed van die \nmoederbord nie \n \nAanvaar ook enige ander korrekte rede \n \n(2) \n \n \n2.1.3 \nDekodeerfase: \n• Die instruksiekode word geskei van die adres van die \ngeheue, dit is waar die data wat verlang word vandaan  \ngehaal/gestoor moet word  \nOF \n• Die instruksie word opgedeel in twee dele – die \ninstruksiekode en die adres \n \nAanvaar ook enige soortgelyke verduideliking \n \n(2) \n \n \n2.1.4 \nEnige EEN van : \n• Stelselbus (System bus) \n• Interne bus (Internal bus) \n• FSB (front-side-bus) \n \n(1) \n \n \n2.1.5 \n(a) \nOm 3D grafikakaarte in te prop  \n (1) \n \n \n \n(b) \nNoordbrug  \n (1) \n \n \n \n(c) \n(i) \nDie apparatuur is fisies deel van die moederbord  \n (1) \n \n \n  \n(ii) \nDie rekenaar moet afgeskakel en oopgemaak word om \ntoestelle te kan konnekteer. \n \nAanvaar ook enige ander korrekte verduideliking. \n \n(1) \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            157.44456481933594,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            434.87042236328125,
+            35.22023010253906,
+            531.5919799804688,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "kwaliteit/vinniger ",
+          "bbox": [
+            379.6800231933594,
+            207.16798400878906,
+            470.8560485839844,
+            223.13998413085938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "geheue/kasgeheue is statiese RAM in vergelyking met ",
+          "bbox": [
+            194.63999938964844,
+            220.9679718017578,
+            519.6959228515625,
+            236.93997192382812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Kasgeheue word op die SVE geplaas/kasgeheue is nader ",
+          "bbox": [
+            182.16000366210938,
+            249.40797424316406,
+            519.696044921875,
+            265.3799743652344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "voordat dit verwerk kan word/Haal van instruksies uit ",
+          "bbox": [
+            194.63999938964844,
+            291.5279846191406,
+            519.696044921875,
+            307.4999694824219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "gehaal/gestoor moet word",
+          "bbox": [
+            194.63999938964844,
+            416.5679931640625,
+            333.43206787109375,
+            432.53997802734375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " FSB (front-side-bus) ",
+          "bbox": [
+            182.16000366210938,
+            557.8079833984375,
+            305.97601318359375,
+            573.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Inligtingstegnologie/V2 \n4 \n DBE/Feb.–Mrt. 2014 \n \nNSS – Memorandum \n \n \nKopiereg voorbehou \n \nBlaai om asseblief \n \n2.1.6 \n(a) \nEnige TWEE verskille tussen ETG (RAM) en LAG (ROM) : \n• LAG het 'n kleiner kapasiteit as ETG \n• LAG neem fisies minder spasie op as ETG \n• LAG is stadiger as ETG/stadiger tipe geheue \n• LAG se inhoud is stabiel selfs as die rekenaar \nafgeskakel word – ETG verloor sy inhoud (volatile) \n• LAG is lees-alleen – ETG lees- en skryftoegang is \nmoontlik  \n• LAG is op die moederbord gemonteer – ETG is \ngemonteer op modules wat in gleuwe op die \nmoederbord voorkom \n \n(2) \n \n \n \n(b) \nDoel van LAG (ROM) (Enige EEN van ): \n• LAG bevat instruksies wat uitgevoer moet word \nwanneer die rekenaar aangeskakel word \n• Programmatuur wat toestelle wat nie rekenaars is nie, \nsoos bv. mikrogolfoonde ens. beheer, word op LAG-\nskyfies (ROM-chips) gestoor. \n \nAanvaar ook enige korrekte alternatiewe verduideliking \n \n(1) \n \n2.2 \n2.2.1 \nSATA  \n (1) \n \n \n2.2.2 \n• Latensie (Latency) is die tyd waartydens die lees-/skryfkop \nvan die hardeskyf ledig is terwyl die skyfplate roteer tot by \ndie korrekte sektor. \n• Soektyd (Seek time) is die tyd wat die lees-/skryfkop neem \nom die korrekte baan te kry  \n \n(2) \n \n \n2.2.3 \n'Disk caching' is wanneer 'n gedeelte van die ETG (RAM) gebruik \nword om gedeeltes van die toepassing wat eintlik op die hardeskyf \ngestoor moet word te stoor om vinniger toegang tot die \nprogrammatuur te verseker.  \n \n(2) \n \n \n2.2.4 \n(a) \nSparteling (Thrashing):  \n• Kom voor wanneer die bedryfstelsel soveel tyd \nspandeer aan die uitruil van bladsye tussen die ETG \n(RAM) en die hardeskyf (virtuele geheue) dat dit \nvoorkom asof daar geen tyd is om enige ander take te \nverwerk nie \nOF \n• Wanneer die hoeveelheid virtuele geheue te klein is vir \ndie hoeveelheid data wat gestoor moet word wil dit \nvoorkom asof die hardeskyf liggie bly flikker, terwyl die \nuitruil van bladsye plaasvind tussen die ETG (RAM) en \ndie kleiner hoeveelheid virtuele geheue \n \nAanvaar ook soortgelyke verduideliking. \n \n(2) \n \n \n \n(b) \nVoorkom sparteling (thrashing) (Enige EEN van ): \n• Installeer meer ETG (RAM) \n• Maak ongebruikte programme/dokumente toe om \nmeer ETG (RAM) beskikbaar te stel \n• Ken meer hardeskyfspasie toe vir virtuele geheue \n \n(1) \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            157.44456481933594,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            434.87042236328125,
+            35.22023010253906,
+            531.5919799804688,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " LAG is stadiger as ETG/stadiger tipe geheue ",
+          "bbox": [
+            210.4800262451172,
+            124.84798431396484,
+            464.4960021972656,
+            140.81997680664062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " LAG is lees-alleen – ETG lees- en skryftoegang is ",
+          "bbox": [
+            210.48001098632812,
+            167.80799865722656,
+            519.696044921875,
+            183.77999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "soos bv. mikrogolfoonde ens. beheer, word op LAG-",
+          "bbox": [
+            222.95999145507812,
+            301.3679504394531,
+            516.5159912109375,
+            317.3399353027344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "skyfies (ROM-chips) gestoor. ",
+          "bbox": [
+            222.96002197265625,
+            315.1679382324219,
+            381.0959777832031,
+            331.1399230957031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " is die tyd waartydens die lees-/skryfkop ",
+          "bbox": [
+            294.9599914550781,
+            384.7679748535156,
+            519.696044921875,
+            400.7399597167969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " is die tyd wat die lees-/skryfkop neem ",
+          "bbox": [
+            305.0400085449219,
+            427.00799560546875,
+            519.6959838867188,
+            442.97998046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Maak ongebruikte programme/dokumente toe om ",
+          "bbox": [
+            210.48001098632812,
+            747.7679443359375,
+            519.696044921875,
+            763.739990234375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Inligtingstegnologie/V2 \n5 \n DBE/Feb.–Mrt. 2014 \n \nNSS – Memorandum \n \n \nKopiereg voorbehou \n \nBlaai om asseblief \n \n2.3 \n2.3.1 \nEnige DRIE aspekte vergelyk  \nEen punt vir elke korrekte vergelyking  \n \n \n \n \n \nOopbronprogrammatuur \n(OSS) \nGratis \nprogrammatuur \n \n(3) \nWat is \ningesluit? \nBronkode \nvan \nprogrammatuur is verskaf. \nSlegs uitvoerbare pro-\ngram word beskikbaar \ngestel. \nMetode van \nverspreiding \nGratis om af te laai vanaf \ndie Internet. \nToestemming is verleen \nom \nprogrammatuur \nte \nverander, aan te pas en \nte herversprei. \nEnigeen kan 'n kopie \nmaak en die kopie \ngratis versprei/mag nie \ndie \nprogrammatuur \nherverkoop nie. \nOndersteuning \nSlegs as jy betaal vir \nondersteuning \nAanlyngemeenskappe \nGeen \nBeskikbaarheid \nvan \nopgraderings \nProgram is ontwikkel deur \ndie \ngemeenskap \nen \nenigeen kan bydra tot die \nprogram \nSlegs beskikbaar van \nontwikkelaar \nwanneer \n'n \nnuwe \nweergawe \nvrygestel word. \n \n \n2.3.2 \nMet deelprogrammatuur moet jy 'n lisensie koop na 'n sekere \ntydperk (evalueringstyd) terwyl die programmatuur met gratis \nprogrammatuur gratis beskikbaar is om te gebruik sonder enige \nlisensie. \n \nAanvaar ook enige soortgelyke verduideliking \n \n(2) \n \n2.4 \n2.4.1 \nEnige EEN slimfoonbedryfstelsel  \n• Symbian \n• Android \n• Windows 8 Phone \n• Apple iPhone/iOS 6/iOS 7 \n• Blackberry OS \n \n(1) \n \n \n2.4.2 \nGeheuebestuur: Enige DRIE feite  \nDie bedryfstelsel moet verseker dat: \n• Elke proses in die ETG (RAM) genoeg geheuespasie het \n• Geen proses probeer om geheuespasie te gebruik wat aan \n'n ander proses toegeken is nie \n• Al die verskillende tipes geheue in die rekenaar effektief \ngebruik word \n• Gebruikte geheue beskikbaar gestel word wanneer dit nie \nmeer gebruik word nie. \n• Alle programme wat uitvoer in ETG (RAM) is, sodat die SVE \ndie instruksies kan gaan haal en uitvoer \n \n(3) \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            157.44456481933594,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            434.87042236328125,
+            35.22023010253906,
+            531.5919799804688,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Slegs uitvoerbare pro-",
+          "bbox": [
+            394.55999755859375,
+            140.5679473876953,
+            520.2359619140625,
+            156.53994750976562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "gratis versprei/mag nie ",
+          "bbox": [
+            394.55999755859375,
+            210.04798889160156,
+            523.5360107421875,
+            226.01998901367188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Apple iPhone/iOS 6/iOS 7 ",
+          "bbox": [
+            182.16001892089844,
+            532.2479858398438,
+            336.09600830078125,
+            548.2200317382812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Inligtingstegnologie/V2 \n6 \n DBE/Feb.–Mrt. 2014 \n \nNSS – Memorandum \n \n \nKopiereg voorbehou \n \nBlaai om asseblief \n \n2.4.3 \nEnige TWEE redes vir verlore inhoud van die webblad op die \nslimfoon: \n• Slimfone het 'n baie laer skermresolusie in vergelyking met \n'n standaardrekenaar \n• Sommige webtuistes het nie mobiele-blaaier-spesifieke \nweergawes van die webtuistes beskikbaar nie \n• Afhangende van die webbladinhoud, kan dit aansienlik \nlanger neem om die blad op die mobiele blaaier te laai – en \ndit kan dan voorkom asof die prente verlore gegaan het \n \n(2) \n \n2.5 \n2.5.1 \nMaak gebruik van 'n UPS om krag aan die PR  vir 'n beperkte \ntydperk te verskaf sodat die gebruiker die data kan stoor/rugsteun \nen veilig afskakel. \n \n(2) \n \n \n2.5.2 \nEnige TWEE redes vir dataverlies en die korrekte maatreëls vir \nvoorkoming:  \n(1 punt – rede vir verlies/skade, 1 punt vir voorkoming)   \n• beskadigde toerusting/rekenaarfaling – onderhou rekenaar-\ntoerusting; hou rekenaars stofvry \n• kraking/krapping ('hacking'/'cracking') – installeer netskans \n('firewalls') \n• diefstal – beskerm data d.m.v. wagwoorde en beperkte \ntoegang \n• uitvee van data deur gebruiker – beskerm data d.m.v. \nwagwoorde en beperkte toegang/stel gebruikersregte om \nverandering van dokumente te verhoed \n• uitvee van data deur virusse – beskik oor opgedateerde \nanti-virus programmatuur  \n \nAanvaar ook ander alternatiewe korrekte antwoorde \n \n(4) \n \n \n2.5.3 \nEnige TWEE redes hoekom die lokale hardeskyf nie geskik is vir \nrugsteun nie: \n• Moeilik om te verwyder en op 'n veilig plek êrens anders te \nbêre \n• Spasie kan 'n probleem wees vir die rugsteun van groot \nvolumes data \n• Baie kopieë op verskillende lokale hardeskywe kan 'n \nprobleem word om te bestuur \n• Lokale hardeskyf mag onderhewig wees aan virusaanvalle – \nvernietiging van lêers \n• Rekenaarfaling – kan veroorsaak dat lees-/skryfkoppe die \nhardeskyfplate beskadig terwyl dit roteer. \n \nAanvaar ook ander geldige verduidelikings \n \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            157.44456481933594,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            434.87042236328125,
+            35.22023010253906,
+            531.5919799804688,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " Sommige webtuistes het nie mobiele-blaaier-spesifieke ",
+          "bbox": [
+            182.16000366210938,
+            137.80799865722656,
+            519.6959228515625,
+            153.77999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "tydperk te verskaf sodat die gebruiker die data kan stoor/rugsteun ",
+          "bbox": [
+            158.63999938964844,
+            235.12794494628906,
+            519.6961669921875,
+            251.09994506835938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "(1 punt – rede vir verlies/skade, 1 punt vir voorkoming)   ",
+          "bbox": [
+            158.63999938964844,
+            304.10394287109375,
+            458.2560119628906,
+            319.9799499511719
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": " beskadigde toerusting/rekenaarfaling – onderhou rekenaar-",
+          "bbox": [
+            182.16001892089844,
+            318.7679748535156,
+            516.39599609375,
+            334.7399597167969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " kraking/krapping ('hacking'/'cracking') – installeer netskans ",
+          "bbox": [
+            182.16001892089844,
+            347.2079772949219,
+            519.6959838867188,
+            363.1799621582031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "wagwoorde en beperkte toegang/stel gebruikersregte om ",
+          "bbox": [
+            194.63999938964844,
+            417.7679748535156,
+            519.6959838867188,
+            433.7399597167969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "anti-virus programmatuur  ",
+          "bbox": [
+            194.63999938964844,
+            460.00799560546875,
+            335.3759765625,
+            475.97998046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Rekenaarfaling – kan veroorsaak dat lees-/skryfkoppe die ",
+          "bbox": [
+            182.16000366210938,
+            657.2879638671875,
+            519.696044921875,
+            673.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Inligtingstegnologie/V2 \n7 \n DBE/Feb.–Mrt. 2014 \n \nNSS – Memorandum \n \n \nKopiereg voorbehou \n \nBlaai om asseblief \n \n2.6 \n2.6.1 \nEnige DRIE voordele van lokale netwerk uit die organiseerders se \noogpunt:  \n• Sentralisering van data \n• Deel van hardeware – verminder bedryfskoste \n• Verhoogde sekuriteit \n• Meer effektiewe gebruik van hulpbronne \n \nAanvaar ook ander geldige verduideliking \n \n(3) \n \n \n2.6.2 \nSter \n (1) \n \n \n2.6.3 \n'n Skakelaar (switch) word gebruik vir 'n spesifieke tipe netwerk \nterwyl 'n roteerder (router) in staat is om datapakkies saam te voeg \nen om te skakel van een tipe netwerk na 'n ander.  \n \n(2) \n \n2.7 \n2.7.1 \nInternetblaaiers \n (1) \n \n \n2.7.2 \nEnige TWEE bruikbare beskerming deur anti-virusprogrammatuur: \n \n• Skandeer e-pos \n• Voorkom 'malware'/'backdoor'-programmatuur \n• Voorkom advertensieprogramme ('adware')/klikprogramme \n('spyware') \n• Indien lêer geïnfekteer is deur 'n virus - kwarantyn/'sandbox' \ndie lêer \n \nNOTA: Moenie beskerming teen virus aanvaar nie \nAanvaar ook ander alternatiewe korrekte antwoorde \n \n(2) \n \nTOTAAL AFDELING B:  50 \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            157.44456481933594,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            434.87042236328125,
+            35.22023010253906,
+            531.5919799804688,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Enige TWEE bruikbare beskerming deur anti-virusprogrammatuur:",
+          "bbox": [
+            158.63999938964844,
+            321.0239562988281,
+            516.3359985351562,
+            336.89996337890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": " Skandeer e-pos ",
+          "bbox": [
+            182.16000366210938,
+            349.00799560546875,
+            282.69598388671875,
+            364.97998046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Voorkom 'malware'/'backdoor'-programmatuur ",
+          "bbox": [
+            182.1599884033203,
+            363.64801025390625,
+            442.53594970703125,
+            379.6199951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Voorkom advertensieprogramme ('adware')/klikprogramme ",
+          "bbox": [
+            182.1599578857422,
+            378.28802490234375,
+            519.69580078125,
+            394.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Indien lêer geïnfekteer is deur 'n virus - kwarantyn/'sandbox' ",
+          "bbox": [
+            182.15992736816406,
+            406.6080322265625,
+            519.6958618164062,
+            422.58001708984375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Inligtingstegnologie/V2 \n8 \n DBE/Feb.–Mrt. 2014 \n \nNSS – Memorandum \n \n \nKopiereg voorbehou \n \nBlaai om asseblief \n \nAFDELING C:  TOEPASSINGS EN IMPLIKASIES \n  \n \nVRAAG 3:  e-KOMMUNIKASIE \n  \n \n3.1 \n3.1.1 \n'n Koekie (cookie) is 'n klein tekslêer wat outomaties op jou \nrekenaar deur 'n webtuiste gestoor word  en inligting oor jou web-\naktiwiteite bevat .  \n \n(2) \n \n \n3.1.2 \nHoe en hoekom koekies misbruik kan word: \nWebtuistes kan geprogrammeer word om die koekies op jou \nrekenaar te lees en dit te analiseer en te bepaal wat jou voorkeur \nis in terme van webblaaie. As gevolg van hierdie aktiwiteit kan jy \nmet gemorspos (spam) geteiken word.  \n \n(2) \n \n3.2 \n3.2.1 \nGemorspos (spam) is massa-verspreide e-posse wat gewoonlik \niets adverteer wat jy nie wil hê of nodig het nie.  \n \nAanvaar ook ander korrekte verduideliking \n \n(1) \n \n \n3.2.2 \nVoorkom dat rekenaar gemorspos stuur: Enige EEN van : \n• Maak \ngebruik \nvan \nanti-spam-programmatuur/ \nprogrammatuur wat inhoud filtreer  \n• Skandeer gereeld jou rekenaar vir enige kwaadwillige \nprogrammatuur d.m.v. anti-spywareprogrammatuur \n• Skandeer en verwyder die virus wat spam stuur deur van 'n \nanti-virusprogram gebruik te maak.  \n• Moenie uitnodigings na onbekende Internetbronne aanvaar \nwat vra na jou rekeninginligting nie aangesien dit jou e-\nposrekening kan kaap en spam uitstuur onder jou naam. \n \nAanvaar ook ander korrekte alternatiewe verduideliking \n \n(1) \n \n \n3.2.3 \nEnige TWEE maniere om die ontvang van spam te beperk : \n• Kontak jou 'ISP'/netwerkadministrateur en vra hulle om \nfilters op die e-pos wat jy ontvang te plaas. \n• Moenie jou e-posadres vir enigiemand gee nie. \n• Installeer spamfilters/inhoudfilteringsprogrammatuur \n \nAanvaar ook enige ander toepaslike voorstel \n \n(2) \n \n3.3 \n3.3.1 \nEnkripsie is 'n metode waar teks of data deurmekaar gemaak \nword na 'n onleesbare formaat.  \n \n(2) \n \n \n3.3.2 \n(a) \nPublieke-sleutel enkripsie \n (1) \n \n \n \n(b) \nDigitale sertifikaat is 'n sertifikaat wat verifieer dat 'n \nmaatskappy/persoon geloofwaardig is.  \n \n(2) \n \n \n \n(c) \nEnige EEN van  \n• Thawte \n• VeriSign \n \nAanvaar ook enige ander korrekte alternatief \n \n(1) \n \n \n [14] \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            157.44456481933594,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            434.87042236328125,
+            35.22023010253906,
+            531.5919799804688,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "VRAAG 3:  e-KOMMUNIKASIE ",
+          "bbox": [
+            54.0,
+            110.66400146484375,
+            227.37599182128906,
+            127.39200592041016
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": " en inligting oor jou web-",
+          "bbox": [
+            385.79998779296875,
+            147.64796447753906,
+            516.39599609375,
+            163.61996459960938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": ") is massa-verspreide e-posse wat gewoonlik ",
+          "bbox": [
+            260.5199890136719,
+            262.4880065917969,
+            519.6961059570312,
+            278.4599914550781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "anti-spam-programmatuur/ ",
+          "bbox": [
+            374.4000549316406,
+            341.68798828125,
+            519.6959838867188,
+            357.65997314453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "programmatuur d.m.v. anti-spywareprogrammatuur ",
+          "bbox": [
+            194.63999938964844,
+            383.8079833984375,
+            469.53594970703125,
+            399.77996826171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "anti-virusprogram gebruik te maak.  ",
+          "bbox": [
+            194.6400146484375,
+            412.24798583984375,
+            386.73602294921875,
+            428.219970703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "wat vra na jou rekeninginligting nie aangesien dit jou e-",
+          "bbox": [
+            194.64002990722656,
+            440.68798828125,
+            516.51611328125,
+            456.65997314453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Kontak jou 'ISP'/netwerkadministrateur en vra hulle om ",
+          "bbox": [
+            182.16000366210938,
+            514.0079345703125,
+            519.6959838867188,
+            529.97998046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "filters op die e-pos wat jy ontvang te plaas. ",
+          "bbox": [
+            194.63995361328125,
+            527.68798828125,
+            424.8959655761719,
+            543.6600341796875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Moenie jou e-posadres vir enigiemand gee nie. ",
+          "bbox": [
+            182.15997314453125,
+            542.3280029296875,
+            447.33599853515625,
+            558.300048828125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Installeer spamfilters/inhoudfilteringsprogrammatuur ",
+          "bbox": [
+            182.1599884033203,
+            556.968017578125,
+            474.0959777832031,
+            572.9400634765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Publieke-sleutel enkripsie",
+          "bbox": [
+            186.9600067138672,
+            638.5679931640625,
+            322.9920654296875,
+            654.5400390625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "maatskappy/persoon geloofwaardig is",
+          "bbox": [
+            186.9600067138672,
+            674.2079467773438,
+            388.4401550292969,
+            690.1799926757812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Inligtingstegnologie/V2 \n9 \n DBE/Feb.–Mrt. 2014 \n \nNSS – Memorandum \n \n \nKopiereg voorbehou \n \nBlaai om asseblief \nVRAAG 4:  SOSIALE EN ETIESE KWESSIES \n  \n \n4.1 \n4.1.1 \nE-handel ('E-commerce)  \n (1) \n \n \n4.1.2 \nEnige TWEE voordele vir die verkoop van produkte oor die \nInternet:  \n• Nie nodig om die uitgawes aan te gaan om 'n winkel oop te \nmaak en te onderhou nie \n• Nie nodig om 'n klomp voorraad te hê/nie nodig om \npakhuise te huur om al die voorraad te stoor nie \n• Katalogus is 24/7 beskikbaar. \n• 'n Nuwe katalogus kan geskep en opgelaai word sonder dat \ndit nodig is om die nuwe katalogus te druk en te versprei  \n• Bestellings kan 24/7 geplaas word \n \nAanvaar ook ander korrekte alternatief \n \n(2) \n \n \n4.1.3 \nDoS-aanval (DoS-attack) is wanneer die webtuiste van die \nmaatskappy gebombardeer word met versoeke vir dienste sodat dit \noorlaai word en baie stadig word of totaal ingee.  \n \nNegatiewe invloed op besigheid (Enige EEN rede):  \n• Webtuiste raak baie stadig en kan nie al die aanlynverkeer \nakkommodeer nie \n• Webtuiste faal en is nie beskikbaar nie – geen transaksies \nkan plaasvind/geen goedere kan verkoop of adverteer word \nnie \n \n(2) \n \n4.2 \n4.2.1 \nEnige EEN rede hoekom verskillende resultate verkry word:  \n• Verskillende soekenjins indekseer resultate verskillend \n• Verskillende soekenjins plaas verskillende waardes op \nwebblaaie afhangende van die aantal 'hits'/soektogte op die \nwebblad/frase wat dit ontvang \n \nAanvaar ook ander korrekte alternatief \n \n(1) \n \n \n4.2.2 \nEnige EEN aanbeveling om soektogte te verbeter van:  \n• Maak gebruik van meer toepaslike sleutelwoorde om aan te \ndui waarna hy gesoek het \n• Voeg meer sleutelwoorde by om meer presiese resultate te \nverkry \n \nAanvaar ook ander korrekte alternatief \n \n(1) \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            157.44456481933594,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            434.87042236328125,
+            35.22023010253906,
+            531.5919799804688,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "E-handel ('E-commerce) ",
+          "bbox": [
+            158.63999938964844,
+            108.5279769897461,
+            291.69598388671875,
+            124.4999771118164
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Nie nodig om 'n klomp voorraad te hê/nie nodig om ",
+          "bbox": [
+            182.16000366210938,
+            193.00794982910156,
+            519.696044921875,
+            208.97994995117188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Katalogus is 24/7 beskikbaar. ",
+          "bbox": [
+            182.16000366210938,
+            221.4479522705078,
+            354.69598388671875,
+            237.41995239257812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Bestellings kan 24/7 geplaas word ",
+          "bbox": [
+            182.1599578857422,
+            264.4079895019531,
+            380.0159912109375,
+            280.3799743652344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "DoS-aanval (DoS-attack",
+          "bbox": [
+            158.63999938964844,
+            319.5839538574219,
+            294.8399963378906,
+            335.4599609375
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "kan plaasvind/geen goedere kan verkoop of adverteer word ",
+          "bbox": [
+            194.63999938964844,
+            431.5679931640625,
+            519.6961669921875,
+            447.53997802734375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "webblaaie afhangende van die aantal 'hits'/soektogte op die ",
+          "bbox": [
+            194.63999938964844,
+            516.0479736328125,
+            519.6963500976562,
+            532.02001953125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "webblad/frase wat dit ontvang ",
+          "bbox": [
+            194.63999938964844,
+            529.8479614257812,
+            356.73602294921875,
+            545.8200073242188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Inligtingstegnologie/V2 \n10 \n DBE/Feb.–Mrt. 2014 \n \nNSS – Memorandum \n \n \nKopiereg voorbehou \n \nBlaai om asseblief \n \n4.3 \n4.3.1 \nEnige TWEE maniere om meer omgewingsvriendelik te word:  \n• Maak seker dat rekenaars afgeskakel word of verminder \nkrag gebruik/stel rekenaars om te hiberneer/verminder \nkragtoestand \n• Koop en gebruik energie-besparende rekenaarkomponente \n• Herwin papier waarop gedruk is/probeer om 'n papierlose \nkantoor te bedryf \n• Gebruik plat skerms \n \nAanvaar ook ander korrekte alternatief \n \n(2) \n \n \n4.3.2 \nEnige EEN gepaste/etiese manier om van verouderde rekenaars \nontslae te raak:  \n• Neem na 'n e-herwinningsaanleg \n• Haal ou rekenaars uitmekaar en gebruik verskillende parte \nvir leer-/onderrigdoeleindes \n \nAanvaar ook enige lewensvatbare alternatief \n \nNOTA: Moet nie skenk aan liefdadigheidsorganisasie aanvaar nie \n \n(1) \n \n \n [10] \n \nTOTAAL AFDELING C:  24 \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            157.44456481933594,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            434.8704528808594,
+            35.22023010253906,
+            531.5919799804688,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "krag gebruik/stel rekenaars om te hiberneer/verminder ",
+          "bbox": [
+            194.63999938964844,
+            111.6479721069336,
+            519.6961669921875,
+            127.6199722290039
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Koop en gebruik energie-besparende rekenaarkomponente ",
+          "bbox": [
+            182.16000366210938,
+            140.0879669189453,
+            512.8560180664062,
+            156.05996704101562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Herwin papier waarop gedruk is/probeer om 'n papierlose ",
+          "bbox": [
+            182.16000366210938,
+            154.7279815673828,
+            519.696044921875,
+            170.69998168945312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Enige EEN gepaste/etiese manier om van verouderde rekenaars ",
+          "bbox": [
+            158.63999938964844,
+            238.2239532470703,
+            519.6959838867188,
+            254.09994506835938
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": " Neem na 'n e-herwinningsaanleg ",
+          "bbox": [
+            182.16000366210938,
+            266.6879577636719,
+            373.0559997558594,
+            282.6599426269531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "vir leer-/onderrigdoeleindes ",
+          "bbox": [
+            194.63999938964844,
+            295.1279602050781,
+            343.416015625,
+            311.0999450683594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Inligtingstegnologie/V2 \n11 \n DBE/Feb.–Mrt. 2014 \n \nNSS – Memorandum \n \n \nKopiereg voorbehou \n \nBlaai om asseblief \n \nAFDELING D:  PROGRAMMERING EN PROGRAMMATUURONTWIKKELING \n  \n \nVRAAG 5:  ALGORITMES EN BEPLANNING \n  \n \n5.1 \n5.1.1 \nAtleetNommer  \n (1) \n \n \n5.1.2 \nEnige TWEE velde : \n(Puntetoekenning: 1 punt vir databasisveld EN korrekte datatipe) \n• TelefoonNommer – Text  \n• GeboorteDatum – Date/Time  \n• Uitslag - Number  \n \n(2) \n \n \n5.1.3 \nEnige EEN wat formaat van geboortedatum verseker:  \n• Gebruik 'n toevoermasker (Input Mask) op die datumveld in \ndie databasis \n• Maak gebruik van datavalidering in die toepassingsprogram \n• Maak gebruik van toepaslike toevoerkomponente/kontrole \nstruktuur in die toepassingsprogram  \n \n(1) \n \n \n5.1.4 \nEnige EEN wat voorkom dat velde leeg gelaat word  \n• Stel die 'required'-eienskap van hierdie veld na YES  \n• Stel die 'allow zero length'-eienskap van hierdie veld na NO \n• Stel 'n 'validation rule' vir hierdie eienskap wat nie toelaat \ndat name leeg is of 'n lengte van nul het nie (zero length) \n• Gebruik die veld AtleetNaam as deel van 'n gekombineerde \nprimêre sleutel \n• Maak gebruik van defensiewe programmeringstegnieke in \ndie programmatuur/program wat van die databasis gebruik \nmaak \n \n(1) \n \n \n5.1.5 \n(a) \nDie AtleetNommer nommer is uniek wat impliseer dat daar \nnie 'n duplikaat rekord vir die atleet geskep kan word om nog \n'n item in te voer nie. \n \n(2) \n \n \n \n(b) \nNormaliseer die databasis tot ten minste 2NF deur \nverskillende tabelle vir die atlete en die items te skep. \nVerbind die twee tabelle deur gebruik te maak van die \natleetnommer in 'n een-tot-meer verwantskap. \n \nOF \nAlternatiewe oplossing: \nNormaliseer die databasis tot 3NF, skep drie tabelle: 'n atleet \ntabel (AtleetID as primêre sleutel); 'n items tabel (ItemID as \nprimêre \nsleutel) \nen \n'n \nitemdeelname \ntabel \n(wat \n'n \ngekombineerde primêre sleutel gebruik: AtleetID en ItemID). \nAl drie tabelle word met mekaar gekoppel in twee een-tot-\nmeer verwantskappe. \n \nNOTA: Moenie aanvaar nie: \n• Ekstra velde by die tabel bygevoeg om ses items en \nhul uitslae te akkommodeer. \n• Beperking van die atleet om aan slegs een item te kan \ndeelneem \n \nAanvaar ook enige geldige alternatiewe beskrywing \n \n(3) \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            157.44456481933594,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            434.8704528808594,
+            35.22023010253906,
+            531.5919799804688,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " GeboorteDatum – Date/Time  ",
+          "bbox": [
+            182.1599884033203,
+            188.44801330566406,
+            355.29595947265625,
+            204.42001342773438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Uitslag - Number  ",
+          "bbox": [
+            182.16000366210938,
+            202.9679718017578,
+            291.33599853515625,
+            218.93997192382812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Maak gebruik van toepaslike toevoerkomponente/kontrole ",
+          "bbox": [
+            182.16000366210938,
+            281.3279724121094,
+            519.696044921875,
+            297.2999572753906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "'-eienskap van hierdie veld na YES  ",
+          "bbox": [
+            284.4000244140625,
+            330.2879943847656,
+            476.7359924316406,
+            346.2599792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            332.7599792480469,
+            345.02398681640625,
+            336.7559814453125,
+            360.8999938964844
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "die programmatuur/program wat van die databasis gebruik ",
+          "bbox": [
+            194.63999938964844,
+            430.24798583984375,
+            519.6961059570312,
+            446.219970703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " in 'n een-tot-meer verwantskap. ",
+          "bbox": [
+            269.8800354003906,
+            554.447998046875,
+            444.2159729003906,
+            570.4200439453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Al drie tabelle word met mekaar gekoppel in twee een-tot-",
+          "bbox": [
+            186.96005249023438,
+            660.16796875,
+            516.5159912109375,
+            676.1400146484375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Inligtingstegnologie/V2 \n12 \n DBE/Feb.–Mrt. 2014 \n \nNSS – Memorandum \n \n \nKopiereg voorbehou \n \nBlaai om asseblief \n5.2 \n5.2.1 \nEnige TWEE eienskappe van goeie dokumentasie : \n• Verskaf 'n volledige deurloop van die program \n• Verskaf 'n foutopsporingsafdeling \n• Is in nie-tegniese terme geskryf \n• Is maklik vir enige vlak van gebruiker om te verstaan \n \nNOTA: Moenie formatering van bladsy/lettertipe aanvaar nie. \n \n(2) \n \n \n5.2.2 \n(a) \nEnige TWEE redes vir die insluit van kommentaar in die kode \n: \n• Vir programmeerders om te verstaan wat die kode \ndoen/herinner die programmeerder aan die funksie van \n'n gedeelte van kode \n• Makliker om spesifieke kode op te spoor vir \nontfoutingsdoeleindes \n• Om die programmeerder te identifiseer/om inligting oor \nkopiereg by hierdie gedeelte van kode by te voeg \n \nAanvaar ook ander korrekte alternatief \n \n(2) \n \n \n \n(b) \nEnige TWEE onderwerpe wat in die tegniese dokumentasie \ningesluit moet wees: \n• Klasdiagramme (Class diagrams). \n• Entiteitverwantskapdiagram \n(Entity \nrelationship \ndiagram) \n• Volledige beskrywing van kode. \n• Beskrywing van gespesialiseerde of ongewone kode. \n• Tegniese vereistes van die rekenaarstelsel. \n \nAanvaar ook ander korrekte alternatiewe \n \n(2) \n \n5.3 \n5.3.1 \nDefensiewe programmering is programmering om foute te vermy \nwat sal voorkom dat die program normaal uitvoer. \n \nAanvaar ook enige soortgelyke verduideliking \n \n(1) \n \n \n5.3.2 \n(a) Enige EEN rede vir 'overflow' foute om voor te kom :  \n• Dit is 'n fout wat voorkom wanneer 'n waarde wat in 'n \nveranderlike gestoor moet word buite die grense van \ndie datatipe is/te groot is \n• Die datatipe beperk die grootte van die waarde wat in \ndie veranderlike gestoor mag word. \n• Dit gebeur wanneer die grootste toelaatbare waarde vir \ndaardie datatipe bereik is en as inkrementering van die \nwaarde sal veroorsaak dat die kleinste negatiewe \nwaarde in die datatipe aan die veranderlike toegeken \nword, bv. Die stoor van 258 in 8 bisse sal gestoor word \nas 2. \n \nAanvaar ook ander korrekte antwoord \n \n(1) \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            157.44456481933594,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            434.8704528808594,
+            35.22023010253906,
+            531.5919799804688,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " Is in nie-tegniese terme geskryf ",
+          "bbox": [
+            182.1599884033203,
+            124.84798431396484,
+            364.7760009765625,
+            140.81997680664062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "formatering van bladsy/lettertipe aanvaar nie. ",
+          "bbox": [
+            244.55999755859375,
+            166.9679718017578,
+            488.135986328125,
+            182.93997192382812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "doen/herinner die programmeerder aan die funksie van ",
+          "bbox": [
+            222.96002197265625,
+            236.8079376220703,
+            519.6961669921875,
+            252.77993774414062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Om die programmeerder te identifiseer/om inligting oor ",
+          "bbox": [
+            210.48007202148438,
+            293.6879577636719,
+            519.6961059570312,
+            309.6599426269531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "die datatipe is/te groot is ",
+          "bbox": [
+            219.47999572753906,
+            629.68798828125,
+            352.8959655761719,
+            645.6600341796875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Inligtingstegnologie/V2 \n13 \n DBE/Feb.–Mrt. 2014 \n \nNSS – Memorandum \n \n \nKopiereg voorbehou \n \nBlaai om asseblief \n \n \n(b) Enige TWEE programmeringstegnieke wat looptyd foute sal \nvoorkom: \n• Validering van toevoer \n• Gebruik kontrole strukture om die grense van toevoer te \ntoets (voer slegs uit indien voorwaardes bereik word) \n• Gebruik tegnieke vir hantering van uitsonderings soos  \ntry…except/try…catch \nom \nomskakelingsfoute \nte \nhanteer \n \nAanvaar ook ander soortgelyke korrekte verduideliking \n \n(2) \n \n5.4 \n5.4.1 \nKonteks-sensitiewe help – hierdie is 'tool tips' wat opspring en \ninligting oor die huidige komponent op die koppelvlak waarmee die \ngebruiker tans interaktief mee werk, vertoon . \n \n(1) \n \n \n5.4.2 \nEnige TWEE aspekte waarop kommentaar krities gelewer word \n: \nVoorbeelde: \n• Geen aanduiding dat toevoer op 'n atleet van toepassing is \nnie – voeg in die opskrif by \"Sleutel atleet-inligting in\" \n• GebDat – geen verduideliking, skryf eerder die afkorting \nuit/Geen aanduiding van die formaat waarin die datum  \ningesleutel moet word nie \n• Adres-veld te klein/Adres-veld moet groter wees/Geen \naanduiding of adres verwys na fisiese adres of posadres nie \n• Geen aanduiding van formaat van die geslag nie (V of M of \nVroulik of Manlik) \n \nNOTA: Moenie enige verwysing na kontekssensitiewe hulp \naanvaar nie. \n \nAanvaar ook ander korrekte antwoord \n \n(2) \n \n \n5.4.3 \nEnige TWEE maniere om geldige datatoevoer te verbeter: \n• Die GebDat-veld kan toets dat 'n geldige datum ingevoer is \nvoordat dit aanvaar word/Maak gebruik van 'calendar'/teks- \nof 'edit'-blokkies vir toevoer van die dag, maand en jaar met \nvalidering \n• Dui aan of 'n fisiese- of posadres vereis word en laat ekstra \ntoevoer toe met validering op poskode \n• Die geslag-veld kan 'n keuselys (drop-down list)/'radio-\nbutton'-groep wees met opsies vir manlik/vroulik \n \nNOTA: Moenie enige verwysing na konteks-sensitiewe hulp \naanvaar nie. \n \nAanvaar ook ander korrekte relevante verduidelikings \n \n(2) \n \n5.5 \n5.5.1 \nDie skep van 'n algoritme help om die probleem te definieer \nsodat \nkode \nop \n'n \neffektiewe \nen \ngeorganiseerde \nmanier \ngeïmplementeer kan word . \n \nAanvaar ook enige korrekte verduideliking \n \n(2) \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            157.44456481933594,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            434.8704528808594,
+            35.22023010253906,
+            531.5919799804688,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "try…except/try…catch ",
+          "bbox": [
+            219.0,
+            166.12794494628906,
+            340.4159851074219,
+            182.09994506835938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Konteks-sensitiewe help",
+          "bbox": [
+            158.0399932861328,
+            225.9839630126953,
+            290.83203125,
+            241.85995483398438
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "nie – voeg in die opskrif by \"Sleutel atleet-inligting in\" ",
+          "bbox": [
+            194.6400146484375,
+            332.5679626464844,
+            478.656005859375,
+            348.5399475097656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "uit/Geen aanduiding van die formaat waarin die datum  ",
+          "bbox": [
+            194.63999938964844,
+            361.00799560546875,
+            523.0559692382812,
+            376.97998046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Adres-veld te klein/Adres-veld moet groter wees/Geen ",
+          "bbox": [
+            182.16000366210938,
+            389.447998046875,
+            519.696044921875,
+            405.41998291015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Die GebDat-veld kan toets dat 'n geldige datum ingevoer is ",
+          "bbox": [
+            181.55999755859375,
+            529.0079345703125,
+            519.9360961914062,
+            544.97998046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "voordat dit aanvaar word/Maak gebruik van 'calendar'/teks- ",
+          "bbox": [
+            194.0399932861328,
+            542.8079833984375,
+            519.9359741210938,
+            558.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "of 'edit'-blokkies vir toevoer van die dag, maand en jaar met ",
+          "bbox": [
+            194.03997802734375,
+            556.60791015625,
+            519.9359130859375,
+            572.5799560546875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Dui aan of 'n fisiese- of posadres vereis word en laat ekstra ",
+          "bbox": [
+            181.55999755859375,
+            585.0479736328125,
+            519.9360961914062,
+            601.02001953125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Die geslag-veld kan 'n keuselys (drop-down list)/'radio-",
+          "bbox": [
+            181.55999755859375,
+            613.4879760742188,
+            516.6360473632812,
+            629.4600219726562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "button'-groep wees met opsies vir manlik/vroulik ",
+          "bbox": [
+            194.03997802734375,
+            627.16796875,
+            452.3760070800781,
+            643.1400146484375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "enige verwysing na konteks-sensitiewe hulp ",
+          "bbox": [
+            257.0400085449219,
+            650.2079467773438,
+            519.9360961914062,
+            666.1799926757812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Inligtingstegnologie/V2 \n14 \n DBE/Feb.–Mrt. 2014 \n \nNSS – Memorandum \n \n \nKopiereg voorbehou \n \nBlaai om asseblief \n \n \n5.5.2 \nReël Verduideliking \n \n(6) \n4  \n'n Addisionele toetsvoorwaarde word benodig – moet toets \nvir die grootte van die skikking met (teller < grootte van \nskikking)  \n7  \nDie vermeerdering van die teller moet nie binne in die IF-\nstelling voorkom nie  \n8  \nEnige EEN van:  \n• Stel van die flag na vals moet verwyder word – omdat die \nhuidige lus dan 'n oneindige lus sal wees \n• Met die regmaak van reël 4 sal die lus beëindig word \nsodra die grootte van die skikking bereik word en gevind, \nsal die waarde vals hê \n \n \n5.5.3 \n(a) \nEnige EEN van :  \n• Die program is 'case sensitive' (hoof- en kleinletters)  \n• Die gebruiker het 'n spelfout gemaak toe die naam van \ndie atleet ingesleutel is bv. 'n spasie is na die naam \nbygevoeg  \n \n \n(1) \nNOTA: Moenie enige aanduiding van logiese foute aanvaar \nnie \n \n \n \n(b) Enige EEN rede hoekom defensiewe programmering nie in \nstaat is om spelfoute in name te voorkom nie : \n• die data wat ingesleutel is, is geldig maar nie korrek nie \n• defensiewe programmering is in staat om numeriese \ndatagrense te valideer en nie spelling van stringe nie, \nbehalwe as omvattende gebruik van woordeboeke vir \nvalidering toegepas word. \n \nAanvaar ook enige korrekte alternatiewe verduideliking \n \n(1) \n \n5.6 \n5.6.1 \nEnige EEN gepaste datastruktuur vir die versamel van atleetdata: \n• Skikking(Array)/List/Vector \n• Tekslêer/binêre-lêer/lêers van rekords/XML-datalêers \n• Rekordstel gebaseer op 'n databasistabel  \n \n(1) \n \n \n5.6.2 \nEnige EEN van klas-oortredings van data enkapsulering:   \n• Data-enkapsulering vereis datavelde/attribute van 'n klas om \nprivate attribute te wees \n• Die geslag- en klub-attribute is as 'public' (+ teken) verklaar \nen nie as 'private' nie \n \n \n(1) \nNOTA: Moenie aanvaar: noem van privaat metodes (getNaam \nen getAdres) – 'n klas mag privaat metodes bevat wat \ntoeganklik is van binne die klas en as sulks oortree dit nie \ndie data-enkapsuleringsbeginsel nie. \n \n \n5.6.3 \nDie setAdres-metode verskaf die geleentheid om die inhoud van \ndie adres-veld (attribute) van 'n geïnstansieerde objek te \nverander \nbyvoorbeeld \nindien \ndie \natleet \nsy/haar \nwoonadres/posadres verander – die waarde moet opgedateer \nword. \n \n(1) \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            157.44456481933594,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            434.8704528808594,
+            35.22023010253906,
+            531.5919799804688,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Die vermeerdering van die teller moet nie binne in die IF-",
+          "bbox": [
+            194.63999938964844,
+            139.9679718017578,
+            516.5159912109375,
+            155.93997192382812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Die program is 'case sensitive' (hoof- en kleinletters)  ",
+          "bbox": [
+            209.52000427246094,
+            276.7679748535156,
+            506.01593017578125,
+            292.7399597167969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Skikking(Array)/List/Vector ",
+          "bbox": [
+            182.16000366210938,
+            523.8479614257812,
+            339.33599853515625,
+            539.8200073242188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Tekslêer/binêre-lêer/lêers van rekords/XML-datalêers ",
+          "bbox": [
+            182.16000366210938,
+            538.367919921875,
+            481.5359802246094,
+            554.3399658203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Enige EEN van klas-oortredings van data enkapsulering: ",
+          "bbox": [
+            158.0399932861328,
+            576.0239868164062,
+            462.33599853515625,
+            591.9000244140625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "Data-enkapsulering",
+          "bbox": [
+            194.0399932861328,
+            590.6640014648438,
+            298.1520080566406,
+            606.5400390625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": " vereis datavelde/attribute van 'n klas om ",
+          "bbox": [
+            298.20001220703125,
+            590.5679931640625,
+            519.93603515625,
+            606.5400390625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Die geslag- en klub-attribute is as 'public' (+ teken) verklaar ",
+          "bbox": [
+            181.5600128173828,
+            619.0079345703125,
+            519.9360961914062,
+            634.97998046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "die data-enkapsuleringsbeginsel nie. ",
+          "bbox": [
+            208.1999969482422,
+            697.2239379882812,
+            406.4159851074219,
+            713.0999755859375
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "-metode verskaf die geleentheid om die inhoud van ",
+          "bbox": [
+            232.9199981689453,
+            720.16796875,
+            519.6962280273438,
+            736.1400146484375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "die adres-veld (attribute) van 'n geïnstansieerde objek te ",
+          "bbox": [
+            158.63999938964844,
+            733.9679565429688,
+            519.6961059570312,
+            749.9400024414062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "sy/haar ",
+          "bbox": [
+            477.2402038574219,
+            747.7679443359375,
+            519.6962280273438,
+            763.739990234375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "woonadres/posadres verander – die waarde moet opgedateer ",
+          "bbox": [
+            158.63999938964844,
+            761.5679321289062,
+            519.6961059570312,
+            777.5399780273438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Inligtingstegnologie/V2 \n15 \n DBE/Feb.–Mrt. 2014 \n \nNSS – Memorandum \n \n \nKopiereg voorbehou \n \nBlaai om asseblief \n \n5.6.4 \n(a) Verduidelik waarom oorlaai (overloading) van konstruktors \nnodig is  \n• 'n Objek kan geïnstansieer word met of sonder waardes \nafhangende van die beskikbaarheid/bekendheid van die \nwaardes wanneer instansiëring plaasvind. \n• Wanneer 'n atletiekbyeenkoms opgestel word kan dit \nwees dat die name van al die atlete wat gaan deelneem \nnog nie bekend is nie, en dan mag daar verlang word \ndat 'n leë/blank atleet geskep word sodat geheue aan \ndie objek toegeken kan word -  met registrasie kan die \ndata verander word deur gebruik te maak van \nwysigingsmetodes \n \nAanvaar ook enige korrekte alternatiewe verduideliking \n \n(2) \n \n \n \n(b) Ja  \n (1) \n \n \n5.6.5 \nEnige EEN rede vir fout:  \n• Die lys van parameters verskil van die metode se verklaring  \n• Daar bestaan geen oorlaaide ('overloaded') weergawe van \nhierdie metode met verskillende stelle parameters nie. \n \n(2) \n \n5.7 \n5.7.1 \nSkikking van stringe \n (1) \n \n \n5.7.2 \nSkikking van objekte \n (1) \n \n \n5.7.3 \nString \n (1) \n \n \n5.7.4 \nEnige EEN van : \n• 2D-skikking  \n• Skikking van objekte \n \n(1) \n \nTOTAAL AFDELING D:  47 \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            157.44456481933594,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            434.8704528808594,
+            35.22023010253906,
+            531.5919799804688,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "afhangende van die beskikbaarheid/bekendheid van die ",
+          "bbox": [
+            219.47999572753906,
+            123.1679916381836,
+            519.9362182617188,
+            139.13998413085938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "dat 'n leë/blank atleet geskep word sodat geheue aan ",
+          "bbox": [
+            219.47999572753906,
+            193.00794982910156,
+            519.9362182617188,
+            208.97994995117188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "die objek toegeken kan word -  met registrasie kan die ",
+          "bbox": [
+            219.47999572753906,
+            206.80799865722656,
+            519.9360961914062,
+            222.77999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " 2D-skikking  ",
+          "bbox": [
+            182.16000366210938,
+            480.6479797363281,
+            263.3760070800781,
+            496.6199645996094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Inligtingstegnologie/V2 \n16 \n DBE/Feb.–Mrt. 2014 \n \nNSS – Memorandum \n \n \nKopiereg voorbehou \n \nBlaai om asseblief \n \nAFDELING E: GEïNTEGREERDE SCENARIO \n  \n \nVRAAG 6:  \n  \n \n6.1 \n6.1.1 \n3G: Derde generasie.  \n (1) \n \n \n6.1.2 \nEnige TWEE probleme met 3G : \n• Nie altyd beskikbaar nie a.g.v. weertoestande, ens. \n• Meeluistering ('eavesdropping') kan plaasvind om toegang \ntot die uitslae te verkry \n• Daar mag dalk geen dekking in die gebied wees nie \n \nEnige ander aanvaarbare nadeel \n \n(2) \n \n \n6.1.3 \nAsimmetriese diens: wanneer die oplaai en aflaai spoed verskil. \n (1) \n \n \n6.1.4 \nVPN is 'n private netwerk wat gebruik maak van die Internet om \nrekenaars te koppel asof dit in 'n LAN verbind is. \n \n(2) \n \n6.2 \n6.2.1 \n510.22 MG ('MB')  (Bereken as: 522464/1024) \n \nAanvaar enige waarde tussen 510 en 522 MG ('MB')  \n \n(1) \n \n \n6.2.2 \n'n Rafel (thread) is 'n gedeelte van die groter program wat \nonafhanklik  maar gelyktydig met ander gedeeltes van die \nprogram uitvoer.  \n \n(2) \n \n \n6.2.3 \n(a) \nMultitaakverwerking (Multitasking) is wanneer dit voorkom \nasof 'n rekenaar verskeie programme terselfdertyd uitvoer \ndeur die SVE tyd tussen die take te verdeel.  \n \n(3) \n \n \n \n(b) \nMultiverwerking (Multiprocessing) is wanneer daar meer as \neen SVE of kern isen die bedryfstelsel die take moet \nverdeel tussen die verwerkers.  \n \n(2) \n \n \n6.2.4 \nDaar is meer as een verwerker/kern/virtuele kern.  \n (1) \n \n \n6.2.5 \nDie verwerker word kwalik gebruik/die gebruik van die verwerker \nword huidiglik aangedui as 3%  \n (1) \n \n6.3 \n6.3.1 \nKunsmatige \nintelligensie \n(Artificial \nintelligence) \nverwys \nna \nprogrammatuur wat menslike intelligensie naboots. \n \n(1) \n \n \n6.3.2 \n'n Groot databasismet inligting wat 'n afrigter wat 'n kenner \n(expert) is verskaf het.  \n \n(2) \n \n6.4 \n6.4.1 \nHoe funksioneer RFID-etikette: \nDie etiket ('tag') stuur radio-seine na 'n ontvanger wat die \npersoon wat die tag dra/gebruiker identifiseer . \n \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            157.44456481933594,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            434.8704528808594,
+            35.22023010253906,
+            531.5919799804688,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " (Bereken as: 522464/1024) ",
+          "bbox": [
+            264.8399963378906,
+            351.2879943847656,
+            416.8559875488281,
+            367.2599792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Daar is meer as een verwerker/kern/virtuele kern. ",
+          "bbox": [
+            158.63999938964844,
+            572.0879516601562,
+            424.7759704589844,
+            588.0599975585938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Die verwerker word kwalik gebruik/die gebruik van die verwerker ",
+          "bbox": [
+            158.63999938964844,
+            599.68798828125,
+            519.6961059570312,
+            615.6600341796875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Hoe funksioneer RFID-etikette:",
+          "bbox": [
+            158.63999938964844,
+            723.8639526367188,
+            323.4960021972656,
+            739.739990234375
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "Die etiket ('tag') stuur radio-seine",
+          "bbox": [
+            158.63999938964844,
+            737.68798828125,
+            354.4320373535156,
+            753.6600341796875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "persoon wat die tag dra/gebruiker identifiseer ",
+          "bbox": [
+            158.63999938964844,
+            751.4879760742188,
+            402.2160949707031,
+            767.4600219726562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Inligtingstegnologie/V2 \n17 \n DBE/Feb.–Mrt. 2014 \n \nNSS – Memorandum \n \n \nKopiereg voorbehou \n \nBlaai om asseblief \n \n6.4.2 \nEnige TWEE voordele vir die gebruik van RFID-etikette in die \nmaraton:  \n• Kontroleer vordering van atlete tydens die wedloop \n• Elke atleet kan geïdentifiseer word by sekere punte om te \nverseker dat hulle wel die volledige wedloop voltooi het en \nnie kortpaaie geneem het nie.  \n• Mees geskikte manier om atlete te kontroleer \n \nAanvaar ook enige gepaste alternatief \n \n(2) \n \n \n6.4.3 \n(a) \nEnige EEN rede waarom Wi-Fi nie geskik is nie  \n• Wi-Fi het 'n kort/beperkte reikwydte \n• Wi-Fi-'hotspots' mag dalk nie langs die volledige roete \nbeskikbaar wees nie \n \nAanvaar ook enige alternatiewe verduideliking \n \n(1) \n \n \n \n(b) \nEnige TWEE van  \n• SMS \n• Facebook \n• mXit \n• BBM \n• whatsApp  \n \nAanvaar enige voorbeelde van sosiale media. \nNOTA: Moenie telefoonoproep aanvaar nie – nie minimale \nkoste nie \n \n(2) \n \n6.5 \n6.5.1 \nEnige EEN sosiale webtuiste:  \n• Facebook \n• Twitter \n• YouTube \n• What’s Up \n \nAanvaar ook enige gepaste alternatief \n \n(1) \n \n \n6.5.2 \nJa of Nee  \n \nNOTA:  \n• Die punte vir ja/nee word slegs toegeken indien 'n geldige \nmotivering gegee word \n• Enige EEN korrekte motivering  \n \nIndien JA geantwoord: \n• Slegs indien die organiseerder die geldigheid van die \ninligting kan bevestig \n• Indien dit beskikbaar is in die publieke domein 'public \ndomain'.  \n \nIndien NEE geantwoord: \n• Dit is op die sosiale netwerk geplaas vir ander om te sien – \npersoon se eie opinie \n• Inligting kan dalk verkeerd wees a.g.v. kuberafknouery \n \n(2) \n \n \n6.5.3 \nIdentiteitsdiefstal \n (1) \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            157.44456481933594,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            434.8704528808594,
+            35.22023010253906,
+            531.5919799804688,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Enige TWEE voordele vir die gebruik van RFID-etikette in die ",
+          "bbox": [
+            158.63999938964844,
+            80.90400695800781,
+            519.6959838867188,
+            96.7800064086914
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "Enige EEN rede waarom Wi-Fi nie geskik is nie",
+          "bbox": [
+            186.9600067138672,
+            207.5039825439453,
+            438.3119812011719,
+            223.37997436523438
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": " Wi-Fi het 'n kort/beperkte reikwydte ",
+          "bbox": [
+            210.48001098632812,
+            222.16798400878906,
+            414.0960998535156,
+            238.13998413085938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Wi-Fi-'hotspots' mag dalk nie langs die volledige roete ",
+          "bbox": [
+            210.48001098632812,
+            236.80799865722656,
+            519.6961669921875,
+            252.77999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Die punte vir ja/nee word slegs toegeken indien 'n geldige ",
+          "bbox": [
+            182.16000366210938,
+            569.2079467773438,
+            519.6961059570312,
+            585.1799926757812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "Inligtingstegnologie/V2 \n18 \n DBE/Feb.–Mrt. 2014 \n \nNSS – Memorandum \n \n \nKopiereg voorbehou \n \nBlaai om asseblief \n6.6 \n6.6.1 \nEnige EEN voordeel vir die gebruik van hiperskakels : \n• Die webblaaie kan beter georganiseer wees  \n• Minder inligting op elke blad \n \nAanvaar ook enige geskikte alternatiewe \n \n(1) \n \n \n6.6.2 \nEnige TWEE eienskappe van goedontwerpte webtuistes  \n• \nVerdeel \ndie \nuitleg \nvan \ndie \nopeningsblad \nin \ngoed \ngeorganiseerde afdelings \n• \nMaak gebruik van goeie beskrywende opskrifte om die \nverskillende afdelings op die openingsblad te beskryf en die \ninhoud van die webtuiste \n• \nGebruik kleur en animasie met omsigtigheid \n• \nNavigasie is korrek gebruik \n \nAanvaar ook enige ander korrekte en relevante alternatief \n \n(2) \n \n \n6.6.3 \n 'n \nURL \nis \ndie \nunieke \nadres \nvan \n'n \nwebtuiste \nbv. \nwww.wikipedia.org \n \nAanvaar ook enige ander korrekte alternatiewe URL's. \n \n(2) \n \n6.7 \n6.7.1 \nBiometrie \n (1) \n \n \n6.7.2 \nEnige TWEE ander voorbeelde van biometrie: : \n• Retina-skandeerder \n• Stemherkenning \n• 'Facial recognition' \n \nAanvaar ook enige ander aanvaarbare alternatief \n \n(2) \n \n6.8 \n6.8.1 \nEweknie-netwerk \n (1) \n \n \n6.8.2 \nEnige TWEE nadele van kliënt-bediener model : \n• Meer gesofistikeerde sekuriteit \n• Beter deel van hulpbronne \n• Beter werkverrigting \n• Meer rekenaars kan aan die netwerk gekoppel word \n \nAanvaar ook enige ander aanvaarbare alternatief \n \n(2) \n \n6.9 \n6.9.1 \nPakkieskakeling \n• Boodskappe word verdeel in kleiner pakkies en versend \noor die netwerk \n• Die pakkies word langs die mees effektiewe roete versend \n• Die pakkies word hersaamgestel by die adres van ontvangs \nsodat die oorspronklike boodskap weer gevorm word \n \n(3) \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            157.44456481933594,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            434.8704528808594,
+            35.22023010253906,
+            531.5919799804688,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " Retina-skandeerder ",
+          "bbox": [
+            182.16000366210938,
+            431.5679931640625,
+            303.33599853515625,
+            447.53997802734375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Eweknie-netwerk",
+          "bbox": [
+            158.63999938964844,
+            516.0479736328125,
+            249.96002197265625,
+            532.02001953125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Enige TWEE nadele van kliënt-bediener model",
+          "bbox": [
+            158.63999938964844,
+            543.6239624023438,
+            407.42401123046875,
+            559.5
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "text": "Inligtingstegnologie/V2 \n19 \n DBE/Feb.–Mrt. 2014 \n \nNSS – Memorandum \n \n \nKopiereg voorbehou \n \n \n6.9.2 \n(a) \nProtokol is 'n stel reëls wat die manier aandui hoe \ndataoordrag tussen 2 toestelle sal plaasvind.  \n  \n(2) \n \n \n \n(b) \nTCP/IP \n (1) \n \n \n6.9.3 \nSter/Bus  \n (1) \n \n \n6.9.4 \nIEEE  \n (1) \n \nTOTAAL AFDELING E:  49 \n \n \nGROOTTOTAAL:  180 \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            157.44456481933594,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            434.8704528808594,
+            35.22023010253906,
+            531.5919799804688,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "TCP/IP",
+          "bbox": [
+            186.9600067138672,
+            124.60799407958984,
+            225.6840362548828,
+            140.57998657226562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Ster/Bus ",
+          "bbox": [
+            158.63999938964844,
+            152.2079620361328,
+            208.05601501464844,
+            168.17996215820312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

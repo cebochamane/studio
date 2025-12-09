@@ -1,0 +1,1401 @@
+{
+  "file": "information-technology\\grade-12\\2020\\2020_Feb-March_P1_QP_Afr_1.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Kopiereg voorbehou  \nBlaai om asseblief \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nPUNTE:  150 \n \nTYD:  3 uur \n \n   \n \n \n \n \n \n \nHierdie vraestel bestaan uit 19 bladsye. \n \n \nINLIGTINGSTEGNOLOGIE V1 \n \nFEBRUARIE/MAART 2015 \nNASIONALE \nSENIOR SERTIFIKAAT \nGRAAD 12 \n",
+      "math_regions": [
+        {
+          "text": "FEBRUARIE/MAART 2015 ",
+          "bbox": [
+            211.91387939453125,
+            440.14306640625,
+            387.0628662109375,
+            459.71484375
+          ],
+          "font": "Arial-BoldMT",
+          "size": 14.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Inligtingstegnologie/V1 \n2 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \nINSTRUKSIES EN INLIGTING \n \n \n \n1. \nHierdie vraestel is in DRIE afdelings verdeel. Kandidate moet AL DRIE afdelings \nbeantwoord. \n \n \n2. \nDie duur van hierdie eksamen is drie uur. As gevolg van die aard van hierdie \neksamen is dit belangrik om kennis te neem dat jy nie toegelaat sal word om die \neksamenlokaal voor die einde van die eksamensessie te verlaat nie. \n \n \n3. \nHierdie \nvraestel \nis \nopgestel \nmet \nprogrammeringsterme \nwat \nnie \nprogrammeringstaal-spesifiek is nie (Delphi/Java (deur die Netbeans IDE te \ngebruik)). \n \n \n4. \nMaak seker dat jy die vrae volgens die spesifikasies wat in elke vraag gegee \nword, beantwoord. Punte sal slegs volgens die voorgeskrewe vereistes \ntoegeken word. \n \n \n5. \nBeantwoord in elke vraag slegs wat gevra is. Byvoorbeeld, indien die vraag nie \ndatavalidering vereis nie, sal geen punte vir datavalidering toegeken word nie. \n \n \n6. \nJou programme moet so gekodeer word dat dit met enige data sal werk en nie \nnet met die voorbeelddata wat voorsien is of enige data-uittreksels wat in die \nvraestel verskyn nie. \n \n \n7. \nRoetines soos soek, sorteer en seleksie moet uit eerste beginsels ontwikkel \nword. Jy mag nie die ingeboude funksies van 'n programmeringstaal vir enige \nvan hierdie roetines gebruik nie. \n \n \n8. \nAlle datastrukture moet deur jou as programmeerder verklaar word. Jy mag nie \nkomponente wat in die koppelvlak voorsien is, gebruik om data te stoor en later \nweer op te roep nie. \n \n \n9. \nJy moet jou werk gereeld stoor op die disket wat aan jou gegee is of op die \nskyfspasie wat aan jou vir hierdie eksamen toegeken is. \n \n \n10. \nMaak seker dat jou eksamennommer as kommentaar verskyn in elke program \nwat jy kodeer, asook op elke gebeurtenis wat aangedui word. \n \n \n11. \nIndien \ndit \nvereis \nword, \ndruk \ndie \nprogrammeringskode \nvan \nal \ndie \nprogramme/klasse wat jy voltooi het. Jy sal 'n halfuur tyd vir drukwerk gegun \nword na die eksamensessie. \n \n \n12. \nAan die einde van hierdie eksamensessie moet jy 'n disket/CD/DVD/ \ngeheuestokkie met al jou werk daarop gestoor, inlewer OF jy moet seker maak \ndat jou werk op die skyfspasie wat vir hierdie eksamensessie aan jou toegeken \nis, gestoor is. Maak seker dat alle lêers gelees kan word. \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            439.68060302734375,
+            35.22023010253906,
+            533.6432495117188,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "programmeringstaal-spesifiek is nie (Delphi/Java (deur die Netbeans IDE te ",
+          "bbox": [
+            87.5999984741211,
+            223.6079864501953,
+            519.5761108398438,
+            239.57998657226562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "net met die voorbeelddata wat voorsien is of enige data-uittreksels wat in die ",
+          "bbox": [
+            87.5999984741211,
+            375.2879943847656,
+            519.5761108398438,
+            391.2599792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "programme/klasse wat jy voltooi het. Jy sal 'n halfuur tyd vir drukwerk gegun ",
+          "bbox": [
+            87.5999984741211,
+            623.68798828125,
+            519.5760498046875,
+            639.6600341796875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Aan die einde van hierdie eksamensessie moet jy 'n disket/CD/DVD/ ",
+          "bbox": [
+            87.5999984741211,
+            665.0879516601562,
+            519.5761108398438,
+            681.0599975585938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Inligtingstegnologie/V1 \n3 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n13. \nDie lêers wat jy benodig om hierdie vraestel te voltooi, is aan jou gegee op 'n \ndisket/CD/DVD/geheuestokkie of op die skyfspasie wat aan jou toegeken is in \ndie vorm van 'n wagwoordbeskermde, uitvoerbare lêer: \n \n• \nDelphi-leerders moet die lêer DelphiDataAFR.exe gebruik. \n• \nJava-leerders moet die lêer JavaDataAFR.exe gebruik. \n \nDoen die volgende: \n \n• \nDubbelklik op die lêer. \n• \nKlik op die 'extract'-knoppie.  \n• \nSleutel die volgende wagwoord in:  ProperTies87&% \n \nWanneer die lêer onttrek is, sal die volgende lys van lêers in die \nDelphiDataAFR/JavaDataAFR-lêergids beskikbaar wees: \n \n \nDelphi-lêers \nJava (Netbeans)-lêers \n  \n \n \n \n  \n \nVraag1: \nVraag1: \n  \n \nVraag1_P.dpr \nVraag1_P.res \nVraag1_U.dfm \nVraag1_U.pas \nmeter1.png \nVraag1.form \nVraag1.java \n \n  \n \n \n \n  \n \nVraag2: \nVraag2: \n  \n \nAbdul Brouwer.txt  \nHuisLening_U.pas \nPaula Redhat.txt \nVraag2_P.dpr \nVraag2_P.res \nVraag2_U.dfm \nVraag2_U.pas \nXavier Outland.txt \nAbdul Brouwer.txt  \nPaula Redhat.txt \nXavier Outland.txt  \n \nHuisLening.java \nVraag2.form \nVraag2.java \n \n  \n \n \n \n  \n \nVraag3: \nVraag3: \n  \n \nVraag3_P.dpr  \nVraag3_P.res \nVraag3_U.dfm \nVraag3_U.pas \n \nVraag3.form  \nVraag3.java \nVulSkikkings.java \n  \n \n \n \n  \n \n \n \n  \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            439.68060302734375,
+            35.22023010253906,
+            533.6432495117188,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "disket/CD/DVD/geheuestokkie of op die skyfspasie wat aan jou toegeken is in ",
+          "bbox": [
+            87.5999984741211,
+            99.4079818725586,
+            519.5762939453125,
+            115.3799819946289
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Delphi-leerders moet die lêer ",
+          "bbox": [
+            110.5199966430664,
+            141.64796447753906,
+            268.0560302734375,
+            157.61996459960938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Java-leerders moet die lêer ",
+          "bbox": [
+            110.51996612548828,
+            156.16798400878906,
+            259.2960205078125,
+            172.13998413085938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Klik op die 'extract'-knoppie.  ",
+          "bbox": [
+            110.51995086669922,
+            226.8479766845703,
+            265.89593505859375,
+            242.81997680664062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "DelphiDataAFR/JavaDataAFR",
+          "bbox": [
+            87.5999984741211,
+            282.62396240234375,
+            255.5039825439453,
+            299.3519592285156
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêergids beskikbaar wees:",
+          "bbox": [
+            255.60000610351562,
+            282.7679748535156,
+            397.7760009765625,
+            298.7399597167969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Delphi-lêers ",
+          "bbox": [
+            86.27999877929688,
+            310.2239990234375,
+            158.25599670410156,
+            326.9519958496094
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Java (Netbeans)-lêers ",
+          "bbox": [
+            314.3999938964844,
+            310.2239990234375,
+            441.8160095214844,
+            326.9519958496094
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Inligtingstegnologie/V1 \n4 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \nSCENARIO \n \nJy is by ʹn maatskappy wat eiendomme koop, opknap en verkoop, as ʹn sagteware-\nontwikkelaar in diens geneem.  \n  \n \nAFDELING A \n  \n \nVRAAG 1:  ALGEMENE PROGRAMMERINGSVAARDIGHEDE \n  \n \nINSTRUKSIES: \n \n  \nDelphi-programmeerders \nJava-programmeerders \n• \nDie projek Vraag1 is in die Delphi-\nlêergids voorsien.  \n• \nDie projek Vraag1 is in die Netbeans-\nlêergids voorsien.  \n \n \n• \nMaak die onvoltooide projeklêer \nVraag1_P.dpr in die Vraag1-lêergids \noop. \n• \nMaak die onvoltooide klas met die \nnaam Vraag1.java in die lêergidse \nSource Packages (src) en \nVraag1Package oop. \n \n \n• \nVoeg jou eksamennommer as \nkommentaar in die eerste reël van die \nhoofvormeenheid Vraag1_U.pas by. \n• \nVoeg jou eksamennommer as \nkommentaar in die eerste reël van die \nklas Vraag1.java by. \n \n  \nDoen die volgende: \n \n  \n• \nKompileer en voer die program uit. Die koppelvlak vertoon drie verskillende \noortjies (ʹtabsʹ), naamlik Advertensie, Woonkamer-opknapping en Water en \nelektrisiteit.  \n  \n \n  \nVoorbeeld van die oortjies (ʹtabsʹ):  \n  \n \n  \n \n  \n \n  \n• \nVoltooi die kode vir elke oortjie (ʹtabʹ) soos wat dit in VRAAG 1.1 tot VRAAG 1.3 \nbeskryf word. \n \n \nLET WEL: VRAAG 1.1 verwys na die Advertensie-oortjie (ʹtabʹ). \n \nVRAAG 1.2 verwys na die Woonkamer-opknapping-oortjie (ʹtabʹ). \n \nVRAAG 1.3 verwys na die Water en elektrisiteit-oortjie (ʹtabʹ). \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            439.68060302734375,
+            35.22023010253906,
+            533.6432495117188,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Jy is by ʹn maatskappy wat eiendomme koop, opknap en verkoop, as ʹn sagteware-",
+          "bbox": [
+            53.880001068115234,
+            114.6479721069336,
+            516.2760620117188,
+            130.61996459960938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Delphi-programmeerders ",
+          "bbox": [
+            94.91999816894531,
+            244.7039794921875,
+            241.656005859375,
+            261.4319763183594
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Java-programmeerders",
+          "bbox": [
+            336.4800109863281,
+            244.7039794921875,
+            469.8720397949219,
+            261.4319763183594
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            258.0,
+            264.0480041503906,
+            261.9960021972656,
+            280.0199890136719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            511.67999267578125,
+            264.0480041503906,
+            515.6759643554688,
+            280.0199890136719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêergids ",
+          "bbox": [
+            229.32003784179688,
+            319.9679870605469,
+            278.61602783203125,
+            335.9399719238281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "oortjies (ʹtabsʹ), naamlik Advertensie, Woonkamer-opknapping en Water en ",
+          "bbox": [
+            76.44000244140625,
+            470.2079772949219,
+            519.4560546875,
+            486.1799621582031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " VRAAG 1.1 verwys na die Advertensie-oortjie (ʹtabʹ). ",
+          "bbox": [
+            131.8800048828125,
+            621.5279541015625,
+            420.45599365234375,
+            637.5
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "VRAAG 1.2 verwys na die Woonkamer-opknapping-oortjie (ʹtabʹ). ",
+          "bbox": [
+            138.9600067138672,
+            635.3279418945312,
+            487.77593994140625,
+            651.2999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "VRAAG 1.3 verwys na die Water en elektrisiteit-oortjie (ʹtabʹ).",
+          "bbox": [
+            138.9600067138672,
+            649.1279296875,
+            462.45599365234375,
+            665.0999755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Inligtingstegnologie/V1 \n5 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n1.1 \nKoppelvlak vir die Advertensie-oortjie (ʹtabʹ) \n  \n \n \n  \n \n \n \n \n \n \n \n  \n \nLET WEL: \nDie markwaarde van ʹn eiendom is die munisipale waarde \nwaarvoor die eiendom gewaardeer is. \n \n  \n \n \nDie verkoopprys van ʹn eiendom is die waarde van die verkoop \nvan die eiendom. \n  \n \n \n[Knoppie – Genereer advertensie] \n \nSkryf kode om die volgende te doen: \n  \n \n \n• \nGebruik inligting uit die teksblokkies (ʹtext boxesʹ) wat voorsien is om 'n \nadvertensie in die volgende formaat saam te stel: \n  \n \n \nHuis te koop: \n<verkoopprys>#<getal slaapkamers>Bed#<getal badkamers>Bad# \n \n \n \nGebruik die volgende inligting om die advertensie saam te stel: \n \n \n \no \nDie verkoopprys wat in die advertensie voorkom, moet met ʹn \ngeldeenheid geformateer wees. Moenie enige desimale waardes \nvertoon nie.  \n  \n \n \no \nAs die Swembad-merkblokkie (ʹcheck boxʹ) geselekteer is, moet die \nteks ʹSwembad#ʹ by die advertensie se teks gevoeg word. \n \no \nAs die verkoopprys van die eiendom minder as die markwaarde is, \nmoet die woord ʹWinskoopʹ by die advertensie se teks gevoeg word. \n  \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            439.68060302734375,
+            35.22023010253906,
+            533.6432495117188,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Koppelvlak vir die Advertensie-oortjie (ʹtabʹ) ",
+          "bbox": [
+            94.68000030517578,
+            80.78399658203125,
+            348.45599365234375,
+            97.51200103759766
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "As die Swembad-merkblokkie (ʹcheck boxʹ) geselekteer is, moet die ",
+          "bbox": [
+            138.83999633789062,
+            713.8079833984375,
+            519.5760498046875,
+            729.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Inligtingstegnologie/V1 \n6 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \n• \nVertoon die inligting van die advertensie in die afvoer-area wat voorsien is.  \n \nVoorbeelde van saamgestelde advertensies: \n  \n \n \nVoorbeeld 1: \nAs die markwaarde van die eiendom R950 000 is, die \nverkoopprys R850 000 is en die huis drie slaapkamers, twee \nbadkamers en ʹn swembad het, moet die advertensie soos volg  \nvertoon: \n \n \n \n \n \n  \n \n \n \n \n \nVoorbeeld 2: \nAs die markwaarde van die eiendom R750 000 is, die \nverkoopprys R800 000 is en die huis twee slaapkamers, een \nbadkamer en geen swembad het nie, moet die advertensie \nsoos volg vertoon: \n \n \n \n(11) \n \n1.2 \nKoppelvlak van die Woonkamer-opknapping-oortjie (ʹtabʹ) \n \n \n \n \n \n \n \n \n \n \n \nSkryf kode om die volgende te doen: \n \n \n \n \n1.2.1 \n[Radioknoppie – Verfwerk] \n \n  \n \n \nAs die Verfwerk-radioknoppie (ʹradio buttonʹ) geselekteer is, gebruik ʹn \nveranderlike om die tipe opknapping as die karakter V te stoor. \n \n(1) \n \n \nHuis te koop: \nR850000#3Bed#2Bad#Swembad#Winskoop \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            439.68060302734375,
+            35.22023010253906,
+            533.6432495117188,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Vertoon die inligting van die advertensie in die afvoer-area wat voorsien is.  ",
+          "bbox": [
+            117.83999633789062,
+            77.20796966552734,
+            520.1759643554688,
+            93.17996978759766
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Koppelvlak van die Woonkamer-opknapping-oortjie (ʹtabʹ) ",
+          "bbox": [
+            95.27999877929688,
+            344.90399169921875,
+            427.0559997558594,
+            361.6319885253906
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "As die Verfwerk-radioknoppie (ʹradio buttonʹ) geselekteer is, gebruik ʹn ",
+          "bbox": [
+            140.27999877929688,
+            757.1279296875,
+            519.5759887695312,
+            773.0999755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Inligtingstegnologie/V1 \n7 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \n1.2.2 \n[Radioknoppie – Teëlwerk] \n \n  \n \n \nAs die Teëlwerk-radioknoppie (ʹradio buttonʹ) geselekteer is, gebruik ʹn \nveranderlike om die tipe opknapping as die karakter T te stoor. \n \n(1) \n \n \n \n  \n \n \n1.2.3 \n[Knoppie – Bereken en vertoon opknappingskoste] \n \n  \n \n \nDie gebruiker moet die getal vierkante meter wat opgeknap moet \nword, as ʹn heelgetal insleutel en die tipe opknapping wat gedoen \nmoet word, kies. Die koste van elke tipe opknapping moet bereken \nword soos hieronder verduidelik. \n  \n \n \n \n \n \n \n(a) As die tipe opknapping Verfwerk is, gebruik die volgende inligting \nom te bereken hoeveel verf benodig word, asook die totale koste: \n \n• \nEen liter verf word gebruik om ʹn oppervlakte van agt \nvierkante meter te verf. \n• \nDie prysstruktuur van verf per drom is soos volg: \n \no \n1 liter-drom R 55.50 \no \n2 liter-drom R 92.30 \no \n5 liter-drom R 199.00 \n \nVertoon die berekende waardes in die afvoerarea wat voorsien is \nen gebruik die volgende formaat: \n \nOppervlakte: <oppervlakte> vierkante meter \nVolume verf wat benodig word: <volume> liter \n \n1 liter-dromme:    <getal 1 liter-dromme> \n2 liter-dromme:    <getal 2 liter-dromme> \n5 liter-dromme:    <getal 5 liter-dromme> \n \nTotale koste: <Totale koste van verf> \n \nDie totale koste moet vertoon word, afgerond tot twee desimale \nplekke. \n \n  \n \n \nVoorbeeld: As die oppervlakte wat ingesleutel is, 148 m2 is, sal \ndie afvoer soos volg wees: \n \n \nOppervlakte: 148 vierkante meter \n \nVolume verf wat benodig word: 18.5 liter \n \n1 liter-dromme:    0 \n2 liter-dromme:    2 \n5 liter-dromme:    3 \n \nTotale koste: R 781.60 \n \n(17) \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            439.68060302734375,
+            35.22023010253906,
+            533.6432495117188,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "As die Teëlwerk-radioknoppie (ʹradio buttonʹ) geselekteer is, gebruik ʹn ",
+          "bbox": [
+            140.27999877929688,
+            113.20796966552734,
+            519.5759887695312,
+            129.17996215820312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "1 liter-drom R 55.50 ",
+          "bbox": [
+            209.760009765625,
+            347.0879821777344,
+            319.176025390625,
+            363.0599670410156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "2 liter-drom R 92.30 ",
+          "bbox": [
+            209.76004028320312,
+            360.8879699707031,
+            319.1760559082031,
+            376.8599548339844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "5 liter-drom R 199.00 ",
+          "bbox": [
+            209.76007080078125,
+            374.6879577636719,
+            325.77618408203125,
+            390.6599426269531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "1 liter-dromme:    ",
+          "bbox": [
+            165.60000610351562,
+            483.88800048828125,
+            259.7760314941406,
+            499.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "<getal 1 liter-dromme>",
+          "bbox": [
+            259.8000183105469,
+            481.3079833984375,
+            418.0802917480469,
+            504.47998046875
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "2 liter-dromme:    ",
+          "bbox": [
+            165.60003662109375,
+            498.64801025390625,
+            259.77606201171875,
+            514.6199951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "<getal 2 liter-dromme>",
+          "bbox": [
+            259.800048828125,
+            496.0679931640625,
+            418.080322265625,
+            519.239990234375
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "5 liter-dromme:    ",
+          "bbox": [
+            165.60006713867188,
+            513.5279541015625,
+            259.7760925292969,
+            529.5
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "<getal 5 liter-dromme>",
+          "bbox": [
+            259.8000793457031,
+            510.9479675292969,
+            418.0803527832031,
+            534.1199951171875
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "1 liter-dromme:    ",
+          "bbox": [
+            230.99996948242188,
+            692.8079833984375,
+            325.1758728027344,
+            708.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "2 liter-dromme:    ",
+          "bbox": [
+            230.99993896484375,
+            707.5679931640625,
+            325.17584228515625,
+            723.5400390625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "5 liter-dromme:    ",
+          "bbox": [
+            230.99990844726562,
+            722.447998046875,
+            325.1758117675781,
+            738.4200439453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Inligtingstegnologie/V1 \n8 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \n(b) As die tipe opknapping Teëlwerk is, moet ʹn dialoogblokkie \n(ʹdialog boxʹ) gebruik word om die gebruiker toe te laat om die \nkoste van teëlwerk per vierkante meter in te sleutel. Voeg vyf \nvierkante meter by die vierkantemeter-waarde wat ingesleutel is \nom vir breekskade voorsiening te maak en bereken dan die koste. \nVertoon die oppervlakte wat geteël moet word in vierkante meter. \nDie totale koste moet vertoon word, afgerond tot twee desimale \nplekke. \n \nVoorbeeld:  As ʹn oppervlakte van 100 m2 ingesleutel is en die \nkoste om te teël R50,00 per vierkante meter is, sal \ndie volgende vertoon word:  \n \n \nOppervlakte: 100 vierkante meter \n \nTotale koste: R 5250.00 \n \n(6) \n \n1.3 \nKoppelvlak vir Water en elektrisiteit-oortjie (ʹtabʹ) \n \n  \n \n  \n \n \nSkryf kode om die volgende te doen: \n  \n \n \n1.3.1 \n[Knoppie – Bereken bedrag verskuldig] \n \n \n \n \n \nDie vorige lesing vir elektrisiteit wat gebruik is, is as ʹn heelgetal in ʹn \nteksblokkie (ʹtext boxʹ) voorsien. Die gebruiker moet die huidige lesing \nas 'n heelgetal in ʹn teksblokkie (ʹtext boxʹ) insleutel. \n \n \n \n \n \n \n \n \n \n• \nAs die huidige lesing wat deur die gebruiker ingesleutel word, \nminder as die vorige lesing is, vertoon ʹn geskikte boodskap en \nmaak die teksblokkie (ʹtext boxʹ) met die huidige lesing skoon.  \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            439.68060302734375,
+            35.22023010253906,
+            533.6432495117188,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "vierkante meter by die vierkantemeter-waarde wat ingesleutel is ",
+          "bbox": [
+            165.60000610351562,
+            122.32796478271484,
+            519.5759887695312,
+            138.29995727539062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Koppelvlak vir Water en elektrisiteit-oortjie (ʹtabʹ) ",
+          "bbox": [
+            93.95999908447266,
+            297.02398681640625,
+            375.69598388671875,
+            313.7519836425781
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Inligtingstegnologie/V1 \n9 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \n \n \n \n \n \n• \nAs die huidige lesing gelyk is aan of groter is as die vorige lesing, \ngebruik die volgende tariewe om die bedrag verskuldig vir \nelektrisiteit wat gebruik is, te bereken: \n \nEenhede \nTariewe \n0–600 \nR1,00 per eenheid \n>600 \nR600 + R1,50 per eenheid vir alle eenhede \nwat 600 oorskry \n \n• \nVertoon die bedrag in die byskrif (ʹlabelʹ) wat voorsien is, in ʹn \nformaat wat ʹn geldeenheid korrek tot twee desimale plekke insluit. \n \n \n \n \n \n \n \n \n \nVoorbeeld: \n \n \n(11) \n \n \n \n  \n \n1.3.2 \n[Knoppie – Lys geisers] \n  \n \n \n \n  \n \n \nIn ʹn poging om elektrisiteit te bespaar word songeisers as ʹn \nmoontlikheid ondersoek. Drie groottes songeisers is beskikbaar op \ngrond van hulle kapasiteit in liter. Daar word van die gebruiker verwag \nom een van die drie groottes in te sleutel:  50 (liter), 100 (liter) of 150 \n(liter).  \n  \nʹn Skikking wat stringe teks bevat wat elk 'n tipe geiser beskryf, word \nas deel van die gegewe kode voorsien. \n \nDie beskrywing van elke tipe geiser begin met die kapasiteit van die \ngeiser in liter, gevolg deur ʹn aandagstreep en die handelsnaam van \ndie geiser.  \n \nVoorbeeld:  Die geiser wat as ʹ50-Small Wonderʹ beskryf word, kan  \n50 liter water hou en die handelsnaam van die geiser is \nʹSmall Wonderʹ. \n \nSkryf kode om die tipes geisers te vertoon in die skikking wat \nooreenstem met die kapasiteit wat deur die gebruiker ingesleutel is \nwanneer die Lys geisers-knoppie (ʹbuttonʹ) geklik word. Geen \nvalidering van die invoerwaarde word vereis nie.  \n  \n  \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            439.68060302734375,
+            35.22023010253906,
+            533.6432495117188,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "R600 + R1,50 per eenheid vir alle eenhede ",
+          "bbox": [
+            252.36000061035156,
+            171.64796447753906,
+            485.0160217285156,
+            187.61996459960938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Die geiser wat as ʹ50-Small Wonderʹ beskryf word, kan   ",
+          "bbox": [
+            202.6800079345703,
+            546.7679443359375,
+            525.8159790039062,
+            562.739990234375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-knoppie (ʹbuttonʹ) geklik word. Geen ",
+          "bbox": [
+            294.60003662109375,
+            625.0079345703125,
+            519.0960083007812,
+            640.97998046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Inligtingstegnologie/V1 \n10 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \n \nVoorbeeld: Lys van geisers as die waarde 50 ingesleutel word: \n \n \n \n \n \n \n(6) \n \n• Maak seker dat jou eksamennommer as kommentaar in die eerste reël van die \nprogramlêer ingesleutel is. \n• Stoor jou program. \n• 'n Drukstuk van die kode mag vereis word. \n \n \n \nTOTAAL AFDELING A:  53 \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            439.670654296875,
+            35.22023010253906,
+            533.63330078125,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Inligtingstegnologie/V1 \n11 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \nAFDELING B \n  \n \nVRAAG 2:  OBJEK-GEORIËNTEERDE PROGRAMMERING  \n  \n \nKliënte wat eiendomme wil koop, doen gewoonlik aansoek vir huislenings. Die \nvolgende inligting oor aansoeke wat ingedien is, word gewoonlik vereis: \n \n• \nKwalifiseer die aansoeker vir 'n huislening? \n• \nWat is die status van die aansoek, gebaseer op die duur van die lening in jaar en \ndie rentekoers? \n• \nWat is die bedrag van die paaiement wat elke maand terugbetaalbaar moet word? \n  \n \nINSTRUKSIES: \n \n  \nDelphi-programmeerders \nJava-programmeerders \n• \nDie projek Vraag2 is in die Delphi-\nlêergids voorsien en bevat: \n \no \n'n Hoofvormlêer met die naam \nVraag2_U.pas \no \n'n Onvoltooide eenheidlêer met \ndie naam HuisLening_U.pas  \no \n'n Tekslêer vir elke aansoeker \n \n• \nDie projek Vraag2 is in die Netbeans-\nlêergids voorsien en bevat:  \n \no \n'n GGK ('GUI') -klaslêer met die \nnaam Vraag2.java \no \n'n Onvoltooide objekklas met die \nnaam HuisLening.java  \no \n'n Tekslêer vir elke aansoeker \n \n• \nMaak die onvoltooide projeklêer met \ndie naam Vraag2_P.dpr in die \nVraag2-lêergids oop. \n• \nMaak die onvoltooide lêer met die \nnaam Vraag2.java en \nHuislening.java in die lêergidse \nSource Packages (src) en \nVraag2Package oop. \n \n• \nBesigtig ('View') (Ctrl+F12) die \neenheidlêer HuisLening_U.pas en \nvoeg jou eksamennommer as \nkommentaar in die eerste reël van \nbeide eenheidlêers Vraag2_U.pas en \nHuisLening_U.pas by. \n• \nVoeg jou eksamennommer as \nkommentaar in die eerste reël van die \nklasse Vraag2.java en \nHuisLening.java by. \n \n \nDoen die volgende: \n  \n \n \n \n• \nKompileer en voer die program uit. Die program het tans geen funksionaliteit nie.  \n \nVoorbeeld van die koppelvlak (sien volgende bladsy): \n  \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            439.670654296875,
+            35.22023010253906,
+            533.63330078125,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "VRAAG 2:  OBJEK-GEORIËNTEERDE PROGRAMMERING ",
+          "bbox": [
+            53.880001068115234,
+            113.06396484375,
+            384.57623291015625,
+            129.79196166992188
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Delphi-programmeerders",
+          "bbox": [
+            95.04000091552734,
+            294.74395751953125,
+            238.5120086669922,
+            311.4719543457031
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Java-programmeerders",
+          "bbox": [
+            336.60003662109375,
+            294.74395751953125,
+            469.99200439453125,
+            311.4719543457031
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            258.0,
+            314.0879821777344,
+            261.9960021972656,
+            330.0599670410156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            511.80010986328125,
+            314.0879821777344,
+            515.7960815429688,
+            330.0599670410156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "'n GGK ('GUI') -klaslêer met die ",
+          "bbox": [
+            333.0,
+            350.8079833984375,
+            504.0959777832031,
+            366.77996826171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêergids oop. ",
+          "bbox": [
+            116.64000701904297,
+            462.0479736328125,
+            192.5760040283203,
+            478.01995849609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Besigtig ('View') (Ctrl+F12) die ",
+          "bbox": [
+            76.44000244140625,
+            518.0879516601562,
+            241.53599548339844,
+            534.0599975585938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Inligtingstegnologie/V1 \n12 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \n \n• \nVoltooi die kode soos wat dit in VRAAG 2.1 en VRAAG 2.2 beskryf word om \nfunksionaliteit aan die program te gee. \n \n \n \n2.1 \nVoltooi die kode in die huisleningklas THuisLening/HuisLening soos hieronder \nbeskryf: \n \n \n \n \n2.1.1 \nSkryf kode om die volgende vyf attribute by die klas te voeg: \n  \n \n \nBeskrywing  \nName van attribute \n \n \n \nDelphi \nJava \n \n \n \nNaam van aansoeker \nfAansoekerNaam \naansoekerNaam \n \n \n \nBesteebare inkomste \nfBesteebareInkomste \nbesteebareInkomste \n \n \n \nHuisleningbedrag waarvoor \naansoek gedoen is \nfLeningBedrag \nleningBedrag \n \n \n \nGetal jaar om huislening terug \nte betaal \nfJare \njare \n \n \n \nRentekoers  \nfRentekoers \nrentekoers \n \n(4) \n \n \n \n \n \n \n2.1.2 \nSkryf \nkode \nom \nʹn \nkonstruktor \nte \nskep \nwat \ndie \nvolgende \nparameterwaardes ontvang: \n  \n \n  \nnaam van aansoeker  \n \n  \nbesteebare inkomste  \n \n  \nleningbedrag waarvoor aansoek gedoen is  \n \nInisialiseer die relevante attribute deur die parameterwaardes te gebruik.  \nInisialiseer die attribute vir die getal jaar en die rentekoers na 0.  \n \n(5) \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            439.670654296875,
+            35.22023010253906,
+            533.63330078125,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "THuisLening/HuisLening",
+          "bbox": [
+            298.0799865722656,
+            424.583984375,
+            439.4520263671875,
+            441.3119812011719
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Inligtingstegnologie/V1 \n13 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \n \n \n \n \n2.1.3 \nSkryf ʹn toegangsmetode (ʹaccessor methodʹ) vir die naam van die \naansoeker. \n \n(2) \n \n \n \n \n \n \n2.1.4 \nSkryf wysigingsmetodes (ʹmutator methodsʹ) vir die attribute Jare en \nRentekoers. \n \n(4) \n \n \n2.1.5 \nʹn \nMetode \nmet \ndie \nnaam \nberekenPaaiement \nis \nvoorsien. \nDekommenteer ('Uncomment') die kode wat die maandelikse \npaaiemente bereken sodat die metode funksioneel gemaak word. \n \n(1) \n \n \n \n \n \n \n2.1.6 \nSkryf kode vir ʹn metode met die naam isGoedgekeur wat ʹn Boolese \nwaarde, wat aandui of die huislening goedgekeur is of nie, sal \nterugstuur. \n \nʹn Huislening sal slegs goedgekeur word as daar aan die volgende \nkriteria voldoen word: \n \n• \nLenings van meer as R800 000 moet oor ʹn tydperk van meer as  \n20 jaar (25 of 30 jaar) terugbetaal word. \n \n• \nDie maandelikse besteebare inkomste van ʹn aansoeker wat vir ʹn \nlening van tot R600 000 aansoek doen, moet ten minste 130% \nvan die maandelikse paaiemente wees. \n \n(9) \n \n \n \n \n \n \n2.1.7 \nSkryf kode om ʹn toString-metode te skep om ʹn string terug te stuur \nwat soos volg geformateer is: \n \n \n \n \n \n \n \nNaam van aansoeker: <aansoeker se naam> \nBesteebare inkomste: <besteebare inkomste> \nLeningbedrag: <leningbedrag> \nGetal jaar: <getal jaar> \nRentekoers: <rentekoers> %  \n \n \n(5) \n \n2.2 \nJy is voorsien van drie tekslêers wat elk inligting oor 'n ander \nhuisleningaansoek bevat. Die naam van elke tekslêer is die naam van die \naansoeker.  \n \n \n \n \nVoorbeeld:  As die aansoeker se naam ʹAbdul Brouwerʹ is, is die naam van die \n \ntekslêer Abdul Brouwer.txt. \n \nElke tekslêer bevat vier reëls met inligting oor 'n aansoeker vir ʹn huislening in \ndie volgende formaat:  \n \n<naam en van van aansoeker> \n<maandelikse inkomste> \n<maandelikse uitgawes> \n<huisleningbedrag waarvoor aansoek gedoen is> \n \n \n \n \nInhoud van die drie tekslêers vir elk van die volgende aansoekers: \nAbdul Brouwer, Paula Redhat en Xavier Outland \n \n \n \n \nAbdul Brouwer \n28000 \n12500 \n750000 \nPaula Redhat \n25785 \n11190 \n888000 \nXavier Outland \n44741 \n20384 \n978000 \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            439.670654296875,
+            35.22023010253906,
+            533.63330078125,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-metode te skep om ʹn string terug te stuur ",
+          "bbox": [
+            285.6000061035156,
+            380.447998046875,
+            519.6959838867188,
+            396.41998291015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Inligtingstegnologie/V1 \n14 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \nDie GGK ('GUI') is voorsien van die name van die verskillende aansoekers wat \ngestoor is in die kombinasielys (ʹcombo boxʹ) wat voorsien is. ʹn Objek van die \nTHuisLening/HuisLening-klas is globaal verklaar. \n  \n \n \n2.2.1 \n[Knoppie – Vind aansoeker] \n \n \n \n \n \n \n \n \n \nDie gebruiker moet die naam van ʹn aansoeker uit die kombinasielys \n(ʹcombo boxʹ) kies. \n \n \n \n \n \nSkryf kode om die volgende te doen: \n \n• Toets of ʹn aansoeker gekies is of nie en vertoon ʹn geskikte \nboodskap. \n \n \n \n \n \n• Toets of ʹn tekslêer met die aansoeker se naam bestaan of nie, en \nvertoon ʹn geskikte boodskap wat die naam van die aansoeker \ninsluit, en of ʹn aansoek ingedien is of nie.  \n \no \nAs ʹn tekslêer nie gevind word vir die aansoeker wat in die \nkombinasielys (ʹcombo boxʹ) gekies is nie, is geen aansoek \nvir ʹn huislening ingedien nie.  \n \n \n \n \n \n \nVoorbeeld van afvoer van ʹn huisleningaansoek deur John \nSmith wat nie ingedien is nie: \n \n \n \n \n \n \n \n \n \n \nGeen huisleningaansoek is deur John Smith \ningedien nie. \n \n \n \n \n \n \nAs ʹn huisleningaansoek nie ingedien is nie, maak die \nʹEvalueer aansoekʹ-knoppie (ʹbuttonʹ) onaktief. \n \n \n \n \n \no \nAs ʹn tekslêer met die aansoeker se naam bestaan (ingedien \nis), doen die volgende:  \n  \n- \nLees die inkomste, uitgawes en leningbedrag uit die \ntekslêer. \n- \nBereken die besteebare inkomste deur die uitgawes van \ndie inkomste af te trek. \n- \nInstansieer ʹn THuisLening/HuisLening-objek vir die \naansoeker. \n- \nMaak die ʹEvalueer aansoekʹ-knoppie (ʹbuttonʹ) aktief. \n \n(18) \n \n \n2.2.2 \n[Knoppie – Evalueer aansoek] \n  \n \n \n \n \n \n \n \nDie gebruiker moet die getal jaar vir die lening om terugbetaal te \nword, kies uit die kombinasielys (ʹcombo boxʹ) wat voorsien is en die \nrentekoers in die teksblokkie wat vir hierdie doel voorsien is, insleutel. \n  \n \n \n \nSkryf kode om die volgende te doen: \n \n  \n \n \n• Gebruik die wysigingsmetodes en die inligting wat deur die \ngebruiker voorsien is om die toepaslike attribute van die \nhuisleningsobjek van die aansoeker op te dateer. \n  \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            439.670654296875,
+            35.22023010253906,
+            533.63330078125,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "THuisLening/HuisLening",
+          "bbox": [
+            95.27999877929688,
+            108.38397216796875,
+            236.6520233154297,
+            125.11197662353516
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-klas is globaal verklaar. ",
+          "bbox": [
+            236.63999938964844,
+            108.5279769897461,
+            368.7359924316406,
+            124.4999771118164
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "ʹEvalueer aansoekʹ-knoppie (ʹbuttonʹ) onaktief. ",
+          "bbox": [
+            188.8800048828125,
+            464.68798828125,
+            437.0159912109375,
+            480.65997314453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            188.8800048828125,
+            529.0079345703125,
+            196.17601013183594,
+            544.97998046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            188.8800048828125,
+            556.6079711914062,
+            196.17601013183594,
+            572.5800170898438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            188.8800048828125,
+            584.2079467773438,
+            196.17601013183594,
+            600.1799926757812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "THuisLening/HuisLening",
+          "bbox": [
+            294.1200256347656,
+            584.06396484375,
+            435.4920959472656,
+            600.7919921875
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-objek vir die ",
+          "bbox": [
+            435.4801025390625,
+            584.2079467773438,
+            519.5760498046875,
+            600.1799926757812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            188.8800048828125,
+            611.8079833984375,
+            196.17599487304688,
+            627.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Maak die ʹEvalueer aansoekʹ-knoppie (ʹbuttonʹ) aktief. ",
+          "bbox": [
+            206.8800048828125,
+            611.8079833984375,
+            493.5360107421875,
+            627.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Inligtingstegnologie/V1 \n15 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \n \n• Toets of die lening goedgekeur is (aan die vereistes voldoen het) \nof nie. \n \no \nAs die lening goedgekeur is, vertoon die besonderhede van \ndie leningaansoek in die afvoerarea deur die toString- \nmetode te gebruik. Vertoon ʹn boodskap met die volgende \nformaat: \n \nLening GOEDGEKEUR met ʹn maandelikse paaiement van  \n<maandelikse paaiement> \n  \n \n \n \n \nVoorbeeld \nvan \nafvoer \nvir \ndie \ngoedgekeurde \nhuisleningaansoek deur Abdul Brouwer vir R750 000 oor \n20 jaar teen ʹn rentekoers van 9%:  \n  \n \n \n \n \n \n \n \n \n \nNaam van aansoeker: Abdul Brouwer \nBesteebare inkomste: R 15500.00 \nLeningbedrag: R 750000.00 \nGetal jaar: 20 \nRentekoers: 9.0%  \n \nLening GOEDGEKEUR met ʹn maandelikse paaiement \nvan R 6847.00 \n  \n \n \n \n \n \n \n \no \nAs die huislening nie goedgekeur is nie, vertoon die \naansoeker se naam en van en ʹn boodskap wat aandui dat \ndie lening nie goedgekeur is nie. \n  \n \n \n \n \n \n \n \n \nVoorbeeld van afvoer vir ʹn huisleningaansoek deur Xavier \nOutland vir R870 000 oor 20 jaar teen 'n rentekoers van 9% \nwat nie goedgekeur is nie: \n  \n \n \n \n \n \n \n \n \n \nNaam van aansoeker: Xavier Outland \nLening NIE GOEDGEKEUR NIE \n (12) \n \n• \nMaak seker dat jou eksamennommer as kommentaar in die eerste reël van die klas \nen die vorm verskyn.  \n• \nStoor al die lêers. \n• \n'n Drukstuk van die kode vir beide klasse/eenhede mag vereis word. \n \n \nTOTAAL AFDELING B:  60 \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            439.670654296875,
+            35.22023010253906,
+            533.63330078125,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            512.280029296875,
+            141.52796936035156,
+            519.696044921875,
+            157.49996948242188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "'n Drukstuk van die kode vir beide klasse/eenhede mag vereis word. ",
+          "bbox": [
+            76.44000244140625,
+            619.7279663085938,
+            441.69598388671875,
+            635.7000122070312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Inligtingstegnologie/V1 \n16 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \nAFDELING C \n  \n \nVRAAG 3:  PROBLEEMOPLOSSINGPROGRAMMERING \n  \n \nSes eiendomsagente is deur 'n plaaslike eiendomsagentskap in diens geneem. Die \nbestuurder van die agentskap wil sagteware hê wat in staat is om die profiele van hulle \nverkoopsagente jaarliks te evalueer. \n  \n \nINSTRUKSIES: \n \n  \nDelphi-programmeerders \nJava-programmeerders \n• \nDie projek Vraag3 is in die Delphi-\nlêergids voorsien.  \n \n• \nDie projek Vraag3 is in die Netbeans-\nlêergids voorsien.  \n \n• \nMaak die onvoltooide projeklêer \nVraag3_P.dpr in die Vraag3-lêergids \noop.  \n• \nMaak die onvoltooide klasse met die \nname Vraag3.java en \nVulSkikkings.java in die lêergidse \nSource Packages (src) en \nVraag3Package oop. \n \n \n• \nVoeg jou eksamennommer as \nkommentaar in die eerste reël van die \nhoofvormeenheid-lêer Vraag3_U.pas \nby. \n• \nVoeg jou eksamennommer as \nkommentaar in die eerste reël van die \nklaslêer Vraag3.java by. \n \n  \nDoen die volgende: \n  \n \n• \nKompileer en voer die program uit. Die program het tans geen funksionaliteit nie.  \n \nVoorbeeld van koppelvlak: \n \n \n  \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            439.670654296875,
+            35.22023010253906,
+            533.63330078125,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Delphi-programmeerders",
+          "bbox": [
+            95.04000091552734,
+            230.90399169921875,
+            238.51202392578125,
+            247.63198852539062
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Java-programmeerders",
+          "bbox": [
+            336.60003662109375,
+            230.90399169921875,
+            469.99200439453125,
+            247.63198852539062
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            258.0,
+            250.2480010986328,
+            261.9960021972656,
+            266.2200012207031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            511.8000793457031,
+            250.2480010986328,
+            515.7960815429688,
+            266.2200012207031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêergids ",
+          "bbox": [
+            229.32003784179688,
+            306.1679992675781,
+            278.61602783203125,
+            322.1399841308594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "hoofvormeenheid-lêer ",
+          "bbox": [
+            76.44000244140625,
+            403.60797119140625,
+            196.656005859375,
+            419.5799560546875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Inligtingstegnologie/V1 \n17 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \nTwee skikkings met die name arrAgente en arrVerkope is voorsien. Jy mag \naddisionele skikkings as deel van jou oplossing skep en gebruik. \n  \n  \nDie skikking arrAgente stoor die kodes en name van ʹn aantal verkoopsagente in \ndie volgende formaat: \n \n \n \n \n<Agent se kode>:<Agent se naam> \nVoorbeeld: \n \n \n \nA120:Wes Seelig    \n \nLET WEL:  Die inligting van verkoopsagente met agentkodes A120–A125 is \nvoorsien. \n  \n \n \n \nDie skikking arrVerkope stoor inligting oor eiendomme wat verkoop is in die \nvolgende formaat: \n \n \n \n \n<maand>#<tipe>#<agent se kode>;<prys> \n \nBeskrywing van inligting wat in een teksreël voorsien word: \n \no \nmaand:   \nDie nommer van die maand van die jaar waarin die \nverkooptransaksie gedoen is \no \ntipe:  \n \nDie tipe eiendom wat verkoop is: \n \n- \nK:  \nKommersieel \n- \nR: \nResidensieel \n- \nL:  \nLandbou \n \no \nagent se kode: Die kode van die agent wat die eiendom verkoop het \no \nprys:  \n \nDie prys waarteen die eiendom verkoop is \n \n  \nVoorbeeld:       \n \n \n \n02#K#A123;650000         \n  \n         \n \n \n• \nVoltooi die kode vir VRAAG 3 soos wat dit hieronder in VRAAG 3.1 en VRAAG 3.2 \nbeskryf is. \n  \n \n3.1 \n[Knoppie – Vind agent se naam] \n  \n \n \nDie gebruiker moet die kode van ʹn agent in die teksblokkie (ʹtext boxʹ) wat \nvoorsien is, insleutel. \n  \n \n \nSkryf kode wat die kode van die agent wat deur die gebruiker ingesleutel is, in \ndie arrAgente-skikking sal soek. Die soekproses moet op so ʹn manier \nsaamgestel word dat die soekproses sal staak wanneer die agent se kode \ngevind word. \n \nAs die agent se kode gevind word, vertoon die agent se naam in die byskrif \n(ʹlabelʹ) wat vir die naam van die agent voorsien is.  \n \n \n \nAs die agent se kode nie gevind word nie, vertoon die boodskap ʹOngeldige \nagentkodeʹ in die byskrif (ʹlabelʹ) wat vir die naam van die agent voorsien is en \nmaak die teksblokkie (ʹtext boxʹ) wat vir die insleutel van die agentkode \nvoorsien is, skoon.  \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            439.670654296875,
+            35.22023010253906,
+            533.63330078125,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            53.880001068115234,
+            384.4079895019531,
+            61.176002502441406,
+            400.3799743652344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            53.880035400390625,
+            398.2079772949219,
+            61.17603302001953,
+            414.1799621582031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            53.880035400390625,
+            412.0079650878906,
+            61.17603302001953,
+            427.9799499511719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-skikking sal soek. Die soekproses moet op so ʹn manier ",
+          "bbox": [
+            175.32000732421875,
+            632.447998046875,
+            519.5760498046875,
+            648.4200439453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "Inligtingstegnologie/V1 \n18 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \n \n \n \nVoorbeeld van afvoer as die agentkode wat ingesleutel is, A123 is: \n \n \n \n \n \n \n \n \n \n \n \n \n \nVoorbeeld van afvoer as die agentkode wat ingesleutel is, B123 is:  \n \n \n \n \n \n \n \n \n \n \n(11) \n \n3.2 \n[Knoppie – Agent se verkope] \n  (2) \n \n \n3.2.1 \nVoeg ʹn geskikte afvoerkomponent by in die Vertoon-area op die \nGGK ('GUI') om voorsiening te maak vir die afvoer vir VRAAG 3.2.2. \nHernoem die komponent met 'n geskikte naam. \n  \n \n \n3.2.2 \nʹn Opsomming van die verkope wat gedoen is deur die agent wat in \nVRAAG 3.1 geïdentifiseer is, moet in die komponent wat in die GGK \n('GUI') van VRAAG 3.2.1 bygevoeg is, vertoon word. Gebruik die \ninligting in die arrVerkope-skikking en som die verkope van die agent \nop soos hieronder aangetoon. \n  \n \n \n \nVoorbeeld van afvoer as die agent se kode A123 is: \n \n \n \n \nLET WEL: Die waardes wat in die laaste kolom vertoon word, dui die totale \ngetal van die verskillende tipes eiendomme wat deur hierdie agent \nverkoop is, aan \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            439.670654296875,
+            35.22023010253906,
+            533.63330078125,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Vertoon-area",
+          "bbox": [
+            400.44000244140625,
+            410.1839904785156,
+            474.4320068359375,
+            426.9119873046875
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-skikking en som die verkope van die agent ",
+          "bbox": [
+            284.52001953125,
+            506.9280090332031,
+            519.6961059570312,
+            522.9000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "text": "Inligtingstegnologie/V1 \n19 \nDBE/Feb.–Mrt. 2015 \n \nNSS \nKopiereg voorbehou \n \n \n \n \n \n \n \nDie totale waarde van die verkope wat onderkant die opsomming \nvertoon word, dui die totale waarde aan van al die eiendomme wat \ndeur hierdie agent verkoop is. \n \n \nEnige ander geskikte afvoerkomponent kan gebruik word behalwe \ndie een wat in die gegewe voorbeeld gebruik is. \n \n \n \n \n \n \n(24) \n \n• \nMaak seker dat jou eksamennommer as kommentaar in die eerste reël van die \nprogramlêer ingesleutel is. \n• \nStoor jou program. \n• \n'n Drukstuk van die kode mag vereis word. \n \n \n \n \nTOTAAL AFDELING C: \nGROOTTOTAAL: \n 37 \n150 \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2015 ",
+          "bbox": [
+            439.670654296875,
+            35.22023010253906,
+            533.63330078125,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

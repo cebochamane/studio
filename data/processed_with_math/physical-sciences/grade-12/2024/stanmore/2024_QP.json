@@ -1,0 +1,624 @@
+{
+  "file": "physical-sciences\\grade-12\\2024\\stanmore\\2024_QP.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Grade 12 Assessment Framework \n \n \n \n \nPhysical Sciences Trial Examination 2024 \n \n1 | P a g e  \nPHYSICAL SCIENCES ASSESSMENT FRAMEWORK \nGRADE 12 TRIAL EXAMINATION 2024 \n \nQUESTION \nPAPER 1: PHYSICS – 3 HOURS \nPAPER 2: CHEMISTRY – 3 HOURS \nCONTENT \nMARKS \n \nMARKS \n1 \n10 Multiple choice questions of 2 marks each on all topics \n20 \n10 Multiple choice questions of 2 marks each on all \ntopics \n20 \n2 \nNewton's laws and application of Newton's laws (Gr 11) \n±24 \nOrganic Molecules – Nomenclature \n±19 \n3 \nVertical Projectile Motion in One Dimension \n±16 \nOrganic Molecules – Physical properties \n±11 \n4 \nMomentum and Impulse \n±6 \nOrganic Molecules – Organic reactions \n±16 \n5 \nWork, Energy and Power \n±12 \nRate and Extent of Reaction  \n±24 \n6 \nDoppler Effect  \n±9 \nChemical Equilibrium  \n±16 \n7 \nElectrostatics (Grade 11) \n±10 \nAcids and bases \n±19 \n8 \nElectric Circuits (Grade 11&12) \n±24 \nGalvanic cells \n±13 \n9 \nElectrodynamics \n±15 \nElectrolytic cells \n±12 \n10 \nPhotoelectric effect \n±14 \nTOTAL \n150 \nTOTAL \n150 \n \n \n \n \n \nWEIGHTING OF COGNITIVE LEVELS \nCOGNITIVE \nLEVELS \nDESCRIPTION \nMARKS \nPAPER 1 \nPAPER 2 \n1 \nRemembering/ Recall \n15% \n15% \n2 \nUnderstanding/ \nComprehension \n35% \n40% \n3 \nApplying and \nanalysing \n40% \n35% \n4 \nEvaluating and \ncreating (synthesis) \n10% \n10% \nSKILLS IN PHYSICAL SCIENCES \n1.Identify \nand \nquestion \nphenomena: \no \nFormulate \nan \ninvestigative \nquestion.  \no \nList all possible variables.  \no \nFormulate a testable hypothesis.  \n3.Results: \no Identify patterns/relationships in data. \nInterpret results. \n4.Graphs: \n• Draw \naccurate \ngraphs \nfrom \ngiven \ndata/information.  \n• Interpret graphs. \n• Draw \nsketch \ngraphs \nfrom \ngiven \ninformation. \n2.Design/Plan of an investigation: \no Identify \nvariables \n(dependent, \nindependent, \nand \ncontrolled \nvariables). \no List appropriate apparatus. \no Plan the sequence of steps which \nshould include, amongst others: \n- \nThe need for more than one trial to \nminimise experimental errors. \n- \nIdentify safety precautions that \nneed to be taken.  \n- \nIdentify conditions that ensure a fair \ntest.  \n- \nSet an appropriate control. \n5.Conclusions: \no \nDraw conclusions from given information, \ne.g., tables, graphs. \nEvaluate the validity of conclusions. \n6.Calculations: \no Solve problems using two or more \ndifferent \ncalculations \n(multistep \ncalculations). \n7.Descriptions: \nExplain/Describe/Argue the validity of a \nstatement/event using scientific principles. \n \nTIPS: \n(a) Copy formulae exactly as they appear on the formula sheet \nthen substitute directly on it before manipulating the formula. \n(b) Revise conversions of units, e.g. nano = 10-9 etc, conversion \nto SI units e.g. hours to seconds, cm3 to dm3 etc \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Remembering/ Recall ",
+          "bbox": [
+            543.8410034179688,
+            313.9876403808594,
+            652.674072265625,
+            325.02764892578125
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "Understanding/ ",
+          "bbox": [
+            543.8410034179688,
+            327.191650390625,
+            621.5546875,
+            338.2316589355469
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": " Identify patterns/relationships in data. ",
+          "bbox": [
+            242.02099609375,
+            313.3017272949219,
+            418.62225341796875,
+            323.3817138671875
+          ],
+          "font": "ArialMT",
+          "size": 10.079999923706055
+        },
+        {
+          "text": "data/information.  ",
+          "bbox": [
+            250.16600036621094,
+            361.7767333984375,
+            330.2412414550781,
+            371.8567199707031
+          ],
+          "font": "ArialMT",
+          "size": 10.079999923706055
+        },
+        {
+          "text": "2.Design/Plan of an investigation: ",
+          "bbox": [
+            41.040199279785156,
+            372.7866516113281,
+            220.13711547851562,
+            383.82666015625
+          ],
+          "font": "Arial-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            49.3401985168457,
+            454.1797180175781,
+            55.472537994384766,
+            464.25970458984375
+          ],
+          "font": "ArialMT",
+          "size": 10.079999923706055
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            49.3401985168457,
+            477.2127380371094,
+            55.472537994384766,
+            487.292724609375
+          ],
+          "font": "ArialMT",
+          "size": 10.079999923706055
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            49.3401985168457,
+            500.2568359375,
+            55.472537994384766,
+            510.3368225097656
+          ],
+          "font": "ArialMT",
+          "size": 10.079999923706055
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            49.3401985168457,
+            523.0568237304688,
+            55.472537994384766,
+            533.1368408203125
+          ],
+          "font": "ArialMT",
+          "size": 10.079999923706055
+        },
+        {
+          "text": "Explain/Describe/Argue the validity of a ",
+          "bbox": [
+            232.32400512695312,
+            517.5369262695312,
+            436.93963623046875,
+            527.616943359375
+          ],
+          "font": "ArialMT",
+          "size": 10.079999923706055
+        },
+        {
+          "text": "statement/event using scientific principles.",
+          "bbox": [
+            232.32400512695312,
+            529.0568237304688,
+            419.1461181640625,
+            539.1368408203125
+          ],
+          "font": "ArialMT",
+          "size": 10.079999923706055
+        },
+        {
+          "text": "(b) Revise conversions of units, e.g. nano = 10",
+          "bbox": [
+            471.364013671875,
+            457.99365234375,
+            698.6203002929688,
+            469.0336608886719
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "-9",
+          "bbox": [
+            698.5130004882812,
+            455.1544189453125,
+            704.7137451171875,
+            462.1144104003906
+          ],
+          "font": "ArialMT",
+          "size": 6.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "text": "Grade 12 Assessment Framework \n \n \n \n \nPhysical Sciences Trial Examination 2024 \n \n2 | P a g e  \nPAPER 1 \nA:  PRIOR KNOWLEDGE FROM GRADES 10 AND 11  \nAll skills and application of knowledge learnt in Grades 10 and 11 are applicable to assessment in Grade 12. In addition to content from Grades 10 and 11 \nincluded under examinable content for Grade 12, skills and knowledge from Grades 10 and 11 that may be assessed in Grade 12 include the following:  \n• \nThe use of equations of motion in solving problems dealing with momentum, vertical projectile motion, work, energy and power \n• \nSound waves and properties of sound \n• \nElectromagnetism  \n \n     NOTE: \n     Although there will be no direct questions about these aspects, applications thereof can be \n     assessed.  \n \nB:  ACCEPTED OR NOT ACCEPTED FROM 2024 ONWARD:  \n \nCONCEPT \nNOT ACCEPTED \nACCEPTED \nProjectile \nAn object which has been given an initial velocity and then it \nmoves under the influence of gravity/weight only. \nAn object which has been given an initial velocity and then it moves \nunder the influence of the gravitational force only. \nFree fall \nMotion during which the only force acting on an object is the \ngravity/weight. \nMotion during which the only force acting on an object is the \ngravitational force. \nNewton’s \nlaws \nComponents of force in a free-body/force diagram for all topics \nrequiring free-body or force diagrams (not just in Newton’s laws).  \nOnly actual forces (not their components) must be used in free-\nbody/force diagrams. \nSuperimposed forces in a free-body/force diagram for all topics \nrequiring free-body or force diagrams (not just in Newton’s laws). \n(1 mark deducted for the superimposed forces). \nDraw each force as a straight arrow starting from the dot/ block. Even \nif forces are applied in the same direction, each must be drawn using \na straight arrow starting from the dot/block. Make the dot/block big \nenough to enable you to draw straight arrows touching the dot/block. \nSystem approach (only 2 marks awarded – correct formula and \ncorrect final answer) \nDo calculations using each object separately from the other(s), i.e use \nsimultaneous equations. \nMomentum \nMentioning of ‘closed system’ in stating the principle of \nconservation of linear momentum \nOnly ‘isolated system’ is acceptable when stating the principle of \nconservation of linear momentum \nStating momentum before is equal to momentum after collision \nin an isolated system (1 mark will be deducted) \nThe total linear momentum of an isolated system remains constant (is \nconserved). \nWEP \nMentioning of ‘closed system’ in stating the principle of \nconservation of mechanical energy (1 mark will be deducted) \nThe total mechanical energy (sum of gravitational potential energy and \nkinetic energy) in an isolated system remains constant. \nFormulae \nOmission of subscripts in formulae (no mark for the formula) \nCopy formulae exactly as they appear in the data sheet \n \nC: COMMON MISTAKES \nCONCEPT \nNOT ACCEPTED \nACCEPTED \nChange (D) \nInitial – final \nAlways when calculation change, it must be final - initial \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "moves under the influence of gravity/weight only.",
+          "bbox": [
+            119.2760009765625,
+            257.3526611328125,
+            357.10992431640625,
+            268.3926696777344
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "gravity/weight.",
+          "bbox": [
+            119.2760009765625,
+            283.0316467285156,
+            189.5943603515625,
+            294.0716552734375
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "Components of force in a free-body/force diagram for all topics ",
+          "bbox": [
+            119.2760009765625,
+            296.23565673828125,
+            426.82061767578125,
+            307.2756652832031
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "requiring free-body or force diagrams (not just in Newton’s laws). ",
+          "bbox": [
+            119.2760009765625,
+            308.9536437988281,
+            437.2040100097656,
+            319.99365234375
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "Only actual forces (not their components) must be used in free-",
+          "bbox": [
+            445.4419860839844,
+            296.23565673828125,
+            752.9833374023438,
+            307.2756652832031
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "body/force diagrams.",
+          "bbox": [
+            445.4419860839844,
+            308.9536437988281,
+            548.17919921875,
+            319.99365234375
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "Superimposed forces in a free-body/force diagram for all topics ",
+          "bbox": [
+            119.2760009765625,
+            328.3946533203125,
+            428.6535949707031,
+            339.4346618652344
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "requiring free-body or force diagrams (not just in Newton’s laws). ",
+          "bbox": [
+            119.2760009765625,
+            341.1126708984375,
+            437.2040100097656,
+            352.1526794433594
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "Draw each force as a straight arrow starting from the dot/ block. Even ",
+          "bbox": [
+            445.4419860839844,
+            322.14666748046875,
+            786.0081176757812,
+            333.1866760253906
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "a straight arrow starting from the dot/block. Make the dot/block big ",
+          "bbox": [
+            445.4419860839844,
+            347.35064697265625,
+            770.1622314453125,
+            358.3906555175781
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "enough to enable you to draw straight arrows touching the dot/block. ",
+          "bbox": [
+            445.4419860839844,
+            360.06866455078125,
+            781.7760620117188,
+            371.1086730957031
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "Always when calculation change, it must be final - initial ",
+          "bbox": [
+            450.00201416015625,
+            527.3515625,
+            723.319091796875,
+            538.3915405273438
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Grade 12 Assessment Framework \n \n \n \n \nPhysical Sciences Trial Examination 2024 \n \n3 | P a g e  \nPAPER 2: \nA:  PRIOR KNOWLEDGE FROM GRADES 10 AND 11  \nRepresenting Chemical Change \nBalanced chemical equations  \n• \nWrite and balance chemical equations.  \n• \nInterpret balanced reaction equations in terms of: \no \nConservation of atoms \no \nConservation of mass (use relative atomic masses) \n \nQuantitative Aspects of Chemical Change \nMolar volume of gases \n• \n1 mole of any gas occupies 22,4 dm3 at 0 °C (273 K) and 1 atmosphere (101,3 kPa). \nVolume relationships in gaseous reactions \n• \nInterpret balanced equations in terms of volume relationships for gases, i.e. under the same conditions of temperature and pressure, equal number \nof moles of all gases occupy the same volume. \nConcentration of solutions \n• \nCalculate the molar concentration of a solution. \nMore complex stoichiometric calculations \n• \nDetermine the empirical formula and molecular formula of compounds. \n• \nDetermine the percentage yield of a chemical reaction. \n• \nDetermine percentage purity or percentage composition, e.g. the percentage CaCO3 in an impure sample of seashells. \n• \nPerform stoichiometric calculations based on balanced equations. \n• \nPerform stoichiometric calculations based on balanced equations that may include limiting reagents. \n \nIntermolecular Forces \n• \nName and explain the different intermolecular forces (Van der Waal's forces): \n(i) Dipole-dipole forces: forces between two polar molecules \n(ii) Induced dipole forces or London forces: forces between non-polar molecules \n(iii) Hydrogen bonding: forces between molecules in which hydrogen is covalently bonded to nitrogen, oxygen or fluorine a special case of dipole-\ndipole forces \n• \nDescribe the difference between intermolecular forces and interatomic forces (intramolecular forces) using a diagram of a group of small molecules; \nand in words. Example: \n \n \n \n \n \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "(i) Dipole-dipole forces: forces between two polar molecules ",
+          "bbox": [
+            64.11019897460938,
+            387.19366455078125,
+            358.2041320800781,
+            398.2336730957031
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "(ii) Induced dipole forces or London forces: forces between non-polar molecules ",
+          "bbox": [
+            64.11019897460938,
+            399.9116516113281,
+            455.4551086425781,
+            410.95166015625
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "(iii) Hydrogen bonding: forces between molecules in which hydrogen is covalently bonded to nitrogen, oxygen or fluorine a special case of dipole-",
+          "bbox": [
+            64.11019897460938,
+            412.629638671875,
+            782.018310546875,
+            423.6696472167969
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Grade 12 Assessment Framework \n \n \n \n \nPhysical Sciences Trial Examination 2024 \n \n4 | P a g e  \n• \nState the relationship between intermolecular forces and molecular size. For non-polar molecules, the strength of induced dipole forces increases \nwith molecular size. \n• \nExplain the effect of intermolecular forces on boiling point, melting point and vapour pressure. \n \nB:  ACCEPTED OR NOT ACCEPTED FROM 2024 ONWARD:  \n \nCONCEPT \nNOT ACCEPTED \nACCEPTED \nWeak acid \nA weak acid ionises incompletely in water. \nA weak acid ionises incompletely in water to form a low concentration \nof H3O+ ions. \nStrong acid \nA strong acid ionises completely in water. \nA strong acid ionises completely in water to form a high concentration \nof H3O+ ions. \nWeak base \nA weak base dissociates/ionises incompletely in water. \nA weak base dissociates/ionises incompletely in water to form a low \nconcentration of OH- ions. \nStrong base \nA strong base dissociates/ionises completely in water. \nA strong base dissociates/ionises completely in water to form a high \nconcentration of OH- ions. \nBalanced \nequations \nBalancing an equation using multiple coefficients will no longer \nbe accepted.  \nE.g. 4C3H8 + 20O2 ® 12CO2 + 16H2O (1 mark will be deducted \nfor inappropriate balancing). \nWhen balancing an equation, if all your coefficients are even numbers, \nthen that equation is inappropriately balanced. Divide those \ncoefficients by the smallest coefficient in that equation, e.g. in the \nequation given on the left, divide all coefficients by 4. Then the \ncorrectly balanced equation will be: C3H8 + 5O2 ® 3CO2 + 4H2O \nInappropriate \nabbreviations \nUsing IMF instead of intermolecular forces will no longer be \naccepted. \nAlways write the words intermolecular forces in full (not IMF). \nWriting \nequations \nPutting an equal sign in an equation instead of an arrow, e.g. \nAg+ + e- = Ag (no mark is awarded, i.e. 0 2\n! ). \nAlways use an arrow to separate reactants from products, e.g.  \nAg+ + e- ® Ag \n \nC: COMMON MISTAKES \n \nCONCEPT \nNOT ACCEPTED \nACCEPTED \nInappropriate \nabbreviations \n𝑬𝒄𝒆𝒍𝒍\n𝜽\n = 𝑬𝒄𝒂𝒕\n𝜽 - 𝑬𝒂𝒏\n𝜽;         𝑬𝒄𝒆𝒍𝒍\n𝜽\n = 𝑬𝒓𝒆𝒅\n𝜽\n - 𝑬𝒐𝒙\n𝜽;  \n𝑬𝒄𝒆𝒍𝒍\n𝜽\n = 𝑬𝒐𝒙𝒊𝒅𝒊𝒔𝒊𝒏𝒈\n𝜽\n - 𝑬𝒓𝒆𝒅𝒖𝒄𝒊𝒏𝒈\n𝜽\n \nCopy formulae in full as they appear in the data sheet \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "State the relationship between intermolecular forces and molecular size. For non-polar molecules, the strength of induced dipole forces increases ",
+          "bbox": [
+            64.11019897460938,
+            66.7906494140625,
+            785.1137084960938,
+            77.83065032958984
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "+",
+          "bbox": [
+            482.6199951171875,
+            174.35240173339844,
+            486.68463134765625,
+            181.31240844726562
+          ],
+          "font": "ArialMT",
+          "size": 6.960000038146973
+        },
+        {
+          "text": "+",
+          "bbox": [
+            482.6199951171875,
+            200.03541564941406,
+            486.68463134765625,
+            206.99542236328125
+          ],
+          "font": "ArialMT",
+          "size": 6.960000038146973
+        },
+        {
+          "text": "A weak base dissociates/ionises incompletely in water.",
+          "bbox": [
+            124.0790023803711,
+            222.3116455078125,
+            390.6774597167969,
+            233.35165405273438
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "A weak base dissociates/ionises incompletely in water to form a low ",
+          "bbox": [
+            450.00201416015625,
+            216.07464599609375,
+            782.6080932617188,
+            227.11465454101562
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "-",
+          "bbox": [
+            547.8289794921875,
+            225.71742248535156,
+            550.1466674804688,
+            232.67742919921875
+          ],
+          "font": "ArialMT",
+          "size": 6.960000038146973
+        },
+        {
+          "text": "A strong base dissociates/ionises completely in water. ",
+          "bbox": [
+            124.0790023803711,
+            248.233642578125,
+            390.0541076660156,
+            259.2736511230469
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "A strong base dissociates/ionises completely in water to form a high ",
+          "bbox": [
+            450.00201416015625,
+            241.75265502929688,
+            783.2330932617188,
+            252.79266357421875
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "-",
+          "bbox": [
+            547.8289794921875,
+            251.6364288330078,
+            550.1466674804688,
+            258.596435546875
+          ],
+          "font": "ArialMT",
+          "size": 6.960000038146973
+        },
+        {
+          "text": " + 20O",
+          "bbox": [
+            176.49600219726562,
+            293.5966491699219,
+            209.85546875,
+            304.63665771484375
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": " + 16H",
+          "bbox": [
+            263.31500244140625,
+            293.5966491699219,
+            296.0442199707031,
+            304.63665771484375
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": " + 5O",
+          "bbox": [
+            647.93798828125,
+            319.0336608886719,
+            675.181396484375,
+            330.07366943359375
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": " + 4H",
+          "bbox": [
+            722.5239868164062,
+            319.0336608886719,
+            749.13818359375,
+            330.07366943359375
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "+",
+          "bbox": [
+            137.53700256347656,
+            371.87744140625,
+            141.6016387939453,
+            378.8374328613281
+          ],
+          "font": "ArialMT",
+          "size": 6.960000038146973
+        },
+        {
+          "text": " + e",
+          "bbox": [
+            141.62100219726562,
+            374.7076416015625,
+            160.29849243164062,
+            385.7476501464844
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "-",
+          "bbox": [
+            160.27499389648438,
+            371.87744140625,
+            162.59266662597656,
+            378.8374328613281
+          ],
+          "font": "ArialMT",
+          "size": 6.960000038146973
+        },
+        {
+          "text": " = Ag (no mark is awarded, i.e. ",
+          "bbox": [
+            162.60800170898438,
+            374.7076416015625,
+            315.1580505371094,
+            385.7476501464844
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "+",
+          "bbox": [
+            463.4519958496094,
+            372.11444091796875,
+            467.5166320800781,
+            379.0744323730469
+          ],
+          "font": "ArialMT",
+          "size": 6.960000038146973
+        },
+        {
+          "text": " + e",
+          "bbox": [
+            467.54400634765625,
+            374.9506530761719,
+            486.2214660644531,
+            385.99066162109375
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "-",
+          "bbox": [
+            486.197998046875,
+            372.11444091796875,
+            488.51568603515625,
+            379.0744323730469
+          ],
+          "font": "ArialMT",
+          "size": 6.960000038146973
+        },
+        {
+          "text": " = ",
+          "bbox": [
+            146.10400390625,
+            444.546630859375,
+            158.654296875,
+            455.5866394042969
+          ],
+          "font": "Arial-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": " - ",
+          "bbox": [
+            178.67100524902344,
+            444.546630859375,
+            188.46412658691406,
+            455.5866394042969
+          ],
+          "font": "Arial-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": " = ",
+          "bbox": [
+            259.4620056152344,
+            444.546630859375,
+            272.0132751464844,
+            455.5866394042969
+          ],
+          "font": "Arial-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": " - ",
+          "bbox": [
+            293.49798583984375,
+            444.546630859375,
+            303.2911071777344,
+            455.5866394042969
+          ],
+          "font": "Arial-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": " = ",
+          "bbox": [
+            146.10400390625,
+            458.9536437988281,
+            158.654296875,
+            469.99365234375
+          ],
+          "font": "Arial-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": " - ",
+          "bbox": [
+            204.1959991455078,
+            458.9536437988281,
+            213.98812866210938,
+            469.99365234375
+          ],
+          "font": "Arial-BoldMT",
+          "size": 11.039999961853027
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

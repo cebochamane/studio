@@ -1,0 +1,916 @@
+{
+  "file": "information-technology\\grade-12\\2020\\2020_May-June_P1_QP_Eng_1.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Copyright reserved  \n Please turn over \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nSENIOR CERTIFICATE EXAMINATIONS \n \n \n \n \n \n \n \nINFORMATION TECHNOLOGY P1 \n \n2016 \n \n \n \nMARKS:  150 \n \nTIME:  3 hours \n \n \n \n \n \n \n \n \nThis question paper consists of 19 pages. \n \n \n \n \n \n \n",
+      "math_regions": []
+    },
+    {
+      "page": 3,
+      "text": "Information Technology/P1 \n2  \nDBE/2016 \n \nSCE \nCopyright reserved \nPlease turn over \n \n \nINSTRUCTIONS AND INFORMATION \n \n \n \n1. \nThis question paper is divided into THREE sections. Candidates must answer \nALL THREE sections. \n \n \n2. \nThe duration of this examination is three hours. Because of the nature of this \nexamination it is important to note that you will not be permitted to leave the \nexamination room before the end of the examination session. \n \n \n3. \nThis question paper is set in programming terms that are not specific to any \nparticular programming language (Delphi/Java (using the Netbeans IDE)). \n \n \n4. \nMake sure that you answer the questions according to the specifications that \nare given in each question. Marks will be awarded according to the set \nrequirements. \n \n \n5. \nAnswer only what is asked in each question. For example, if the question does \nnot ask for data validation, then no marks will be awarded for data validation. \n \n \n6. \nYour programs must be coded in such a way that they will work with any data \nand not just the sample data supplied or any data extracts that appear in the \nquestion paper. \n \n \n7. \nRoutines, such as search, sort and selection, must be developed from first \nprinciples. You may NOT use the built-in features of a programming language \nfor any of these routines. \n \n \n8. \nData structures that are not supplied must be defined by you, the programmer.  \n \n \n9. \nYou must save your work regularly on the disk/CD/DVD/flash disk you have \nbeen given, or on the disk space allocated to you for this examination session. \n \n \n10. \nMake sure that your examination number appears as a comment in every \nprogram that you code, as well as on every event indicated. \n \n \n11. \nIf required, print the programming code of all the programs/classes that you \ncompleted. You will be given half an hour printing time after the examination \nsession. \n \n \n12. \nAt the end of this examination session you must hand in a disk/CD/DVD/flash \ndisk with all your work saved on it OR you must make sure that all your work \nhas been saved on the disk space allocated to you for this examination \nsession. Ensure that all files can be read. \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1162109375,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "particular programming language (Delphi/Java (using the Netbeans IDE)). ",
+          "bbox": [
+            94.68000030517578,
+            223.6079864501953,
+            489.57598876953125,
+            239.57998657226562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "principles. You may NOT use the built-in features of a programming language ",
+          "bbox": [
+            94.68000030517578,
+            416.68798828125,
+            519.576171875,
+            432.65997314453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "You must save your work regularly on the disk/CD/DVD/flash disk you have ",
+          "bbox": [
+            94.68000030517578,
+            485.68798828125,
+            519.576171875,
+            501.65997314453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "If required, print the programming code of all the programs/classes that you ",
+          "bbox": [
+            94.68000030517578,
+            568.4879760742188,
+            519.5762329101562,
+            584.4600219726562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "At the end of this examination session you must hand in a disk/CD/DVD/flash ",
+          "bbox": [
+            94.68000030517578,
+            623.68798828125,
+            519.5763549804688,
+            639.6600341796875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Information Technology/P1 \n3  \nDBE/2016 \n \nSCE \nCopyright reserved \nPlease turn over \n \n \n13. \nThe files that you need to complete this question paper have been given to \nyou on a disk/CD/DVD/flash disk or on the disk space allocated to you. The \nfiles are provided in the form of password-protected executable files. \n \nNOTE:   \n \n• \nDelphi candidates must use the file DelphiDataENGJune2016.exe. \n• \nJava candidates must use the file JavaDataENGJune2016.exe. \n \nDo the following: \n \n• \nDouble click on the password-protected executable file. \n• \nClick on the 'Extract' button. \n• \nEnter the following password: Hosp9@%$ \n \nOnce extracted, the following list of files will be available in the folder \nDelphiDataENGJune2016/JavaDataENGJune2016: \n \n \nDELPHI FILES \nJAVA (NETBEANS) FILES \n \n \n \n \n \n \n \n \nQuestion1:  \nQuestion1: \n \n \n \nQuestion1_P.dpr  \nQuestion1_P.res \nQuestion1_U.dfm \nQuestion1_U.pas \nQuestion1.form \nQuestion1.java \n \n \n \n \n \n \n \n \n \nQuestion2:  \nQuestion2: \n \n \n \nPrescriptionItem.pas \nQuestion2_P.dpr \nQuestion2_P.res \nQuestion2_U.dfm \nQuestion2_U.pas \nPrescriptionItem.java \nQuestion2.form \nQuestion2.java \n \n \n \n \n \n \n \n \nQuestion3: \nQuestion3: \n \n \n \nQuestion3_P.dpr \nQuestion3_P.res \nQuestion3_U.dfm     \nQuestion3_U.pas \nDataQ3.txt                                           \nQuestion3.form \nQuestion3.java \nDataQ3.txt                                           \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1162109375,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "you on a disk/CD/DVD/flash disk or on the disk space allocated to you. The ",
+          "bbox": [
+            101.76000213623047,
+            99.4079818725586,
+            519.5761108398438,
+            115.3799819946289
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "files are provided in the form of password-protected executable files. ",
+          "bbox": [
+            101.76000213623047,
+            113.20796966552734,
+            467.97601318359375,
+            129.17996215820312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Double click on the password-protected executable file. ",
+          "bbox": [
+            124.67993927001953,
+            239.8079376220703,
+            421.5359191894531,
+            255.77993774414062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "DelphiDataENGJune2016/JavaDataENGJune2016",
+          "bbox": [
+            101.76000213623047,
+            310.2239990234375,
+            381.9120178222656,
+            326.9519958496094
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Information Technology/P1 \n4  \nDBE/2016 \n \nSCE \nCopyright reserved \nPlease turn over \n \n \nSCENARIO \n \nThe Good Health Medical Centre provides highly trained practitioners and medical \nservices to the public.  \n \nSECTION A \n \n \n \n \n \nQUESTION 1:  GENERAL PROGRAMMING SKILLS \n \n \n \n \n \nThe medical centre has a number of different facilities that are available to the \ncommunity. \n \n \n \nDo the following: \n \n \n \n• \nCompile and execute the program found in the Question1 folder. The interface \ndisplays four different sections named Question1_1 to Question1_4. Currently the \nprogram has no functionality. \n  \n• \nComplete the code for each section of QUESTION 1, as described in \nQUESTION 1.1 to QUESTION 1.4 on the next page.  \n \nExample of graphical user interface (GUI):   \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1162109375,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Information Technology/P1 \n5  \nDBE/2016 \n \nSCE \nCopyright reserved \nPlease turn over \n \n \n1.1 \nWrite code to set the font size of the text on the label lblQuestion1_1 to 14 pt \nand display the text 'Good Health Medical Centre' on the label when the \nprogram is executed.  \n \n \n \n \n \n(2) \n \n1.2 \nButton [Question1_2] \n \nThe community is encouraged to contribute towards a medical aid scheme. \nThe scheme offers four options: Option A to Option D. Option A provides the \nminimum number of benefits and is the least expensive option with an amount \nof R1 000,00 per month as contribution for the main member of a family. This \namount increases by 20% with each option (Option B, Option C and \nOption D) thereafter. \n \nFamily members of the main member are added as dependants to the \naccount of the main member. An amount of 50% of the payment by the main \nmember will be added to his/her account for each dependant. \n \nThe user must select an option from the list box and enter the number of \ndependants in the text box. \n \n \n \n \nWrite code to calculate the total monthly payment the member has to make \ntowards the medical aid scheme. Display the monthly payment in a dialog box \nwith a suitable message. If no option was selected, display a message \ninstructing the user to select an option.  \n \nExample of output if Option A is selected and the number of dependants \nis one: \n \n \n \n \n \n \n \n \n \n \n \n \n \nExample of output if Option B is selected and the number of dependants is \nthree (on the next page): \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1162109375,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "member will be added to his/her account for each dependant. ",
+          "bbox": [
+            102.1199951171875,
+            347.3279724121094,
+            431.0159912109375,
+            363.2999572753906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Information Technology/P1 \n6  \nDBE/2016 \n \nSCE \nCopyright reserved \nPlease turn over \n \n \n \n \n \n(10) \n \n1.3 \nButton [Question1_3] \nThe patient's account can be paid over a period of 12 months.   \n \nThe first payment is calculated as 15% of the account balance. After the first \npayment has been deducted the balance must be paid in equal payments \nover the remainder of the months. \n \nThe user is required to enter the account balance in the text box. \n \nWrite code to calculate and display the payment number, the amount to be \npaid monthly and the decreasing balance in neat columns with suitable \nheadings. The amounts must be formatted to currency with two decimal \nplaces. \n \n \n \n \n \n(10) \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1162109375,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Information Technology/P1 \n7  \nDBE/2016 \n \nSCE \nCopyright reserved \nPlease turn over \n \n \n1.4 \nThere are three doctors on duty every day: Doctor 1, Doctor 2 and Doctor 3. \nThe total number of patients must be divided equally amongst the three \ndoctors. If there are any remaining patients, the first patient will be allocated \nto the first doctor (Doctor 1) and the second patient to the second doctor \n(Doctor 2). \n \nThe algorithm below was compiled to calculate and display the number of \npatients each doctor will attend to during the day. \n \nAlgorithm: \n \n1. number  Enter the total number of patients \n2. patients_per_doctor  number integer division by 3 \n3. doctor1  patients_per_doctor \n4. doctor2  patients_per_doctor \n5. doctor3  patients_per_doctor \n6. remainder  number modulus 3  \n7. if remainder = 1 then \n   doctor1  doctor1 + 1 \nif remainder = 2 then \n   doctor2  doctor2 + 1 \n8. display doctor1, doctor2 and doctor3  \n \n \n \n \n1.4.1 (a) \nConvert the instructions provided in the algorithm above into \nprogramming code to calculate and display the number of \npatients per doctor. \n \n(b) \nThe incorrect number of patients is allocated to the doctors due \nto a logical error in one of the IF statements in the algorithm. \nIdentify the incorrect IF statement and correct it in your code so \nthat the correct number of patients is assigned to each doctor.  \n \nExample of correct output for a total of five patients: \n \n \n \n(10) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nExample of correct output for a total of ten patients (on the next page): \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1162109375,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "if remainder = 1 then ",
+          "bbox": [
+            138.1199951171875,
+            319.7879638671875,
+            296.52001953125,
+            342.9599609375
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": " doctor1 + 1 ",
+          "bbox": [
+            229.1999969482422,
+            334.18798828125,
+            322.68011474609375,
+            357.3599853515625
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "if remainder = 2 then ",
+          "bbox": [
+            138.1199951171875,
+            347.86798095703125,
+            296.52001953125,
+            371.03997802734375
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": " doctor2 + 1 ",
+          "bbox": [
+            229.1999969482422,
+            362.1479797363281,
+            322.68011474609375,
+            385.3199768066406
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Information Technology/P1 \n8  \nDBE/2016 \n \nSCE \nCopyright reserved \nPlease turn over \n \n \n \n \n \n \n(3) \n \n \n1.4.2 The doctors on duty have to wait until all the patients on the list have \nbeen attended to before they can sign out as a team. They have to \nprovide the number of hours and minutes they have worked using the \nnumber of hours and minutes that the first doctor has worked. They \nare only allowed to sign out on the hour. For example, if they worked \nfor 3 hours and 30 minutes, starting at 08:00, they will all sign out at \n12:00. \n \nAdd code to the QUESTION1_4 button to do the following: \n \nObtain the duration of one consultation in minutes. The default time is \n15 minutes, but the user is allowed to enter any other value. Obtain \nthe time of day when consulting starts. Calculate and display the time \nthe doctors have worked and the time of day when they will sign out. \n \n \n \n \n \nExample of output if the total number of patients is five, the duration \nof one consultation is 15 minutes and consulting starts at 08:00: \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1162109375,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Information Technology/P1 \n9  \nDBE/2016 \n \nSCE \nCopyright reserved \nPlease turn over \n \n \n \n \nExample of output if the total number of patients is ten, the duration of \none consultation is 20 minutes and consulting starts at 13:00:  \n \n \n \n \n \n \n \n \n(10) \n \n• \nEnter your examination number as a comment in the first line of the program file. \n• \nSave your program. \n• \nMake a printout of the code if required. \n \n \n \n  \nTOTAL SECTION A:  45 \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1162109375,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Information Technology/P1 \n10  \nDBE/2016 \n \nSCE \nCopyright reserved \nPlease turn over \n \n \nSECTION B \n  \n \nQUESTION 2:  OBJECT-ORIENTATED PROGRAMMING \n  \n \nThe Good Health Pharmacy allows pharmacists to enter the prescription the patient \nhas received for tablets electronically. The labels for the tablet containers and a patient \naccount will then have to be created. The total cost of all prescriptions required must \nthen be calculated. \n  \n \nDo the following: \n \n  \nDELPHI PROGRAMMERS \nJAVA PROGRAMMERS \n• \nOpen the incomplete program found in \nthe Question2 folder. \n• \nOpen the incomplete program found in \nthe Question2 folder. \n \n• \nOpen the incomplete object class  \nPrescriptionItem.pas.  \n \n• \nEnter your examination number as a \ncomment in the first line of both files \nQuestion2_U.pas and \nPrescriptionItem.pas. \n• \nOpen the incomplete object class \nPrescriptionItem.java. \n \n• \nEnter your examination number as a \ncomment in the first line of both \nclasses Question2.java and \nPrescriptionItem.java. \n \n• \nCompile and execute the program. The program currently has no functionality.  \n \nExample of the interface: \n \n  \n  \n \n \nNOTE: The pnlGeneric panel is set not to be visible when the program is executed. \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1261291503906,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION 2:  OBJECT-ORIENTATED PROGRAMMING",
+          "bbox": [
+            53.880001068115234,
+            107.303955078125,
+            365.13616943359375,
+            124.0319595336914
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Information Technology/P1 \n11  \nDBE/2016 \n \nSCE \nCopyright reserved \nPlease turn over \n \n \n• \nComplete the code for this program as specified in QUESTION 2.1 and \nQUESTION 2.2 below. \n  \n \n2.1 \nThe given incomplete object class (TPrescriptionItem/PrescriptionItem) \ncontains the declaration of four attributes that describes the PrescriptionItem \nobject. \n  \n \n \nThe given attributes of the PrescriptionItem object are as follows: \n \n  \nNAMES OF ATTRIBUTES \nDESCRIPTION \nDelphi \nJava \nfCode \ncode \nA unique six-character code allocated to \neach prescribed tablet \nfDosage \ndosage \nA string consisting of four characters to \nindicate the number of tablets to take \n(See explanation in note below.) \nfDays \ndays \nThe prescribed number of days the \ntablets must be taken \nfPrice \nprice \nThe price of a single tablet \n \n  \n \nComplete \nthe \ncode \nin \nthe \ngiven \nPrescriptionItem \nclass \n(TPrescriptionItem/PrescriptionItem) as described in QUESTIONS 2.1.1 to \n2.1.6 below. \n  \n \n \n \n  \n \nNOTE: The dosage attribute consists of four characters in the format XX#X, \nwhere the # is used as a symbol to separate information. \n \nExample 1: D1#B \nExample 2: H2#8 \n \nFirst \ncharacter \nExplanation \nD \nTablets must be taken once daily. \n \nSecond character: \nNumber of tablets to take at a \ntime \n \nFourth character: \nB: After breakfast  \n \n \nS: After supper \n \nExample:  \nD1#B means: Take one tablet daily after breakfast. \nH \nTablets must be taken hourly. \n \nSecond character: \nNumber of tablets to take at a \ntime \n \nFourth character: \nRefers to the hourly period that \nthe tablet must be taken.  \nThe hourly period can either be \n2, 3, 4, 6 or 8. \n \nExample:  \nH2#8 means: Take two tablets every 8 hours. \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1261291503906,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "TPrescriptionItem/PrescriptionItem",
+          "bbox": [
+            312.3599853515625,
+            127.583984375,
+            512.2680053710938,
+            144.31198120117188
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "A unique six-character code allocated to ",
+          "bbox": [
+            293.1600036621094,
+            238.00794982910156,
+            510.0960388183594,
+            253.97994995117188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "TPrescriptionItem/PrescriptionItem",
+          "bbox": [
+            105.72000122070312,
+            378.14398193359375,
+            305.98797607421875,
+            394.8719787597656
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Information Technology/P1 \n12  \nDBE/2016 \n \nSCE \nCopyright reserved \nPlease turn over \n \n \n \n2.1.1 \nWrite code for a constructor method to receive the tablet code, \ndosage code, number of days and the price per tablet as parameter \nvalues. Assign these values to the relevant attributes. \n \n(4) \n \n \n \n  \n \n2.1.2 \nWrite a method called calcTabletsPerDay that will use the dosage \ncode to determine and return the number of tablets that is \nprescribed per day. A day is regarded as a period of 24 hours.  \n \nExample 1:  If the dosage code is D1#S, it means that one tablet \nmust be taken daily after supper. \n                     \nExample 2:  If the dosage code is H2#4, it means that two tablets \nmust be taken every four hours, which adds up to a \ntotal of 12 tablets per day.                    \n \n(8) \n \n \n \n  \n \n2.1.3 \nWrite a method called compileFrequencyOfUseMessage that will \nuse the dosage code to compile and return a message indicating \nwhen the tablets should be taken.  \n \nExample 1:  If the dosage code is D1#S, the message to return is:  \nTake 1 tablet(s) daily after supper.   \n \nExample 2:   If the dosage code is H4#8, the message to return is:  \nTake 4 tablet(s) every 8 hours. \n \n(8) \n \n \n \n  \n \n2.1.4 \nWrite a method called calcTotalTablets to calculate and return the \ntotal number of tablets for this prescription item. \n \n(3) \n \n \n \n  \n \n2.1.5 \nWrite accessor methods for the tablet code and price attributes. \n (2) \n \n \n \n  \n \n2.1.6 \nWrite a compileLabel method to return the necessary information to \nbe printed on the label of the tablet container in the format shown \nbelow. \n \nTablet code: <code> \n \n<Frequency of use message> for <number of days> \ndays \n \n(<Total number of tablets included> tablets)  \n \n \n \n \n \nExample of output if the tablet code is HPCMCN, the dosage code is \nH2#8 and the number of days is four: \n \n \n \n \n \nTablet code: HPCMCN \n \nTake 2 tablet(s) every 8 hours for 4 days. \n \n \n(24 tablets) \n \n(5) \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1261291503906,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Information Technology/P1 \n13  \nDBE/2016 \n \nSCE \nCopyright reserved \nPlease turn over \n \n \n2.2 \nTwo \nparallel \narrays \nare \nprovided \nin \nthe \nincomplete \nclass \nQuestion2_U.pas/Question2.java.  \n \nThe array called arrCodes contains the codes of all available tablets.  \nThe array called arrPrices contains the prices per single tablet for each \ncorresponding code. \n \n \n \n \nExample of data in the supplied arrays: \n \n \n \n \n \n \n \nThe first four codes in the arrCodes array: \n \n \n \n \nCBLTAD, HPCMCN, TRVKMG, BGJKPT \n \n \n \n \n \n \n \nThe first four prices in the arrPrices array: \n \n \n \n \n17.89, 14.60, 23.50, 22.75 \n \n \n \n \nThe data for the first tablet can be interpreted as follows: \n \n• The code of the tablet is CBLTAD. \n• The price of a single tablet is 17.89. \n \n \n \n \nDo the following to complete the code for each button in the main form unit \n(Delphi)/GUI class (Java): \n \n \n \n \n \n \n \nNOTE: The object objPrescriptionItem has been declared in the program. \n \n \n \n \n2.2.1 \nCode for the combo box \n  \n \n \n \nThe user is required to select the code of the tablet from the relevant \ncombo box. If the code selected ends with the letter 'G', it means \nthat a generic equivalent for the tablet is available. The panel \npnlGeneric must be displayed, which allows the user to choose the \ngeneric equivalent of the tablet.  \n \n \n \n \n \n \nA generic tablet is defined as a tablet that is used to treat the same \ncondition as the original tablet but is usually sold at a lower price.  \n \nIn this program the cost of the generic equivalent of a tablet is 40% \nless than the cost of the original tablet. The arrPrices array contains \nthe prices of the original tablets. \n \nThe pnlGeneric panel must not be visible if there is no generic \nequivalent available for the tablet. \n \nHINT: The indices of the codes in the arrCodes array are the same \nas those of the codes in the combo box.  \n \n \n(9) \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1261291503906,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "parallel ",
+          "bbox": [
+            142.55999755859375,
+            80.9280014038086,
+            184.656005859375,
+            96.9000015258789
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            199.9199981689453,
+            94.72798919677734,
+            203.25599670410156,
+            110.69998931884766
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "(Delphi)/GUI class (Java): ",
+          "bbox": [
+            101.76000213623047,
+            376.9679870605469,
+            242.49600219726562,
+            392.9399719238281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Information Technology/P1 \n14  \nDBE/2016 \n \nSCE \nCopyright reserved \nPlease turn over \n \n \n \n2.2.2 \nButton [2.2.2 – Instantiate Prescription Item] \n  \n \n \n \nUse the information supplied by the user and instantiate a new \nPrescriptionItem object. The tablet code, dosage code, number of \ndays and the price per tablet must be used as arguments to \ninstantiate the object. \n \nIf the pnlGeneric panel appears and the generic check box is \nselected, the price of the tablet must be reduced by 40% before the \nobject is instantiated. \n \nDisplay a message in a dialog box to indicate that the object was \ninstantiated successfully. \n \n \n \n \n \n  \n \n \n \n(8) \n \n \n2.2.3 \nButton [2.2.3 – Display] \n  \n \n \n \n  \n \n \nUse the compileLabel method to display the label information in the \noutput area on the Prescription Item panel. \n \nAlso display the tablet code and the cost of this prescription item in \nthe output area of the Prescription Account panel. The cost must \nbe formatted to currency with two decimal places. \n \n  \n \n \nNOTE: The total cost of all prescription items must be calculated to \nbe displayed when the 2.2.4 – Total of all Prescription \nItems button is clicked. \n  \n \n \n \nExample of output for the prescription item and account details if the \ntablet code is HPCMCN, the dosage code is D2#B and the number \nof days entered is 3: \n  \n \n \n \n  \n \n \n \n  \n \n \n \n \n  \n \n(8) \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1261291503906,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "output area on the ",
+          "bbox": [
+            151.44000244140625,
+            393.88800048828125,
+            252.33604431152344,
+            409.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "the output area of the ",
+          "bbox": [
+            151.44003295898438,
+            435.2879638671875,
+            273.4560852050781,
+            451.25994873046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Information Technology/P1 \n15  \nDBE/2016 \n \nSCE \nCopyright reserved \nPlease turn over \n \n \n \n2.2.4 \nButton [2.2.4 – Total of all Prescription Items] \n  \n \n \n \n  \n \n \nDisplay the total amount owed for this specific prescription, \nformatted to currency with two decimal places. \n \n  \n \n \nExample of output for the Prescription Account output area after \nall prescription items have been entered: \n \n  \n \n \n \n(2) \n \n \n2.2.5 \nButton [2.2.5 – Clear All] \n  \n \n \n \n  \n \n \nClear the output area for the prescription item and the prescription \naccount. Also clear all the input components and set the relevant \nvariables to 0. \n  \n \n(3) \n \n• \nEnter your examination number as a comment in the first line of the class and the \nform. \n• \nSave your program. \n• \nPrint the code contained in both the class and the form if required. \n \n \nTOTAL SECTION B:  \n60 \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1261291503906,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " output area after ",
+          "bbox": [
+            420.0,
+            154.6079864501953,
+            519.5761108398438,
+            170.57998657226562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Clear the output area for the prescription item and the prescription ",
+          "bbox": [
+            151.44000244140625,
+            302.6880187988281,
+            519.5759887695312,
+            318.6600036621094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Information Technology/P1 \n16  \nDBE/2016 \n \nSCE \nCopyright reserved \nPlease turn over \n \n \nSECTION C \n  \n \nQUESTION 3:  PROBLEM-SOLVING PROGRAMMING \n \n \n \nSCENARIO \n \nThere are three sections in the wing for female patients at the Good Health Medical \nCentre. Section 1 is for emergency patients, Section 2 for children and Section 3 for \nadult patients. Each section has five wards and each ward has ten beds. \n \nDo the following: \n  \n \n  \n• \nCompile and execute the program found in the Question3 folder. Currently the \nprogram has no functionality. \n  \n \n  \n• \nComplete the code for each question as described in QUESTION 3.1 and \nQUESTION 3.2 below.  \n  \n \nSupplied GUI: \n \n \n \nThe supplied GUI contains components for events that have to take place. \n \nAn example of the GUI is given below.  \n \n \n \n \n \n \n \n \nUse the program requirements in the questions that follow to decide on a suitable \noutput component to be placed in the output area labelled Ward Statistics on the \nGUI. \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1261291503906,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION 3:  PROBLEM-SOLVING PROGRAMMING ",
+          "bbox": [
+            53.880001068115234,
+            113.06396484375,
+            356.0159912109375,
+            129.79196166992188
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "output component to be placed in the output area labelled ",
+          "bbox": [
+            53.880001068115234,
+            723.64794921875,
+            378.21612548828125,
+            739.6199951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Information Technology/P1 \n17  \nDBE/2016 \n \nSCE \nCopyright reserved \nPlease turn over \n \n \nSupplied data: \n \n \n \nNOTE: \n \n \n \n \n \n• \nYou are not allowed to modify supplied data manually. Code must be written to \nmanipulate the supplied data according to the requirements. \n \n \n \n \n \n• \nThe use of good programming techniques and modular design must be applied in \nthe design and coding of your solution. \n \n \n \nYou are provided with a two-dimensional array called arrWardStats, which contains \nthe number of beds currently occupied by patients in each of the five wards.  \n \n \n \n \n \nThe values that appear in the arrWardStats array are the following: \n \nNOTE: The labels are not part of the content of the array. \n \n \n \n \n \nWard 1 \nWard 2 \nWard 3 \nWard 4 \nWard 5 \n \n \n \nEmergency \n10 \n9 \n10 \n8 \n9 \n \nChildren \n9 \n10 \n10 \n9 \n10 \n \nAdults \n9 \n3 \n8 \n2 \n1 \n \n3.1 \nButton [3.1 – Display Ward Statistics] \n \n \n \n \n \n \n \nThe program must display the different sections, ward numbers and the \nnumber of patients in each ward. The information must be neatly displayed in \ncolumns with suitable headings and labels. \n \n \n \n \n \n \n \nExample of output: \n \n \n \n \n \n \n \n \n(8) \n \n3.2 \nButton [3.2 – Place New Patients] \n \n \n \n \n \n \n \nA text file called DataQ3.txt contains information on new patients that need to \nbe admitted. Each line of text in the file contains the full name and date of birth \n(YYYY-MM-DD) of the patient separated by a hash character. If the patient \nmust be admitted to the emergency ward, a semicolon, followed by the \ncharacter 'E', has been added to the line of text. \n \n \n \n \nExample of the first three lines of text in the file: \n \nDebra Jenkins#2005-10-12 \nGeraldine Mathews#1992-01-09 \nNosipho Mbele#2010-09-23;E \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1261291503906,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "You are provided with a two-dimensional array called ",
+          "bbox": [
+            53.880001068115234,
+            219.40797424316406,
+            351.45599365234375,
+            235.37997436523438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "(YYYY-MM-DD) of the patient separated by a hash character. If the patient ",
+          "bbox": [
+            94.67999267578125,
+            648.407958984375,
+            520.4160766601562,
+            664.3800048828125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Debra Jenkins#2005-10-12 ",
+          "bbox": [
+            94.68000030517578,
+            728.927978515625,
+            242.73599243164062,
+            744.9000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Geraldine Mathews#1992-01-09 ",
+          "bbox": [
+            94.67999267578125,
+            742.7279663085938,
+            269.4960021972656,
+            758.7000122070312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Nosipho Mbele#2010-09-23;E ",
+          "bbox": [
+            94.68000030517578,
+            756.5279541015625,
+            257.3760070800781,
+            772.5
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "Information Technology/P1 \n18  \nDBE/2016 \n \nSCE \nCopyright reserved \n \nPlease turn over \n \n \n \nWrite code to do the following: \n \n \n \n \n \n \n \nCheck whether the text file DataQ3.txt exists. \n \n \n \n \n \n \n \nIf the text file does not exist, display a suitable message and close the program.  \n \n \n \n \n \n \nIf the text file exists, do the following for each new patient: \n \n \n \n \n \n \n \n• \nDetermine the section: Emergency, Children or Adults. A patient is \nconsidered to be a child if he/she is younger than eighteen years. \n \n \n \n \n• \nFind a ward with an available bed in the section. The search process must \nstart at Ward 1. If there are no available beds in Ward 1, then Ward 2 must \nbe checked, and so forth. Each ward has a maximum of ten beds. \n \n \n \n \n• \nCompile a placement code indicating the section and number of the ward \nwhere the patient will be placed.  \n \nExample: \nA3 means that the patient will be placed in the section for adults in Ward 3. \n \nIf all wards in the specific section are full, the placement code for the \npatient must be the words 'Waiting list'. \n \nIf an emergency patient is placed on a waiting list, the colour of the \n'Emergency' panel must be changed to red. \n \n  \n \n \n• \nDisplay the name, age and placement code in the output area for new \npatients. \n \n \n \n \n• \nIf a patient is placed in a ward, the values in the arrWardStats array must \nbe updated accordingly. \n \n \n \n \nDisplay the updated arrWardStats array after processing all the patients in the \ntext file. \n \n \n \n \n \n \n \nExample of New Patients output area (on the last page): \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1261291503906,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "considered to be a child if he/she is younger than eighteen years. ",
+          "bbox": [
+            116.04000091552734,
+            210.52796936035156,
+            465.57598876953125,
+            226.49996948242188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Display the name, age and placement code in the output area for new ",
+          "bbox": [
+            116.04000091552734,
+            461.447998046875,
+            520.416015625,
+            477.41998291015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " output area (on the last page): ",
+          "bbox": [
+            232.8000030517578,
+            586.3679809570312,
+            400.2959899902344,
+            602.3400268554688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "text": "Information Technology/P1 \n19  \nDBE/2016 \n \nSCE \nCopyright reserved \n \n \n \n \n \n \n \n \nExample of Ward Statistics output area after new patient details have been \nprocessed: \n \n \n \n \n \n \n \n \n \n \n \nMARK ALLOCATION FOR QUESTION 3.2 \n \nRead and obtain information from the text file.  \n10 \n \nDetermine the section to which the patient will be admitted.  \n8 \n \nDetermine the ward that is available in the specific section. \n7 \n \nConstruct the placement code or the words 'Waiting list'. \n6 \n \nUpdate the arrWardStats array. \n2 \n \nDisplay the name, age and placement code or words of the new patient. \n3 \n \nDisplay the updated arrWardStats array. \n1 \n \nTOTAL \n37 \n \n• \nEnter your examination number as a comment in the first line of the program file. \n• \nSave your program. \n• \nMake a printout of the code if required. \n \n \n \n  \n \n \nTOTAL SECTION C: \nGRAND TOTAL: \n \n45 \n150 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.1261291503906,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " output area after new patient details have been ",
+          "bbox": [
+            249.9600067138672,
+            314.5679626464844,
+            520.4161987304688,
+            330.5399475097656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

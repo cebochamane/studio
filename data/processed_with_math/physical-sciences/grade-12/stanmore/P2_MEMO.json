@@ -1,0 +1,4553 @@
+{
+  "file": "physical-sciences\\grade-12\\stanmore\\P2_MEMO.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": " \n \n \nNATIONAL \nSENIOR CERTIFICATE \n \n \nGRADE/GRAAD 12 \n \n \nJUNE COMMON PAPER 2017 \n \nPHYSICAL SCIENCES P2/ \nFISIESE WETENSKAPPE V2 \nMEMORANDUM \n \nMARKS: \n150 \n \n \n \n \nThis memorandum consists of 19 pages./ \nHierdie memorandum bestaan uit 19 bladsye. \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "GRADE/",
+          "bbox": [
+            197.69000244140625,
+            266.0737609863281,
+            275.62554931640625,
+            288.4183654785156
+          ],
+          "font": "Arial,Bold",
+          "size": 20.040000915527344
+        },
+        {
+          "text": "PHYSICAL SCIENCES P2/ ",
+          "bbox": [
+            178.94000244140625,
+            407.57379150390625,
+            429.0010986328125,
+            429.91839599609375
+          ],
+          "font": "Arial,Bold",
+          "size": 20.040000915527344
+        },
+        {
+          "text": "This memorandum consists of 19 pages./ ",
+          "bbox": [
+            202.1300048828125,
+            742.5,
+            424.96600341796875,
+            755.8800048828125
+          ],
+          "font": "Arial",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "text": "2 \nPHYSICAL SCIENCES P2 \n(ECJUNE 2017) \nCopyright reserved \n \nPlease turn over \n \nGUIDELINES FOR MARKING/RIGLYNE VIR NASIEN \n \n \n \nThis section provides guidelines for the way in which marks will be allocated.  The broad \nprinciples must be adhered to in the marking of Physical Sciences tests and \nexaminations. \n \nHierdie afdeling verskaf riglyne vir die manier waarop punte toegeken sal word. Die breë \nbeginsels moet tydens die nasien van Fisiese Wetenskappe toetse en eksamens gevolg \nword. \n \n \n \n1.1 \nMARK ALLOCATION/PUNTETOEKENNING \n \n \n \n \n \n \n1.1.1 \nDefinitions/Definisies:  Two marks will be awarded for a correct \ndefinition.  No marks will be awarded for an incorrect or partially correct \ndefinition. Twee punte sal vir ŉ korrekte definisie toegeken word. Geen \npunte sal vir ŉ verkeerde of gedeeltelik korrekte definisie toegeken word \nnie. \n \n \n \n \n \n \n1.1.2 \nCalculations/Berekeninge: \no \nMarks will awarded for: correct formula, correct substitution, \ncorrect answer with unit. \nPunte sal toegeken word vir: korrekte formule, korrekte substitusie, \nkorrekte antwoord met eenheid. \no \nNo marks will be awarded if an incorrect or inappropriate formula is \nused, even though there may be relevant symbols and applicable \nsubstitutions. \nGeen punte sal toegeken word waar ŉ verkeerde of ontoepaslike \nformule gebruik word nie, selfs al is daar relevante simbole en \nrelevante substitusies. \n \n \n \n \n \n \n1.1.3 \nExplanations and interpretations/Verduidelikings en interpretasie:  \nAllocation of marks to questions requiring interpretation or explanation \ne.g. AS 1.4, 2.2, 2.3, 3.1, 3.2 and 3.3, will differ and may include the use \nof rubrics, checklists, memoranda, etc. In all such answers emphasis \nmust be placed on scientific concepts relating to the question. \nToekenning van punte by vrae wat interpretasie of verduideliking vereis \nbv. AS 1.4, 2.2, 2.3, 3.1, 3.2 en 3.3, sal verskil en mag die gebruik van \nrubrieke, kontrolelyste, memoranda, ens. insluit.  By al hierdie \nantwoorde moet die beklemtoning op die wetenskaplike konsepte, met \nbetrekking tot die vraag, val. \n \n \n \n1.2 \nFORMULAE AND SUBSTITUTIONS/FORMULES EN SUBSTITUSIE \n \n \n \n1.2.1 \nMathematical manipulations and change of subjects of appropriate \nformulae carry no marks, but if a candidate starts with the correct \nformula and then changes the subject of the formula incorrectly, marks \nwill be awarded for the formula and the correct substitutions. The mark \nfor the incorrect numerical answer is forfeited. \nWiskundige manipulering en verandering van die voorwerp van \ntoepaslike formules dra geen punte nie, maar as ŉ kandidaat begin met \ndie korrekte formule en dan die voorwerp van die formule verkeerd \nuitwerk, sal punte vir die formule en korrekte substitusie toegeken word. \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "GUIDELINES FOR MARKING/",
+          "bbox": [
+            61.439998626708984,
+            55.02000427246094,
+            227.3159942626953,
+            68.4000015258789
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "MARK ALLOCATION/",
+          "bbox": [
+            97.58399963378906,
+            186.0800018310547,
+            218.71197509765625,
+            199.4600067138672
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "Definitions/",
+          "bbox": [
+            147.13999938964844,
+            211.40000915527344,
+            212.50399780273438,
+            224.78001403808594
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "Calculations/",
+          "bbox": [
+            147.13999938964844,
+            291.95001220703125,
+            221.906005859375,
+            305.3299865722656
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "Explanations and interpretations/Verduidelikings en interpretasie:  ",
+          "bbox": [
+            147.13999938964844,
+            455.16998291015625,
+            529.9959716796875,
+            468.5499572753906
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "FORMULAE AND SUBSTITUTIONS/",
+          "bbox": [
+            97.58399963378906,
+            604.719970703125,
+            298.2859802246094,
+            618.0999755859375
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "(EC/JUNIE 2017) \nFISIESE WETENSKAPPE V2 \n3 \nKopiereg voorbehou  \n \nBlaai om asseblief \n \n \n1.2.2 \nWhen an error is made during substitution into a correct formula, a \nmark will be awarded for the correct formula and for the correct \nsubstitutions, but no further marks will be given. \nWanneer ŉ fout gedurende substitusie in ŉ korrekte formule begaan \nword, sal ŉ punt vir die korrekte formule en vir korrekte substitusie \ntoegeken word, maar geen verdere punte sal toegeken word nie. \n \n \n \n \n \n \n1.2.3 \nMarks are only awarded for a formula if a calculation had been \nattempted, i.e. substitutions have been made or a numerical answer \ngiven. \nPunte sal slegs toegeken word vir ŉ formule as ŉ poging aangewend \nwas om ŉ berekening te doen d.w.s. substitusie was gedoen of ŉ \nnumerieke antwoord word verskaf. \n \n \n \n \n \n \n1.2.4 \nMarks can only be allocated for substitutions when values are \nsubstituted into formulae and not when listed before a calculation starts. \nPunte kan slegs toegeken word vir substitusies wanneer waardes in \nformules ingestel is en nie vir waardes wat voor ŉ berekening gelys is \nnie. \n \n \n \n \n \n \n1.2.5 \nAll calculations, when not specified in the question, must be done to two \ndecimal places. \nAlle berekenings, wanneer nie in die vraag gespesifiseer word nie, moet \ntot twee desimale plekke gedoen word. \n \n \n \n \n1.3 \nUNITS/EENHEDE \n \n \n \n1.3.1 \nCandidates will only be penalised once for the repeated use of an \nincorrect unit within a question or sub-question. \nŉ Kandidaat sal slegs een keer gepenaliseer word vir die herhaaldelike \ngebruik van ŉ verkeerde eenheid in ŉ vraag of subvraag. \n \n \n \n \n \n \n1.3.2 \nUnits are only required in the final answer to a calculation. \nEenhede word slegs in die finale antwoord tot ŉ vraag verlang. \n \n \n \n \n \n \n1.3.3 \nMarks are only awarded for an answer, and not for a unit per se. \nCandidates will therefore forfeit the mark allocated for the answer in \neach of the following situations: \n correct answer + wrong unit \n wrong answer + correct unit \n correct answer + no unit. \nPunte word slegs vir ŉ antwoord en vir ŉ eenheid per se toegeken nie. \nKandidate sal derhalwe die punt vir die antwoord in die volgende gevalle \nverbeur: \n korrekte antwoord + verkeerde eenheid \n verkeerde antwoord + korrekte eenheid \n korrekte antwoord + geen eenheid \n \n \n \n \n \n \n1.3.4 \nSI units must be used except in certain cases, e.g. V.m-1 instead of N.C-\n1, and cm.s-1 or km.h-1 instead of m.s-1 where the question warrants this. \n(This instruction only applies to Paper 1). \nSI-eenhede moet gebruik word behalwe in sekere gevalle, bv. V.m-1 \ninplaas van of N.C-1, en cm.s-1 of km.h-1 inplaas van m.s-1 waar die vraag \ndit verlang. (Hierdie instruksie geld slegs by Vraestel 1). \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "(EC/JUNIE 2017)",
+          "bbox": [
+            56.63999938964844,
+            30.163803100585938,
+            118.96656799316406,
+            39.12840270996094
+          ],
+          "font": "Arial,Bold",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "UNITS/",
+          "bbox": [
+            97.58399963378906,
+            366.7099914550781,
+            136.9080047607422,
+            380.0899658203125
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "within a question or sub-question. ",
+          "bbox": [
+            219.1699981689453,
+            399.95001220703125,
+            417.885986328125,
+            413.3299865722656
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": " correct answer + wrong unit ",
+          "bbox": [
+            170.66000366210938,
+            522.72998046875,
+            334.3659973144531,
+            536.1099853515625
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " wrong answer + correct unit ",
+          "bbox": [
+            170.66000366210938,
+            537.3699951171875,
+            334.2460021972656,
+            550.75
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " correct answer + no unit. ",
+          "bbox": [
+            170.66000366210938,
+            552.010009765625,
+            318.2860107421875,
+            565.3900146484375
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "korrekte antwoord + verkeerde eenheid ",
+          "bbox": [
+            183.13999938964844,
+            607.8399658203125,
+            395.6860046386719,
+            621.1959228515625
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "verkeerde antwoord + korrekte eenheid ",
+          "bbox": [
+            183.13999938964844,
+            622.47998046875,
+            395.6860046386719,
+            635.8359375
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "korrekte antwoord + geen eenheid",
+          "bbox": [
+            183.13999938964844,
+            637.1199951171875,
+            365.5760498046875,
+            650.4759521484375
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            438.30999755859375,
+            656.3037719726562,
+            445.45025634765625,
+            665.2683715820312
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-",
+          "bbox": [
+            523.5399780273438,
+            656.3037719726562,
+            526.21728515625,
+            665.2683715820312
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            205.97000122070312,
+            670.1038208007812,
+            213.0802459716797,
+            679.0684204101562
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            255.2899932861328,
+            670.1038208007812,
+            262.4002380371094,
+            679.0684204101562
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            339.42999267578125,
+            670.1038208007812,
+            346.5402526855469,
+            679.0684204101562
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "SI-eenhede moet gebruik word behalwe in sekere gevalle, bv. V",
+          "bbox": [
+            147.13999938964844,
+            697.9599609375,
+            486.52398681640625,
+            711.31591796875
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            498.94000244140625,
+            698.0637817382812,
+            506.05023193359375,
+            707.0122680664062
+          ],
+          "font": "Arial,Italic",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            244.25,
+            711.8638305664062,
+            251.36024475097656,
+            720.8123168945312
+          ],
+          "font": "Arial,Italic",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            298.7300109863281,
+            711.8638305664062,
+            305.8402404785156,
+            720.8123168945312
+          ],
+          "font": "Arial,Italic",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            347.4700012207031,
+            711.8638305664062,
+            354.5802307128906,
+            720.8123168945312
+          ],
+          "font": "Arial,Italic",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            440.1400146484375,
+            711.8638305664062,
+            447.250244140625,
+            720.8123168945312
+          ],
+          "font": "Arial,Italic",
+          "size": 8.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "4 \nPHYSICAL SCIENCES P2 \n(ECJUNE 2017) \nCopyright reserved \n \nPlease turn over \n \n1.4 \nPOSTIVE MARKING/POSITIEWE NASIEN \n \n \n \nPositive marking regarding calculations will be followed in the following cases: \nPositiewe nasien met betrekking tot berekeninge sal in die volgende gevalle geld: \n \n \n \n \n1.4.1 \nSub-question to sub-question: When a certain variable is calculated in \none sub-question (e.g. 3.1) and needs to be substituted in another (3.2 or \n3.3), e.g. if the answer for 3.1 is incorrect and is substituted correctly in \n3.2 or 3.3, full marks are to be awarded for the subsequent sub-\nquestions. \nSubvraag na subvraag: Wanneer ŉ sekere veranderlike in een subvraag \n(bv. 3.1) bereken word en dan in ŉ ander vervang moet word (3.2 of 3.3), \nbv. Indien die antwoord vir 3.1 verkeerd is en word korrek in 3.2 of 3.3 \nvervang, word volpunte aan die daaropvolgende subvraag toegeken. \n \n \n \n \n \n \n1.4.2 \nA multi-step question in a sub-question: If the candidate has to \ncalculate, for example, current in the first step and gets it wrong due to a \nsubstitution error, the mark for the substitution and the final answer will be \nforfeited. \nŉ Vraag met veelvuldige stappe in ŉ subvraag: Indien ŉ kandidaat \nbyvoorbeeld, die aantal mol verkeerd bereken in ŉ eerste stap as gevolg \nvan ŉ substitusiefout, verloor die kandidaat die punt vir die substitusie \nsowel as die finale antwoord. \n \n \n \n \n \n \n1.4.3 \nIf a final answer to a calculation is correct, full marks will not automatically \nbe awarded. Markers will always ensure that the correct/ appropriate \nformula is used and that workings, including substitutions, are correct. \nIndien ŉ finale antwoord tot ŉ berekening korrek is, sal volpunte nie \noutomaties toegeken word nie.  Nasieners sal altyd verseker dat die \nkorrekte toepaslike formule gebruik word en dat bewerkings, insluitende \nsubstitusies korrek is. \n \n \n \n \n \n \n1.4.4 \nQuestions where a series of calculations have to be made (e.g. a circuit \ndiagram question) do not necessarily always have to follow the same \norder. FULL MARKS will be awarded provided it is a valid solution to the \nproblem. However, any calculation that will not bring the candidate closer \nto the answer than the original data, will not count any marks. \nVrae waar ŉ reeks berekeninge gedoen moet word (bv. ŉ stroombaan \ndiagram vraag) hoef nie noodwendig altyd dieselfde orde te volg nie. \nVOLPUNTE sal toegeken word mits dit ŉ geldige oplossing tot die \nprobleem is.  Maar, enige berekening wat nie die kandidaat nader aan die \nantwoord bring as die oorspronklike data, sal geen punte tel nie.  \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "POSTIVE MARKING/",
+          "bbox": [
+            97.58399963378906,
+            55.02000427246094,
+            213.407958984375,
+            68.4000015258789
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "Sub-question to sub-question",
+          "bbox": [
+            140.05999755859375,
+            119.35997009277344,
+            310.15399169921875,
+            132.73997497558594
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "one sub-question (e.g. 3.1) and needs to be substituted in another (3.2 or ",
+          "bbox": [
+            140.05999755859375,
+            133.1599578857422,
+            532.1959838867188,
+            146.5399627685547
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " are to be awarded for the subsequent sub-",
+          "bbox": [
+            254.2100067138672,
+            160.75999450683594,
+            483.7359924316406,
+            174.13999938964844
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "A multi-step question in a sub-question",
+          "bbox": [
+            140.05999755859375,
+            257.3900146484375,
+            365.4939880371094,
+            270.7699890136719
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "be awarded. Markers will always ensure that the correct/ appropriate ",
+          "bbox": [
+            140.05999755859375,
+            393.1099853515625,
+            506.6480712890625,
+            406.4899597167969
+          ],
+          "font": "Arial",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "(EC/JUNIE 2017) \nFISIESE WETENSKAPPE V2 \n5 \nKopiereg voorbehou  \n \nBlaai om asseblief \n \n \n1.4.5 \nIf one answer or calculation is required, but two given by the \ncandidate, only the first one will be marked, irrespective of which one \nis correct. If two answers are required, only the first two will be \nmarked, etc. \nIndien een antwoord of berekening verlang word, maar twee word deur \ndie kandidaat gegee, sal slegs die eerste een nagesien word, ongeag \nwatter een korrek is.  Indien twee antwoorde verlang word, sal slegs \ndie eerste twee nagesien word, ens.  \n \n \n \n \n \n \n1.4.6 \nNormally, if based on a conceptual mistake, an incorrect answer \ncannot be correctly motivated.  If the candidate is therefore required to \nmotivate in question 3.2 the answer given to question 3.1, and 3.1 is \nincorrect, no marks can be awarded for question 3.2.  However, if the \nanswer for e.g. 3.1 is based on a calculation, the motivation for the \nincorrect answer for 3.2 could be considered. \nNormaalweg, as dit gebaseer is op ŉ voorstellingsfout, kan ŉ \nverkeerde antwoord nie korrek gemotiveer word nie.  As die kandidaat \nderhalwe gevra word met ŉ vraag in 3.2 om die antwoord in vraag 3.1 \nte motiveer, en 3.1 is verkeerd, sal geen punte vir vraag 3.2 toegeken \nword nie.  Maar, as die antwoord in bv. 3.1 gebaseer is op ŉ \nberekening, kan die motivering vir die verkeerde antwoord oorweeg \nword. \n \n \n \n \n \n \n1.4.7 \nIf instructions regarding method of answering are not followed, e.g. the \ncandidate does a calculation when the instruction was to solve by \nconstruction and measurement, a candidate may forfeit all the \nmarks for the specific question. \nIndien instruksies aangaande metode van beantwoording nie gevolg \nword nie, bv. die kandidaat doen ŉ berekening wanneer die instruksie \nlos op deur konstruksie en meting was, mag die kandidaat al die \npunte vir die spesifieke vraag verbeur. \n \n \n \n \n \n \n1.4.8 \nFor an error of principle, no marks are awarded (Rule 1) e.g. If the \npotential difference is 200 V and resistance is 25 Ω, calculate the \ncurrent. \nVir ŉ foutdraendebeginsel, sal geen punte toegeken word nie (Reël \n1) bv. As die potensiaalverskil 200 V en die weerstand 25 Ω is, \nbereken die stroom. \n \n \n \n \n \n \n \nCORRECT \nKORREK \nANSWER (1) \nANTW.  (1) \nPOSSIBLE \nMOONTLIK \nANSWER (2) \nANTW. (2) \nPOSSIBLE \nMOONTLIK \n \n \n \nI = V\nR  \n  = 200\n25  \n  = 8A  \nR = V\nI   \n   = 200\n25  𝒙 \n   = 8A 𝒙  \nR = V\nI  𝒙 \n    = 200\n25  \n    = 8A \nR = V\nI   \nI = R\nV  𝒙 \n  = 25\n200 \n = 0,125 A 𝒙 \nI = V\nR   \n  = 8A  \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "(EC/JUNIE 2017)",
+          "bbox": [
+            56.63999938964844,
+            30.163803100585938,
+            118.96656799316406,
+            39.12840270996094
+          ],
+          "font": "Arial,Bold",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "I=",
+          "bbox": [
+            140.05999755859375,
+            616.2999267578125,
+            156.2239990234375,
+            630.3639526367188
+          ],
+          "font": "Cambria Math",
+          "size": 12.0
+        },
+        {
+          "text": "  =",
+          "bbox": [
+            140.05999755859375,
+            643.2999267578125,
+            154.3040008544922,
+            657.3639526367188
+          ],
+          "font": "Cambria Math",
+          "size": 12.0
+        },
+        {
+          "text": "  =8A ",
+          "bbox": [
+            140.05999755859375,
+            662.8599853515625,
+            174.3800048828125,
+            676.9240112304688
+          ],
+          "font": "Cambria Math",
+          "size": 12.0
+        },
+        {
+          "text": "R=",
+          "bbox": [
+            223.25,
+            616.2999267578125,
+            243.01400756835938,
+            630.3639526367188
+          ],
+          "font": "Cambria Math",
+          "size": 12.0
+        },
+        {
+          "text": "   =",
+          "bbox": [
+            223.25,
+            643.2999267578125,
+            240.13400268554688,
+            657.3639526367188
+          ],
+          "font": "Cambria Math",
+          "size": 12.0
+        },
+        {
+          "text": "   =8A 𝒙",
+          "bbox": [
+            223.25,
+            662.8599853515625,
+            267.1340026855469,
+            676.9240112304688
+          ],
+          "font": "Cambria Math",
+          "size": 12.0
+        },
+        {
+          "text": "R=",
+          "bbox": [
+            299.45001220703125,
+            616.2999267578125,
+            319.2139892578125,
+            630.3639526367188
+          ],
+          "font": "Cambria Math",
+          "size": 12.0
+        },
+        {
+          "text": "    =",
+          "bbox": [
+            299.45001220703125,
+            643.2999267578125,
+            318.9739990234375,
+            657.3639526367188
+          ],
+          "font": "Cambria Math",
+          "size": 12.0
+        },
+        {
+          "text": "    =8A",
+          "bbox": [
+            299.45001220703125,
+            662.8599853515625,
+            336.4660339355469,
+            676.9240112304688
+          ],
+          "font": "Cambria Math",
+          "size": 12.0
+        },
+        {
+          "text": "R=",
+          "bbox": [
+            375.54998779296875,
+            616.2999267578125,
+            395.3139953613281,
+            630.3639526367188
+          ],
+          "font": "Cambria Math",
+          "size": 12.0
+        },
+        {
+          "text": "I=",
+          "bbox": [
+            375.54998779296875,
+            643.179931640625,
+            391.7139892578125,
+            657.2439575195312
+          ],
+          "font": "Cambria Math",
+          "size": 12.0
+        },
+        {
+          "text": "  =",
+          "bbox": [
+            375.54998779296875,
+            670.5399780273438,
+            389.7939758300781,
+            684.60400390625
+          ],
+          "font": "Cambria Math",
+          "size": 12.0
+        },
+        {
+          "text": " =0,125 A 𝒙",
+          "bbox": [
+            375.54998779296875,
+            690.219970703125,
+            439.2340087890625,
+            704.2839965820312
+          ],
+          "font": "Cambria Math",
+          "size": 12.0
+        },
+        {
+          "text": "I=",
+          "bbox": [
+            451.6600036621094,
+            616.2999267578125,
+            467.823974609375,
+            630.3639526367188
+          ],
+          "font": "Cambria Math",
+          "size": 12.0
+        },
+        {
+          "text": "=8A",
+          "bbox": [
+            458.3800048828125,
+            635.8599853515625,
+            484.6960144042969,
+            649.9240112304688
+          ],
+          "font": "Cambria Math",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "6 \nPHYSICAL SCIENCES P2 \n(ECJUNE 2017) \nCopyright reserved \n \nPlease turn over \n \n1.5 \nGENERAL PRINCIPLES OF MARKING IN CHEMISTRY/ \nALGEMENE BEGINSELS VAN NASIEN BY CHEMIE \n \n \n \n \n \nThe following are a number of guidelines that specifically apply to Paper 2. \nDie volgende is ŉ aantal riglyne wat spesifiek op Vraestel 2 van toepassing is. \n \n \n \n \n \n1.5.1 \nWhen a chemical FORMULA is asked, and the NAME is given as \nanswer, only one of the two marks will be awarded. The same rule \napplies when the NAME is asked and the FORMULA is given. \nWanneer ŉ chemiese FORMULE gevra word en die NAAM word as \nantwoord gegee, sal slegs een van die twee punte toegeken word. \nDieselfde reël geld wanneer die NAAM gevra word en die FORMULE \ngegee word. \n \n \n \n \n \n \n1.5.2 \nWhen redox half-reactions are to be written, the correct arrow should \nbe used.  If the equation \nH2S → S + 2H+ + 2e- (2/2) \n \nis the correct answer, the following marks will be given: \nWanneer redokshalfreaksies geskryf moet word, moet die korrekte \npyltjie gebruik word.  Indien die bostaande vergelyking die korrekte \nantwoord is, sal die volgende punte toegeken word: \n \nH2S ⇋ S + 2H+ + 2e- (1/2) \nH2S ← S + 2H+ + 2e- (0/2) \nS + 2H+ + 2e- ← H2S (2/2) \nS + 2H+ + 2e- ⇋ H2S (0/2) \n \n \n \n \n \n \n1.5.3 \nWhen candidates are required to give an explanation involving the \nrelative strength of oxidising and reducing agents, the following is \nunacceptable: \n \nStating the position of a substance on Table 4 only (e.g. Cu is \nabove Mg). \n \nUsing relative reactivity only (e.g. Mg is more reactive than Cu). \n \nThe correct answer would for instance be: Mg is a stronger \nreducing agent than Cu, and therefore Mg will be able to reduce \nCu2+ ions to Cu.  The answer can also be given in terms of the \nrelative strength as electron acceptors and donors. \n \nWanneer kandidate ŉ verduideliking moet gee oor die relatiewe \nsterkte van oksideer- en reduseermiddels, is die volgende \nonaanvaarbaar. \n \nMeld slegs die posisie van ŉ stof op tabel 4 (bv. Cu is bo Mg). \n \nGebruik slegs relatiewe reaktiwiteit (bv. Mg is meer reaktief as \nCu). \n \nDie korrekte antwoord sal byvoorbeeld wees: Mg is ŉ sterker \nreduseermiddel as Cu en derhalwe sal Mg in staat wees om \nCu2+-ione na Cu te reduseer.  Die antwoord kan ook in terme van \ndie relatiewe sterkte van elektronakseptors of donors gegee \nword. \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "GENERAL PRINCIPLES OF MARKING IN CHEMISTRY/ ",
+          "bbox": [
+            97.58399963378906,
+            55.02000427246094,
+            408.2860107421875,
+            68.4000015258789
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "When redox half-reactions are to be written, the correct arrow should ",
+          "bbox": [
+            147.13999938964844,
+            241.3099822998047,
+            515.0540771484375,
+            254.6899871826172
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " S + 2H",
+          "bbox": [
+            181.6999969482422,
+            269.27001953125,
+            222.13998413085938,
+            282.6499938964844
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            222.1699981689453,
+            268.8937683105469,
+            226.8653564453125,
+            277.8583679199219
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " + 2e",
+          "bbox": [
+            226.85000610351562,
+            269.27001953125,
+            253.7899932861328,
+            282.6499938964844
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            253.85000610351562,
+            268.8937683105469,
+            258.72509765625,
+            277.8583679199219
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "/",
+          "bbox": [
+            267.04998779296875,
+            269.27001953125,
+            270.385986328125,
+            282.6499938964844
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " S + 2H",
+          "bbox": [
+            181.6999969482422,
+            361.54998779296875,
+            222.13998413085938,
+            374.9299621582031
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "+ ",
+          "bbox": [
+            222.1699981689453,
+            361.17376708984375,
+            228.96548461914062,
+            370.13836669921875
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "+ 2e",
+          "bbox": [
+            229.00999450683594,
+            361.54998779296875,
+            252.70997619628906,
+            374.9299621582031
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            252.77000427246094,
+            361.17376708984375,
+            257.6451110839844,
+            370.13836669921875
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "/",
+          "bbox": [
+            266.0899963378906,
+            361.54998779296875,
+            269.4259948730469,
+            374.9299621582031
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " S + 2H",
+          "bbox": [
+            181.6999969482422,
+            375.5899963378906,
+            222.13998413085938,
+            388.969970703125
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "+ ",
+          "bbox": [
+            222.1699981689453,
+            375.2137756347656,
+            228.96548461914062,
+            384.1783752441406
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "+ 2e",
+          "bbox": [
+            229.00999450683594,
+            375.5899963378906,
+            252.70997619628906,
+            388.969970703125
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            252.77000427246094,
+            375.2137756347656,
+            257.6451110839844,
+            384.1783752441406
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "/",
+          "bbox": [
+            266.0899963378906,
+            375.5899963378906,
+            269.4259948730469,
+            388.969970703125
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "S + 2H",
+          "bbox": [
+            147.13999938964844,
+            389.6300048828125,
+            184.21998596191406,
+            403.0099792480469
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "+ ",
+          "bbox": [
+            184.22000122070312,
+            389.2537536621094,
+            191.1350860595703,
+            398.2183532714844
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "+ 2e",
+          "bbox": [
+            191.2100067138672,
+            389.6300048828125,
+            214.80198669433594,
+            403.0099792480469
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            214.85000610351562,
+            389.2537536621094,
+            217.52732849121094,
+            398.2183532714844
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "/",
+          "bbox": [
+            267.04998779296875,
+            389.6300048828125,
+            270.385986328125,
+            403.0099792480469
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "S + 2H",
+          "bbox": [
+            147.13999938964844,
+            403.80999755859375,
+            184.21998596191406,
+            417.1899719238281
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "+ ",
+          "bbox": [
+            184.22000122070312,
+            403.41375732421875,
+            191.1350860595703,
+            412.37835693359375
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "+ 2e",
+          "bbox": [
+            191.2100067138672,
+            403.80999755859375,
+            214.80198669433594,
+            417.1899719238281
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            214.85000610351562,
+            403.41375732421875,
+            217.52732849121094,
+            412.37835693359375
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "/",
+          "bbox": [
+            267.04998779296875,
+            403.80999755859375,
+            270.385986328125,
+            417.1899719238281
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "2+",
+          "bbox": [
+            185.17999267578125,
+            541.4337768554688,
+            194.3153839111328,
+            550.3983764648438
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "sterkte van oksideer- en reduseermiddels, is die volgende ",
+          "bbox": [
+            147.13999938964844,
+            596.9199829101562,
+            457.298095703125,
+            610.2759399414062
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "2+",
+          "bbox": [
+            185.17999267578125,
+            696.0238037109375,
+            194.3153839111328,
+            704.9722900390625
+          ],
+          "font": "Arial,Italic",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-ione na Cu te reduseer.  Die antwoord kan ook in terme van ",
+          "bbox": [
+            194.3300018310547,
+            695.9199829101562,
+            519.0380249023438,
+            709.2759399414062
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "(EC/JUNIE 2017) \nFISIESE WETENSKAPPE V2 \n7 \nKopiereg voorbehou  \n \nBlaai om asseblief \n \n \n1.5.4 \nOne mark will be forfeited when the charge of an ion is omitted per \nequation. \nEen punt sal verbeur word wanneer die lading van ŉ ioon per \nvergelyking weggelaat is. \n \n \n \n \n \n \n1.5.5 \nThe error carrying principle does not apply to chemical equations or \nhalf-reactions. For example, if a learner writes the wrong \noxidation/reduction half-reaction in the sub-question and carries the \nanswer to another sub-question (balancing of equations or \ncalculations of Eθcell) then the learner is not credited for this \nsubstitution. \nDie foutdraendebeginsel geld nie vir chemiese vergelykings of \nhalfreaksies nie.  Byvoorbeeld, indien ŉ leerder die verkeerde \noksidasie/reduksie-halfreaksie vir die subvraag skryf en die antwoord \nna ŉ ander subvraag dra (balansering van vergelyking of E𝜃sel) dan \nword die leerder nie vir die substitusie gekrediteer nie. \n \n \n \n \n \n \n1.5.6 \nWhen a calculation of the cell potential of a galvanic cell is expected, \nmarks will only be awarded for the formula if one of the formulae \nindicated on the data sheet (Table 2) is used. The use of any other \nformula using abbreviations etc. will carry no marks. \nWanneer ŉ berekening van die selpotensiaal van ŉ galvaniese sel \nverlang word, sal punte slegs vir die formule toegeken word as een \nvan die formules op die gegewensblad (Tabel 2) gebruik word.  Die \ngebruik van enige ander formule, die gebruik van afkortings, ens. Sal \ngeen punte dra nie. \n \n \n \n \n \n \n1.5.7 \nIn the structural formula of an organic molecule all hydrogen atoms \nmust be shown.  Marks will be deducted if hydrogen atoms are \nomitted. \nIn die struktuurformules van ŉ organiese molekuul moet alle \nwaterstofatome getoon word.  Punte sal afgetrek word vir die \nweglating van waterstofatome. \n \n \n \n \n \n \n1.5.8 \nWhen a structural formula is asked, marks will be deducted if the \ncandidate writes the condensed formula. \nWanneer ŉ struktuurformule gevra word, sal punte afgetrek word \nindien die leerder die gekondenseerde formule skryf. \n \n \n \n \n \n \n1.5.9 \nWhen an IUPAC name is asked, and the candidate omits the hyphen \n(e.g. instead of 1-pentene the candidate writes 1 pentene), marks will \nbe forfeited. \nWanneer die IUPAC naam gevra word en die koppelteken(s) in die \nnaam word uitgelaat (bv. In plaas van pent-1-een of 1-penteen skryf \nŉ kandidaat pent 1 een of 1 penteen), sal punte verbeur word. \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "(EC/JUNIE 2017)",
+          "bbox": [
+            56.63999938964844,
+            30.163803100585938,
+            118.96656799316406,
+            39.12840270996094
+          ],
+          "font": "Arial,Bold",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "half-reactions. For example, if a learner writes the wrong ",
+          "bbox": [
+            147.13999938964844,
+            134.35997009277344,
+            449.7799987792969,
+            147.73997497558594
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "oxidation/reduction half-reaction in the sub-question and carries the ",
+          "bbox": [
+            147.13999938964844,
+            148.1599578857422,
+            508.1380615234375,
+            161.5399627685547
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "answer to another sub-question (balancing of equations or ",
+          "bbox": [
+            147.13999938964844,
+            161.9600067138672,
+            459.998046875,
+            175.3400115966797
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "oksidasie/reduksie-halfreaksie vir die subvraag skryf en die antwoord ",
+          "bbox": [
+            147.13999938964844,
+            231.0800018310547,
+            516.6820678710938,
+            244.43600463867188
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "(e.g. instead of 1-pentene the candidate writes 1 pentene), marks will ",
+          "bbox": [
+            147.13999938964844,
+            594.8800048828125,
+            516.998046875,
+            608.260009765625
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "naam word uitgelaat (bv. In plaas van pent-1-een of 1-penteen skryf ",
+          "bbox": [
+            147.13999938964844,
+            636.1600341796875,
+            510.8800048828125,
+            649.5159912109375
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "8 \nPHYSICAL SCIENCES P2 \n(ECJUNE 2017) \nCopyright reserved \n \nPlease turn over \n \nQUESTION/VRAAG 1 \n \n \n \n1.1 \nC  \n \n \n \n \n1.2 \nA  \n \n \n \n \n1.3 \nC  \n \n \n \n \n1.4 \nB  \n \n \n \n \n1.5 \nA  \n \n \n \n \n1.6 \nD  \n \n \n \n \n1.7 \nA  \n \n \n \n \n1.8 \nC  \n \n \n \n \n1.9 \nA  \n \n \n \n \n1.10 \nB   \n \n                                                                       (10 x 2) \n[20] \n \n \nQUESTION/VRAAG 2 \n \n \n \n2.1 \n2.1.1 \nG  \n(1) \n \n  \n \n \n2.1.2 \nF  \n(1) \n \n \n \n \n2.2 \n2.2.1 \nCnH2n+2  \n(1) \n \n \n \n \n \n2.2.2 \nCarboxylic group /Karboksiel-groep \n(1) \n \n \n \n \n \n2.2.3 \nCH2  \n(1) \n \n \n \n \n2.3 \n2.3.1 \n4-bromo-3-methylheptane \n4-broom-3-metielheptaan \n \n \n \n \n \n \n \nMarking criteria/ Nasienriglyne: \n \nStem i.e. heptane./Stam d.i heptaan.  \n \nBromo and methyl/Broom en metiel  \n \nSubstituents correctly numbered, hyphens, commas and sequence \ncorrectly used.  \nSubstituente korrek genommer, koppeltekens en kommas korrek gebruik. \n(3) \n \n \n \n \n \n2.3.2 \npentan-3-one /pentan-3-oon \n \n \n \nAccept/Aanvaar:3-pentanone/3-pentanoon \n \n \n \nIF/INDIEN: \npentanone / pentanoon       (1/2) \n \n \n(2) \n \n \n \n \n \n2.3.3 \nmethyl  methanoate  / metiel metanoaat \n(2) \n \n \n",
+      "math_regions": [
+        {
+          "text": "QUESTION/",
+          "bbox": [
+            62.040000915527344,
+            55.02000427246094,
+            128.10000610351562,
+            68.4000015258789
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "QUESTION/",
+          "bbox": [
+            62.040000915527344,
+            358.54998779296875,
+            128.10000610351562,
+            371.9299621582031
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "2n+2 ",
+          "bbox": [
+            162.97999572753906,
+            447.4737548828125,
+            183.20864868164062,
+            456.4383544921875
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "/",
+          "bbox": [
+            244.00999450683594,
+            471.7300109863281,
+            247.3459930419922,
+            485.1099853515625
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Karboksiel-groep",
+          "bbox": [
+            247.25,
+            471.7300109863281,
+            338.01800537109375,
+            485.08599853515625
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "4-bromo-3-methylheptane ",
+          "bbox": [
+            141.25999450683594,
+            528.25,
+            282.7460021972656,
+            541.6300048828125
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "4-broom-3-metielheptaan",
+          "bbox": [
+            141.25999450683594,
+            541.9299926757812,
+            276.0619812011719,
+            555.2859497070312
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "/ ",
+          "bbox": [
+            215.69000244140625,
+            570.4461669921875,
+            221.2188720703125,
+            581.5515747070312
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Stem i.e. heptane./",
+          "bbox": [
+            159.25999450683594,
+            582.9262084960938,
+            243.09332275390625,
+            594.0316162109375
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Bromo and methyl/",
+          "bbox": [
+            159.25999450683594,
+            595.5261840820312,
+            243.00369262695312,
+            606.631591796875
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "pentan-3-one ",
+          "bbox": [
+            141.25999450683594,
+            658.5999755859375,
+            216.12197875976562,
+            671.97998046875
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            234.52999877929688,
+            658.5999755859375,
+            237.86599731445312,
+            671.97998046875
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "pentan-3-oon",
+          "bbox": [
+            237.77000427246094,
+            658.5999755859375,
+            309.1100158691406,
+            671.9559326171875
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "Accept/",
+          "bbox": [
+            141.25999450683594,
+            672.8800048828125,
+            184.39996337890625,
+            686.260009765625
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "3-pentanone/",
+          "bbox": [
+            235.97000122070312,
+            672.8800048828125,
+            306.68603515625,
+            686.260009765625
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "3-pentanoon ",
+          "bbox": [
+            306.7699890136719,
+            672.8800048828125,
+            377.44598388671875,
+            686.2359619140625
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "IF/INDIEN: ",
+          "bbox": [
+            141.25999450683594,
+            693.086181640625,
+            192.8988800048828,
+            704.1915893554688
+          ],
+          "font": "Arial,Bold",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "pentanone / pentanoon       (1/2) ",
+          "bbox": [
+            141.25999450683594,
+            704.7261962890625,
+            286.85888671875,
+            715.8316040039062
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/ ",
+          "bbox": [
+            271.8500061035156,
+            736.1400146484375,
+            278.5459899902344,
+            749.52001953125
+          ],
+          "font": "Arial",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "(EC/JUNIE 2017) \nFISIESE WETENSKAPPE V2 \n9 \nKopiereg voorbehou  \n \nBlaai om asseblief \n \n2.4 \n \n \n \n \n \n \n \n \n \n \n(2) \n \n \n \n2.5 \n2.5.1 \nSulphuric acid/H2SO4  \nSwawelsuur/ H2SO4 \n(1) \n \n \n \n \n \n2.5.2 \n \n                                                      \n \n \n \n  \n \n(2) \n \n \n \n \n \n2.5.3 \nFlammable/Volatile  \nVlambaar/Vlugtig \n(1) \n \n \n                                                       \n                                                          H \n                                                             \n                  H                                  C     H  \n                                                         \n                           H                       H \nMarking criteria/ Nasienriglyne: \nWhole structure correct/Hele struktuur korrek.      (2/2) \nFunctional group correct/Funksionele groep korrek (1/2) \nNotes/Aantekeninge: \nCondensed structural formula or semi structural formule/              \nGekondenseerde formule of semi-struktuurformule (1/2) \n  H              O \n                   ǁ    \n C     O       C    \n                       H                   H \n \n              H    C     H    H     C     H \n          H                                         H       \n \nH        C        C                  C         C         H \n \n \n          H         H                  H         H \n \nMarking criteria/ Nasienriglyne: \nWhole structure correct/Hele struktuur korrek.  (2/2) \nTWO methyl groups/TWEE metiel-groepe          (1/2) \n",
+      "math_regions": [
+        {
+          "text": "(EC/JUNIE 2017)",
+          "bbox": [
+            56.63999938964844,
+            30.163803100585938,
+            118.96656799316406,
+            39.12840270996094
+          ],
+          "font": "Arial,Bold",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "Sulphuric acid/H",
+          "bbox": [
+            149.77999877929688,
+            268.90997314453125,
+            237.22396850585938,
+            282.2899475097656
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Swawelsuur/ H",
+          "bbox": [
+            149.77999877929688,
+            282.59002685546875,
+            229.9039764404297,
+            295.9460144042969
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "Flammable/Volatile ",
+          "bbox": [
+            149.77999877929688,
+            529.8099975585938,
+            255.13999938964844,
+            543.1900024414062
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Vlambaar/Vlugtig ",
+          "bbox": [
+            149.77999877929688,
+            543.489990234375,
+            244.58599853515625,
+            556.845947265625
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "Marking criteria/ Nasienriglyne:",
+          "bbox": [
+            163.22000122070312,
+            429.89617919921875,
+            312.0224609375,
+            441.0015869140625
+          ],
+          "font": "Arial,Bold",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Whole structure correct/",
+          "bbox": [
+            163.22000122070312,
+            441.41619873046875,
+            269.2342529296875,
+            452.5216064453125
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": ".      (2/2) ",
+          "bbox": [
+            362.2300109863281,
+            441.41619873046875,
+            405.0788879394531,
+            452.5216064453125
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Functional group correct/Funksionele groep korrek (1/2) ",
+          "bbox": [
+            163.22000122070312,
+            453.0561828613281,
+            412.8788757324219,
+            464.1615905761719
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Notes/Aantekeninge:",
+          "bbox": [
+            163.22000122070312,
+            464.4561767578125,
+            262.46142578125,
+            475.56158447265625
+          ],
+          "font": "Arial,Bold",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Condensed structural formula or semi structural formule/                                                    ",
+          "bbox": [
+            163.22000122070312,
+            476.09619140625,
+            556.8890991210938,
+            487.20159912109375
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Gekondenseerde formule of semi-struktuurformule",
+          "bbox": [
+            163.22000122070312,
+            487.3761901855469,
+            386.5401306152344,
+            498.461669921875
+          ],
+          "font": "Arial,Italic",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " (1/2) ",
+          "bbox": [
+            386.5899963378906,
+            487.3761901855469,
+            412.8788757324219,
+            498.4815979003906
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Marking criteria/ Nasienriglyne:",
+          "bbox": [
+            116.9000015258789,
+            209.64617919921875,
+            265.70233154296875,
+            220.75157165527344
+          ],
+          "font": "Arial,Bold",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Whole structure correct/",
+          "bbox": [
+            116.9000015258789,
+            221.16619873046875,
+            222.9142303466797,
+            232.27159118652344
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": ".  (2/2) ",
+          "bbox": [
+            315.9100036621094,
+            221.16619873046875,
+            347.598876953125,
+            232.27159118652344
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "TWO methyl groups/TWEE metiel-groepe          (1/2) ",
+          "bbox": [
+            116.9000015258789,
+            232.80621337890625,
+            352.6388854980469,
+            243.91160583496094
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "10 \nPHYSICAL SCIENCES P2 \n(ECJUNE 2017) \nCopyright reserved \n \nPlease turn over \n \n2.6 \n \n        \n \n \n \n                                                                       \n \n \n \n \n \n \n \n \n \n \n \nMarking criteria/ Nasienriglyne: \nWhole structure correct/Hele struktuur korrek. \nFunctional group correct/Funksionele groep korrek      (2/2) \nNotes/Aantekeninge: \nCondensed structural formula or semi structural formule/                        \nGekondenseerde formule of semi-struktuurformule       (1/2) \n \n \n \n \n \n2-methyl propan-2-ol \n2-metiel propan-2-ol \n \nAccept/Aanvaar: 2-methyl-2-propanol/2-metiel-2-propanol \n \n \nMarking criteria/ Nasienriglyne \n2-methyl/2-metiel \nPropan-2-ol \n \n \n(2) \n \n \n \n2.7 \nCO2,  H2O  \n(2) \n \n[24] \n \n \nQUESTION/VRAAG 3 \n \n \n \n3.1 \nThe temperature at which the vapour pressure equals the atmospheric \n(external) pressure.  \nDie temperatuur waar die dampdruk gelyk aan die atmosferiese \n(eksterne) druk is.                                                                    (2 or/of 0) \n(2) \n \n \n \n \n3.2.1 \nChain length/surface area/molecular size(mass)/number of C  \natoms.  \nKettinglengte/oppervlaks area/molekulêre grootte (massa)/ \naantal C atome. \n(1) \n \n \n \n \n \n3.2.2 \nThermometer /Termometer \n(1) \n \n \n                      H  \n                     l \n         H   H   C     H   H  \n                                   \n   H    C                     C    H   \n         \n         H          H          H   \n                                   \n   C          \n                \n   O    H \n",
+      "math_regions": [
+        {
+          "text": "Marking criteria/ Nasienriglyne:",
+          "bbox": [
+            101.30000305175781,
+            220.566162109375,
+            250.1023406982422,
+            231.6715545654297
+          ],
+          "font": "Arial,Bold",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Whole structure correct/",
+          "bbox": [
+            101.30000305175781,
+            231.9661865234375,
+            207.31419372558594,
+            243.0715789794922
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Functional group correct/",
+          "bbox": [
+            101.30000305175781,
+            243.51617431640625,
+            211.7364959716797,
+            254.62156677246094
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "      (2/2) ",
+          "bbox": [
+            324.7900085449219,
+            243.51617431640625,
+            364.8788757324219,
+            254.62156677246094
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Notes/Aantekeninge:",
+          "bbox": [
+            101.30000305175781,
+            255.03619384765625,
+            200.54144287109375,
+            266.1416015625
+          ],
+          "font": "Arial,Bold",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Condensed structural formula or semi structural formule/                        ",
+          "bbox": [
+            101.30000305175781,
+            266.67620849609375,
+            417.2713317871094,
+            277.7816162109375
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Gekondenseerde formule of semi-struktuurformule      ",
+          "bbox": [
+            101.30000305175781,
+            278.076171875,
+            341.283203125,
+            289.1616516113281
+          ],
+          "font": "Arial,Italic",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " (1/2) ",
+          "bbox": [
+            341.3500061035156,
+            278.076171875,
+            367.5188903808594,
+            289.18157958984375
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "2-methyl ",
+          "bbox": [
+            101.30000305175781,
+            303.3499755859375,
+            150.58399963378906,
+            316.7299499511719
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "propan-2-ol",
+          "bbox": [
+            159.86000061035156,
+            303.3499755859375,
+            221.35400390625,
+            316.7299499511719
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "2-metiel propan-2-ol ",
+          "bbox": [
+            101.30000305175781,
+            317.02996826171875,
+            212.0659942626953,
+            330.3859558105469
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "Accept/",
+          "bbox": [
+            101.30000305175781,
+            344.6300048828125,
+            144.4400177001953,
+            358.0099792480469
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": " 2-methyl-2-propanol/",
+          "bbox": [
+            196.1300048828125,
+            344.6300048828125,
+            310.08203125,
+            358.0099792480469
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "2-metiel-2-propanol",
+          "bbox": [
+            310.1300048828125,
+            344.6300048828125,
+            414.1660461425781,
+            357.9859924316406
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "Marking criteria/ Nasienriglyne ",
+          "bbox": [
+            101.30000305175781,
+            359.0762023925781,
+            249.77886962890625,
+            370.1816101074219
+          ],
+          "font": "Arial,Bold",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "2-methyl/",
+          "bbox": [
+            101.30000305175781,
+            370.4761962890625,
+            142.33087158203125,
+            381.58160400390625
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "2-metiel",
+          "bbox": [
+            142.33999633789062,
+            370.4761962890625,
+            177.90284729003906,
+            381.5616760253906
+          ],
+          "font": "Arial,Italic",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Propan-2-ol ",
+          "bbox": [
+            101.30000305175781,
+            382.1161804199219,
+            156.2688751220703,
+            393.2215881347656
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION/",
+          "bbox": [
+            58.439998626708984,
+            449.5299987792969,
+            124.5,
+            462.90997314453125
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "(2 or/of 0)",
+          "bbox": [
+            428.5899963378906,
+            518.4100341796875,
+            483.2560119628906,
+            531.7900390625
+          ],
+          "font": "Arial,BoldItalic",
+          "size": 12.0
+        },
+        {
+          "text": "Chain length/surface area/molecular size(mass)/number of C  ",
+          "bbox": [
+            154.33999633789062,
+            546.1300048828125,
+            484.635986328125,
+            559.510009765625
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Kettinglengte/oppervlaks area/molekulêre grootte (massa)/ ",
+          "bbox": [
+            154.33999633789062,
+            573.6400146484375,
+            469.2760009765625,
+            586.9959716796875
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            238.97000122070312,
+            615.0399780273438,
+            242.30599975585938,
+            628.4199829101562
+          ],
+          "font": "Arial",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "(EC/JUNIE 2017) \nFISIESE WETENSKAPPE V2 \n11 \nKopiereg voorbehou  \n \nBlaai om asseblief \n \n3.3 \nC/ CH3CH2CH2OH  \n(1) \n \n \n \n \n3.4 \nFrom A to C  \n \nChain length/surface area/molecular size/molecular mass/ \nnumber of C’s in the chain increases.  \n \nStrength of intermolecular forces/London forces/induced \ndipole/dispersion forces increases.  \n \nMore energy needed to overcome/break intermolecular forces.  \n \n \n \n \n \nVan A na C  \n \nKettinglengte/oppervlaksarea/molekulêre grootte/ \nmolekulêre massa/aantal C’s in ketting neem toe.  \n \nSterkte van intermolekulêre kragte/London kragte/ \ngeïnduseerde dipole/dispersie kragte vermeerder.  \n \nMeer energie benodig om intermolekulêre kragte te \noorkom/breek.  \n \n \n \n \n \nFrom C to A \n \nThe chain length/surface area/molecular size/molecular \nmass/number of C’s in the chain decreases.  \n \nStrength of intermolecular forces/London forces/induced \ndipole/dispersion forces decreases.  \n \nLess energy needed to overcome/break intermolecular forces. \n \n \n \n \n \nVan C na A \n \nKettinglengte/oppervlaksarea/molekulêre grootte/molekulêre  \nmassa/aantal C’s in ketting neem af. \n \nSterkte van intermolekulêre kragte/London kragte/geïnduseerde \ndipole/dispersie kragte verminder. \n \nMinder \nenergie \nbenodig \nom \nintermolekulêre \nkragte \nte  \noorkom/breek. \n(3) \n \n \n-\n",
+      "math_regions": [
+        {
+          "text": "(EC/JUNIE 2017)",
+          "bbox": [
+            56.63999938964844,
+            30.163803100585938,
+            118.96656799316406,
+            39.12840270996094
+          ],
+          "font": "Arial,Bold",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "/ CH",
+          "bbox": [
+            114.26000213623047,
+            53.81999206542969,
+            138.2840118408203,
+            67.19998931884766
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Chain length/surface area/molecular size/molecular mass/ ",
+          "bbox": [
+            141.6199951171875,
+            109.87998962402344,
+            453.19598388671875,
+            123.2599868774414
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Strength of intermolecular forces/London forces/induced ",
+          "bbox": [
+            141.6199951171875,
+            138.3199920654297,
+            443.1940612792969,
+            151.6999969482422
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "dipole/dispersion forces increases.",
+          "bbox": [
+            141.6199951171875,
+            151.99998474121094,
+            325.79595947265625,
+            165.37998962402344
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "More energy needed to overcome/break intermolecular forces.",
+          "bbox": [
+            141.6199951171875,
+            166.63999938964844,
+            471.5559997558594,
+            180.02000427246094
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Kettinglengte/oppervlaksarea/molekulêre grootte/ ",
+          "bbox": [
+            141.6199951171875,
+            208.75999450683594,
+            406.4859924316406,
+            222.11599731445312
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "molekulêre massa/aantal C’s in ketting neem toe.",
+          "bbox": [
+            141.6199951171875,
+            222.5599822998047,
+            403.8260498046875,
+            235.91598510742188
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "Sterkte van intermolekulêre kragte/London kragte/ ",
+          "bbox": [
+            141.6199951171875,
+            237.1999969482422,
+            411.1659851074219,
+            250.55599975585938
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "geïnduseerde dipole/dispersie kragte vermeerder.",
+          "bbox": [
+            141.6199951171875,
+            251.0299530029297,
+            406.49005126953125,
+            264.3859558105469
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "oorkom/breek.",
+          "bbox": [
+            141.6199951171875,
+            279.3499755859375,
+            218.3719940185547,
+            292.7059631347656
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "The chain length/surface area/molecular size/molecular ",
+          "bbox": [
+            141.6199951171875,
+            321.7099914550781,
+            439.2860412597656,
+            335.0899658203125
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "mass/number of C’s in the chain decreases.",
+          "bbox": [
+            141.6199951171875,
+            335.510009765625,
+            375.1700439453125,
+            348.8899841308594
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Strength of intermolecular forces/London forces/induced ",
+          "bbox": [
+            141.6199951171875,
+            350.1499938964844,
+            443.2359924316406,
+            363.52996826171875
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "dipole/dispersion forces decreases.",
+          "bbox": [
+            141.6199951171875,
+            363.95001220703125,
+            329.74395751953125,
+            377.3299865722656
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Less energy needed to overcome/break intermolecular forces. ",
+          "bbox": [
+            141.6199951171875,
+            378.5899963378906,
+            474.5559997558594,
+            391.969970703125
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Kettinglengte/oppervlaksarea/molekulêre grootte/molekulêre  ",
+          "bbox": [
+            141.6199951171875,
+            423.9700012207031,
+            468.5559997558594,
+            437.32598876953125
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "massa/aantal C’s in ketting neem af. ",
+          "bbox": [
+            141.6199951171875,
+            437.6499938964844,
+            338.44598388671875,
+            451.0059814453125
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "Sterkte van intermolekulêre kragte/London kragte/geïnduseerde ",
+          "bbox": [
+            141.6199951171875,
+            452.2900085449219,
+            487.0360107421875,
+            465.64599609375
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "dipole/dispersie kragte verminder. ",
+          "bbox": [
+            141.6199951171875,
+            466.0899963378906,
+            325.1260070800781,
+            479.44598388671875
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "oorkom/breek. ",
+          "bbox": [
+            141.6199951171875,
+            494.5299987792969,
+            221.66600036621094,
+            507.885986328125
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            83.30400085449219,
+            72.08000183105469,
+            90.5999984741211,
+            85.45999908447266
+          ],
+          "font": "Arial",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "12 \nPHYSICAL SCIENCES P2 \n(ECJUNE 2017) \nCopyright reserved \n \nPlease turn over \n \n3.5 \n3.5.1 \nA series of organic compounds with the same general formula.  \nOR in which one member differs from the next with a CH2 group. \nŉ Reeks organiese verbindings met dieselfde algemene formule OF \nwaarin EEN lid van die volgende met ŉ CH2 groep verskil.     (2 or/of 0) \n(2) \n \n \n \n \n \n3.5.2 \nBetween molecules of D there are hydrogen bonds.  \nBetween molecules of E there are dipole-dipole forces. . \nHydrogen bonds are stronger than dipole-dipole forces.  \nMore energy needed to overcome/break intermolecular forces.in D.  \n \n \n \n \n \n \n \nTussen molekules van D is daar waterstofbindings. \nTussen molekules van E is daar dipool-dipool kragte. \nWaterstofbindings is sterker as dipool-dipoolkragte. \nMeer energie benodig om intermolekulȇre kragte te oorkom/breek in D. \n \n \n \n \n \n \n \nOR/OF \n \n \n \n \n \n \n \nBetween molecules of D there are hydrogen bonds.  \nBetween molecules of E there are dipole-dipole forces.  \nDipole-dipole forces are weaker than hydrogen bonds.  \nLess energy needed to overcome/break intermolecular forces in E.  \n \n \n \n \n \n \n \nTussen molekules van D is daar waterstofbindings. \nTussen molekules van E is daar dipool-dipool kragte. \nDipool-dipoolkragte is swakker as waterstofbindings. \nMinder energie benodig om intermolekulȇre kragte te oorkom/breek in \nE. \n(4) \n \n \n \n \n \n3.5.3 \nE   \nHigher boiling point /Hoër kookpunt \n(2) \n \n \n \n[16] \n \n \nQUESTION/VRAAG 4 \n \n \n \n4.1 \n4.1.1 \n(a) Substitution/halogenation/bromination.  \nSubstitusie/halogenasie/halogenering/bromering \n(1) \n \n \n \n \n \n4.1.2 \nElimination/dehydrohalogenation  \nEliminasie/dehalogenasie/dehidrogenering \n(1) \n \n \n \n \n4.2 \n4.2.1 \nBromine/Br2  \nBromied/Br2 \n(1) \n \n \n \n \n \n4.2.2 \nHeat/Ultraviolet  \nHitte/Ultraviolet-lig \n(1) \n \n \n \n \n \n4.2.3 \nButane/Butaan  \n(2) \n \n \n",
+      "math_regions": [
+        {
+          "text": "(2 or/of 0)",
+          "bbox": [
+            463.8999938964844,
+            96.31999206542969,
+            518.511962890625,
+            109.69998931884766
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "there are dipole-dipole forces.",
+          "bbox": [
+            273.6499938964844,
+            137.8400115966797,
+            432.5260009765625,
+            151.2200164794922
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Hydrogen bonds are stronger than dipole-dipole forces.",
+          "bbox": [
+            141.5,
+            151.63999938964844,
+            435.1299743652344,
+            165.02000427246094
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "More energy needed to overcome/break intermolecular forces.in ",
+          "bbox": [
+            141.5,
+            165.4399871826172,
+            485.4800109863281,
+            178.8199920654297
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "is daar dipool-dipool kragte.",
+          "bbox": [
+            275.69000244140625,
+            206.71995544433594,
+            423.1180114746094,
+            220.07595825195312
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "Waterstofbindings is sterker as dipool-dipoolkragte. ",
+          "bbox": [
+            141.5,
+            220.52000427246094,
+            417.0459899902344,
+            233.87600708007812
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "Meer energie benodig om intermolekulȇre kragte te oorkom/breek in ",
+          "bbox": [
+            141.5,
+            234.3199920654297,
+            506.2519226074219,
+            247.67599487304688
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "/OF",
+          "bbox": [
+            330.42999267578125,
+            262.07000732421875,
+            350.4819641113281,
+            275.4499816894531
+          ],
+          "font": "Arial,BoldItalic",
+          "size": 12.0
+        },
+        {
+          "text": "there are dipole-dipole forces.",
+          "bbox": [
+            273.6499938964844,
+            303.3499755859375,
+            432.5260009765625,
+            316.7299499511719
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Dipole-dipole forces are weaker than hydrogen bonds.",
+          "bbox": [
+            141.5,
+            317.1500244140625,
+            429.7700500488281,
+            330.5299987792969
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Less energy needed to overcome/break intermolecular forces in ",
+          "bbox": [
+            141.5,
+            330.95001220703125,
+            483.8919982910156,
+            344.3299865722656
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "is daar dipool-dipool kragte.",
+          "bbox": [
+            275.69000244140625,
+            372.2300109863281,
+            423.1659851074219,
+            385.58599853515625
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "Dipool-dipoolkragte is swakker as waterstofbindings. ",
+          "bbox": [
+            141.5,
+            386.0299987792969,
+            423.64599609375,
+            399.385986328125
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "Minder energie benodig om intermolekulȇre kragte te oorkom/breek in ",
+          "bbox": [
+            141.5,
+            399.8299865722656,
+            515.81201171875,
+            413.18597412109375
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            256.8500061035156,
+            455.04998779296875,
+            260.1860046386719,
+            468.4299621582031
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "QUESTION/",
+          "bbox": [
+            62.040000915527344,
+            496.57000732421875,
+            128.10000610351562,
+            509.9499816894531
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "(a) Substitution/halogenation/bromination. ",
+          "bbox": [
+            141.5,
+            524.1699829101562,
+            376.2080078125,
+            537.5499877929688
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Substitusie/halogenasie/halogenering/bromering",
+          "bbox": [
+            168.86000061035156,
+            537.8499755859375,
+            425.48004150390625,
+            551.2059326171875
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "Elimination/dehydrohalogenation ",
+          "bbox": [
+            141.5,
+            565.5700073242188,
+            319.02203369140625,
+            578.9500122070312
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Eliminasie/dehalogenasie/dehidrogenering",
+          "bbox": [
+            141.5,
+            579.280029296875,
+            367.5500183105469,
+            592.635986328125
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "Bromine/Br",
+          "bbox": [
+            141.5,
+            607.0,
+            201.60800170898438,
+            620.3800048828125
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Bromied/Br",
+          "bbox": [
+            141.5,
+            620.6799926757812,
+            201.5,
+            634.0359497070312
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "Heat/Ultraviolet ",
+          "bbox": [
+            141.5,
+            648.4000244140625,
+            226.84397888183594,
+            661.780029296875
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Hitte/Ultraviolet-lig",
+          "bbox": [
+            141.5,
+            662.0800170898438,
+            238.9219970703125,
+            675.4359741210938
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "/Butaan ",
+          "bbox": [
+            179.66000366210938,
+            689.6799926757812,
+            224.3359832763672,
+            703.0359497070312
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "(EC/JUNIE 2017) \nFISIESE WETENSKAPPE V2 \n13 \nKopiereg voorbehou  \n \nBlaai om asseblief \n \n4.3 \n \n \n                                        C \n \n \n \n \n(2) \n \nMarking criteria/ Nasienriglyne: \nWhole structure/Hele struktuur     (2/2) \nOnly functional group correct/Slegs funksionele groep korrek.   (1/2) \n \n \n \n \n \n \n4.4 \n \n \n               \n                          c                           \n \n                         Cc    \n \n \n \n \n \n \n \nMarking criteria/ Nasienriglyne: \nWhole structure/Hele struktuur     (2/2) \nOnly functional group correct/Slegs funksionele groep korrek.   (1/2) \n \n \n(2) \n \n \n \n4.5 \nDilute KOH   and  mild heat  \nVerdunde KOH en matige hitte \n(2) \n \n \n[12] \n \n \nQUESTION/VRAAG 5 \n \n \n \n5.1 \nThe change in concentration/mass/number (amount) of moles/volume  of \nreactants or products per unit time.  \nDie verandering in konsentrasie /massa/ aantal (hoeveelheid) mol/volume van \nreaktanse of produkte per eenheidstyd.  \n(2) \n \n \n \n5.2 \nExperiment/Ekspirement 1  \n \nHighest temperature / Hoogste temperatuur \n \nLargest surface area / Grootste oppervlaksarea \n(3) \n \n \n \n5.3 \n5.3.1 \nTemperature/Surface area/State of division.  \nTemperatuur/Oppervlak-area \n(1) \n \n \n \n \n \n5.3.2 \nEqual to /Gelyk aan \nNumber/amount of mol/mass of Mg used is the same.  \nHoeveelheid/aantal mol/massa van Mg gebruik is dieselfde. \n(2) \n \n \n             H                         H   \n              l                       l \n    H      C                         C     H  \n \n            H      H     H         H \n C      C    \n       H                                 H  \n        l                                  l        \n H    C      C                       C    H   \n        l                                  l \n       H                                H \n                                         \n                                       \n                                           \n C \n  l  \n O    \n \n    H   \n",
+      "math_regions": [
+        {
+          "text": "(EC/JUNIE 2017)",
+          "bbox": [
+            56.63999938964844,
+            30.163803100585938,
+            118.96656799316406,
+            39.12840270996094
+          ],
+          "font": "Arial,Bold",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "Marking criteria/ Nasienriglyne:",
+          "bbox": [
+            90.50399780273438,
+            150.84619140625,
+            239.30633544921875,
+            161.9515838623047
+          ],
+          "font": "Arial,Bold",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Whole structure/",
+          "bbox": [
+            90.50399780273438,
+            162.3662109375,
+            163.18211364746094,
+            173.4716033935547
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Hele struktuur     (2/2)",
+          "bbox": [
+            163.22000122070312,
+            162.3662109375,
+            259.80206298828125,
+            173.45169067382812
+          ],
+          "font": "Arial,Italic",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Only functional group correct/",
+          "bbox": [
+            90.50399780273438,
+            173.88616943359375,
+            221.05967712402344,
+            184.99156188964844
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": ".   (1/2) ",
+          "bbox": [
+            358.6300048828125,
+            173.88616943359375,
+            393.0788879394531,
+            184.99156188964844
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Marking criteria/ Nasienriglyne:",
+          "bbox": [
+            90.50399780273438,
+            355.4761962890625,
+            239.30633544921875,
+            366.58160400390625
+          ],
+          "font": "Arial,Bold",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Whole structure/",
+          "bbox": [
+            90.50399780273438,
+            366.9961853027344,
+            163.18211364746094,
+            378.1015930175781
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Hele struktuur     (2/2)",
+          "bbox": [
+            163.22000122070312,
+            366.9961853027344,
+            259.80206298828125,
+            378.0816650390625
+          ],
+          "font": "Arial,Italic",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Only functional group correct/",
+          "bbox": [
+            90.50399780273438,
+            378.39617919921875,
+            221.05967712402344,
+            389.5015869140625
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": ".   (1/2) ",
+          "bbox": [
+            358.6300048828125,
+            378.39617919921875,
+            393.0788879394531,
+            389.5015869140625
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION/",
+          "bbox": [
+            58.439998626708984,
+            462.9700012207031,
+            124.5,
+            476.3499755859375
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "The change in concentration/mass/number (amount) of moles/volume ",
+          "bbox": [
+            90.50399780273438,
+            490.57000732421875,
+            463.5159912109375,
+            503.9499816894531
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "/massa/ aantal (hoeveelheid) mol/volume van ",
+          "bbox": [
+            271.9700012207031,
+            518.0499877929688,
+            516.7720336914062,
+            531.4059448242188
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "Experiment/",
+          "bbox": [
+            90.50399780273438,
+            559.4500122070312,
+            154.67599487304688,
+            572.8300170898438
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "/ ",
+          "bbox": [
+            234.88999938964844,
+            574.1199951171875,
+            241.58599853515625,
+            587.5
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Largest surface area ",
+          "bbox": [
+            113.66000366210938,
+            588.760009765625,
+            227.18600463867188,
+            602.1400146484375
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            236.3300018310547,
+            588.760009765625,
+            239.66600036621094,
+            602.1400146484375
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "/Surface area/State of division.",
+          "bbox": [
+            218.08999633789062,
+            616.47998046875,
+            381.3979797363281,
+            629.8599853515625
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Temperatuur/Oppervlak-area",
+          "bbox": [
+            140.05999755859375,
+            630.1600341796875,
+            294.8179931640625,
+            643.5159912109375
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            196.72999572753906,
+            657.760009765625,
+            200.0659942626953,
+            671.1400146484375
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "Number/amount of mol/mass of Mg used is the same.",
+          "bbox": [
+            140.05999755859375,
+            671.6799926757812,
+            424.92999267578125,
+            685.0599975585938
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Hoeveelheid/aantal mol/massa van Mg gebruik is dieselfde.",
+          "bbox": [
+            140.05999755859375,
+            685.3599853515625,
+            456.3700256347656,
+            698.7159423828125
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "14 \nPHYSICAL SCIENCES P2 \n(ECJUNE 2017) \nCopyright reserved \n \nPlease turn over \n \n5.4 \nMore than ONE independent variable.  \nMeer as EEN onafhanklike veranderlike. \n(1) \n \n \n \n5.5 \nMarking criteria/ Nasienriglyne: \n \n* Formula/Formule : n = cV  \n* Substitution into/Vervanging in:  n = cV  \n*Divide by 24 /Deel deur 24  \n*Use of ratio/Gebruik verhoudings.: n(HCℓ) = 2n(Mg)  \n* n(HCℓ) remaining = n(HCℓ)initial - n(HCℓ)reacting n(HCℓ)  \n  n(HCℓ) oorgebly = n(HCℓ)aanvanklik- n(HCℓ)gereageer \n* Substitution of 36,5 into n = m/M  \n   Vervanging van 36,5 in n = m/M \n*Final answer/Finale antwoord.  \n \n \n \n \n \n \n \nn( HCℓ) initial/aanvanklik =  c.V  \n                                        = 2 x 80/1 000  = 0,16 mol \n \n  n( Mg )reacting/gereageer = m/M \n                                             = 0.24/24  \n                                             = 0.01 mol     \n \nn(HCℓ)reacting/gereageer = 2 x 0.01 = 0.02 mol \n \nn (HCℓ)remaining/oorgebly = 0.16 – 0.02 = 0.14 mol \n \nm( HCℓ)remaining/oorgebly = nM = 0.14 x 36,5 = 5,11 g     \n(7) \n \n \n \n5.6 \n5.6.1 \nNumber/Fraction of molecules/particles  \nAantal/Gedeelte van molekules/deeltjies \n(1) \n \n \n \n \n \n5.6.2 \nP  \n(1) \n \n \n \n \n \n5.6.3 \nIncrease in temperature/Toename in temperatuur \n \nIncreases (average) kinetic energy of particles.  \n Toename in (gemiddelde) kinetiese energie van deeltjies. \n \nMore particles have enough/sufficient (kinetic) energy to react./ \nEK ≥  EA  \nMeer deeltjies het genoegsame (kinetiese) energie om te \nreageer./ EK ≥  EA \n \nMore effective collisions per unit time/second.        \n \nMeer effektiewe botsings per eenheidstyd/sekonde. \nOR/OF \n         Rate/Frequency of effective collisions increases.  \n        Tempo/Frekwensie van effektiewe botsings neem toe. \n \nIncreases reaction rate  \n         Toename in reaksie-tempo. \n(4) \n \n \n[22] \n \n \n",
+      "math_regions": [
+        {
+          "text": "Marking criteria/ Nasienriglyne: ",
+          "bbox": [
+            90.38400268554688,
+            96.84618377685547,
+            242.098876953125,
+            107.95158386230469
+          ],
+          "font": "Arial,Bold",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "* Formula/",
+          "bbox": [
+            90.38400268554688,
+            119.76616668701172,
+            136.46893310546875,
+            130.87156677246094
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": ": n = cV ",
+          "bbox": [
+            175.82000732421875,
+            119.76616668701172,
+            212.75167846679688,
+            130.87156677246094
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "* Substitution into/Vervanging in:  n = cV ",
+          "bbox": [
+            90.38400268554688,
+            131.40618896484375,
+            271.67596435546875,
+            142.51158142089844
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "*Divide by 24 /",
+          "bbox": [
+            90.38400268554688,
+            142.80621337890625,
+            154.6658477783203,
+            153.91160583496094
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "*Use of ratio/",
+          "bbox": [
+            90.38400268554688,
+            154.326171875,
+            148.09225463867188,
+            165.4315643310547
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": ".: n(HCℓ) = 2n(Mg) ",
+          "bbox": [
+            240.41000366210938,
+            154.326171875,
+            324.37005615234375,
+            165.4315643310547
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "* n(HCℓ) remaining = n(HCℓ)initial - n(HCℓ)reacting n(HCℓ) ",
+          "bbox": [
+            90.38400268554688,
+            165.9661865234375,
+            347.5924072265625,
+            177.0715789794922
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "  n(HCℓ) oorgebly = n(HCℓ)aanvanklik- n(HCℓ)gereageer ",
+          "bbox": [
+            90.38400268554688,
+            177.3662109375,
+            339.91888427734375,
+            188.45169067382812
+          ],
+          "font": "Arial,Italic",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "* ",
+          "bbox": [
+            90.38400268554688,
+            188.76617431640625,
+            96.99292755126953,
+            199.85165405273438
+          ],
+          "font": "Arial,Italic",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Substitution of 36,5 into n = m/M ",
+          "bbox": [
+            96.98400115966797,
+            188.76617431640625,
+            243.4258575439453,
+            199.87156677246094
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "   Vervanging van 36,5 in n = m/M ",
+          "bbox": [
+            90.38400268554688,
+            200.40618896484375,
+            243.05886840820312,
+            211.51158142089844
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "*Final answer/",
+          "bbox": [
+            90.38400268554688,
+            211.80621337890625,
+            153.560302734375,
+            222.91160583496094
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "n( HCℓ) initial/",
+          "bbox": [
+            90.38400268554688,
+            237.5900115966797,
+            163.55599975585938,
+            250.9700164794922
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " =  c.V ",
+          "bbox": [
+            220.3699951171875,
+            237.5900115966797,
+            258.14599609375,
+            250.9700164794922
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "                                        = 2 x 80/1 000 ",
+          "bbox": [
+            90.38400268554688,
+            251.50999450683594,
+            303.6260070800781,
+            264.8899841308594
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " = 0,16 mol ",
+          "bbox": [
+            312.7699890136719,
+            251.50999450683594,
+            375.7659912109375,
+            264.8899841308594
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "  n( Mg )reacting/",
+          "bbox": [
+            90.38400268554688,
+            278.989990234375,
+            181.0760040283203,
+            292.3699645996094
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " = m/M ",
+          "bbox": [
+            235.97000122070312,
+            278.989990234375,
+            276.2659912109375,
+            292.3699645996094
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "                                             = 0.24/24 ",
+          "bbox": [
+            90.38400268554688,
+            292.90997314453125,
+            294.2659912109375,
+            306.2899475097656
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "                                             = 0.01 mol     ",
+          "bbox": [
+            90.38400268554688,
+            306.71002197265625,
+            313.46600341796875,
+            320.0899963378906
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "n(HCℓ)reacting/",
+          "bbox": [
+            90.38400268554688,
+            334.19000244140625,
+            172.1959991455078,
+            347.5699768066406
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " = 2 x 0.01",
+          "bbox": [
+            227.08999633789062,
+            334.19000244140625,
+            283.42999267578125,
+            347.5699768066406
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " = 0.02 mol ",
+          "bbox": [
+            292.7300109863281,
+            334.19000244140625,
+            355.72601318359375,
+            347.5699768066406
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "(HCℓ)remaining/",
+          "bbox": [
+            99.38400268554688,
+            361.7900085449219,
+            184.55599975585938,
+            375.16998291015625
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " = 0.16 – 0.02 ",
+          "bbox": [
+            230.69000244140625,
+            361.7900085449219,
+            307.7900085449219,
+            375.16998291015625
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "= 0.14 mol ",
+          "bbox": [
+            317.1099853515625,
+            361.7900085449219,
+            376.72601318359375,
+            375.16998291015625
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "m( HCℓ)remaining/",
+          "bbox": [
+            90.38400268554688,
+            389.3899841308594,
+            188.99600219726562,
+            402.76995849609375
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " = nM = 0.14 x 36,5 ",
+          "bbox": [
+            235.1300048828125,
+            389.3899841308594,
+            341.9259948730469,
+            402.76995849609375
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "= 5,11 g ",
+          "bbox": [
+            351.19000244140625,
+            389.3899841308594,
+            398.20599365234375,
+            402.76995849609375
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Number/Fraction of molecules/particles",
+          "bbox": [
+            132.97999572753906,
+            417.1300048828125,
+            341.03594970703125,
+            430.5099792480469
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Aantal/Gedeelte van molekules/deeltjies",
+          "bbox": [
+            132.97999572753906,
+            430.80999755859375,
+            346.6180114746094,
+            444.1659851074219
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "Increase in temperature/",
+          "bbox": [
+            132.97999572753906,
+            486.010009765625,
+            263.0599365234375,
+            499.3899841308594
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "More particles have enough/sufficient (kinetic) energy to react./ ",
+          "bbox": [
+            163.10000610351562,
+            533.2900390625,
+            500.71600341796875,
+            546.6700439453125
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " ≥ ",
+          "bbox": [
+            176.5399932861328,
+            551.09619140625,
+            187.5889129638672,
+            562.2015991210938
+          ],
+          "font": "Arial,Bold",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "reageer./ E",
+          "bbox": [
+            163.10000610351562,
+            580.9599609375,
+            222.61399841308594,
+            594.31591796875
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": " ≥ ",
+          "bbox": [
+            227.92999267578125,
+            582.80615234375,
+            238.97891235351562,
+            593.9115600585938
+          ],
+          "font": "Arial,BoldItalic",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "More effective collisions per unit time/second.",
+          "bbox": [
+            163.10000610351562,
+            597.6400146484375,
+            405.406005859375,
+            611.02001953125
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Meer effektiewe botsings per eenheidstyd/sekonde",
+          "bbox": [
+            163.10000610351562,
+            613.47998046875,
+            433.0760498046875,
+            626.8359375
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "OR/OF ",
+          "bbox": [
+            296.45001220703125,
+            639.280029296875,
+            337.84600830078125,
+            652.6600341796875
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "         Rate/Frequency of effective collisions increases.",
+          "bbox": [
+            132.97999572753906,
+            653.0800170898438,
+            419.9259948730469,
+            666.4600219726562
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Tempo/Frekwensie van effektiewe botsings neem toe",
+          "bbox": [
+            159.74000549316406,
+            666.760009765625,
+            442.9280700683594,
+            680.115966796875
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "  Toename in reaksie-tempo",
+          "bbox": [
+            151.94000244140625,
+            695.2000122070312,
+            301.1780090332031,
+            708.5559692382812
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "(EC/JUNIE 2017) \nFISIESE WETENSKAPPE V2 \n15 \nKopiereg voorbehou  \n \nBlaai om asseblief \n \nQUESTION/VRAAG 6 \n \n \n \n6.1 \nThe stage in a chemical reaction when the rate of the forward reaction is equal \nto the rate of the reverse reaction.  \nDie stadium in ŉ chemiese reaksie wanneer die tempo van die voortwaartse \nreaksie gelyk aan die tempo van die terugwaaartse reaksie is.           (2 or/of 0) \n(2) \n \n \n \n6.2 \n6.2.1 \nIncreases /Toeneem \n(1) \n \n \n \n \n \n6.2.2 \nDecreases /Afneem \n(1) \n \n \n \n6.3 \nChange is opposed/Increase in pressure is opposed/The reaction that will \noppose this increase in pressure/decrease the pressure will be favoured.  \nVerandering is teengewerk/Toename in druk is teengewerk/Die reaksie wat \nhierdie toename in druk teenwerk/laat afneem sal bevoordeel word. \nIncrease in pressure favours the reaction which produces less gas \nmoles/volume.  \nToename in druk bevoordeel die reaksie wat minder mol/volume gas \nproduseer.  \nThe reverse reaction is favoured.  \nDie terugwaartse reaksie word bevoordeel. \n(3) \n \n \n \n6.4 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nNotes/Aantekeninge: \n \nCurves starts at same concentration and intercept at the same final concentration.  \nKurwes begin by dieselfde konsentrasie en sny af by dieselfde finale konsentrasie. \n \nBroken line on graph is below solid line and levels off faster than the solid line.  \nStippellyn op grafiek is onder vastelyn en neem vinniger af as vastelyn. \n(2) \n \n \n[N2O4] \nTime (s) \n",
+      "math_regions": [
+        {
+          "text": "(EC/JUNIE 2017)",
+          "bbox": [
+            56.63999938964844,
+            30.163803100585938,
+            118.96656799316406,
+            39.12840270996094
+          ],
+          "font": "Arial,Bold",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "QUESTION/",
+          "bbox": [
+            58.439998626708984,
+            53.81999206542969,
+            124.53599548339844,
+            67.19998931884766
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "           (2 or/of 0)",
+          "bbox": [
+            418.8699951171875,
+            122.71995544433594,
+            510.2560119628906,
+            136.09996032714844
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            218.92999267578125,
+            150.3199920654297,
+            222.2659912109375,
+            163.6999969482422
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "/Afneem",
+          "bbox": [
+            224.2100067138672,
+            181.1599578857422,
+            268.9580078125,
+            194.51596069335938
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "Change is opposed/Increase in pressure is opposed/The reaction that will ",
+          "bbox": [
+            90.50399780273438,
+            227.59996032714844,
+            483.946044921875,
+            240.97996520996094
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "oppose this increase in pressure/decrease the pressure will be favoured. ",
+          "bbox": [
+            90.50399780273438,
+            241.4299774169922,
+            479.59600830078125,
+            254.8099822998047
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Verandering is teengewerk/Toename in druk is teengewerk/Die reaksie wat ",
+          "bbox": [
+            90.50399780273438,
+            255.10997009277344,
+            492.8380126953125,
+            268.4659729003906
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "hierdie toename in druk teenwerk/laat afneem sal bevoordeel word. ",
+          "bbox": [
+            90.50399780273438,
+            268.90997314453125,
+            451.5159912109375,
+            282.2659606933594
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "moles/volume. ",
+          "bbox": [
+            90.50399780273438,
+            296.6300048828125,
+            171.3560028076172,
+            310.0099792480469
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Toename in druk bevoordeel die reaksie wat minder mol/volume gas ",
+          "bbox": [
+            90.50399780273438,
+            310.30999755859375,
+            457.1399841308594,
+            323.6659851074219
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "Notes/Aantekeninge: ",
+          "bbox": [
+            90.50399780273438,
+            545.4561767578125,
+            192.77886962890625,
+            556.5615844726562
+          ],
+          "font": "Arial,Bold",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "16 \nPHYSICAL SCIENCES P2 \n(ECJUNE 2017) \nCopyright reserved \n \nPlease turn over \n \n6.5 \n6.5.1 \n \nT = 23 °C  \n \nLargest KC value. /Grootste KC waarde. \n(2) \n \n \n \n \n \n6.5.2 \nMarking criteria/ Nasienriglyne: \n \n \nCorrect KC expression (formulae in square brackets).  \nKorrekte KC uitdrukking( formules in vierkanthakies) \n \nSubstitution of 0,32 for KC value.  \nVervanging van 0,32 as KC waarde. \n \nSubstitute 0,5 as [N2O4]/Vervang 0,5 as [N2O4]  \n \n[NO2]equilibrium/[NO2] by ewewig  \n \nChange in concentration of NO2/Verandering in konsentrasie van NO2  \n \nUsing ratio/Gebruik verhouding: N2O4: NO2 = 1:2  \n \nInitial[N2O4] = Equilibrium[N2O4] + Change in [N2O4]  \nAanvanklike [N2O4] = Ewewig[N2O4] + Verandering in [N2O4] \n \n \n \n \n \n \n \nKC  = [NO2]2/[N2O4]  \n0,32  = [NO2]2/0,5  \n[NO2] =  0,4 mol.dm-3 \n \n \n \n \n \n \n \n \nN2O4 \nNO2 \n \n \n \n \nInitial concentration (mol.dm-3) \nAanvangskonsentrasie (mol.dm-3) \n   0,7    0 \n \n \n \n \nChange in concentration (mol.dm-3) \nVerandering in konsentrasie (mol.dm-3) \n0,2 0,4  \nRatio  \nVerhouding \n \n \n \nEquilibrium concentration (mol.dm-3) \nEwewigskonsentrasie (mol.dm-3) \n0,5 0,4  \n \n(7) \n \n \n \n \n \n6.5.3 \n \nExothermic. /Eksotermies \n \nWhen temperature increases, KC decreases  therefore [products] \ndecreases. \nWanneer die temperatuur toeneem, sal KC toeneem daarom neem \n[produkte] af. \nReverse reaction is favoured.  \nTerugwaartse reaksie word bevoordeel. \nIncrease in temperature favours the endothermic reaction (reverse \nreaction).  \nToename in temperatuur bevoordeel endotermiese reaksie \n(terugwaartse reaksie.) \n(4) \n \n \n[22] \n \n \n-\n-\n",
+      "math_regions": [
+        {
+          "text": "T = 23 ",
+          "bbox": [
+            123.5,
+            55.02000427246094,
+            161.25196838378906,
+            68.4000015258789
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            227.57000732421875,
+            82.52000427246094,
+            230.906005859375,
+            95.9000015258789
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Marking criteria/ Nasienriglyne: ",
+          "bbox": [
+            123.5,
+            113.88616180419922,
+            275.2189025878906,
+            124.99156188964844
+          ],
+          "font": "Arial,Bold",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "]/",
+          "bbox": [
+            248.80999755859375,
+            186.12615966796875,
+            254.3388671875,
+            197.23155212402344
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "]equilibrium/[NO",
+          "bbox": [
+            167.89999389648438,
+            198.7261962890625,
+            239.59207153320312,
+            209.8315887451172
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/",
+          "bbox": [
+            287.45001220703125,
+            211.4461669921875,
+            290.2189025878906,
+            222.5515594482422
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Using ratio/Gebruik verhouding: N",
+          "bbox": [
+            146.5399932861328,
+            224.04620361328125,
+            296.876220703125,
+            235.15159606933594
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " = 1:2 ",
+          "bbox": [
+            336.30999755859375,
+            224.04620361328125,
+            364.3684387207031,
+            235.15159606933594
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "] = Equilibrium[N",
+          "bbox": [
+            194.80999755859375,
+            236.76617431640625,
+            268.5538330078125,
+            247.87156677246094
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "] + Change in [N",
+          "bbox": [
+            283.6099853515625,
+            236.76617431640625,
+            356.02557373046875,
+            247.87156677246094
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "] = Ewewig[N",
+          "bbox": [
+            228.1699981689453,
+            248.43621826171875,
+            286.7148742675781,
+            259.5216979980469
+          ],
+          "font": "Arial,Italic",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "] + Verandering in [N",
+          "bbox": [
+            301.7300109863281,
+            248.43621826171875,
+            393.8002624511719,
+            259.5216979980469
+          ],
+          "font": "Arial,Italic",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " = [NO",
+          "bbox": [
+            139.5800018310547,
+            274.30999755859375,
+            174.6079864501953,
+            287.6899719238281
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "/[N",
+          "bbox": [
+            186.86000061035156,
+            274.30999755859375,
+            202.2740020751953,
+            287.6899719238281
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " = [NO",
+          "bbox": [
+            159.5,
+            288.1099853515625,
+            194.5159912109375,
+            301.4899597167969
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "/0,5",
+          "bbox": [
+            206.80999755859375,
+            288.1099853515625,
+            226.7659912109375,
+            301.4899597167969
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "] = ",
+          "bbox": [
+            149.3000030517578,
+            301.90997314453125,
+            166.30398559570312,
+            315.2899475097656
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "-3 ",
+          "bbox": [
+            228.0500030517578,
+            301.5337829589844,
+            237.2451171875,
+            310.4983825683594
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-3",
+          "bbox": [
+            273.7699890136719,
+            343.8937683105469,
+            280.8802490234375,
+            352.8583679199219
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-3",
+          "bbox": [
+            291.5299987792969,
+            358.05377197265625,
+            298.6402587890625,
+            367.0023193359375
+          ],
+          "font": "Arial,Italic",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-3",
+          "bbox": [
+            300.4100036621094,
+            372.0937805175781,
+            307.5202331542969,
+            381.0583801269531
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-3",
+          "bbox": [
+            319.6300048828125,
+            386.2537536621094,
+            326.740234375,
+            395.2023010253906
+          ],
+          "font": "Arial,Italic",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-3",
+          "bbox": [
+            305.0899963378906,
+            400.17376708984375,
+            312.20025634765625,
+            409.13836669921875
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-3",
+          "bbox": [
+            285.5299987792969,
+            414.353759765625,
+            292.6402587890625,
+            423.30230712890625
+          ],
+          "font": "Arial,Italic",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "/",
+          "bbox": [
+            199.49000549316406,
+            442.3299865722656,
+            202.8260040283203,
+            455.7099609375
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            103.0999984741211,
+            76.75999450683594,
+            110.39599609375,
+            90.1399917602539
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            98.66400146484375,
+            473.2437744140625,
+            107.24311828613281,
+            488.89837646484375
+          ],
+          "font": "Arial",
+          "size": 14.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "(EC/JUNIE 2017) \nFISIESE WETENSKAPPE V2 \n17 \nKopiereg voorbehou  \n \nBlaai om asseblief \n \nQUESTION/VRAAG 7 \n \n \n \n7.1 \n7.1.1 \nAn acid that donates one proton (H+)  per molecule. \nŉ Suur wat een proton (H+) per molekuul skenk. \n(2) \n \n \n \n \n \n7.1.2 \nCH3COO       \n(1) \n \n \n \n \n \n7.1.3 \n \nWeak acid /Swak suur \n \nLow Ka value /Lae Ka waarde \n(2) \n \n \n \n \n7.2 \n7.2.1 \nOPTION/OPSIE 1 \nKW = [OH-][H3O+] \n10-14 = 1 x 10-5 [H3O+]  \n[H3O+] = 10-9 mol.dm-3 \n \npH = -log [H3O+]  \n      = -log 10-9               \n         = 9  \nOPTION/OPSIE 2 \npOH = -log [OH- ]  \n        = -log(1 x 10-5)  \n        = 5 \n \n14 = pH +pOH \n14 = pH + 5         \npH = 9  \n(4) \n \n \n \n \n \n7.2.2 \nc1V1 = c2V2 \n(1 x 10-5)(10)  = (1 x 10-6)V2  \nV2 = 100 cm-3  \n(3) \n \n \n \n \n7.3 \n7.3.1 \nn = cV  \n   = (0,8(100/1 000)  \n   = 0,08  (mol) \n(3) \n \n \n \n \n \n7.3.2 \nMarking criteria/Nasienriglyne: \n \n n (KOH) = cV  \n Substitution of c and V to find n(KOH)  \n Substitusie van c en V om c(KOH) te bereken. \n Use MOL RATIO/Gebruik MOLVERHOUDING: n(H2SO4) : n(KOH) = 1 : 2  \n n(H2SO4)reacted/gereageer = n(H2SO4) initial/aanvanklik – n(H2SO4)excess/oormaat  \n Use MOL RATIO/Gebruik MOLVERHOUDING: n(H2SO4) : n(Na2CO3) = 1 : 1  \n Substitution into m = nM to calculate m(Na2CO3)  \n \nSubstitusie in m = nM om m(Na2CO3) te bereken. \n Final answer/Finale antwoord: 7.92 g/ 7.95 g  \n \n \n \n-\n",
+      "math_regions": [
+        {
+          "text": "(EC/JUNIE 2017)",
+          "bbox": [
+            56.63999938964844,
+            30.163803100585938,
+            118.96656799316406,
+            39.12840270996094
+          ],
+          "font": "Arial,Bold",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "QUESTION/",
+          "bbox": [
+            58.439998626708984,
+            53.81999206542969,
+            124.5,
+            67.19998931884766
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            333.30999755859375,
+            81.06376647949219,
+            338.00537109375,
+            90.02836608886719
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "+",
+          "bbox": [
+            281.80999755859375,
+            95.22380065917969,
+            286.50537109375,
+            104.17231750488281
+          ],
+          "font": "Arial,Italic",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "/",
+          "bbox": [
+            215.80999755859375,
+            150.3199920654297,
+            219.14599609375,
+            163.6999969482422
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            229.61000061035156,
+            177.9199676513672,
+            232.9459991455078,
+            191.2999725341797
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "OPTION/",
+          "bbox": [
+            147.13999938964844,
+            212.23997497558594,
+            196.53199768066406,
+            225.61997985839844
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": " = [OH",
+          "bbox": [
+            162.86000061035156,
+            226.0399627685547,
+            197.7919921875,
+            239.4199676513672
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            197.80999755859375,
+            225.66380310058594,
+            200.48731994628906,
+            234.62840270996094
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "+",
+          "bbox": [
+            229.61000061035156,
+            225.66380310058594,
+            234.30535888671875,
+            234.62840270996094
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-14 ",
+          "bbox": [
+            160.5800018310547,
+            239.4637908935547,
+            174.33518981933594,
+            248.4283905029297
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "= 1 x 10",
+          "bbox": [
+            174.3800048828125,
+            239.86997985839844,
+            217.3879852294922,
+            253.24998474121094
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "-5 ",
+          "bbox": [
+            217.49000549316406,
+            239.4637908935547,
+            226.80516052246094,
+            248.4283905029297
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "+",
+          "bbox": [
+            252.52999877929688,
+            239.4637908935547,
+            257.2253723144531,
+            248.4283905029297
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "+",
+          "bbox": [
+            172.94000244140625,
+            253.29380798339844,
+            177.63536071777344,
+            262.2583923339844
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "] = 10",
+          "bbox": [
+            177.6199951171875,
+            253.6699676513672,
+            208.02796936035156,
+            267.0499572753906
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "-9",
+          "bbox": [
+            208.1300048828125,
+            253.29380798339844,
+            215.24024963378906,
+            262.2583923339844
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-3",
+          "bbox": [
+            257.92999267578125,
+            253.29380798339844,
+            265.0402526855469,
+            262.2583923339844
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "pH = -log [H",
+          "bbox": [
+            147.13999938964844,
+            281.27001953125,
+            211.47198486328125,
+            294.6499938964844
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            225.2899932861328,
+            280.8937683105469,
+            229.9853515625,
+            289.8583679199219
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "      = -log 10",
+          "bbox": [
+            147.13999938964844,
+            295.07000732421875,
+            214.2799835205078,
+            308.4499816894531
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "-9              ",
+          "bbox": [
+            214.3699951171875,
+            294.6937561035156,
+            252.4665069580078,
+            303.6583557128906
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "= 9 ",
+          "bbox": [
+            167.3000030517578,
+            308.8699951171875,
+            187.5559844970703,
+            322.2499694824219
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "OPTION/",
+          "bbox": [
+            345.42999267578125,
+            212.23997497558594,
+            394.8219909667969,
+            225.61997985839844
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "pOH = -log [OH",
+          "bbox": [
+            345.42999267578125,
+            226.0399627685547,
+            428.4580078125,
+            239.4199676513672
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            428.4700012207031,
+            225.66380310058594,
+            433.3450927734375,
+            234.62840270996094
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "        = -log(1 x 10",
+          "bbox": [
+            345.42999267578125,
+            239.86997985839844,
+            439.0899658203125,
+            253.24998474121094
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "-5",
+          "bbox": [
+            439.1499938964844,
+            239.4637908935547,
+            446.2902526855469,
+            248.4283905029297
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "        = 5 ",
+          "bbox": [
+            345.42999267578125,
+            253.6699676513672,
+            392.44598388671875,
+            267.0499572753906
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "14 = pH +pOH ",
+          "bbox": [
+            345.42999267578125,
+            281.27001953125,
+            426.1659851074219,
+            294.6499938964844
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "14 = pH + 5        ",
+          "bbox": [
+            345.42999267578125,
+            295.07000732421875,
+            434.85400390625,
+            308.4499816894531
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "pH = 9 ",
+          "bbox": [
+            345.42999267578125,
+            308.8699951171875,
+            384.5019836425781,
+            322.2499694824219
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " = c",
+          "bbox": [
+            170.05999755859375,
+            336.4700012207031,
+            189.7159881591797,
+            349.8499755859375
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "-5",
+          "bbox": [
+            183.86000061035156,
+            349.8937683105469,
+            190.97024536132812,
+            358.8583679199219
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " = (1 x 10",
+          "bbox": [
+            228.88999938964844,
+            350.2699890136719,
+            279.2179870605469,
+            363.64996337890625
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "-6",
+          "bbox": [
+            279.2900085449219,
+            349.8937683105469,
+            286.4002380371094,
+            358.8583679199219
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "= 100 cm",
+          "bbox": [
+            161.89999389648438,
+            364.07000732421875,
+            211.4719696044922,
+            377.4499816894531
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "-3 ",
+          "bbox": [
+            211.61000061035156,
+            363.6937561035156,
+            220.9251251220703,
+            372.6583557128906
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "n = cV ",
+          "bbox": [
+            147.13999938964844,
+            391.66998291015625,
+            184.91600036621094,
+            405.0499572753906
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "   = (0,8(100/1 000)",
+          "bbox": [
+            147.13999938964844,
+            405.489990234375,
+            249.66197204589844,
+            418.8699645996094
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " = 0,08 ",
+          "bbox": [
+            153.86000061035156,
+            419.2900085449219,
+            194.30599975585938,
+            432.66998291015625
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Marking criteria/Nasienriglyne: ",
+          "bbox": [
+            147.13999938964844,
+            447.29620361328125,
+            296.098876953125,
+            458.401611328125
+          ],
+          "font": "Arial,Bold",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " n (KOH) = cV ",
+          "bbox": [
+            152.66000366210938,
+            471.1761779785156,
+            224.61953735351562,
+            482.2815856933594
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " Use MOL RATIO/",
+          "bbox": [
+            152.66000366210938,
+            511.01617431640625,
+            240.58541870117188,
+            522.12158203125
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": ") : n(KOH) = 1 : 2 ",
+          "bbox": [
+            411.30999755859375,
+            511.01617431640625,
+            490.4288635253906,
+            522.12158203125
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "reacted/",
+          "bbox": [
+            201.77000427246094,
+            528.5656127929688,
+            225.1779327392578,
+            535.790771484375
+          ],
+          "font": "Arial",
+          "size": 6.480000019073486
+        },
+        {
+          "text": " = n(H",
+          "bbox": [
+            254.92999267578125,
+            524.9361572265625,
+            282.37554931640625,
+            536.0415649414062
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/aanvanklik",
+          "bbox": [
+            325.2699890136719,
+            529.0455932617188,
+            357.5519104003906,
+            536.2578125
+          ],
+          "font": "Arial,Italic",
+          "size": 6.480000019073486
+        },
+        {
+          "text": "excess/",
+          "bbox": [
+            409.989990234375,
+            528.5656127929688,
+            431.9442138671875,
+            535.790771484375
+          ],
+          "font": "Arial",
+          "size": 6.480000019073486
+        },
+        {
+          "text": " Use MOL RATIO/",
+          "bbox": [
+            152.66000366210938,
+            538.856201171875,
+            239.02542114257812,
+            549.9616088867188
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": ") = 1 : 1 ",
+          "bbox": [
+            465.2200012207031,
+            538.856201171875,
+            502.1888427734375,
+            549.9616088867188
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " Substitution into m = nM to calculate m(Na",
+          "bbox": [
+            152.66000366210938,
+            552.8961791992188,
+            350.4654541015625,
+            564.0015869140625
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Substitusie in m = nM om m",
+          "bbox": [
+            162.25999450683594,
+            565.856201171875,
+            285.7640380859375,
+            576.941650390625
+          ],
+          "font": "Arial,Italic",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " Final answer/",
+          "bbox": [
+            152.66000366210938,
+            578.2462158203125,
+            221.62158203125,
+            589.3516235351562
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": ": 7.92 g/ 7.95 g ",
+          "bbox": [
+            292.8500061035156,
+            578.2462158203125,
+            362.19158935546875,
+            589.3516235351562
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            109.0999984741211,
+            180.7999725341797,
+            116.39599609375,
+            194.1799774169922
+          ],
+          "font": "Arial",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "18 \nPHYSICAL SCIENCES P2 \n(ECJUNE 2017) \nCopyright reserved \n \nPlease turn over \n \n \nPOSITIVE MARKING from QUESTION 7.3.1 \nPOSITIEWE NASIEN vanaf VRAAG 7.3.1 \n \n \n \nn(KOH) = cV  = (0,3)(0,035)  = 0,01 mol \n \nn(H2SO4) = 1/2n(KOH) = 0,5(0,01)  = 0,005 mol \n \nn(H2SO4)reacted/gereageer = 0,08 – 0,005 = 0,075 mol \n \nn(Na2CO3) = n(H2SO4)reacted/gereageer  = 0,075 mol  \n \nm(Na2CO3) = nM = (0,075)(106)  = 7,95 g      \n(8) \n \n \n \n7.4 \nCO32-  +  H2O  ⇌ HCO3  +  OH-        bal  \n OR/OF   CO32- + H2O ⇌ H2CO3 + OH-       \n OR/OF   Na2CO3 + H2O ⇌ NaHCO3 + OH-     \n \nAccept/Aanvaar: Single arrow/Enkel pyltjie  \n \n \n \n \n \nMarking guidelines/ Merkriglyne: \n Reactants                      Products                 Balancing  \nReaktanse                      Produkte                   Balansering \n Marking rule 6.3.10/Nasienreël 6.3.10 \n(3) \n \n \n[26] \n \n \n-\n",
+      "math_regions": [
+        {
+          "text": "n(KOH) = cV ",
+          "bbox": [
+            114.73999786376953,
+            96.43998718261719,
+            186.4759979248047,
+            109.81998443603516
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " = (0,3)(0,035) ",
+          "bbox": [
+            195.77000427246094,
+            96.43998718261719,
+            275.5459899902344,
+            109.81998443603516
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " = 0,01 mol ",
+          "bbox": [
+            284.69000244140625,
+            96.43998718261719,
+            347.6860046386719,
+            109.81998443603516
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": ") = 1/2n(KOH) = 0,5(0,01)",
+          "bbox": [
+            160.33999633789062,
+            124.03996276855469,
+            297.0919494628906,
+            137.4199676513672
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " = 0,005 mol ",
+          "bbox": [
+            309.6499938964844,
+            124.03996276855469,
+            379.3659973144531,
+            137.4199676513672
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "reacted/",
+          "bbox": [
+            164.3000030517578,
+            155.5837860107422,
+            193.26812744140625,
+            164.5483856201172
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " = 0,08 – 0,005 ",
+          "bbox": [
+            229.72999572753906,
+            151.52000427246094,
+            313.56201171875,
+            164.90000915527344
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "= 0,075 mol",
+          "bbox": [
+            322.8699951171875,
+            151.52000427246094,
+            385.833984375,
+            164.90000915527344
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": ") = n(H",
+          "bbox": [
+            167.66000366210938,
+            179.11997985839844,
+            204.66799926757812,
+            192.49998474121094
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "reacted/",
+          "bbox": [
+            234.88999938964844,
+            183.1837615966797,
+            263.85809326171875,
+            192.1483612060547
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "= 0,075 mol ",
+          "bbox": [
+            304.8500061035156,
+            179.11997985839844,
+            371.20599365234375,
+            192.49998474121094
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": ") = nM = (0,075)(106) ",
+          "bbox": [
+            171.02000427246094,
+            206.8400115966797,
+            288.5060119628906,
+            220.2200164794922
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " = 7,95 g ",
+          "bbox": [
+            297.7699890136719,
+            206.8400115966797,
+            348.0459899902344,
+            220.2200164794922
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "2-",
+          "bbox": [
+            137.17999267578125,
+            234.66380310058594,
+            144.2973175048828,
+            243.62840270996094
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "  +  H",
+          "bbox": [
+            144.25999450683594,
+            235.0399627685547,
+            173.31198120117188,
+            248.4199676513672
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "  +  OH",
+          "bbox": [
+            247.49000549316406,
+            235.0399627685547,
+            285.8780212402344,
+            248.4199676513672
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            285.8900146484375,
+            234.66380310058594,
+            290.7651062011719,
+            243.62840270996094
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "OR/",
+          "bbox": [
+            118.0999984741211,
+            249.10997009277344,
+            139.43600463867188,
+            262.4899597167969
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "2-",
+          "bbox": [
+            188.69000244140625,
+            248.7338104248047,
+            195.8073272705078,
+            257.6983947753906
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " + H",
+          "bbox": [
+            195.77000427246094,
+            249.10997009277344,
+            218.11399841308594,
+            262.4899597167969
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " + OH",
+          "bbox": [
+            284.0899963378906,
+            249.10997009277344,
+            315.79400634765625,
+            262.4899597167969
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            315.7900085449219,
+            248.7338104248047,
+            318.4673156738281,
+            257.6983947753906
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "OR/",
+          "bbox": [
+            118.0999984741211,
+            263.1500244140625,
+            139.43600463867188,
+            276.5299987792969
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": " + H",
+          "bbox": [
+            208.49000549316406,
+            263.1500244140625,
+            230.83399963378906,
+            276.5299987792969
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "+ OH",
+          "bbox": [
+            310.010009765625,
+            263.1500244140625,
+            338.3420104980469,
+            276.5299987792969
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            338.3500061035156,
+            262.7737731933594,
+            341.0273132324219,
+            271.7383728027344
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "/Aanvaar",
+          "bbox": [
+            154.5800018310547,
+            290.510009765625,
+            205.3999786376953,
+            303.8899841308594
+          ],
+          "font": "Arial,BoldItalic",
+          "size": 12.0
+        },
+        {
+          "text": "Single arrow/",
+          "bbox": [
+            212.92999267578125,
+            290.510009765625,
+            282.71002197265625,
+            303.8899841308594
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Marking guidelines/ Merkriglyne:",
+          "bbox": [
+            114.73999786376953,
+            319.9100036621094,
+            301.2679748535156,
+            333.28997802734375
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": " Marking rule 6.3.10/",
+          "bbox": [
+            120.26000213623047,
+            362.8699951171875,
+            238.81996154785156,
+            376.2499694824219
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            74.30400085449219,
+            63.53996276855469,
+            81.5999984741211,
+            76.91996002197266
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "(EC/JUNIE 2017) \nFISIESE WETENSKAPPE V2 \n19 \nKopiereg voorbehou  \n \nBlaai om asseblief \n \nQUESTION/VRAAG 8 \n \n \n \n8.1 \n8.1.1 \nPercentage yield decreases as the temperature increases.  \nPersentasie opbrengs neem af soos die temperatuur toeneem. \n \nOR/OF \n \nPercentage yield increases as the temperature decreases.  \nPersentasie opbrengs neem toe soos die temperatuur afneem. \n(2) \n \n \n \n \n \n8.1.2 \n50  (%) \n(1) \n \n \n \n \n \n8.1.3 \n200  (atmosphere/atmosfeer) \n(1) \n \n \n \n8.2 \nn(N2) = m/M = 112/28 = 4 mol \n \nn(NH3) = 2n(N2) = 2(4)  = 8 mol \n \n% Yield = Actual yield/Theoretical yield x 100  \n% Opbrengs = Werklike opbrengs/Teoretiese opbrengs x 100 \n \n                60 = Actual yield/Werklike opbrengs x 100/8         \nActual yield/Werklike opbrengs = 4,8 mol  \n(4) \n \n \n[8] \n \n \n \n \nTOTAL/TOTAAL: \n150 \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "(EC/JUNIE 2017)",
+          "bbox": [
+            56.63999938964844,
+            30.163803100585938,
+            118.96656799316406,
+            39.12840270996094
+          ],
+          "font": "Arial,Bold",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "QUESTION/",
+          "bbox": [
+            62.040000915527344,
+            53.81999206542969,
+            128.10000610351562,
+            67.19998931884766
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "OR/",
+          "bbox": [
+            299.80999755859375,
+            122.84001159667969,
+            321.14599609375,
+            136.2200164794922
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": " (atmosphere/",
+          "bbox": [
+            172.5800018310547,
+            219.3199920654297,
+            246.5239715576172,
+            232.6999969482422
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": ") = m/M = 112/28 ",
+          "bbox": [
+            121.22000122070312,
+            247.0699920654297,
+            216.14599609375,
+            260.4499816894531
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "= 4 mol ",
+          "bbox": [
+            225.41000366210938,
+            247.0699920654297,
+            268.22601318359375,
+            260.4499816894531
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": ") = 2n(N",
+          "bbox": [
+            129.86000061035156,
+            274.66998291015625,
+            173.57598876953125,
+            288.0499572753906
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": ") = 2(4) ",
+          "bbox": [
+            177.97999572753906,
+            274.66998291015625,
+            220.46600341796875,
+            288.0499572753906
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " = 8 mol ",
+          "bbox": [
+            229.72999572753906,
+            274.66998291015625,
+            276.0260009765625,
+            288.0499572753906
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "% Yield = Actual yield/Theoretical yield x 100  ",
+          "bbox": [
+            97.46399688720703,
+            302.27001953125,
+            343.3659973144531,
+            315.6499938964844
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "% Opbrengs = Werklike opbrengs/Teoretiese opbrengs x 100 ",
+          "bbox": [
+            97.46399688720703,
+            315.95001220703125,
+            426.7659912109375,
+            329.3059997558594
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "                60 = Actual yield/",
+          "bbox": [
+            97.46399688720703,
+            343.54998779296875,
+            242.54600524902344,
+            356.9299621582031
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " x 100/8        ",
+          "bbox": [
+            342.07000732421875,
+            343.54998779296875,
+            411.4659729003906,
+            356.9299621582031
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Actual yield/",
+          "bbox": [
+            97.46399688720703,
+            357.3500061035156,
+            162.23599243164062,
+            370.72998046875
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " = 4,8 mol ",
+          "bbox": [
+            261.6499938964844,
+            357.3500061035156,
+            318.0459899902344,
+            370.72998046875
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "TOTAL/",
+          "bbox": [
+            401.8299865722656,
+            405.3699951171875,
+            445.0059814453125,
+            418.7499694824219
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

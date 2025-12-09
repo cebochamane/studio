@@ -1,0 +1,1184 @@
+{
+  "file": "information-technology\\grade-12\\2022\\2022_P1_QP_Eng.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": " \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nMARKS:  120 \n \nTIME:  3 hours \n \n \n \n \n \n \nThis question paper consists of 23 pages, 3 annexures and an information sheet. \n \n \n \n \n \n \nCopyright reserved   \n \nPlease turn over \nINFORMATION TECHNOLOGY P1 \n \nNOVEMBER 2009\nNATIONAL \nSENIOR CERTIFICATE \nGRADE 12 \n",
+      "math_regions": []
+    },
+    {
+      "page": 3,
+      "text": "Information Technology/P1 \n2 \nDoE/November 2009 \n \nNSC \nCopyright reserved   \n \nPlease turn over \n \n \nINSTRUCTIONS AND INFORMATION \n \n \n1. \nThe duration of this examination is THREE hours.  Because of the nature of \nthis examination it is important to note that you will NOT be permitted to leave \nthe examination room before the end of the examination session. \n \n \n2. \nAnswer EITHER SECTION A (for Delphi programmers) OR SECTION B (for \nJava programmers). \n \n \n3. \nYou require the files listed below in order to answer the questions.  They are \neither on a stiffy disk or CD issued to you, or the invigilator/teacher will tell you \nwhere to find them on the hard drive of the workstation you are using or in a \nnetwork folder. If the files are on a CD issued to you, you need to copy them \nonto your hard drive. \n \nQUESTION 1 \n \nDelphi:  \nJava: \n  \nBandB.mdb \nBandB.mdb \nQuestion1_U.pas \ntestBandB.java \nQuestion1_P.dpr \nBandB.java \nQuestion1_U.dfm  \ntblClients.txt \ntblClients.txt \ntblOrders.txt \ntblOrders.txt \nBandB.odb (for Linux users) \n \nQUESTION 2 \n  \nDelphi:  \nJava: \nQuestion2_P.dpr \ntestExtraItem.java \nQuestion2_U.dfm \nExtras.txt \nQuestion2_U.pas \nExtras.txt \n \nQUESTION 3 \n \nDelphi: \nJava: \nQuestion3_P.dpr \ntestNumbers.java \n \nQuestion3_U.dfm \nQuestion3_U.pas \n \nIf a disk containing the above files was issued to you, write your examination \nnumber and centre number on the label. \n \n \n4. \nSave your work at regular intervals as a precaution against power failures. \n \n \n5. \nSave ALL your solutions in folders with the number of the question and your \nexamination \nnumber \nas \nthe \nname \nof \nthe \nfolder, \nfor \nexample  \nQuest2_3020160012. \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            57.0,
+            42.71162414550781,
+            179.33619689941406,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            455.59564208984375,
+            42.71162414550781,
+            551.74755859375,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "either on a stiffy disk or CD issued to you, or the invigilator/teacher will tell you ",
+          "bbox": [
+            104.94499206542969,
+            231.3596649169922,
+            522.5989379882812,
+            244.7516632080078
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Information Technology/P1 \n3 \nDoE/November 2009 \n \nNSC \nCopyright reserved   \n \nPlease turn over \n \n \n6. \nType your examination number as a comment in the first line of each \nprogram. \n \n \n7. \nRead ALL the questions carefully.  Do only what is required by the question. \n \n \n8. \nDuring the examination you may make use of the manuals originally supplied \nwith the hardware and software.  You may also use the HELP functions of the \nsoftware.  Java candidates may make use of the Java API files. You may \nNOT refer to any other resource material.   \n \n \n9. \nAt the end of this examination session you will be required to hand in the stiffy \nor CD given to you by the invigilator with your work saved on it or you must \nmake sure that all your work has been saved on the network as explained to \nyou by the invigilator/teacher.  Ensure that all files can be read before leaving \nthe computer.  \n \n \n10. \nYou also have to hand in printouts of the programming code for all the \nquestions that you did.  \n \n \n11. \nAll printing of programming questions will take place within an hour of the \ncompletion of the examination. \n \n \n12. \nComplete the separate information sheet that has been provided with the \nquestion paper and hand it to the invigilator at the end of the examination. \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            57.0,
+            42.71162414550781,
+            179.33619689941406,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            455.59564208984375,
+            42.71162414550781,
+            551.74755859375,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "you by the invigilator/teacher.  Ensure that all files can be read before leaving ",
+          "bbox": [
+            104.93980407714844,
+            272.75970458984375,
+            522.693359375,
+            286.1517028808594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Information Technology/P1 \n4 \nDoE/November 2009 \n \nNSC \nCopyright reserved   \n \nPlease turn over \n \n \nSECTION A \n \nAnswer this section only if you studied Delphi. \n \nAnswer ALL the questions in this section. \n  \n \nSCENARIO \n \nThe Petersen Group CC has set up Bed and Breakfast guesthouses (B&Bs) in all the \ntowns where Soccer World Cup matches will be played in 2010. They have \napproached you to do some work to help them manage various parts of their business. \n  \n \nQUESTION 1:  DELPHI – PROGRAMMING AND DATABASE \n  \n \nThe Petersen Group CC wants to use software to assist their staff in answering queries \nfrom management. In the development of the software, a database called BandB.mdb \nhas been created. The program is incomplete. Your task will be to complete the \nprogram that will be used to answer queries from management.  \n  \n \nNOTE: \nThe design and sample data for the database can be found in \nANNEXURE A:   Table Description Sheet. \n  \n \nNOTE: \nIf you cannot use the database provided, use the instructions in  \nANNEXURE B to create the database before you answer the questions. \n  \n \nYou have been given an incomplete Delphi program with a unit named Question1_U \nand a project named Question1_P in the folder named Question 1 Delphi.   \n  \n \nDo the following: \n \n• Rename the folder Question 1 Delphi as Quest1_X, where X should be replaced \nwith your examination number.    \n \n• Open Delphi and then open the file Question1_P.dpr in the folder Quest1_X. The \nprogram displays seven buttons as well as a DBGrid that will be used as an output \ncomponent (see example on next page). \n \n• Add your examination number to the caption of the form to the right of\n 'Question 1 –'. \n \n• Go to 'File/Save As …' and save the unit as Question1_Uxxxx (where xxxx \nrepresents the last FOUR digits of your examination number).  \n \n• Go to 'File/Save Project As …' and save the project as Question1_Pxxxx (where \nxxxx represents the last FOUR digits of your examination number).  \n \n \n \n \n  \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            57.0,
+            42.71162414550781,
+            179.33619689941406,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            455.59564208984375,
+            42.71162414550781,
+            551.74755859375,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " Go to 'File/Save As …' and save the unit as ",
+          "bbox": [
+            62.52000045776367,
+            651.5997314453125,
+            340.751953125,
+            664.99169921875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Go to 'File/Save Project As …' and save the project as ",
+          "bbox": [
+            62.52000045776367,
+            693.7797241210938,
+            377.2394714355469,
+            707.1716918945312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Information Technology/P1 \n5 \nDoE/November 2009 \n \nNSC \nCopyright reserved   \n \nPlease turn over \n \n \n• The program should be able to connect to the database named BandB.mdb. When \nyou do QUESTION 1.1 (which follows on the next page) and you find that the \nconnectivity is not in place, use the steps in ANNEXURE C to establish connection \nwith the database. \n \nHINT: \nIf your program cannot connect to the database, make sure that the \ndatabase file BandB.mdb is in the same folder as your program. If not, copy \nthe database file BandB.mdb into the same folder as your program. \n \nNOTE:  If you still cannot establish connectivity with the database when you execute \nthe program, you must still do the programming code and submit it for \nmarking.   \n \nMarks will only be awarded for the program methods that contain the \nSQL statements in the unit named Question1_Uxxxx.   \n \nNOTE:   Make a copy of the given BandB.mdb database BEFORE you start with the \nsolution. You will need the original copy of the database to be able to test \nyour program thoroughly. \n \n \n \nComplete the SQL statements for each button as indicated by QUESTIONS 1.1 to 1.6 \nthat follow. \n  \n            \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            57.0,
+            42.71162414550781,
+            179.33619689941406,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            455.59564208984375,
+            42.71162414550781,
+            551.74755859375,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Information Technology/P1 \n6 \nDoE/November 2009 \n \nNSC \nCopyright reserved   \n \nPlease turn over \n   \n \n1.1 \nComplete the code in the List button by formulating an SQL statement to \ndisplay all the fields from the tblClients table sorted by Surname and then by \nFName (first name).  \n \nExample of output: \n \n \n \n \n \n \n(5) \n \n1.2 \nComplete the code in the Mr Ferreira button by creating a query that will \ncalculate the total amount owed by Mr Ferreira (ClientNo field entry is 1). \nThis is a calculated answer. The heading must be Total Due and the result \nmust be formatted to display with TWO decimal places.  \n \nExample of output: \n \n \n \n \n \n \n \n \n(7) \n \n1.3 \nAll the bookings for the English football fans have been cancelled. Complete \nthe code for the English button by creating a query to delete all English \nclients (Nationality field entry is English) from the tblClients table.  \n \n \n(4) \n \n1.4 \nThe group uses a 25% markup when calculating the selling price. Complete \nthe code for the Cost button by creating a query that will list the Date, \nCategory, SellingPrice and Cost (selling price minus the 25% markup) for \neach item ordered by Mr Guiseppe Ferreira (ClientNo field entry is 1) from \nthe tblOrders table. Cost is a calculated field and must be named Cost.  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            57.0,
+            42.71162414550781,
+            179.33619689941406,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            455.59564208984375,
+            42.71162414550781,
+            551.74755859375,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Information Technology/P1 \n7 \nDoE/November 2009 \n \nNSC \nCopyright reserved   \n \nPlease turn over \n \n \nUse the following formula to calculate the cost:  \n \nCost = selling price – ((selling price/125)*25)  \n \nExample of output: \n \n \n \n \n \n \n \n \n \n \n \n \n \n(10) \n \n1.5 \nThe Petersen Group has decided that they want to support all soccer fans by \ngiving them R5,00 discount on the selling price of every item they have \nordered if the item's selling price is R30,00 or more. Complete the code for \nthe Discount button by writing a query that will reduce the selling price of the \nrelevant items by R5,00 in the tblOrders table.  \n \nNOTE:   Every time that you choose the Discount option from the menu the \nselling prices of items that are still more than R30,00 will be reduced \nby another R5,00.  \n \nExample of output after the Discount option has been executed once: \n  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(5) \n \n1.6 \nComplete the code for the Faltemeyer button by writing a query that will add \nthe following client data to the tblClients table: \n \nMr Harald Faltemeyer, ID 7407185683074, Swedish \n \nNOTE:   The content of the IDNumber field is string and the content of the \nSA field is Boolean. \n \n \n \n \n \n \n(9) \n \n• Enter your examination number as a comment in the first line of the \nQuestion1_Uxxxx unit containing the SQL statements.  \n• Go to 'File/Save All' to save all your work.  \n• A printout of the code for the Question1_Uxxxx unit will be required. \n \n           \n \n \n[40] \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            57.0,
+            42.71162414550781,
+            179.33619689941406,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            455.59564208984375,
+            42.71162414550781,
+            551.74755859375,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Cost = selling price – ((selling price/125)*25)",
+          "bbox": [
+            104.94000244140625,
+            120.95970153808594,
+            340.59124755859375,
+            134.35169982910156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Go to 'File/Save All' to save all your work. ",
+          "bbox": [
+            62.52000045776367,
+            742.0797119140625,
+            298.5024719238281,
+            755.4716796875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Information Technology/P1 \n8 \nDoE/November 2009 \n \nNSC \nCopyright reserved   \n \nPlease turn over \n \n \nQUESTION 2:  DELPHI – OBJECT-ORIENTED PROGRAMMING \n  \n \nGuests for the Soccer World Cup want to travel around South Africa to follow their \nteams. Normally guests have to pay the bill for all the extra items they ordered during \ntheir stay when they check out at a guest house. To provide a service which makes \nthem different from (and better than) other B&Bs, the Petersen Group has decided to \nlet their guests transfer their accumulated extra costs between the guest houses in \neach town. Guests will have to pay the bill for these items when they check out at the \nlast guest house on their journey. They decided that the best way to manage this is to \ne-mail a text file indicating the extra costs of the guests to the next guest house.  \n \nYou have been asked to write the program to handle the extra costs of the guests. \n \nThe data is stored in a text file named Extras.txt in the following format: \n \nGuestNo#GuestName#ExtraType#CostPerItem \n \nAn example of some of the data in the text file: \n \n1#Mr G Ferreira#Phone#7.05 \n2#Mrs L Honeywell#Drinks#71.95 \n3#Ms I Mendes#Kitchen#39.95 \n1#Mr G Ferreira#Kitchen#23.95 \n1#Mr G Ferreira#Drinks#7.15 \n4#Mr B Khoza#Taxi#127.25 \n: \n  \n \nDo the following: \n \n• Rename the folder Question 2 Delphi as Quest2_X (where X represents your \nexamination number).  \n• Open Delphi and then open the file Question2_P.dpr in the folder Quest2_X. \n• Go to 'File/Save As …' and save the unit as testExtraItem_Uxxxx (where xxxx \nrepresents the last FOUR digits of your examination number).  \n• Go to 'File/Save Project As …' and save the project as testExtraItem_Pxxxx \n(where xxxx represents the last FOUR digits of your examination number).  \n• The following menu will be displayed when you execute the program: \n \n \n \n• Add your examination number to the caption of the form to the right of  \n'Question 2 –'. \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            57.0,
+            42.71162414550781,
+            179.33619689941406,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            455.59564208984375,
+            42.71162414550781,
+            551.74755859375,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "QUESTION 2:  DELPHI – OBJECT-ORIENTED PROGRAMMING ",
+          "bbox": [
+            57.0,
+            91.13969421386719,
+            413.1515197753906,
+            104.53169250488281
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "e-mail a text file indicating the extra costs of the guests to the next guest house.  ",
+          "bbox": [
+            57.0,
+            218.75962829589844,
+            486.71954345703125,
+            232.15162658691406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Go to 'File/Save As …' and save the unit as ",
+          "bbox": [
+            80.5199966430664,
+            537.419677734375,
+            332.1865539550781,
+            550.8116455078125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Go to 'File/Save Project As …' and save the project as ",
+          "bbox": [
+            80.5199966430664,
+            565.7996826171875,
+            400.3630676269531,
+            579.191650390625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Information Technology/P1 \n9 \nDoE/November 2009 \n \nNSC \nCopyright reserved   \n \nPlease turn over \n \n \n2.1 \nCreate an object class (another unit) named ExtraItem_Uxxxx and save this \nunit as ExtraItem_Uxxxx in your Quest2_X folder (xxxx should be replaced \nby the last FOUR digits of your examination number).  All fields in this class \nare private and all methods public. The fields and methods that you need to \ncreate and code are described below: \n \n \n \n \n \n2.1.1  \nDefine a class named TExtraItem.  Create appropriately named \nand typed private fields to hold the following data (suggested field \nnames are given in brackets): \n \n• Guest Number (guestNum) \n• Item type description (itemType) \n• Cost per item (cost)                            \n (10 ÷ 2)\n \n \n \n \n \n \n(5) \n \n \n2.1.2 \nWrite a constructor method which accepts the guest number, the \nitem description and the cost per item as parameters. All the fields \nmust be initialised in the constructor.                         \n(8 ÷ 2)\n \n \n(4) \n \n \n2.1.3 \nWrite an appropriately named 'get' method (accessor method) to \nreturn the guest number.     \n        (4 ÷ 2)\n \n(2) \n \n \n2.1.4 \nThe company uses a 25% markup on cost per item to determine \nprofit. Write a method named calculateProfit that calculates and \nreturns the profit (that is, cost*25/100).  \n(4 ÷ 2)\n \n \n(2) \n \n \n2.1.5 \nWrite a method named calculatePrice that calculates the final \nprice of the item (that is, cost + the calculated profit).  \n(4 ÷ 2)\n \n(2) \n \n \n2.1.6 \nWrite a method named toString that builds and returns a string \nwith information on the item formatted as follows: \n \nItem type<tab>Cost<tab>Profit<tab>Final Price   \n \nValues must be formatted to two decimal places.  \n(8 ÷ 2)\n \n \n \n \n \n(4) \n \n2.2 \n Write code to do the following in the testExtraItem_Uxxxx file (the main unit):\n \n \n \n2.2.1 \nCreate an array named arrItems that holds TExtraItem objects.  \nWrite code in the OnActivate Eventhandler of the form to read \ninformation from the text file Extras.txt according to the following \nsteps:  \n \n(a)  Test if the text file exists. Display a suitable message if the file \ndoes not exist and terminate the program. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            57.0,
+            42.71162414550781,
+            179.33619689941406,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            455.59564208984375,
+            42.71162414550781,
+            551.74755859375,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "returns the profit (that is, cost*25/100).  ",
+          "bbox": [
+            161.64483642578125,
+            417.7796936035156,
+            372.48004150390625,
+            431.17169189453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "price of the item (that is, cost + the calculated profit).  ",
+          "bbox": [
+            161.63848876953125,
+            460.3197021484375,
+            446.7776794433594,
+            473.7117004394531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Information Technology/P1 \n10 \nDoE/November 2009 \n \nNSC \nCopyright reserved   \n \nPlease turn over \n \n \n(b)  Use a loop to ... \n \n• read a line of text from the text file. \n• separate the text into the guest number, item type and \ncost. \n• use this information to create a new TExtraItem object \nand place the object in the array named arrItems. \n(c)  Use a counter field to keep track of how many items there are  \nin the array.   \n(28 ÷ 2)  \n \n \n \n \n \n \n \n \n \n \n \n(14) \n \n \n2.2.2 \nMenu Option: List items \n \nWhen the user selects this menu option the program must do the \nfollowing: \n \n• \nAllow the user to enter a guest number \n \n• \nSearch through the array and each time an item for the guest is \nfound … \n \no \ncalculate the profit using the percentage mark-up and \ncalculate the final price. \no \ndisplay the information using the toString method. \no \nadd the final price for each item to get a grand total. \n \n• \nWhen the search is complete the program must … \n \no \ndisplay the total amount due for the guest. \no \ndisplay an appropriate message to say that there are no \nextra charges for this guest, if no items have been found. \n \nExample of the output: \n \n                    \n                         (20 ÷ 2) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(10) \n \n• Enter your examination number as a comment in the first line of the main unit \ntestExtraItem_Uxxxx as well as the object unit ExtraItem_Uxxxx.   \n• Save all the files ('File/Save All'). \n• Printouts \nof \nthe \ncode \nfor \nthe \ntwo \nunits \n(testExtraItem_Uxxxx \nand \nExtraItem_Uxxxx) will be required. \n \n           \n \n \n \n[43] \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            57.0,
+            42.71162414550781,
+            179.33619689941406,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            455.5955810546875,
+            42.71162414550781,
+            551.7474975585938,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "calculate the profit using the percentage mark-up and ",
+          "bbox": [
+            207.0023956298828,
+            387.1797180175781,
+            522.7562255859375,
+            400.57171630859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Save all the files ('File/Save All').",
+          "bbox": [
+            62.52000045776367,
+            712.8597412109375,
+            248.27401733398438,
+            726.251708984375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Information Technology/P1 \n11 \nDoE/November 2009 \n \nNSC \nCopyright reserved   \n \nPlease turn over \n \n \nQUESTION 3:  DELPHI PROGRAMMING  \n  \n \nYou have been given an incomplete program in the folder named Question 3 Delphi. \n \n \nDo the following: \n \n• Rename the folder named Question 3 Delphi to Quest3_X. Replace X with your \nexamination number.  \n• Open the Delphi program in this folder.  \n• Save the unit ('File/Save As') as Numbers_Uxxxx and the project ('File/Save \nProject As') as Numbers_Pxxxx inside the folder (xxxx should be replaced by the \nlast FOUR digits of your examination number). \n• Add your examination number to the caption of the form to the right of  \n 'Question 3 –'. \n• A menu with the following options will be displayed when the program is executed: \n \n \n \n  \n \nThe given program generates an array of phone numbers for you to work with.  The \narray called arrPhoneNos holds 20 strings. Data in the array will look like this: \n \n086NewHill  \n086DialBar  \n086BayView  \n086KyaSand \n086SowetoN \n086CasaSol \n086TheHavn \n086GetFood \n086ThaiPlc \n086Cleaner \n086CasaRok \n086RixTaxi \n086AirTime \n086DialBed \n086DialCar \n086DialHlp \n086KyaRosa \n086BaySand \n086Cater4U \n0861to1Air \n  \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            57.0,
+            42.71162414550781,
+            179.33619689941406,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            455.5955810546875,
+            42.71162414550781,
+            551.7474975585938,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " Save the unit ('File/Save As') as ",
+          "bbox": [
+            62.52000045776367,
+            215.45970153808594,
+            265.3367614746094,
+            228.85169982910156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " and the project ('File/Save ",
+          "bbox": [
+            362.8164978027344,
+            215.45970153808594,
+            522.841064453125,
+            228.85169982910156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Information Technology/P1 \n12 \nDoE/November 2009 \n \nNSC \nCopyright reserved   \n \nPlease turn over \n \n \n3.1 \n \n \nWrite code to convert all the alphanumeric characters in the arrPhoneNos \narray into normal telephone numbers and replace them into the same array. \nReplace the alphabetic characters (upper case and lower case) in the \ntelephone numbers with the corresponding numbers given below: \n \nA, B, C \n2 \nD, E, F \n3 \nG, H, I  \n4 \nJ, K, L  \n5 \nM, N, O \n6 \nP, Q, R, S \n7 \nT, U, V \n8 \nW, X, Y, Z \n9 \n \nThe numeric values in the telephone numbers remain as they are. \n \nNOTE:  The resulting numerical phone number must be formatted as follows: \n3 digits, space, 3 digits, space, 4 digits (for example 086 345 6546) \n \nThe program must display the original alphanumeric number and the new \nnumerical version. \n \nNOTE:  Use modular programming techniques when solving this problem.  \n  \n \n \nExample of the output: \n \n \n  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(22) \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            57.0,
+            42.71162414550781,
+            179.33619689941406,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            455.5955810546875,
+            42.71162414550781,
+            551.7474975585938,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Information Technology/P1 \n13 \nDoE/November 2009 \n \nNSC \nCopyright reserved   \n \nPlease turn over \n \n \n3.2 \nUse the numerical phone numbers to check that there are no duplicates in the \narray. If duplicates are found, the program must display the duplicate \nnumbers. If no duplicates are found, a suitable message must be displayed. \nAt the end of the list there must be a summary stating how many duplicates \nwere found (if any).  \n  \n \n \nExample of the output: \n \n \n \nOptional: If you wish to further test your program, do the following: \n \nTo test for no duplicates, change the given elements of the array as follows: \n \n• Change 086DialBar (the second element in the array) to 086DialBax \n• Change 086CasaSol (the sixth element in the array) to 086CasaSox \n \nTo test for more than two duplicates, change the given elements of the array \nas follows: \n \n• Change 086DialBax (the second element in the array) back to 086DialBar \n• Change 086CasaSox (the sixth element in the array) back to 086CasaSol \n• Replace the last THREE elements in the array with the following numbers: \n \n086AirVine \n086BayThe9 \n086SoxDunn  \n \n(15) \n \n• Enter your examination number as a comment in the first line of the unit \nNumbers_Uxxxx.  \n• Save the unit and the project ('File/Save All').   \n• A printout of the code for the unit Numbers_Uxxxx will be required. \n \n           \n \n \n[37] \n \nTOTAL SECTION A:\n 120 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            57.0,
+            42.71162414550781,
+            179.33619689941406,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            455.5955810546875,
+            42.71162414550781,
+            551.7474975585938,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " Save the unit and the project ('File/Save All').  ",
+          "bbox": [
+            62.52000045776367,
+            560.7597045898438,
+            320.4648742675781,
+            574.1516723632812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Information Technology/P1 \n14 \nDoE/November 2009 \n \nNSC \nCopyright reserved   \n \nPlease turn over \n \n \nSECTION B \n \nAnswer this section only if you studied Java. \n \nAnswer ALL the questions in this section. \n  \n \nSCENARIO \n \nThe Petersen Group CC has set up Bed and Breakfast guesthouses (B&Bs) in all the \ntowns where Soccer World Cup matches will be played in 2010. They have \napproached you to do some work to help them manage various parts of their business. \n  \n \nQUESTION 1:  JAVA – PROGRAMMING AND DATABASE \n  \n \nThe Petersen Group CC wants to use software to assist their staff in answering queries \nfrom management. In the development of the software, a database called BandB.mdb \nhas been created. The program is incomplete. Your task will be to complete the \nprogram that will be used to answer queries from management.  \n  \n \n \nNOTE:   The design and sample data for the database can be found in ANNEXURE A: \nTable Description Sheet. \n \nNOTE: If you cannot use the database provided, use the instructions in \nANNEXURE B to create the database before you answer the questions. \n  \n \nYou have been given a folder named Question 1 Java with an incomplete Java \nprogram with a test class named testBandB.java and an object class named \nBandB.java which will display the results of the queries.   \n  \n \nDo the following: \n \n• Rename the folder Question 1 Java as Quest1_X, where X should be replaced \nwith your examination number.  \n• Open this folder and rename the testBandB.java file as testBandBxxxx (where \nxxxx must be replaced by the last FOUR digits of your examination number).   \n• Open the incomplete program testBandBxxxx.java.  Change the name of the \nclass to testBandBxxxx (where xxxx must be replaced by the last FOUR digits of \nyour examination number).  \n• The program will not run because of the incomplete SQL-statements. Once you \nhave entered the correct SQL-statements, the program will display a simple menu \nwith seven options (see next page).  \n \n \n \n \n \n \n \n \n \n  \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            57.0,
+            42.71162414550781,
+            179.33619689941406,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            455.5955810546875,
+            42.71162414550781,
+            551.7474975585938,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " The program will not run because of the incomplete SQL-statements. Once you ",
+          "bbox": [
+            62.52000045776367,
+            614.8197021484375,
+            522.8353271484375,
+            628.211669921875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "have entered the correct SQL-statements, the program will display a simple menu ",
+          "bbox": [
+            75.0,
+            628.5596923828125,
+            522.71044921875,
+            641.95166015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Information Technology/P1 \n15 \nDoE/November 2009 \n \nNSC \nCopyright reserved   \n \nPlease turn over \n \n \n \n \nThe code for connecting to the database, as well as the code to display the results of \nthe queries, has already been written as part of the given code in the file named \nBandB.java.  There is no need for any additional code to establish database \nconnectivity. \n \nHINT: \nIf your program cannot connect to the database, make sure that the \ndatabase file BandB.mdb is in the same folder as your program. If not, copy \nthe database file BandB.mdb into the same folder as your program. \n \nNOTE: \nIf you still cannot establish connectivity with the database when you execute  \nthe program, you must still do the programming code and submit it for \nmarking.  \n  \nMarks will only be awarded for the programming code which contains the \nSQL statements in the program named testBandBxxxx.java. \n \nNOTE:     Make a copy of the given BandB.mdb database BEFORE you start with the \nsolution. You will need the original copy of the database to be able to test \nyour program thoroughly. \n \n         \nComplete the SQL statements in testBandBxxxx.java for each menu option as \nindicated by QUESTIONS 1.1 to 1.6 below. The code to pass the SQL statements to \nthe relevant methods in BandB.java has been given. You need only complete the SQL \nstatements. \n  \n \n1.1 \nComplete the code for menu option A (List) by formulating an SQL statement \nto display all the fields from the tblClients table sorted by Surname and then \nby FName (first name).   \n \nExample of output (on the next page): \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            57.0,
+            42.71162414550781,
+            179.33619689941406,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            455.5955810546875,
+            42.71162414550781,
+            551.7474975585938,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Information Technology/P1 \n16 \nDoE/November 2009 \n \nNSC \nCopyright reserved   \n \nPlease turn over \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(5) \n \n1.2 \nComplete the code for menu option B (Mr Ferreira) by creating a query that \nwill calculate the total amount owed by Mr Ferreira (ClientNo field entry is 1). \nThis is a calculated answer. The heading must be named Total Due and the \nresult must be formatted to display with TWO decimal places.  \n \nExample of output: \n \n \n \n \n \n \n \n \n \n(7) \n \n1.3 \nAll the bookings for the English football fans have been cancelled. Complete \nthe code for menu option C (English) by creating a query to delete all English \nclients (Nationality entry field is English) from the tblClients table.  \n \n \n(4) \n \n1.4 \nThe group uses a 25% markup when calculating the selling price. Complete \nthe code for menu option D (Cost) by creating a query that will list the Date, \nCategory, SellingPrice and Cost (selling price minus the 25% markup) for \neach item ordered by Mr Guiseppe Ferreira (ClientNo field entry is 1) from \nthe tblOrders table. Cost is a calculated field and must be named Cost.  Use \nthe following formula to calculate the cost:  \n \nCost = selling price – ((selling price/125)*25)  \n \nExample of output: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(10) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            57.0,
+            42.71162414550781,
+            179.33619689941406,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            455.5955810546875,
+            42.71162414550781,
+            551.7474975585938,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Cost = selling price – ((selling price/125)*25)  ",
+          "bbox": [
+            104.94000244140625,
+            644.69970703125,
+            347.35321044921875,
+            658.0916748046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Information Technology/P1 \n17 \nDoE/November 2009 \n \nNSC \nCopyright reserved   \n \nPlease turn over \n \n \n \n1.5 \nThe Petersen Group has decided that they want to support all soccer fans by \ngiving them R5,00 discount on the selling price of every item they have \nordered if the item's selling price is R30,00 or more. Complete the code for \nmenu option E (Discount) by writing a query that will reduce the selling price \nof all the relevant items by R5,00 in the tblOrders table.  \n \nNOTE:   Every time that you choose the Discount option from the menu the \nselling prices of items that are still more than R30,00 will be reduced \nby another R5,00. \n \nExample of output after the Discount option has been executed once: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(5) \n \n1.6 \nComplete the code for menu option F (Faltemeyer) by writing a query that will \nadd the following client data to the tblClients table: \n \nMr Harald Faltemeyer, ID 7407185683074, Swedish \n \nNOTE:   The content of the IDNumber field is string and the content of the \nSA field is Boolean. \n \n \n \n \n \n \n(9) \n \n• Enter your examination number as a comment in the first line of the file named \ntestBandBxxxx.java containing the SQL statements.  \n• Save the testBandBxxxx.java and the BandB.java files.   \n• A printout of the code for the testBandBxxxx.java file will be required. \n \n           \n \n \n[40] \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            57.0,
+            42.71162414550781,
+            179.33619689941406,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            455.5955810546875,
+            42.71162414550781,
+            551.7474975585938,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "Information Technology/P1 \n18 \nDoE/November 2009 \n \nNSC \nCopyright reserved   \n \nPlease turn over \n \n \nQUESTION 2:  JAVA – OBJECT-ORIENTED PROGRAMMING \n  \n \nGuests for the Soccer World Cup want to travel around South Africa to follow their \nteams. Normally guests have to pay the bill for all the extra items they ordered during \ntheir stay when they check out at a guest house. To provide a service which makes \nthem different from (and better than) other B&Bs, the Petersen Group has decided to \nlet their guests transfer their accumulated extra costs between the guest houses in \neach town. Guests will have to pay the bill for these items when they check out at the \nlast guest house on their journey. They decided that the best way to manage this is to \ne-mail a text file indicating the extra costs of the guests to the next guest house.  \n \nYou have been asked to write the program to handle the extra costs of the guests. \n \nThe data is stored in a text file named Extras.txt in the following format: \n \nGuestNo#GuestName#ExtraType#CostPerItem \n \nAn example of some of the data in the text file: \n \n1#Mr G Ferreira#Phone#7.05 \n2#Mrs L Honeywell#Drinks#71.95 \n3#Ms I Mendes#Kitchen#39.95 \n1#Mr G Ferreira#Kitchen#23.95 \n1#Mr G Ferreira#Drinks#7.15 \n4#Mr B Khoza#Taxi#127.25 \n: \n  \n \nDo the following: \n \n• Rename the folder Question 2 Java as Quest2_X (where X represents your \nexamination number).  \n• Open this folder and rename the testExtraItem file as testExtraItemxxxx \n(where xxxx must be replaced by the last FOUR digits of your examination \nnumber).  \n• Open the testExtraItemxxxx file (class) in the folder Quest2_X. Change the \nname of the class to testExtraItemxxxx (where xxxx must be replaced by the \nlast FOUR digits of your examination number). \n• \nExecute the program. The following menu will be displayed when you execute \nthe program:  \n \n \n \n \n  \n \n  \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            57.0,
+            42.71162414550781,
+            179.33619689941406,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            455.5955810546875,
+            42.71162414550781,
+            551.7474975585938,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "QUESTION 2:  JAVA – OBJECT-ORIENTED PROGRAMMING ",
+          "bbox": [
+            57.0,
+            93.41972351074219,
+            401.05072021484375,
+            106.81172180175781
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "e-mail a text file indicating the extra costs of the guests to the next guest house.  ",
+          "bbox": [
+            57.0,
+            221.0395965576172,
+            486.71954345703125,
+            234.4315948486328
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "text": "Information Technology/P1 \n19 \nDoE/November 2009 \n \nNSC \nCopyright reserved   \n \nPlease turn over \n \n \n2.1 \nCreate an object class named ExtraItemxxxx.java and save this class as \nExtraItemxxxx.java in your Quest2_X folder (where xxxx should be replaced \nby the last FOUR digits of your examination number.)  All fields in this class \nare private and all methods public. The fields and methods that you need to \ncreate and code are described below: \n \n \n \n \n \n2.1.1 \nDefine a class named ExtraItemxxxx.  Create appropriately \nnamed and typed private fields to hold the following data \n(suggested field names are given in brackets): \n \n• Guest Number (guestNum) \n• Item type description (itemType) \n• Cost per item (cost) \n(10 ÷ 2)\n \n \n \n \n \n \n(5) \n \n \n2.1.2 \nWrite a constructor method which accepts the guest number, the \nitem description and the cost per item as parameters. All the fields \nmust be initialised in the constructor.                                      (8 ÷ 2)\n \n \n(4) \n \n \n2.1.3 \nWrite an appropriately named 'get' method (accessor method) to \nreturn the guest number. \n        (4 ÷ 2)\n \n(2) \n \n \n2.1.4 \nThe company uses a 25% markup on cost per item to determine \nprofit. Write a method named calculateProfit that calculates and \nreturns the profit (that is, cost*25/100).  \n       (4 ÷ 2)\n \n \n(2) \n \n \n2.1.5 \nWrite a method named calculatePrice that calculates the final \nprice of the item (that is, cost + the calculated profit).            (4 ÷ 2)\n \n(2) \n \n \n2.1.6 \nWrite a method named toString that builds and returns a string \nwith information on the item, formatted as follows: \n \nItem type<tab>Cost<tab>Profit<tab>Final Price   \n \n            \n \nValues must be formatted to two decimal places. \n           (8 ÷ 2) \n \n \n \n \n \n(4) \n \n2.2 \n Write code to do the following in the testExtraItemxxxx file (class): \n \n \n \n2.2.1 \nCreate an array named arrItems that holds objects of \nExtraItemxxxx.  Write code to read information from the text file \nExtras.txt according to the following steps:  \n \n(a)  Test if the text file exists. Display a suitable message if the file \ndoes not exist and terminate the program. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            57.0,
+            42.71162414550781,
+            179.33619689941406,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            455.5955810546875,
+            42.71162414550781,
+            551.7474975585938,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "returns the profit (that is, cost*25/100).  ",
+          "bbox": [
+            161.64483642578125,
+            417.7796936035156,
+            372.44879150390625,
+            431.17169189453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "price of the item (that is, cost + the calculated profit).            (4 ÷ 2)",
+          "bbox": [
+            161.63848876953125,
+            460.3197021484375,
+            519.0119018554688,
+            473.7117004394531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "text": "Information Technology/P1 \n20 \nDoE/November 2009 \n \nNSC \nCopyright reserved   \n \nPlease turn over \n \n \n(b)  Use a loop to ... \n \n• \nread a line of text from the text file. \n• \nseparate the text into the guest number, item type and cost. \n• \nuse this information to create a new ExtraItemxxxx object for \nthe array named arrItems. \n \n(c)  Use a counter field to keep track of how many items there are  \nin the array.   \n(28 ÷ 2)  \n \n \n \n \n \n \n \n \n \n \n(14) \n \n \n2.2.2 \nMenu Option A: List Items  \n \nWhen the user selects this menu option the program must do the \nfollowing: \n \n• \nAllow the user to enter a guest number \n \n• \nSearch through the array and each time an item for the guest is \nfound … \n \no calculate the profit using the percentage mark-up and \ncalculate the final price. \no display the information using the toString method. \no add the final price for each item to get a grand total. \n \n• \nWhen the search is complete the program must … \n \no display the total amount due for the guest. \no display an appropriate message to say that there are \nno extra charges for this guest, if no items have been \nfound. \n \nExample of the output:  \n \n \n(20 ÷ 2)\n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(10) \n \n• Enter your examination number as a comment in the first line of the \ntestExtraItemxxxx class as well as the object class (ExtraItemxxxx).   \n• Save all the files. \n• Printouts of the code for the two classes (testExtraItemxxxx and ExtraItemxxxx) \nwill be required. \n \n           \n \n \n \n[43] \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            57.0,
+            42.71162414550781,
+            179.33619689941406,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            455.5955810546875,
+            42.71162414550781,
+            551.7474975585938,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " calculate the profit using the percentage mark-up and ",
+          "bbox": [
+            222.83999633789062,
+            368.8197021484375,
+            522.7055053710938,
+            382.2117004394531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "text": "Information Technology/P1 \n21 \nDoE/November 2009 \n \nNSC \nCopyright reserved   \n \nPlease turn over \n \n \nQUESTION 3:  JAVA PROGRAMMING  \n  \n \nYou have been given an incomplete program in the folder named Question 3 Java. \n \n \nDo the following: \n \n• Rename the folder named Question 3 Java as Quest3_X. Replace X with your \nexamination number.  \n• Open this folder and rename the testNumber file as testNumberxxxx (xxxx should \nbe replaced by the last four digits of your examination number).  \n• Open the testNumberxxxx file in this folder. Change the name of the testNumber \nclass to testNumberxxxx (xxxx should be replaced by the last four digits of your \nexamination number).  \n• Execute the program. A menu with the following options will be displayed: \n \n \n \n \n \n \n \n \nNOTE:   Your solution can have one class with methods OR an object class called \n \n   PhoneNumber containing methods. \n  \n \nThe given program generates an array of phone numbers for you to work with.  The \narray called arrPhoneNos holds 20 strings. Data in the array will look like this: \n \n086NewHill  \n086DialBar  \n086BayView  \n086KyaSand \n086SowetoN \n086CasaSol \n086TheHavn \n086GetFood \n086ThaiPlc \n086Cleaner \n086CasaRok \n086RixTaxi \n086AirTime \n086DialBed \n086DialCar \n086DialHlp \n086KyaRosa \n086BaySand \n086Cater4U \n0861to1Air \n  \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            57.0,
+            42.71162414550781,
+            179.33619689941406,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            455.5955810546875,
+            42.71162414550781,
+            551.7474975585938,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "text": "Information Technology/P1 \n22 \nDoE/November 2009 \n \nNSC \nCopyright reserved   \n \nPlease turn over \n \n \n3.1 \n \n \nWrite code to convert all the alphanumeric characters in the arrPhoneNos \narray into normal telephone numbers and replace them into the same array. \nReplace the alphabetical characters (upper case or lower case) in the \ntelephone numbers with the corresponding numbers given below: \n \nA, B, C \n2 \nD, E, F \n3 \nG, H, I  \n4 \nJ, K, L  \n5 \nM, N, O \n6 \nP, Q, R, S \n7 \nT, U, V \n8 \nW, X, Y, Z \n9 \n \nThe numeric values in the telephone numbers remain as they are. \n \nNOTE:  The resulting numerical telephone number must be reformatted as \nfollows: 3 digits, space, 3 digits, space, 4 digits (for example \n086 345 6546). \n \nThe program must display the original alphanumeric number and the new \nnumerical version. \n \nNOTE:  Use modular programming techniques when solving this problem.  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nExample of output: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(22) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            57.0,
+            42.71162414550781,
+            179.33619689941406,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            455.5955810546875,
+            42.71162414550781,
+            551.7474975585938,
+            53.893943786621094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "text": "Information Technology/P1 \n23 \nDoE/November 2009 \n \nNSC \nCopyright reserved   \n \n \n \n \n3.2 \nUse the numerical telephone numbers to check that there are no duplicates in \nthe array. If duplicates are found, the program must display the duplicate \nnumbers.  If no duplicates are found, a suitable message must be displayed. \nAt the end of the list there must be a summary stating how many duplicates \nwere found (if any). \n  \n \n \nExample of the output: \n \n \n \nOptional: If you wish to further test your program, do the following: \n \nTo test for no duplicates, change the given elements of the array as follows: \n \n• Change 086DialBar (the second element in the array) to 086DialBax \n• Change 086CasaSol (the sixth element in the array) to 086CasaSox \n \nTo test for more than two duplicates, change the given elements of the array \nas follows: \n \n \n \n \n• Change 086DialBax (the second element in the array) back to  086DialBar \n• Change 086CasaSox (the sixth element in the array) back to 086CasaSol \n• Replace the last THREE elements of the array with the following: \n \n086AirVine \n086BayThe9 \n086SoxDunn  \n  \n \n \n \n \n \n(15) \n \n• Add your examination number as a comment in the first line of the class \ntestNumbersxxxx \n• Save the class(es).       \n• A printout of the code for the class testNumbersxxxx and any other class(es) you \nhave created will be required. \n \n           \n \n \n \n[37] \n \n \n \n \nTOTAL SECTION B:\n 120 \nGRAND TOTAL:\n 120 \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            56.880001068115234,
+            42.65162658691406,
+            179.21620178222656,
+            53.833946228027344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            455.4755859375,
+            42.65162658691406,
+            551.6275024414062,
+            53.833946228027344
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "text": "hnology/P1 \n                                                                                                \nDoE/November 2009 \nNSC \nght reserved   \n \n \nInformation Tec\n \nCopyri\nANNEXURE A: Table Description Sheet \n \nThis sheet shows the data structure and sample data for the tables in the BandB.mdb database used in QUESTION 1. \n \ntblClients Table Structure \n \ntblOrders Table Structure: \n \n \n \ntblClients Table Data Sample: \n \ntblOrders Table Data Sample: \n \n \n",
+      "math_regions": [
+        {
+          "text": "hnology/P1 ",
+          "bbox": [
+            36.17190170288086,
+            695.8279418945312,
+            47.35422134399414,
+            748.523193359375
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            36.17190170288086,
+            29.105125427246094,
+            47.35422134399414,
+            125.41943359375
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "text": "Information Technology/P1 \n                                                                  DoE/November 2009 \nNSC \n \n \nCopyright reserved   \n \n \nANNEXURE B: Instruction to create the database BandB.mdb \n \nIf you cannot use the database provided, do the following: \n \n• \nUse the two text files named tblClients and tblOrders supplied. Create your own \ndatabase named BandB.mdb with a table named tblClients and another table \nnamed tblOrders in the Question 1 folder.   \n• \nChange the data types and the sizes of the fields in the two tables to the \nspecifications given below.  \n• \nCreate a relationship (with referential integrity) between the tblClients table and \nthe tblOrders table. \n  \n \nThe fields in the tblClients table are defined as follows: \n \nField Name \nType \nSize \n \nComment \nClientNo  \nAutoNumber \n \n \nUnique code of the client \nTitle  \nText \n4 \n \nMr. / Mrs. /Dr etc. \nSurname  \nText \n20  \nSurname \nFName \nText \n20  \nFirst name \nIDNumber \nText \n20 \nID / Passport number  \nSA  \nYes/No \n \n    SA Citizen \nNationality \nText \n 20 \n  Country  \n \nSee ANNEXURE A: Example of the data contained in the tblClients table. \nContent of the tblClient.txt file: \n \n\"ClientNo\",\"Title\",\"Surname\",\"FName\",\"IDNumber\",\"SA\",\"Nationality\" \n1,\"Mr\",\"Ferreira\",\"Guiseppe\",\"3712183567065\",0,\"Portugese\" \n2,\"Mrs\",\"Honeywell\",\"Lucy\",\"5907234676012\",1,\"SA\" \n3,\"Ms\",\"Mendes\",\"Isaac\",\"6708139075176\",1,\"SA\" \n4,\"Mr\",\"Khoza\",\"Bantu\",\"7706161545342\",1,\"SA\" \n5,\"Mrs\",\"Freulich\",\"Ina\",\"8107166893475\",0,\"German\" \n6,\"Mr\",\"Kowalski\",\"Joachim\",\"7407189162348\",0,\"Polish\" \n7,\"Ms\",\"Krzyaikis\",\"Stavro\",\"7305172654765\",0,\"Greek\" \n8,\"Ms\",\"Von Braun\",\"Gertrude\",\"5608237896212\",0,\"German\" \n9,\"Mr\",\"Fouche\",\"Jean-Claude\",\"7805263478653\",0,\"French\" \n10,\"Ms\",\"Baker\",\"Jean\",\"5612130067143\",0,\"English\" \n11,\"Mr\",\"Griffiths\",\"Daffyd\",\"2311078237876\",0,\"Welsh\" \n12,\"Mrs\",\"Van Rheede\",\"Roxanne\",\"6312054763457\",0,\"Dutch\" \n13,\"Ms\",\"Nguni\",\"Priscilla\",\"7609248768934\",1,\"SA\" \n14,\"Mr\",\"Yamimoto\",\"Ishiguru\",\"7907186427868\",0,\"Japanese\" \n15,\"Mr\",\"Saint-Ypres\",\"Yves\",\"6610278547278\",0,\"French\" \n16,\"Mr\",\"Smythe\",\"Andrew\",\"7410287656786\",0,\"English\" \n17,\"Mr\",\"Johnstone\",\"Paul\",\"8002027876086\",0,\"English\" \n18,\"Ms\",\"Rodriguez\",\"Laura\",\"8211263788743\",0,\"Spanish\" \n19,\"Mr\",\"Bekker\",\"Hendrik\",\"5607187367892\",1,\"SA\" \n20,\"Ms\",\"Kowalski\",\"Nikitha\",\"8012230067083\",0,\"Polish\" \n21,\"Mr\",\"Bekker\",\"Boris\",\"7710145678083\",0,\"German\" \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.00575256347656,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                  DoE/November 2009 ",
+          "bbox": [
+            261.3641662597656,
+            36.17158508300781,
+            541.0662231445312,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Mr. / Mrs. /Dr etc. ",
+          "bbox": [
+            341.959228515625,
+            310.01971435546875,
+            437.9688415527344,
+            323.4117126464844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "ID / Passport number  ",
+          "bbox": [
+            341.9352111816406,
+            351.4197082519531,
+            462.88677978515625,
+            364.81170654296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Yes/No ",
+          "bbox": [
+            198.5640106201172,
+            365.2197265625,
+            241.24317932128906,
+            378.6117248535156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "9,\"Mr\",\"Fouche\",\"Jean-Claude\",\"7805263478653\",0,\"French\" ",
+          "bbox": [
+            53.880001068115234,
+            550.3804931640625,
+            395.8343811035156,
+            561.72314453125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "15,\"Mr\",\"Saint-Ypres\",\"Yves\",\"6610278547278\",0,\"French\" ",
+          "bbox": [
+            53.880001068115234,
+            618.3582153320312,
+            389.8354187011719,
+            629.7008666992188
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "text": "Information Technology/P1 \n                                                                  DoE/November 2009 \nNSC \n \n \nCopyright reserved   \n \n \nANNEXURE B (continued) \n \nThe fields in the tblOrders table are defined as follows: \n \nField Name \nType \nSize \n \nComment \nOrderNo \nNumber \nByte  \nUnique code of Order  \nClientNo  \nNumber \nLongint  \nNumber of client who placed the order \nDate \nDate/Time \nShortDate  Date the order was placed \nCategory  \nText \n20    \n \nSellingPrice \nCurrency \n \n \nSelling price of the item ordered \n \nSee ANNEXURE A: Example of the data contained in the tblOrders table. \n \nContent of the tblOrders.txt file: \n \n\"OrderNo\",\"ClientNo\",\"Date\",\"Category\",\"SellingPrice\" \n1,1,25/1/2009 0:00:00,\"Phone Call\",R8.75 \n2,2,25/1/2009 0:00:00,\"Bar\",R89.95 \n3,3,25/1/2009 0:00:00,\"Kitchen\",R49.95 \n4,1,25/1/2009 0:00:00,\"Kitchen\",R29.95 \n5,1,25/1/2009 0:00:00,\"Bar\",R8.95 \n6,4,26/1/2009 0:00:00,\"Taxi\",R159.00 \n7,5,26/1/2009 0:00:00,\"Security\",R30.00 \n8,5,26/1/2009 0:00:00,\"Internet\",R14.95 \n9,6,26/1/2009 0:00:00,\"Phone Call\",R22.86 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.00575256347656,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                  DoE/November 2009 ",
+          "bbox": [
+            261.3641662597656,
+            36.17158508300781,
+            541.0662231445312,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Date/Time ",
+          "bbox": [
+            197.8920135498047,
+            183.4197235107422,
+            256.5288391113281,
+            196.8117218017578
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "1,1,25/1/2009 0:00:00,\"Phone Call\",R8.75 ",
+          "bbox": [
+            53.880001068115234,
+            305.1026306152344,
+            299.8509826660156,
+            316.4452819824219
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "2,2,25/1/2009 0:00:00,\"Bar\",R89.95 ",
+          "bbox": [
+            53.880001068115234,
+            316.4423522949219,
+            263.8572082519531,
+            327.7850036621094
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "3,3,25/1/2009 0:00:00,\"Kitchen\",R49.95 ",
+          "bbox": [
+            53.880001068115234,
+            327.7228698730469,
+            287.8530578613281,
+            339.0655212402344
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "4,1,25/1/2009 0:00:00,\"Kitchen\",R29.95 ",
+          "bbox": [
+            53.880001068115234,
+            339.0624694824219,
+            287.8530578613281,
+            350.4051208496094
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "5,1,25/1/2009 0:00:00,\"Bar\",R8.95 ",
+          "bbox": [
+            53.880001068115234,
+            350.40216064453125,
+            257.8582458496094,
+            361.74481201171875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "6,4,26/1/2009 0:00:00,\"Taxi\",R159.00 ",
+          "bbox": [
+            53.880001068115234,
+            361.74176025390625,
+            275.8551330566406,
+            373.08441162109375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "7,5,26/1/2009 0:00:00,\"Security\",R30.00 ",
+          "bbox": [
+            53.880001068115234,
+            373.08135986328125,
+            293.8520202636719,
+            384.42401123046875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "8,5,26/1/2009 0:00:00,\"Internet\",R14.95 ",
+          "bbox": [
+            53.880001068115234,
+            384.3608703613281,
+            293.8520202636719,
+            395.7035217285156
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "9,6,26/1/2009 0:00:00,\"Phone Call\",R22.86 ",
+          "bbox": [
+            53.880001068115234,
+            395.7005615234375,
+            305.8499450683594,
+            407.043212890625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "text": "Information Technology/P1 \n                                                                  DoE/November 2009 \nNSC \n \n \nCopyright reserved   \n \n \nANNEXURE C:  Instruction to connect to the database in Delphi \n \nIn Delphi: If you cannot use the database provided, do the following: \n \n• \nClick on the ADOQuery component named qryBandB. \n• \nClick on the Ellipse button (three dots) to the right of the Connection string \nproperty in the Object Inspector. \n• \nClick on the Build button which takes you to the Data Link Properties dialog box. \n• \nSelect Microsoft Jet 4.0 OLE DB Provider and click on Next. \n• \nThe first option on the Connection tab sheet allows you to browse and find the \nBandB.mdb file. \n• \nRemove the user name Admin. \n• \nClick on the Test Connection button. \n• \nClick OK on each one of the open dialog windows. \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.00575256347656,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "                                                                  DoE/November 2009 ",
+          "bbox": [
+            261.3641662597656,
+            36.17158508300781,
+            541.0662231445312,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

@@ -1,0 +1,381 @@
+2025-11-12 22:42:12 | INFO     | Starting enhanced curriculum scraper...
+2025-11-12 22:42:12 | INFO     | Starting to scrape mathematics...
+2025-11-12 22:42:12 | INFO     | Starting to scrape content for: mathematics
+2025-11-12 22:42:12 | INFO     | Scraping from source: https://www.education.gov.za/Curriculum/Mathematics/tabid/426/Default.aspx
+2025-11-12 22:42:12 | INFO     | Scraping: https://www.education.gov.za/Curriculum/Mathematics/tabid/426/Default.aspx (depth: 1)
+2025-11-12 22:42:15 | INFO     | Redirected from https://www.education.gov.za/Curriculum/Mathematics/tabid/426/Default.aspx to https://www.education.gov.za/login.aspx?ReturnUrl=%2fCurriculum%2fMathematics%2ftabid%2f426%2fDefault.aspx
+2025-11-12 22:42:15 | INFO     | Saved: data\scraped_enhanced\mathematics\user-log-in.json
+2025-11-12 22:42:15 | INFO     | Scraping: http://www.education.gov.za/SearchDBE.aspx (depth: 0)
+2025-11-12 22:42:15 | INFO     | Redirected from http://www.education.gov.za/SearchDBE.aspx to https://www.education.gov.za/SearchDBE.aspx
+2025-11-12 22:42:15 | INFO     | Saved: data\scraped_enhanced\mathematics\search-website.json
+2025-11-12 22:42:15 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:42:16 | INFO     | Saved: data\scraped_enhanced\mathematics\national-department-of-basic-education-home.json
+2025-11-12 22:42:16 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:42:16 | INFO     | Scraping: https://www.education.gov.za/AboutUs/AboutDBE.aspx (depth: 0)
+2025-11-12 22:42:17 | INFO     | Saved: data\scraped_enhanced\mathematics\about-dbe.json
+2025-11-12 22:42:17 | INFO     | Scraping: https://www.education.gov.za/AboutUs/DBEStructure.aspx (depth: 0)
+2025-11-12 22:42:19 | INFO     | Saved: data\scraped_enhanced\mathematics\structure-of-the-dbe.json
+2025-11-12 22:42:19 | INFO     | Scraping from source: https://www.education.gov.za/Curriculum/CurriculumAssessmentPolicyStatements/CAPSGradesR12/Mathematics/tabid/420/Default.aspx
+2025-11-12 22:42:19 | INFO     | Scraping: https://www.education.gov.za/Curriculum/CurriculumAssessmentPolicyStatements/CAPSGradesR12/Mathematics/tabid/420/Default.aspx (depth: 1)
+2025-11-12 22:42:19 | INFO     | Saved: data\scraped_enhanced\mathematics\curriculum-assessment-policy-statements.json
+2025-11-12 22:42:19 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:42:19 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:42:19 | INFO     | Scraping: https://www.education.gov.za/AboutUs/AboutDBE.aspx (depth: 0)
+2025-11-12 22:42:19 | INFO     | Scraping: https://www.education.gov.za/AboutUs/DBEStructure.aspx (depth: 0)
+2025-11-12 22:42:19 | INFO     | Scraping: https://www.education.gov.za/AboutUs/ContacttheDBE.aspx (depth: 0)
+2025-11-12 22:42:21 | INFO     | Saved: data\scraped_enhanced\mathematics\contact-details.json
+2025-11-12 22:42:21 | INFO     | Scraping from source: https://www.education.gov.za/Curriculum/ExaminationPapers/MathematicsP1/tabid/799/Default.aspx
+2025-11-12 22:42:21 | INFO     | Scraping: https://www.education.gov.za/Curriculum/ExaminationPapers/MathematicsP1/tabid/799/Default.aspx (depth: 1)
+2025-11-12 22:42:21 | INFO     | Redirected from https://www.education.gov.za/Curriculum/ExaminationPapers/MathematicsP1/tabid/799/Default.aspx to https://www.education.gov.za/
+2025-11-12 22:42:21 | INFO     | Saved: data\scraped_enhanced\mathematics\national-department-of-basic-education-home.json
+2025-11-12 22:42:21 | INFO     | Scraping: http://www.education.gov.za/SearchDBE.aspx (depth: 0)
+2025-11-12 22:42:22 | INFO     | Redirected from http://www.education.gov.za/SearchDBE.aspx to https://www.education.gov.za/SearchDBE.aspx
+2025-11-12 22:42:22 | INFO     | Saved: data\scraped_enhanced\mathematics\search-website.json
+2025-11-12 22:42:22 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:42:22 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:42:22 | INFO     | Scraping: https://www.education.gov.za/AboutUs/AboutDBE.aspx (depth: 0)
+2025-11-12 22:42:22 | INFO     | Scraping: https://www.education.gov.za/AboutUs/DBEStructure.aspx (depth: 0)
+2025-11-12 22:42:22 | INFO     | Scraping from source: https://www.education.gov.za/Curriculum/ExaminationPapers/MathematicsP2/tabid/800/Default.aspx
+2025-11-12 22:42:22 | INFO     | Scraping: https://www.education.gov.za/Curriculum/ExaminationPapers/MathematicsP2/tabid/800/Default.aspx (depth: 1)
+2025-11-12 22:42:23 | INFO     | Redirected from https://www.education.gov.za/Curriculum/ExaminationPapers/MathematicsP2/tabid/800/Default.aspx to https://www.education.gov.za/
+2025-11-12 22:42:23 | INFO     | Saved: data\scraped_enhanced\mathematics\national-department-of-basic-education-home.json
+2025-11-12 22:42:23 | INFO     | Scraping: http://www.education.gov.za/SearchDBE.aspx (depth: 0)
+2025-11-12 22:42:24 | INFO     | Redirected from http://www.education.gov.za/SearchDBE.aspx to https://www.education.gov.za/SearchDBE.aspx
+2025-11-12 22:42:24 | INFO     | Saved: data\scraped_enhanced\mathematics\search-website.json
+2025-11-12 22:42:24 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:42:24 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:42:24 | INFO     | Scraping: https://www.education.gov.za/AboutUs/AboutDBE.aspx (depth: 0)
+2025-11-12 22:42:24 | INFO     | Scraping: https://www.education.gov.za/AboutUs/DBEStructure.aspx (depth: 0)
+2025-11-12 22:42:24 | INFO     | Scraping from source: https://www.education.gov.za/Curriculum/ExaminationPapers/MathematicalLiteracyP1/tabid/801/Default.aspx
+2025-11-12 22:42:24 | INFO     | Scraping: https://www.education.gov.za/Curriculum/ExaminationPapers/MathematicalLiteracyP1/tabid/801/Default.aspx (depth: 1)
+2025-11-12 22:42:25 | INFO     | Redirected from https://www.education.gov.za/Curriculum/ExaminationPapers/MathematicalLiteracyP1/tabid/801/Default.aspx to https://www.education.gov.za/
+2025-11-12 22:42:25 | INFO     | Saved: data\scraped_enhanced\mathematics\national-department-of-basic-education-home.json
+2025-11-12 22:42:25 | INFO     | Scraping: http://www.education.gov.za/SearchDBE.aspx (depth: 0)
+2025-11-12 22:42:26 | INFO     | Redirected from http://www.education.gov.za/SearchDBE.aspx to https://www.education.gov.za/SearchDBE.aspx
+2025-11-12 22:42:26 | INFO     | Saved: data\scraped_enhanced\mathematics\search-website.json
+2025-11-12 22:42:26 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:42:26 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:42:26 | INFO     | Scraping: https://www.education.gov.za/AboutUs/AboutDBE.aspx (depth: 0)
+2025-11-12 22:42:26 | INFO     | Scraping: https://www.education.gov.za/AboutUs/DBEStructure.aspx (depth: 0)
+2025-11-12 22:42:26 | INFO     | Scraping from source: https://www.education.gov.za/Curriculum/ExaminationPapers/MathematicalLiteracyP2/tabid/802/Default.aspx
+2025-11-12 22:42:26 | INFO     | Scraping: https://www.education.gov.za/Curriculum/ExaminationPapers/MathematicalLiteracyP2/tabid/802/Default.aspx (depth: 1)
+2025-11-12 22:42:27 | INFO     | Redirected from https://www.education.gov.za/Curriculum/ExaminationPapers/MathematicalLiteracyP2/tabid/802/Default.aspx to https://www.education.gov.za/
+2025-11-12 22:42:27 | INFO     | Saved: data\scraped_enhanced\mathematics\national-department-of-basic-education-home.json
+2025-11-12 22:42:27 | INFO     | Scraping: http://www.education.gov.za/SearchDBE.aspx (depth: 0)
+2025-11-12 22:42:28 | INFO     | Redirected from http://www.education.gov.za/SearchDBE.aspx to https://www.education.gov.za/SearchDBE.aspx
+2025-11-12 22:42:28 | INFO     | Saved: data\scraped_enhanced\mathematics\search-website.json
+2025-11-12 22:42:28 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:42:28 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:42:28 | INFO     | Scraping: https://www.education.gov.za/AboutUs/AboutDBE.aspx (depth: 0)
+2025-11-12 22:42:28 | INFO     | Scraping: https://www.education.gov.za/AboutUs/DBEStructure.aspx (depth: 0)
+2025-11-12 22:42:28 | INFO     | Scraping from source: https://wcedonline.westerncape.gov.za/curriculum/grade-12/mathematics
+2025-11-12 22:42:28 | INFO     | Scraping: https://wcedonline.westerncape.gov.za/curriculum/grade-12/mathematics (depth: 1)
+2025-11-12 22:42:29 | INFO     | Redirected from https://wcedonline.westerncape.gov.za/curriculum/grade-12/mathematics to https://www.westerncape.gov.za/education
+2025-11-12 22:42:29 | INFO     | Saved: data\scraped_enhanced\mathematics\homepage-western-cape-government.json
+2025-11-12 22:42:29 | INFO     | Scraping: https://wcedonline.westerncape.gov.za/ (depth: 0)
+2025-11-12 22:42:30 | INFO     | Redirected from https://wcedonline.westerncape.gov.za/ to https://www.westerncape.gov.za/education
+2025-11-12 22:42:30 | INFO     | Saved: data\scraped_enhanced\mathematics\homepage-western-cape-government.json
+2025-11-12 22:42:30 | INFO     | Scraping: https://wcedonline.westerncape.gov.za/user/login?subsite_destination=/education (depth: 0)
+2025-11-12 22:42:31 | INFO     | Redirected from https://wcedonline.westerncape.gov.za/user/login?subsite_destination=/education to https://www.westerncape.gov.za/education
+2025-11-12 22:42:31 | INFO     | Saved: data\scraped_enhanced\mathematics\homepage-western-cape-government.json
+2025-11-12 22:42:31 | INFO     | Scraping: https://wcedonline.westerncape.gov.za/education/ (depth: 0)
+2025-11-12 22:42:32 | INFO     | Redirected from https://wcedonline.westerncape.gov.za/education/ to https://www.westerncape.gov.za/education
+2025-11-12 22:42:32 | INFO     | Saved: data\scraped_enhanced\mathematics\homepage-western-cape-government.json
+2025-11-12 22:42:32 | INFO     | Scraping: https://wcedonline.westerncape.gov.za/all-western-cape-government-services (depth: 0)
+2025-11-12 22:42:33 | INFO     | Redirected from https://wcedonline.westerncape.gov.za/all-western-cape-government-services to https://www.westerncape.gov.za/education
+2025-11-12 22:42:33 | INFO     | Saved: data\scraped_enhanced\mathematics\homepage-western-cape-government.json
+2025-11-12 22:42:33 | INFO     | Scraping: https://wcedonline.westerncape.gov.za/news-and-media (depth: 0)
+2025-11-12 22:42:34 | INFO     | Redirected from https://wcedonline.westerncape.gov.za/news-and-media to https://www.westerncape.gov.za/education
+2025-11-12 22:42:34 | INFO     | Saved: data\scraped_enhanced\mathematics\homepage-western-cape-government.json
+2025-11-12 22:42:34 | INFO     | Scraping from source: https://www.siyavula.com/read/maths
+2025-11-12 22:42:34 | INFO     | Scraping: https://www.siyavula.com/read/maths (depth: 1)
+2025-11-12 22:42:36 | ERROR    | Error fetching https://www.siyavula.com/read/maths: 404 Client Error: Not Found for url: https://www.siyavula.com/read/maths
+2025-11-12 22:42:36 | ERROR    | Status code: 404
+2025-11-12 22:42:36 | INFO     | Scraping from source: https://www.khanacademy.org/math
+2025-11-12 22:42:36 | INFO     | Scraping: https://www.khanacademy.org/math (depth: 2)
+2025-11-12 22:42:36 | INFO     | Scraping from source: https://www.mindsetlearn.com/learn/mathematics/grade-12
+2025-11-12 22:42:36 | INFO     | Scraping: https://www.mindsetlearn.com/learn/mathematics/grade-12 (depth: 1)
+2025-11-12 22:42:37 | ERROR    | Error fetching https://www.mindsetlearn.com/learn/mathematics/grade-12: HTTPSConnectionPool(host='www.mindsetlearn.com', port=443): Max retries exceeded with url: /learn/mathematics/grade-12 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002183E0F4CE0>: Failed to resolve 'www.mindsetlearn.com' ([Errno 11001] getaddrinfo failed)"))
+2025-11-12 22:42:37 | INFO     | Completed scraping mathematics. Found 21 items.
+2025-11-12 22:42:37 | INFO     | Starting to scrape physical_sciences...
+2025-11-12 22:42:37 | INFO     | Starting to scrape content for: physical_sciences
+2025-11-12 22:42:37 | INFO     | Scraping from source: https://www.education.gov.za/Curriculum/PhysicalSciences/tabid/427/Default.aspx
+2025-11-12 22:42:37 | INFO     | Scraping: https://www.education.gov.za/Curriculum/PhysicalSciences/tabid/427/Default.aspx (depth: 1)
+2025-11-12 22:42:39 | INFO     | Redirected from https://www.education.gov.za/Curriculum/PhysicalSciences/tabid/427/Default.aspx to https://www.education.gov.za/
+2025-11-12 22:42:39 | INFO     | Saved: data\scraped_enhanced\physical_sciences\national-department-of-basic-education-home.json
+2025-11-12 22:42:39 | INFO     | Scraping: http://www.education.gov.za/SearchDBE.aspx (depth: 0)
+2025-11-12 22:42:39 | INFO     | Redirected from http://www.education.gov.za/SearchDBE.aspx to https://www.education.gov.za/SearchDBE.aspx
+2025-11-12 22:42:39 | INFO     | Saved: data\scraped_enhanced\physical_sciences\search-website.json
+2025-11-12 22:42:39 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:42:39 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:42:39 | INFO     | Scraping: https://www.education.gov.za/AboutUs/AboutDBE.aspx (depth: 0)
+2025-11-12 22:42:39 | INFO     | Scraping: https://www.education.gov.za/AboutUs/DBEStructure.aspx (depth: 0)
+2025-11-12 22:42:39 | INFO     | Scraping from source: https://www.education.gov.za/Curriculum/CurriculumAssessmentPolicyStatements/CAPSGradesR12/PhysicalSciences/tabid/421/Default.aspx
+2025-11-12 22:42:39 | INFO     | Scraping: https://www.education.gov.za/Curriculum/CurriculumAssessmentPolicyStatements/CAPSGradesR12/PhysicalSciences/tabid/421/Default.aspx (depth: 1)
+2025-11-12 22:42:40 | INFO     | Redirected from https://www.education.gov.za/Curriculum/CurriculumAssessmentPolicyStatements/CAPSGradesR12/PhysicalSciences/tabid/421/Default.aspx to https://www.education.gov.za/
+2025-11-12 22:42:40 | INFO     | Saved: data\scraped_enhanced\physical_sciences\national-department-of-basic-education-home.json
+2025-11-12 22:42:40 | INFO     | Scraping: http://www.education.gov.za/SearchDBE.aspx (depth: 0)
+2025-11-12 22:42:41 | INFO     | Redirected from http://www.education.gov.za/SearchDBE.aspx to https://www.education.gov.za/SearchDBE.aspx
+2025-11-12 22:42:41 | INFO     | Saved: data\scraped_enhanced\physical_sciences\search-website.json
+2025-11-12 22:42:41 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:42:41 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:42:41 | INFO     | Scraping: https://www.education.gov.za/AboutUs/AboutDBE.aspx (depth: 0)
+2025-11-12 22:42:41 | INFO     | Scraping: https://www.education.gov.za/AboutUs/DBEStructure.aspx (depth: 0)
+2025-11-12 22:42:41 | INFO     | Scraping from source: https://www.education.gov.za/Curriculum/ExaminationPapers/PhysicalSciencesP1/tabid/803/Default.aspx
+2025-11-12 22:42:41 | INFO     | Scraping: https://www.education.gov.za/Curriculum/ExaminationPapers/PhysicalSciencesP1/tabid/803/Default.aspx (depth: 1)
+2025-11-12 22:42:42 | INFO     | Redirected from https://www.education.gov.za/Curriculum/ExaminationPapers/PhysicalSciencesP1/tabid/803/Default.aspx to https://www.education.gov.za/
+2025-11-12 22:42:42 | INFO     | Saved: data\scraped_enhanced\physical_sciences\national-department-of-basic-education-home.json
+2025-11-12 22:42:42 | INFO     | Scraping: http://www.education.gov.za/SearchDBE.aspx (depth: 0)
+2025-11-12 22:42:43 | INFO     | Redirected from http://www.education.gov.za/SearchDBE.aspx to https://www.education.gov.za/SearchDBE.aspx
+2025-11-12 22:42:43 | INFO     | Saved: data\scraped_enhanced\physical_sciences\search-website.json
+2025-11-12 22:42:43 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:42:43 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:42:43 | INFO     | Scraping: https://www.education.gov.za/AboutUs/AboutDBE.aspx (depth: 0)
+2025-11-12 22:42:43 | INFO     | Scraping: https://www.education.gov.za/AboutUs/DBEStructure.aspx (depth: 0)
+2025-11-12 22:42:43 | INFO     | Scraping from source: https://www.education.gov.za/Curriculum/ExaminationPapers/PhysicalSciencesP2/tabid/804/Default.aspx
+2025-11-12 22:42:43 | INFO     | Scraping: https://www.education.gov.za/Curriculum/ExaminationPapers/PhysicalSciencesP2/tabid/804/Default.aspx (depth: 1)
+2025-11-12 22:42:44 | INFO     | Redirected from https://www.education.gov.za/Curriculum/ExaminationPapers/PhysicalSciencesP2/tabid/804/Default.aspx to https://www.education.gov.za/
+2025-11-12 22:42:44 | INFO     | Saved: data\scraped_enhanced\physical_sciences\national-department-of-basic-education-home.json
+2025-11-12 22:42:44 | INFO     | Scraping: http://www.education.gov.za/SearchDBE.aspx (depth: 0)
+2025-11-12 22:42:45 | INFO     | Redirected from http://www.education.gov.za/SearchDBE.aspx to https://www.education.gov.za/SearchDBE.aspx
+2025-11-12 22:42:45 | INFO     | Saved: data\scraped_enhanced\physical_sciences\search-website.json
+2025-11-12 22:42:45 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:42:45 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:42:45 | INFO     | Scraping: https://www.education.gov.za/AboutUs/AboutDBE.aspx (depth: 0)
+2025-11-12 22:42:45 | INFO     | Scraping: https://www.education.gov.za/AboutUs/DBEStructure.aspx (depth: 0)
+2025-11-12 22:42:45 | INFO     | Scraping from source: https://wcedonline.westerncape.gov.za/curriculum/grade-12/physical-sciences
+2025-11-12 22:42:45 | INFO     | Scraping: https://wcedonline.westerncape.gov.za/curriculum/grade-12/physical-sciences (depth: 1)
+2025-11-12 22:42:46 | INFO     | Redirected from https://wcedonline.westerncape.gov.za/curriculum/grade-12/physical-sciences to https://www.westerncape.gov.za/education
+2025-11-12 22:42:46 | INFO     | Saved: data\scraped_enhanced\physical_sciences\homepage-western-cape-government.json
+2025-11-12 22:42:46 | INFO     | Scraping: https://wcedonline.westerncape.gov.za/ (depth: 0)
+2025-11-12 22:42:47 | INFO     | Redirected from https://wcedonline.westerncape.gov.za/ to https://www.westerncape.gov.za/education
+2025-11-12 22:42:47 | INFO     | Saved: data\scraped_enhanced\physical_sciences\homepage-western-cape-government.json
+2025-11-12 22:42:47 | INFO     | Scraping: https://wcedonline.westerncape.gov.za/user/login?subsite_destination=/education (depth: 0)
+2025-11-12 22:42:48 | INFO     | Redirected from https://wcedonline.westerncape.gov.za/user/login?subsite_destination=/education to https://www.westerncape.gov.za/education
+2025-11-12 22:42:48 | INFO     | Saved: data\scraped_enhanced\physical_sciences\homepage-western-cape-government.json
+2025-11-12 22:42:48 | INFO     | Scraping: https://wcedonline.westerncape.gov.za/education/ (depth: 0)
+2025-11-12 22:42:49 | INFO     | Redirected from https://wcedonline.westerncape.gov.za/education/ to https://www.westerncape.gov.za/education
+2025-11-12 22:42:49 | INFO     | Saved: data\scraped_enhanced\physical_sciences\homepage-western-cape-government.json
+2025-11-12 22:42:49 | INFO     | Scraping: https://wcedonline.westerncape.gov.za/all-western-cape-government-services (depth: 0)
+2025-11-12 22:42:50 | INFO     | Redirected from https://wcedonline.westerncape.gov.za/all-western-cape-government-services to https://www.westerncape.gov.za/education
+2025-11-12 22:42:50 | INFO     | Saved: data\scraped_enhanced\physical_sciences\homepage-western-cape-government.json
+2025-11-12 22:42:50 | INFO     | Scraping: https://wcedonline.westerncape.gov.za/news-and-media (depth: 0)
+2025-11-12 22:42:51 | INFO     | Redirected from https://wcedonline.westerncape.gov.za/news-and-media to https://www.westerncape.gov.za/education
+2025-11-12 22:42:51 | INFO     | Saved: data\scraped_enhanced\physical_sciences\homepage-western-cape-government.json
+2025-11-12 22:42:51 | INFO     | Scraping from source: https://www.siyavula.com/read/science
+2025-11-12 22:42:51 | INFO     | Scraping: https://www.siyavula.com/read/science (depth: 1)
+2025-11-12 22:42:53 | ERROR    | Error fetching https://www.siyavula.com/read/science: 404 Client Error: Not Found for url: https://www.siyavula.com/read/science
+2025-11-12 22:42:53 | ERROR    | Status code: 404
+2025-11-12 22:42:53 | INFO     | Scraping from source: https://www.khanacademy.org/science
+2025-11-12 22:42:53 | INFO     | Scraping: https://www.khanacademy.org/science (depth: 2)
+2025-11-12 22:42:53 | INFO     | Scraping from source: https://www.mindsetlearn.com/learn/physical-sciences/grade-12
+2025-11-12 22:42:53 | INFO     | Scraping: https://www.mindsetlearn.com/learn/physical-sciences/grade-12 (depth: 1)
+2025-11-12 22:42:54 | ERROR    | Error fetching https://www.mindsetlearn.com/learn/physical-sciences/grade-12: HTTPSConnectionPool(host='www.mindsetlearn.com', port=443): Max retries exceeded with url: /learn/physical-sciences/grade-12 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002183E42EFF0>: Failed to resolve 'www.mindsetlearn.com' ([Errno 11001] getaddrinfo failed)"))
+2025-11-12 22:42:54 | INFO     | Completed scraping physical_sciences. Found 14 items.
+2025-11-12 22:42:54 | INFO     | Starting to scrape accounting...
+2025-11-12 22:42:54 | INFO     | Starting to scrape content for: accounting
+2025-11-12 22:42:54 | INFO     | Scraping from source: https://www.education.gov.za/Curriculum/Accounting/tabid/421/Default.aspx
+2025-11-12 22:42:54 | INFO     | Scraping: https://www.education.gov.za/Curriculum/Accounting/tabid/421/Default.aspx (depth: 1)
+2025-11-12 22:42:55 | INFO     | Redirected from https://www.education.gov.za/Curriculum/Accounting/tabid/421/Default.aspx to https://www.education.gov.za/
+2025-11-12 22:42:55 | INFO     | Saved: data\scraped_enhanced\accounting\national-department-of-basic-education-home.json
+2025-11-12 22:42:55 | INFO     | Scraping: http://www.education.gov.za/SearchDBE.aspx (depth: 0)
+2025-11-12 22:42:56 | INFO     | Redirected from http://www.education.gov.za/SearchDBE.aspx to https://www.education.gov.za/SearchDBE.aspx
+2025-11-12 22:42:56 | INFO     | Saved: data\scraped_enhanced\accounting\search-website.json
+2025-11-12 22:42:56 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:42:56 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:42:56 | INFO     | Scraping: https://www.education.gov.za/AboutUs/AboutDBE.aspx (depth: 0)
+2025-11-12 22:42:56 | INFO     | Scraping: https://www.education.gov.za/AboutUs/DBEStructure.aspx (depth: 0)
+2025-11-12 22:42:56 | INFO     | Scraping from source: https://www.education.gov.za/Curriculum/CurriculumAssessmentPolicyStatements/CAPSGradesR12/Accounting/tabid/415/Default.aspx
+2025-11-12 22:42:56 | INFO     | Scraping: https://www.education.gov.za/Curriculum/CurriculumAssessmentPolicyStatements/CAPSGradesR12/Accounting/tabid/415/Default.aspx (depth: 1)
+2025-11-12 22:42:57 | INFO     | Saved: data\scraped_enhanced\accounting\sgb.json
+2025-11-12 22:42:57 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:42:57 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:42:57 | INFO     | Scraping: https://www.education.gov.za/AboutUs/AboutDBE.aspx (depth: 0)
+2025-11-12 22:42:57 | INFO     | Scraping: https://www.education.gov.za/AboutUs/DBEStructure.aspx (depth: 0)
+2025-11-12 22:42:57 | INFO     | Scraping: https://www.education.gov.za/AboutUs/ContacttheDBE.aspx (depth: 0)
+2025-11-12 22:42:57 | INFO     | Scraping from source: https://www.education.gov.za/Curriculum/ExaminationPapers/AccountingP1/tabid/785/Default.aspx
+2025-11-12 22:42:57 | INFO     | Scraping: https://www.education.gov.za/Curriculum/ExaminationPapers/AccountingP1/tabid/785/Default.aspx (depth: 1)
+2025-11-12 22:42:58 | INFO     | Redirected from https://www.education.gov.za/Curriculum/ExaminationPapers/AccountingP1/tabid/785/Default.aspx to https://www.education.gov.za/
+2025-11-12 22:42:58 | INFO     | Saved: data\scraped_enhanced\accounting\national-department-of-basic-education-home.json
+2025-11-12 22:42:58 | INFO     | Scraping: http://www.education.gov.za/SearchDBE.aspx (depth: 0)
+2025-11-12 22:42:59 | INFO     | Redirected from http://www.education.gov.za/SearchDBE.aspx to https://www.education.gov.za/SearchDBE.aspx
+2025-11-12 22:42:59 | INFO     | Saved: data\scraped_enhanced\accounting\search-website.json
+2025-11-12 22:42:59 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:42:59 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:42:59 | INFO     | Scraping: https://www.education.gov.za/AboutUs/AboutDBE.aspx (depth: 0)
+2025-11-12 22:42:59 | INFO     | Scraping: https://www.education.gov.za/AboutUs/DBEStructure.aspx (depth: 0)
+2025-11-12 22:42:59 | INFO     | Scraping from source: https://www.education.gov.za/Curriculum/ExaminationPapers/AccountingP2/tabid/786/Default.aspx
+2025-11-12 22:42:59 | INFO     | Scraping: https://www.education.gov.za/Curriculum/ExaminationPapers/AccountingP2/tabid/786/Default.aspx (depth: 1)
+2025-11-12 22:43:00 | INFO     | Redirected from https://www.education.gov.za/Curriculum/ExaminationPapers/AccountingP2/tabid/786/Default.aspx to https://www.education.gov.za/login.aspx?ReturnUrl=%2fCurriculum%2fExaminationPapers%2fAccountingP2%2ftabid%2f786%2fDefault.aspx
+2025-11-12 22:43:00 | INFO     | Saved: data\scraped_enhanced\accounting\user-log-in.json
+2025-11-12 22:43:00 | INFO     | Scraping: http://www.education.gov.za/SearchDBE.aspx (depth: 0)
+2025-11-12 22:43:01 | INFO     | Redirected from http://www.education.gov.za/SearchDBE.aspx to https://www.education.gov.za/SearchDBE.aspx
+2025-11-12 22:43:01 | INFO     | Saved: data\scraped_enhanced\accounting\search-website.json
+2025-11-12 22:43:01 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:43:01 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:43:01 | INFO     | Scraping: https://www.education.gov.za/AboutUs/AboutDBE.aspx (depth: 0)
+2025-11-12 22:43:01 | INFO     | Scraping: https://www.education.gov.za/AboutUs/DBEStructure.aspx (depth: 0)
+2025-11-12 22:43:01 | INFO     | Scraping from source: https://wcedonline.westerncape.gov.za/curriculum/grade-12/accounting
+2025-11-12 22:43:01 | INFO     | Scraping: https://wcedonline.westerncape.gov.za/curriculum/grade-12/accounting (depth: 1)
+2025-11-12 22:43:02 | INFO     | Redirected from https://wcedonline.westerncape.gov.za/curriculum/grade-12/accounting to https://www.westerncape.gov.za/education
+2025-11-12 22:43:02 | INFO     | Saved: data\scraped_enhanced\accounting\homepage-western-cape-government.json
+2025-11-12 22:43:02 | INFO     | Scraping: https://wcedonline.westerncape.gov.za/ (depth: 0)
+2025-11-12 22:43:03 | INFO     | Redirected from https://wcedonline.westerncape.gov.za/ to https://www.westerncape.gov.za/education
+2025-11-12 22:43:03 | INFO     | Saved: data\scraped_enhanced\accounting\homepage-western-cape-government.json
+2025-11-12 22:43:03 | INFO     | Scraping: https://wcedonline.westerncape.gov.za/user/login?subsite_destination=/education (depth: 0)
+2025-11-12 22:43:04 | INFO     | Redirected from https://wcedonline.westerncape.gov.za/user/login?subsite_destination=/education to https://www.westerncape.gov.za/education
+2025-11-12 22:43:04 | INFO     | Saved: data\scraped_enhanced\accounting\homepage-western-cape-government.json
+2025-11-12 22:43:04 | INFO     | Scraping: https://wcedonline.westerncape.gov.za/education/ (depth: 0)
+2025-11-12 22:43:05 | INFO     | Redirected from https://wcedonline.westerncape.gov.za/education/ to https://www.westerncape.gov.za/education
+2025-11-12 22:43:05 | INFO     | Saved: data\scraped_enhanced\accounting\homepage-western-cape-government.json
+2025-11-12 22:43:05 | INFO     | Scraping: https://wcedonline.westerncape.gov.za/all-western-cape-government-services (depth: 0)
+2025-11-12 22:43:06 | INFO     | Redirected from https://wcedonline.westerncape.gov.za/all-western-cape-government-services to https://www.westerncape.gov.za/education
+2025-11-12 22:43:06 | INFO     | Saved: data\scraped_enhanced\accounting\homepage-western-cape-government.json
+2025-11-12 22:43:06 | INFO     | Scraping: https://wcedonline.westerncape.gov.za/news-and-media (depth: 0)
+2025-11-12 22:43:07 | INFO     | Redirected from https://wcedonline.westerncape.gov.za/news-and-media to https://www.westerncape.gov.za/education
+2025-11-12 22:43:07 | INFO     | Saved: data\scraped_enhanced\accounting\homepage-western-cape-government.json
+2025-11-12 22:43:07 | INFO     | Scraping from source: https://www.siyavula.com/read/accounting
+2025-11-12 22:43:07 | INFO     | Scraping: https://www.siyavula.com/read/accounting (depth: 1)
+2025-11-12 22:43:09 | ERROR    | Error fetching https://www.siyavula.com/read/accounting: 404 Client Error: Not Found for url: https://www.siyavula.com/read/accounting
+2025-11-12 22:43:09 | ERROR    | Status code: 404
+2025-11-12 22:43:09 | INFO     | Scraping from source: https://www.mindsetlearn.com/learn/accounting/grade-12
+2025-11-12 22:43:09 | INFO     | Scraping: https://www.mindsetlearn.com/learn/accounting/grade-12 (depth: 1)
+2025-11-12 22:43:09 | ERROR    | Error fetching https://www.mindsetlearn.com/learn/accounting/grade-12: HTTPSConnectionPool(host='www.mindsetlearn.com', port=443): Max retries exceeded with url: /learn/accounting/grade-12 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002183CC00920>: Failed to resolve 'www.mindsetlearn.com' ([Errno 11001] getaddrinfo failed)"))
+2025-11-12 22:43:09 | INFO     | Completed scraping accounting. Found 13 items.
+2025-11-12 22:43:09 | INFO     | Starting to scrape life_sciences...
+2025-11-12 22:43:09 | INFO     | Starting to scrape content for: life_sciences
+2025-11-12 22:43:09 | INFO     | Scraping from source: https://www.education.gov.za/Curriculum/LifeSciences/tabid/424/Default.aspx
+2025-11-12 22:43:09 | INFO     | Scraping: https://www.education.gov.za/Curriculum/LifeSciences/tabid/424/Default.aspx (depth: 1)
+2025-11-12 22:43:10 | INFO     | Saved: data\scraped_enhanced\life_sciences\anas.json
+2025-11-12 22:43:10 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:43:10 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:43:10 | INFO     | Scraping: https://www.education.gov.za/AboutUs/AboutDBE.aspx (depth: 0)
+2025-11-12 22:43:10 | INFO     | Scraping: https://www.education.gov.za/AboutUs/DBEStructure.aspx (depth: 0)
+2025-11-12 22:43:10 | INFO     | Scraping: https://www.education.gov.za/AboutUs/ContacttheDBE.aspx (depth: 0)
+2025-11-12 22:43:10 | INFO     | Scraping from source: https://www.education.gov.za/Curriculum/CurriculumAssessmentPolicyStatements/CAPSGradesR12/LifeSciences/tabid/418/Default.aspx
+2025-11-12 22:43:10 | INFO     | Scraping: https://www.education.gov.za/Curriculum/CurriculumAssessmentPolicyStatements/CAPSGradesR12/LifeSciences/tabid/418/Default.aspx (depth: 1)
+2025-11-12 22:43:11 | INFO     | Saved: data\scraped_enhanced\life_sciences\action-plan-to-2019.json
+2025-11-12 22:43:11 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:43:11 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:43:11 | INFO     | Scraping: https://www.education.gov.za/AboutUs/AboutDBE.aspx (depth: 0)
+2025-11-12 22:43:11 | INFO     | Scraping: https://www.education.gov.za/AboutUs/DBEStructure.aspx (depth: 0)
+2025-11-12 22:43:11 | INFO     | Scraping: https://www.education.gov.za/AboutUs/ContacttheDBE.aspx (depth: 0)
+2025-11-12 22:43:11 | INFO     | Scraping from source: https://www.education.gov.za/Curriculum/ExaminationPapers/LifeSciencesP1/tabid/797/Default.aspx
+2025-11-12 22:43:11 | INFO     | Scraping: https://www.education.gov.za/Curriculum/ExaminationPapers/LifeSciencesP1/tabid/797/Default.aspx (depth: 1)
+2025-11-12 22:43:12 | INFO     | Redirected from https://www.education.gov.za/Curriculum/ExaminationPapers/LifeSciencesP1/tabid/797/Default.aspx to https://www.education.gov.za/
+2025-11-12 22:43:12 | INFO     | Saved: data\scraped_enhanced\life_sciences\national-department-of-basic-education-home.json
+2025-11-12 22:43:12 | INFO     | Scraping: http://www.education.gov.za/SearchDBE.aspx (depth: 0)
+2025-11-12 22:43:13 | INFO     | Redirected from http://www.education.gov.za/SearchDBE.aspx to https://www.education.gov.za/SearchDBE.aspx
+2025-11-12 22:43:13 | INFO     | Saved: data\scraped_enhanced\life_sciences\search-website.json
+2025-11-12 22:43:13 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:43:13 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:43:13 | INFO     | Scraping: https://www.education.gov.za/AboutUs/AboutDBE.aspx (depth: 0)
+2025-11-12 22:43:13 | INFO     | Scraping: https://www.education.gov.za/AboutUs/DBEStructure.aspx (depth: 0)
+2025-11-12 22:43:13 | INFO     | Scraping from source: https://www.education.gov.za/Curriculum/ExaminationPapers/LifeSciencesP2/tabid/798/Default.aspx
+2025-11-12 22:43:13 | INFO     | Scraping: https://www.education.gov.za/Curriculum/ExaminationPapers/LifeSciencesP2/tabid/798/Default.aspx (depth: 1)
+2025-11-12 22:43:14 | INFO     | Redirected from https://www.education.gov.za/Curriculum/ExaminationPapers/LifeSciencesP2/tabid/798/Default.aspx to https://www.education.gov.za/
+2025-11-12 22:43:14 | INFO     | Saved: data\scraped_enhanced\life_sciences\national-department-of-basic-education-home.json
+2025-11-12 22:43:14 | INFO     | Scraping: http://www.education.gov.za/SearchDBE.aspx (depth: 0)
+2025-11-12 22:43:15 | INFO     | Redirected from http://www.education.gov.za/SearchDBE.aspx to https://www.education.gov.za/SearchDBE.aspx
+2025-11-12 22:43:15 | INFO     | Saved: data\scraped_enhanced\life_sciences\search-website.json
+2025-11-12 22:43:15 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:43:15 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:43:15 | INFO     | Scraping: https://www.education.gov.za/AboutUs/AboutDBE.aspx (depth: 0)
+2025-11-12 22:43:15 | INFO     | Scraping: https://www.education.gov.za/AboutUs/DBEStructure.aspx (depth: 0)
+2025-11-12 22:43:15 | INFO     | Scraping from source: https://wcedonline.westerncape.gov.za/curriculum/grade-12/life-sciences
+2025-11-12 22:43:15 | INFO     | Scraping: https://wcedonline.westerncape.gov.za/curriculum/grade-12/life-sciences (depth: 1)
+2025-11-12 22:43:16 | INFO     | Redirected from https://wcedonline.westerncape.gov.za/curriculum/grade-12/life-sciences to https://www.westerncape.gov.za/education
+2025-11-12 22:43:16 | INFO     | Saved: data\scraped_enhanced\life_sciences\homepage-western-cape-government.json
+2025-11-12 22:43:16 | INFO     | Scraping: https://wcedonline.westerncape.gov.za/ (depth: 0)
+2025-11-12 22:43:17 | INFO     | Redirected from https://wcedonline.westerncape.gov.za/ to https://www.westerncape.gov.za/education
+2025-11-12 22:43:17 | INFO     | Saved: data\scraped_enhanced\life_sciences\homepage-western-cape-government.json
+2025-11-12 22:43:17 | INFO     | Scraping: https://wcedonline.westerncape.gov.za/user/login?subsite_destination=/education (depth: 0)
+2025-11-12 22:43:18 | INFO     | Redirected from https://wcedonline.westerncape.gov.za/user/login?subsite_destination=/education to https://www.westerncape.gov.za/education
+2025-11-12 22:43:18 | INFO     | Saved: data\scraped_enhanced\life_sciences\homepage-western-cape-government.json
+2025-11-12 22:43:18 | INFO     | Scraping: https://wcedonline.westerncape.gov.za/education/ (depth: 0)
+2025-11-12 22:43:19 | INFO     | Redirected from https://wcedonline.westerncape.gov.za/education/ to https://www.westerncape.gov.za/education
+2025-11-12 22:43:19 | INFO     | Saved: data\scraped_enhanced\life_sciences\homepage-western-cape-government.json
+2025-11-12 22:43:19 | INFO     | Scraping: https://wcedonline.westerncape.gov.za/all-western-cape-government-services (depth: 0)
+2025-11-12 22:43:20 | INFO     | Redirected from https://wcedonline.westerncape.gov.za/all-western-cape-government-services to https://www.westerncape.gov.za/education
+2025-11-12 22:43:20 | INFO     | Saved: data\scraped_enhanced\life_sciences\homepage-western-cape-government.json
+2025-11-12 22:43:20 | INFO     | Scraping: https://wcedonline.westerncape.gov.za/news-and-media (depth: 0)
+2025-11-12 22:43:21 | INFO     | Redirected from https://wcedonline.westerncape.gov.za/news-and-media to https://www.westerncape.gov.za/education
+2025-11-12 22:43:21 | INFO     | Saved: data\scraped_enhanced\life_sciences\homepage-western-cape-government.json
+2025-11-12 22:43:21 | INFO     | Scraping from source: https://www.siyavula.com/read/science/grade-10-lifesciences
+2025-11-12 22:43:21 | INFO     | Scraping: https://www.siyavula.com/read/science/grade-10-lifesciences (depth: 1)
+2025-11-12 22:43:23 | INFO     | Redirected from https://www.siyavula.com/read/science/grade-10-lifesciences to https://www.siyavula.com/read/za/life-sciences/grade-10
+2025-11-12 22:43:23 | INFO     | Saved: data\scraped_enhanced\life_sciences\life-sciences-grade-10-table-of-contents-siyavula.json
+2025-11-12 22:43:23 | INFO     | Scraping: https://www.siyavula.com/ (depth: 0)
+2025-11-12 22:43:24 | INFO     | Saved: data\scraped_enhanced\life_sciences\excel-in-mathematics-and-physical-sciences-siyavula.json
+2025-11-12 22:43:24 | INFO     | Scraping: https://www.siyavula.com/set-preferences/session/read/za/life-sciences/grade-10?country_code=ZA (depth: 0)
+2025-11-12 22:43:26 | INFO     | Redirected from https://www.siyavula.com/set-preferences/session/read/za/life-sciences/grade-10?country_code=ZA to https://www.siyavula.com/read/za/life-sciences/grade-10
+2025-11-12 22:43:26 | INFO     | Saved: data\scraped_enhanced\life_sciences\life-sciences-grade-10-table-of-contents-siyavula.json
+2025-11-12 22:43:26 | INFO     | Scraping: https://www.siyavula.com/select-region (depth: 0)
+2025-11-12 22:43:29 | INFO     | Saved: data\scraped_enhanced\life_sciences\select-region-siyavula.json
+2025-11-12 22:43:29 | INFO     | Scraping: https://www.siyavula.com/read (depth: 0)
+2025-11-12 22:43:30 | INFO     | Saved: data\scraped_enhanced\life_sciences\open-textbooks-siyavula.json
+2025-11-12 22:43:30 | INFO     | Scraping: https://www.siyavula.com/read/za/life-sciences/grade-10/introduction-to-life-sciences (depth: 0)
+2025-11-12 22:43:31 | INFO     | Saved: data\scraped_enhanced\life_sciences\introduction-to-life-sciences-table-of-contents-siyavula.json
+2025-11-12 22:43:31 | INFO     | Scraping from source: https://www.khanacademy.org/science/biology
+2025-11-12 22:43:31 | INFO     | Scraping: https://www.khanacademy.org/science/biology (depth: 2)
+2025-11-12 22:43:32 | INFO     | Scraping from source: https://www.mindsetlearn.com/learn/life-sciences/grade-12
+2025-11-12 22:43:32 | INFO     | Scraping: https://www.mindsetlearn.com/learn/life-sciences/grade-12 (depth: 1)
+2025-11-12 22:43:32 | ERROR    | Error fetching https://www.mindsetlearn.com/learn/life-sciences/grade-12: HTTPSConnectionPool(host='www.mindsetlearn.com', port=443): Max retries exceeded with url: /learn/life-sciences/grade-12 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002183CD9FDD0>: Failed to resolve 'www.mindsetlearn.com' ([Errno 11001] getaddrinfo failed)"))
+2025-11-12 22:43:32 | INFO     | Completed scraping life_sciences. Found 18 items.
+2025-11-12 22:43:32 | INFO     | Starting to scrape information_technology...
+2025-11-12 22:43:32 | INFO     | Starting to scrape content for: information_technology
+2025-11-12 22:43:32 | INFO     | Scraping from source: https://www.education.gov.za/Curriculum/InformationTechnology/tabid/425/Default.aspx
+2025-11-12 22:43:32 | INFO     | Scraping: https://www.education.gov.za/Curriculum/InformationTechnology/tabid/425/Default.aspx (depth: 1)
+2025-11-12 22:43:34 | INFO     | Saved: data\scraped_enhanced\information_technology\ace.json
+2025-11-12 22:43:34 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:43:34 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:43:34 | INFO     | Scraping: https://www.education.gov.za/AboutUs/AboutDBE.aspx (depth: 0)
+2025-11-12 22:43:34 | INFO     | Scraping: https://www.education.gov.za/AboutUs/DBEStructure.aspx (depth: 0)
+2025-11-12 22:43:34 | INFO     | Scraping: https://www.education.gov.za/AboutUs/ContacttheDBE.aspx (depth: 0)
+2025-11-12 22:43:34 | INFO     | Scraping from source: https://www.education.gov.za/Curriculum/CurriculumAssessmentPolicyStatements/CAPSGradesR12/InformationTechnology/tabid/419/Default.aspx
+2025-11-12 22:43:34 | INFO     | Scraping: https://www.education.gov.za/Curriculum/CurriculumAssessmentPolicyStatements/CAPSGradesR12/InformationTechnology/tabid/419/Default.aspx (depth: 1)
+2025-11-12 22:43:35 | INFO     | Saved: data\scraped_enhanced\information_technology\national-curriculum-statements-grade-r-12.json
+2025-11-12 22:43:35 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:43:35 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:43:35 | INFO     | Scraping: https://www.education.gov.za/AboutUs/AboutDBE.aspx (depth: 0)
+2025-11-12 22:43:35 | INFO     | Scraping: https://www.education.gov.za/AboutUs/DBEStructure.aspx (depth: 0)
+2025-11-12 22:43:35 | INFO     | Scraping: https://www.education.gov.za/AboutUs/ContacttheDBE.aspx (depth: 0)
+2025-11-12 22:43:35 | INFO     | Scraping from source: https://www.education.gov.za/Curriculum/ExaminationPapers/InformationTechnology/tabid/805/Default.aspx
+2025-11-12 22:43:35 | INFO     | Scraping: https://www.education.gov.za/Curriculum/ExaminationPapers/InformationTechnology/tabid/805/Default.aspx (depth: 1)
+2025-11-12 22:43:36 | INFO     | Redirected from https://www.education.gov.za/Curriculum/ExaminationPapers/InformationTechnology/tabid/805/Default.aspx to https://www.education.gov.za/
+2025-11-12 22:43:36 | INFO     | Saved: data\scraped_enhanced\information_technology\national-department-of-basic-education-home.json
+2025-11-12 22:43:36 | INFO     | Scraping: http://www.education.gov.za/SearchDBE.aspx (depth: 0)
+2025-11-12 22:43:37 | INFO     | Redirected from http://www.education.gov.za/SearchDBE.aspx to https://www.education.gov.za/SearchDBE.aspx
+2025-11-12 22:43:37 | INFO     | Saved: data\scraped_enhanced\information_technology\search-website.json
+2025-11-12 22:43:37 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:43:37 | INFO     | Scraping: https://www.education.gov.za/Home.aspx (depth: 0)
+2025-11-12 22:43:37 | INFO     | Scraping: https://www.education.gov.za/AboutUs/AboutDBE.aspx (depth: 0)
+2025-11-12 22:43:37 | INFO     | Scraping: https://www.education.gov.za/AboutUs/DBEStructure.aspx (depth: 0)
+2025-11-12 22:43:37 | INFO     | Scraping from source: https://wcedonline.westerncape.gov.za/curriculum/grade-12/information-technology
+2025-11-12 22:43:37 | INFO     | Scraping: https://wcedonline.westerncape.gov.za/curriculum/grade-12/information-technology (depth: 1)
+2025-11-12 22:43:37 | INFO     | Redirected from https://wcedonline.westerncape.gov.za/curriculum/grade-12/information-technology to https://www.westerncape.gov.za/education
+2025-11-12 22:43:38 | INFO     | Saved: data\scraped_enhanced\information_technology\homepage-western-cape-government.json
+2025-11-12 22:43:38 | INFO     | Scraping: https://wcedonline.westerncape.gov.za/ (depth: 0)
+2025-11-12 22:43:39 | INFO     | Redirected from https://wcedonline.westerncape.gov.za/ to https://www.westerncape.gov.za/education
+2025-11-12 22:43:39 | INFO     | Saved: data\scraped_enhanced\information_technology\homepage-western-cape-government.json
+2025-11-12 22:43:39 | INFO     | Scraping: https://wcedonline.westerncape.gov.za/user/login?subsite_destination=/education (depth: 0)
+2025-11-12 22:43:40 | INFO     | Redirected from https://wcedonline.westerncape.gov.za/user/login?subsite_destination=/education to https://www.westerncape.gov.za/education
+2025-11-12 22:43:40 | INFO     | Saved: data\scraped_enhanced\information_technology\homepage-western-cape-government.json
+2025-11-12 22:43:40 | INFO     | Scraping: https://wcedonline.westerncape.gov.za/education/ (depth: 0)
+2025-11-12 22:43:40 | INFO     | Redirected from https://wcedonline.westerncape.gov.za/education/ to https://www.westerncape.gov.za/education
+2025-11-12 22:43:41 | INFO     | Saved: data\scraped_enhanced\information_technology\homepage-western-cape-government.json
+2025-11-12 22:43:41 | INFO     | Scraping: https://wcedonline.westerncape.gov.za/all-western-cape-government-services (depth: 0)
+2025-11-12 22:43:42 | INFO     | Redirected from https://wcedonline.westerncape.gov.za/all-western-cape-government-services to https://www.westerncape.gov.za/education
+2025-11-12 22:43:42 | INFO     | Saved: data\scraped_enhanced\information_technology\homepage-western-cape-government.json
+2025-11-12 22:43:42 | INFO     | Scraping: https://wcedonline.westerncape.gov.za/news-and-media (depth: 0)
+2025-11-12 22:43:43 | INFO     | Redirected from https://wcedonline.westerncape.gov.za/news-and-media to https://www.westerncape.gov.za/education
+2025-11-12 22:43:43 | INFO     | Saved: data\scraped_enhanced\information_technology\homepage-western-cape-government.json
+2025-11-12 22:43:43 | INFO     | Scraping from source: https://www.khanacademy.org/computing
+2025-11-12 22:43:43 | INFO     | Scraping: https://www.khanacademy.org/computing (depth: 2)
+2025-11-12 22:43:44 | INFO     | Scraping from source: https://www.mindsetlearn.com/learn/information-technology/grade-12
+2025-11-12 22:43:44 | INFO     | Scraping: https://www.mindsetlearn.com/learn/information-technology/grade-12 (depth: 1)
+2025-11-12 22:43:44 | ERROR    | Error fetching https://www.mindsetlearn.com/learn/information-technology/grade-12: HTTPSConnectionPool(host='www.mindsetlearn.com', port=443): Max retries exceeded with url: /learn/information-technology/grade-12 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002183E07F560>: Failed to resolve 'www.mindsetlearn.com' ([Errno 11001] getaddrinfo failed)"))
+2025-11-12 22:43:44 | INFO     | Completed scraping information_technology. Found 10 items.
+2025-11-12 22:43:44 | INFO     | Scraping completed successfully!
+2025-11-12 22:43:44 | INFO     | Scraped 24 items in total.
+2025-11-12 22:43:44 | INFO     | Results saved to: data\scraped_enhanced

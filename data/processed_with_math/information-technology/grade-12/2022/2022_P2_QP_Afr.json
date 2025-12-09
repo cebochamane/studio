@@ -1,0 +1,1527 @@
+{
+  "file": "information-technology\\grade-12\\2022\\2022_P2_QP_Afr.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": " \nKopiereg voorbehou \n \nBlaai om asseblief \n \n \nUNTE:  180 \nYD:  3 uur \n \nHierdie vraestel bestaan uit 16 bladsy  en 'n aparte 2 bladsy-antwoordblad. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nP\n \nT\n \n \n \n \n \ne\n \n \nINLIGTINGSTEGNOLOGIE V2 \nNOVEMBER 2009 \n \nNASIONALE \nSENIOR SERTIFIKAAT\nGRAAD 12 \n",
+      "math_regions": [
+        {
+          "text": "Hierdie vraestel bestaan uit 16 bladsy en 'n aparte 2 bladsy-antwoordblad. ",
+          "bbox": [
+            78.54249572753906,
+            637.0797119140625,
+            510.3481140136719,
+            650.4716796875
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Inligtingstegnologie/V2 \n2 \nDoE/November 2009 \n \nNSS \nKopiereg voorbehou \n \nBlaai om asseblief \n \n \nINSTRUKSIES EN INLIGTING \n \n \n1. \nHierdie vraestel bestaan uit SES vrae wat soos volg verdeel is: \n   \nAFDELING A:  Meervoudigekeuse-vrae \n(10) \nAFDELING B:  Apparatuur en programmatuur \n(54) \nAFDELING C:  Toepassings en implikasies \n \n(20) \nAFDELING D:  Programmering en ontwikkeling van programmatuur \n(48) \nAFDELING E:  Geïntegreerde scenario \n(48) \n \n \n2. \nLees AL die vrae sorgvuldig deur.   \n  \n \n3. \nBeantwoord AL die vrae. \n \n \n4. \nNommer die vrae korrek volgens die nommeringstelsel wat in hierdie vraestel \ngebruik word. \n \n \n5. \nSkryf netjies en leesbaar. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            157.2803955078125,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3714904785156,
+            36.17158508300781,
+            538.4992065429688,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "AFDELING A:  Meervoudigekeuse-vrae ",
+          "bbox": [
+            101.81999969482422,
+            142.0196990966797,
+            315.2447509765625,
+            155.4116973876953
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Inligtingstegnologie/V2 \n3 \nDoE/November 2009 \n \nNSS \nKopiereg voorbehou \n \nBlaai om asseblief \n \n \nAFDELING A:  MEERVOUDIGEKEUSE-VRAE  \n  \n \nVRAAG 1  \n  \n \nVerskillende opsies word as moontlike antwoorde op die volgende vrae gegee.  Kies \ndie antwoord en skryf slegs die letter (A – D) langs die vraagnommer (1.1 – 1.10) in die \nANTWOORDEBOEK neer. \n  \n \n1.1 \nDie beste manier om konstante Internettoegang te hê wanneer jy baie mobiel \nis (dikwels van een plek na 'n ander beweeg), is om 'n ... te gebruik. \n \n \n \nA \nveseloptiese kabel \n \n \nB \n3G-kaart/aansluitstuk ('adapter') \n \n \nC \nnetwerkkaart \n \n \nD \nsatellietskottel \n(1) \n \n1.2 \nDie meeste gebruikers verkies hierdie manier om interaktief met hulle \nrekenaars te verkeer: \n \n \n \nA \nGGK ('GUI') \n \n \nB \nCLI \n \n \nC \nponskaarte \n \n \nD \nTeleteks \n(1) \n \n1.3 \nDie metode wat verkies word om groot hoeveelhede data fisies rond te dra vir \ndaaglikse gebruik, is die gebruik van 'n … \n \n \n \nA \nfloppie ('floppy disk'). \n \n \nB \nmagnetiese band. \n \n \nC \nCD-ROM. \n \n \nD \neksterne hardeskyf. \n(1) \n \n1.4 \nDie manier wat aanbeveel word om 'n selfoon met ander toestelle  (soos \nvryhandtoerusting/fotokiosks/ander selfone) te verbind, is … \n \n \n \nA \ninfrarooi. \n \n \nB \nkabellose 802.11g. \n \n \nC \nBluetooth. \n \n \nD \n'n USB-kabel. \n(1) \n \n1.5 \nDie werkverrigting (spoed) van jou rekenaar kan verbeter word deur ... by te \nvoeg.  \n \n \n \nA \nmeer LSG ('RAM') \n \n \nB \nmeer hardeskyfspasie \n \n \nC \n'n Internetkonneksie \n \n \nD \n'n optiese aandrywer \n(1) \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            157.2803955078125,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3714904785156,
+            36.17158508300781,
+            538.4992065429688,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "AFDELING A:  MEERVOUDIGEKEUSE-VRAE",
+          "bbox": [
+            53.880001068115234,
+            86.87968444824219,
+            306.4739685058594,
+            100.27168273925781
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "3G-kaart/aansluitstuk ('adapter') ",
+          "bbox": [
+            158.4842987060547,
+            252.4197235107422,
+            331.7367858886719,
+            265.8117370605469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "CD-ROM. ",
+          "bbox": [
+            158.48500061035156,
+            487.01971435546875,
+            214.45179748535156,
+            500.4117126464844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "vryhandtoerusting/fotokiosks/ander selfone) te verbind, is … ",
+          "bbox": [
+            101.815185546875,
+            542.2197265625,
+            423.9524230957031,
+            555.6116943359375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "'n USB-kabel. ",
+          "bbox": [
+            158.48500061035156,
+            611.2197265625,
+            234.8181915283203,
+            624.6116943359375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Inligtingstegnologie/V2 \n4 \nDoE/November 2009 \n \nNSS \nKopiereg voorbehou \n \nBlaai om asseblief \n \n \n1.6 \nDie metode van verwerking waar die verwerker in staat is om nuwe \ninstruksies uit geheue te lees voordat die instruksie wat besig is om verwerk \nte word, volledig verwerk is, staan bekend as … \n \n \n \nA \nvoorlopige berging ('caching'). \n \n \nB \nhiperinryging ('hyperthreading'). \n \n \nC \npyplynverwerking. \n \n \nD \nRAID. \n(1) \n \n1.7 \nDie gewildste LAN-kommunikasiestandaard wat vandag gebruik word, is … \n \n \n \nA \nEthernet. \n \n \nB \nDAP ('WAP') \n \n \nC \nADHL ('ADSL') \n \n \nD \nBA ('URL')   \n(1) \n \n1.8 \nDie konneksie op die moederbord tussen die SVE ('CPU') en die LSG ('RAM') \nstaan bekend as die … \n \n \n \nA \nCLI. \n \n \nB \nRTK ('PCI'). \n \n \nC \nUSB. \n \n \nD \nFSB. \n(1) \n \n1.9 \nWanneer 'n toestel warminpropbaar ('hot-pluggable') is, … \n \n \n \nA \nbeteken dit dat die rekenaar afgeskakel moet word voordat die \ntoestel ingeprop/uitgeprop kan word. \n \n \nB \nbeteken dit dat die toestel warm word en 'n koelplaat ('heat sink') \nen 'n waaier nodig het. \n \n \nC \nkan dit ingeprop/uitgeprop word, selfs wanneer die rekenaar \naangeskakel is. \n \n \nD \nkan dit slegs gebruik word in verkoelde/lugreëlinggereguleerde \nomgewings. \n \n(1) \n \n1.10 \nAntivirusprogrammatuur … \n \n \n \nA \nmoet gereeld opgedateer word om beskerming te verseker teen \nnuwe virusse wat geskep word. \n \n \nB \nword slegs geïnstalleer wanneer jou rekenaar aan 'n netwerk \ngekoppel is. \n \n \nC \nwerk die beste wanneer jy verskeie antivirusprogramme van \nverskillende maatskappye op jou rekenaar geïnstalleer het. \n \n \nD \nmoet geïnstalleer word sodra jy 'n virus op jou rekenaar opgespoor \nhet. \n \n(1) \n \nTOTAAL AFDELING A:\n 10 \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            157.2803955078125,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3714904785156,
+            36.17158508300781,
+            538.4992065429688,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Die gewildste LAN-kommunikasiestandaard wat vandag gebruik word, is … ",
+          "bbox": [
+            101.8114013671875,
+            206.3997039794922,
+            504.8217468261719,
+            219.7917022705078
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Wanneer 'n toestel warminpropbaar ('hot-pluggable') is, … ",
+          "bbox": [
+            101.8114013671875,
+            404.2197265625,
+            414.197509765625,
+            417.6117248535156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "toestel ingeprop/uitgeprop kan word. ",
+          "bbox": [
+            158.46009826660156,
+            443.2796936035156,
+            355.89593505859375,
+            456.67169189453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "kan dit ingeprop/uitgeprop word, selfs wanneer die rekenaar ",
+          "bbox": [
+            158.4864959716797,
+            484.6797180175781,
+            519.573974609375,
+            498.07171630859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "kan dit slegs gebruik word in verkoelde/lugreëlinggereguleerde ",
+          "bbox": [
+            158.48159790039062,
+            512.2797241210938,
+            519.5731811523438,
+            525.6716918945312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Inligtingstegnologie/V2 \n5 \nDoE/November 2009 \n \nNSS \nKopiereg voorbehou \n \nBlaai om asseblief \n \n \nSCENARIO \n \nSuid-Afrika sal trots wees om in 2010 die eerste land in Afrika te wees wat die FIFA \nWêreldbeker-sokkertoernooi sal aanbied.  Baie Suid-Afrikaners het hierdie jaar hard \ngewerk om voor te berei vir die duisende toeskouers wat na die wedstryde sal kom \nkyk. Die sektore vir toerisme en vervoer moes hulle strategieë herbedink om \ndienslewering te verbeter.  IT is in die meeste van hierdie sektore gebruik om dienste \nmeer effektief en doeltreffend te maak en sal 'n beduidende rol speel sodat Suid-Afrika \nhierdie gebeurtenis suksesvol kan aanbied. \n  \n \nAFDELING B:  APPARATUUR EN PROGRAMMATUUR \n \nVRAAG 2:  APPARATUUR EN PROGRAMMATUUR \n  \n \nPhumzile is die mede-eienaar van 'n Bed en Ontbyt-onderneming (B&O).  Sy het \nbesluit om 'n kubersentrum ('cyber centre') oop te maak met 30 rekenaars vir die \nmense wat in die B&O sal tuisgaan.  Sy besef dat die meeste ander B&O'e in die \nomgewing nie in staat sal wees om rekenaars en kommunikasiefasiliteite wat die \ntoeriste nodig het, te kan voorsien nie.   \n \nHieronder is twee kwotasies uiteengesit wat aan haar gegee is vir die rekenaars in die \nsentrum.  Sy wil hê dat jy haar moet help om die kwotasies te verstaan en 'n keuse te \nmaak. \n  \n \nREKENAAR A \nREKENAAR B \n \nSVE ('CPU') – 2.4 GHz (4 MB-kasgeheue) \nQuad Core \nLSG ('RAM') – 2 GB DDR2 \nHDD – 200 GB \nMoederbord met 'n klokspoed van \n100 MHz \n \nGigabit (1 Gbps) netwerkkaart \nDVD-Skrywer ('Writer') \nNVidia GForce-grafikakaart (512 MB \nVRAM) \n15'' VKV- ('LCD') monitor \n \nWindows Vista \nInternet Explorer \nMicrosoft Office \nSkype (VoIP-programmatuur) \nGoogle Maps  \nGoogle Earth \nMicrosoft Outlook (e-posprogram) \n \nR13 795 \nSVE ('CPU') – 2.8 GHz (1 MB-kasgeheue) \nDual Core \nLSG ('RAM') – 2 GB DDR2 \nHDD – 250 GB \nMoederbord met 'n klokspoed van  \n100 MHz \n \n802.11 g (50 Mbps) kabellose \nnetwerkverbindingstuk ('network adapter') \nBlu-Ray-aandrywer \nGeïntegreerde grafika (32 MB VRAM) \n17'' VKV- ('LCD') monitor \n \nUbuntu Linux \nMozilla Firefox \nOpenOffice \nSkype (VoIP-programmatuur) \nGoogle Maps  \nGoogle Earth \nThunderbird (e-posprogram) \n \nR7 995 \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            157.2803955078125,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3714904785156,
+            36.17158508300781,
+            538.4992065429688,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Suid-Afrika sal trots wees om in 2010 die eerste land in Afrika te wees wat die FIFA ",
+          "bbox": [
+            53.880001068115234,
+            115.91972351074219,
+            519.6357421875,
+            129.3117218017578
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Wêreldbeker-sokkertoernooi sal aanbied.  Baie Suid-Afrikaners het hierdie jaar hard ",
+          "bbox": [
+            53.8800048828125,
+            129.71971130371094,
+            519.65283203125,
+            143.11170959472656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "meer effektief en doeltreffend te maak en sal 'n beduidende rol speel sodat Suid-Afrika ",
+          "bbox": [
+            53.87998962402344,
+            184.91966247558594,
+            519.597412109375,
+            198.31166076660156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Phumzile is die mede-eienaar van 'n Bed en Ontbyt-onderneming (B&O).  Sy het ",
+          "bbox": [
+            53.880001068115234,
+            283.01971435546875,
+            519.6503295898438,
+            296.4117126464844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " – 2.4 GHz (4 MB-kasgeheue) ",
+          "bbox": [
+            120.30000305175781,
+            437.8197021484375,
+            283.000732421875,
+            451.2117004394531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "DVD-Skrywer ('Writer') ",
+          "bbox": [
+            53.880001068115234,
+            548.2197265625,
+            177.86642456054688,
+            561.6116943359375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "NVidia GForce-grafikakaart (512 MB ",
+          "bbox": [
+            53.880001068115234,
+            562.0197143554688,
+            251.34716796875,
+            575.4116821289062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "15'' VKV- ('LCD') monitor ",
+          "bbox": [
+            53.880001068115234,
+            589.6197509765625,
+            189.8760223388672,
+            603.01171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Skype (VoIP-programmatuur) ",
+          "bbox": [
+            53.880001068115234,
+            658.5596923828125,
+            213.98043823242188,
+            671.95166015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Microsoft Outlook (e-posprogram) ",
+          "bbox": [
+            53.880001068115234,
+            699.959716796875,
+            236.65676879882812,
+            713.3516845703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " – 2.8 GHz (1 MB-kasgeheue) ",
+          "bbox": [
+            359.5799865722656,
+            437.8197021484375,
+            522.2807006835938,
+            451.2117004394531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Blu-Ray-aandrywer ",
+          "bbox": [
+            293.1600036621094,
+            562.0197143554688,
+            399.1390075683594,
+            575.4116821289062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "17'' VKV- ('LCD') monitor ",
+          "bbox": [
+            293.1600036621094,
+            589.6197509765625,
+            429.15618896484375,
+            603.01171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Skype (VoIP-programmatuur) ",
+          "bbox": [
+            293.1600036621094,
+            658.5596923828125,
+            453.2601318359375,
+            671.95166015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Thunderbird (e-posprogram) ",
+          "bbox": [
+            293.1600036621094,
+            699.959716796875,
+            447.2906494140625,
+            713.3516845703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Inligtingstegnologie/V2 \n6 \nDoE/November 2009 \n \nNSS \nKopiereg voorbehou \n \nBlaai om asseblief \n \n \n2.1 \nDie eerste ding waarna sy kyk, is die SVE ('CPU') van elke rekenaar omdat sy \nweet dat dit is waar die werk gedoen word. \n \n \n \n \n2.1.1 \nNoem TWEE toonaangewende vervaardigers van SVE's ('CPUs'). \n(2) \n \n \n2.1.2 \nRekenaar A word beskryf as 'Quad Core' en Rekenaar B as 'Dual \nCore'. Verduidelik kortliks wat elkeen van hierdie twee terme \nbeteken. \n \n \n(2) \n \n \n2.1.3 \nBeide kwotasies dui die SVE-spoed van die rekenaars aan as baie \nhoër as die klokspoed van die moederbord (wat net 100 MHz is).  \n \n \n \n \n \n(a) \n \n \n(b) \n \n \n(c) \n \nVerduidelik kortliks hoe dit moontlik is dat die SVE ('CPU') teen \n'n hoër spoed as die moederbord kan werk.  \n \nWat is die naam van die tegniek wat in VRAAG 2.1.3(a) \ngebruik word? \n \nGee 'n voorbeeld van hoe die verbeterde spoed van die SVE \n('CPU') bereken word, deur data uit enige EEN van die twee \ngegewe kwotasies te gebruik. \n \n(1) \n \n \n(1) \n \n \n \n(2) \n \n \n2.1.4 \nDie twee SVE's ('CPUs') het verskillende hoeveelhede kasgeheue \n('cache memory').  Wat is kasgeheue?  (Jy moet slegs die konsep \ndefinieer.) \n \n \n(3) \n \n \n2.1.5 \nElke SVE ('CPU') het 'n instruksiestel wat 'n invloed op sy \nwerkverrigting kan hê.  Wat is 'n instruksiestel van 'n verwerker? \n \n(2) \n \n \n2.1.6 \nEen van die ander maniere om die werkverrigting van SVE's \n('CPUs') te verbeter, is om die komponente kleiner te maak (maak \ndie onderdele van die SVE kleiner).  Verduidelik TWEE maniere \nwaarop kleiner komponente die werkverrigting van 'n rekenaar kan \nverbeter.  \n \n \n \n \n(2) \n \n \n2.1.7 \nPhumzile sê dat sy nog altyd nuuskierig was om te weet hoe 'n \nSVE ('CPU') eintlik werk.  Verduidelik die proses aan haar deur die \nstadiums van die masjiensiklus te noem en kortliks te verduidelik \nwat tydens elke stadium gebeur. \n \n \n \n(8) \n \n2.2 \nBeide rekenaars het DDR2-geheue. DDR verwys na dubbele datakoers \n(\"Double Data Rate'').   \n \n \n \n2.2.1 \nWatter spesifieke aspek van die werkverrigting van 'n rekenaar sal \nverbeter word deur gebruik te maak van DDR-geheue? Motiveer \njou antwoord. \n \n \n(2) \n \n \n2.2.2 \nVerduidelik kortliks hoe DDR werk.  \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            157.2803955078125,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3714904785156,
+            36.17158508300781,
+            538.4992065429688,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Beide kwotasies dui die SVE-spoed van die rekenaars aan as baie ",
+          "bbox": [
+            157.3011016845703,
+            211.0196990966797,
+            519.5200805664062,
+            224.4116973876953
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Beide rekenaars het DDR2-geheue. DDR verwys na dubbele datakoers ",
+          "bbox": [
+            101.80809783935547,
+            638.7597045898438,
+            519.4860229492188,
+            652.1516723632812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "verbeter word deur gebruik te maak van DDR-geheue? Motiveer ",
+          "bbox": [
+            157.31849670410156,
+            693.959716796875,
+            519.5023803710938,
+            707.3516845703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Inligtingstegnologie/V2 \n7 \nDoE/November 2009 \n \nNSS \nKopiereg voorbehou \n \nBlaai om asseblief \n \n \n2.3 \nPhumzile verwag dat sommige van haar kliënte speletjies op die rekenaars \nsal wil speel.  Gee haar raad oor watter rekenaar (volgens die kwotasies) die \nbeste vir speletjies sal wees en hoekom. \n \n \n(2) \n \n2.4 \nDaar is 'n beduidende verskil in prys tussen die twee rekenaars as gevolg van \ndie verskil in apparatuur en programmatuur.  Wat omtrent die programmatuur \nkan hierdie prysverskil veroorsaak?  \n \n \n(2) \n \n2.5 \nDie bedryfstelsels van beide rekenaars ondersteun multitaakverwerking \n('multitasking') en multidraadverwerking ('multithreading'). \n \n \n \n2.5.1 \n \n \n2.5.2 \n \n2.5.3 \nWat beteken dit as 'n bedryfstelsel 'n rekenaar toelaat om \nmultitaakverwerking te doen? \n \nVerduidelik wat multidraadverwerking beteken.  \n \nGee 'n praktiese voorbeeld van multidraadverwerking wat \nplaasvind tydens die gebruik van 'n rekenaar. \n \n(2) \n \n(3) \n \n \n(1) \n \n2.6 \nPhumzile verwag dat sommige van die kliënte die rekenaars vir \nkommunikasie sal wil gebruik.  Dit beteken dat fasiliteite vir kommunikasie en \nnetwerking belangrik sal wees. \n \n \n \n2.6.1 \nOp \nalbei \ndie \nkwotasies \nword \nSkype \naangedui \nas \nVoIP-programmatuur.  \n \n \n \n \n(a) \n \n(b) \n \n(c) \nWaarvoor staan die akroniem VoIP? \n \nWat laat VoIP die gebruiker toe om te doen? \n \nHoe (en hoekom) sal VoIP Phumzile se kliënte bevoordeel? \n(1) \n \n(1) \n \n(2) \n \n \n2.6.2 \nWatter programmatuur gebruik Rekenaar B om op die Internet rond \nte blaai? \n \n(1) \n \n2.7 \n'n Stelling is gemaak wat aandui dat beide Windows en Linux inprop-en-speel \n(\"plug-and-play\") ondersteun en dus nie enige drywerprogramme ('drivers') \nnodig het nie.  \n \n \n \n2.7.1 \nVerduidelik waarom hierdie stelling nie korrek is nie. \n(1) \n \n \n2.7.2 \nIn die konteks van rekenaars, verduidelik kortliks wat 'n \ndrywerprogram doen. \n(3) \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            157.2803955078125,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3714904785156,
+            36.17158508300781,
+            538.4992065429688,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "VoIP-programmatuur.  ",
+          "bbox": [
+            158.4586944580078,
+            418.01971435546875,
+            280.44232177734375,
+            431.4117126464844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "'n Stelling is gemaak wat aandui dat beide Windows en Linux inprop-en-speel ",
+          "bbox": [
+            100.67520141601562,
+            569.8197021484375,
+            519.5400390625,
+            583.211669921875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "(\"plug-and-play\") ondersteun en dus nie enige drywerprogramme ('drivers') ",
+          "bbox": [
+            100.67520141601562,
+            583.6196899414062,
+            519.5132446289062,
+            597.0116577148438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Inligtingstegnologie/V2 \n8 \nDoE/November 2009 \n \nNSS \nKopiereg voorbehou \n \nBlaai om asseblief \n \n \n2.8 \nPhumzile sê dat sy dikwels sien dat haar rekenaar stadig word as sy baie \nprogramme oopmaak en die hardeskyf se liggie wys dat die hardeskyf die \nhele tyd werk.  Jy vertel haar dat die bedryfstelsel virtuele geheue ('virtual \nmemory') gebruik en dat sparteling ('thrashing') waarskynlik op haar rekenaar \nplaasvind. \n \n \n \n2.8.1 \nWat is virtuele geheue ('virtual memory')? \n(3) \n \n \n2.8.2 \nVerduidelik wat gebeur wanneer sparteling ('thrashing') plaasvind. \n(2) \n \n \n2.8.3 \nStel die enigste ware oplossing vir sparteling ('thrashing') voor. \n(1) \n \n2.9 \nPhumzile sê dat sy dikwels aanhou werk op haar rekenaar terwyl sy besig is \nom baie groot dokumente te druk.  Jy vertel haar dat tussentydse \ndatabuffering ('spooling') plaasgevind het.  Verduidelik kortliks wat \ntussentydse databuffering  ('spooling') is. \n \n \n \n(2) \n \nTOTAAL AFDELING B:\n 54 \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            157.2803955078125,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3714904785156,
+            36.17158508300781,
+            538.4992065429688,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Inligtingstegnologie/V2 \n9 \nDoE/November 2009 \n \nNSS \nKopiereg voorbehou \n \nBlaai om asseblief \n \n \nAFDELING C:  TOEPASSINGS EN IMPLIKASIES  \n  \n \nVRAAG 3:  e-KOMMUNIKASIE \n  \n \nPhumzile sê dat sy eers wil seker maak dat sy goed verstaan wat e-kommunikasie is \nvoordat daar gepraat word oor die opstel van die netwerk.  \n \nBeantwoord die volgende vrae om haar te help om sommige van die moets en \nmoenies in e-kommunikasie te verstaan: \n \n \n \n3.1 \n\"Moenie vir mense spam stuur nie.''  Definieer die term spam. \n(2) \n \n3.2 \n\"Moenie alles glo wat jy op die Internet lees nie.''  Noem DRIE riglyne wat \ngevolg kan word om te probeer om die geldigheid van inligting wat op die \nWeb gekry is, te bevestig. \n \n(3) \n \n3.3 \nStrikroof ('Phishing') hou 'n ernstige bedreiging in vir e-kommunikasie. Gee 'n \nvoorbeeld van 'n strikroof-e-pos en beskryf wat dit probeer doen. \n \n(3) \n \n3.4 \nPhumzile moet potensiële beleggers oortuig dat Inligting-en-Kommunikasie-\nTegnologie (IKT) 'n goeie belegging is om van die wêreld 'n beter plek te \nmaak. Noem TWEE argumente wat sy kan aanvoer om hierdie standpunt te \nondersteun.  \n \n \n \n(2) \n[10] \n \nVRAAG 4:  SOSIALE EN ETIESE KWESSIES  \n  \n \n4.1 \nPhumzile het by die verkoper van Rekenaar A gekla oor die prys. Die \nverkoper het aangebied om die prys met R6 000 te verminder indien sy bereid \nis om die rekenaar te ontvang met die programmatuur klaar geïnstalleer, \nmaar sonder die oorspronklike CD's en handleidings vir die programmatuur. \nDink jy sy moet hierdie aanbod aanvaar?  Ondersteun jou antwoord. \n \n \n \n \n(2) \n \n4.2 \nPhumzile is bekommerd oor sommige van haar kliënte en hulle kinders wat \ndalk te veel tyd voor die rekenaars in haar kubersentrum sal spandeer. Dit \nmag 'n nadelige invloed op hulle hê. Noem TWEE maniere waarop te veel tyd \nvoor 'n rekenaar 'n mens se gesondheid nadelig kan beïnvloed. \n \n \n \n(2) \n \n4.3 \nPhumzile wil in staat wees om haar kliënte te help om te sosialiseer deur e-\nkommunikasiefasiliteite tydens die Wêreldbeker-sokkertoernooi te gebruik. \nNoem TWEE vorms van e-kommunikasie wat sokkergeesdriftiges waarskynlik \nsal wil gebruik om die sokkeruitslae en/of die prestasies van die spelers te \nbespreek.  Skryf EEN sin oor elkeen om die gebruik daarvan te verduidelik.  \n  \n \n \n \n(4) \n \n4.4 \nStel TWEE maniere voor waarop Phumzile die kubersentrum tot voordeel van \nhaar gemeenskap na afloop van die Wêreldbeker-sokkertoernooi kan gebruik.\n \n \n(2) \n[10] \n \nTOTAAL AFDELING C:\n 20 \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            157.2803955078125,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3714904785156,
+            36.17158508300781,
+            538.4992065429688,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "VRAAG 3:  e-KOMMUNIKASIE ",
+          "bbox": [
+            53.880001068115234,
+            114.47972106933594,
+            227.16238403320312,
+            127.87171936035156
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Phumzile sê dat sy eers wil seker maak dat sy goed verstaan wat e-kommunikasie is ",
+          "bbox": [
+            53.880001068115234,
+            142.0196990966797,
+            519.7938842773438,
+            155.4116973876953
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "moenies in e-kommunikasie te verstaan: ",
+          "bbox": [
+            53.8800048828125,
+            197.21971130371094,
+            272.0376281738281,
+            210.61170959472656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Strikroof ('Phishing') hou 'n ernstige bedreiging in vir e-kommunikasie. Gee 'n ",
+          "bbox": [
+            101.8114013671875,
+            307.61968994140625,
+            519.6246337890625,
+            321.0116882324219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "voorbeeld van 'n strikroof-e-pos en beskryf wat dit probeer doen. ",
+          "bbox": [
+            101.82340240478516,
+            321.419677734375,
+            447.7428283691406,
+            334.8116760253906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Phumzile moet potensiële beleggers oortuig dat Inligting-en-Kommunikasie-",
+          "bbox": [
+            101.80819702148438,
+            349.01971435546875,
+            516.1743774414062,
+            362.4117126464844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Phumzile wil in staat wees om haar kliënte te help om te sosialiseer deur e-",
+          "bbox": [
+            101.8113021850586,
+            611.2197265625,
+            516.130126953125,
+            624.6116943359375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "kommunikasiefasiliteite tydens die Wêreldbeker-sokkertoernooi te gebruik. ",
+          "bbox": [
+            101.82333374023438,
+            625.0197143554688,
+            519.5816650390625,
+            638.4116821289062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Noem TWEE vorms van e-kommunikasie wat sokkergeesdriftiges waarskynlik ",
+          "bbox": [
+            101.82333374023438,
+            638.7597045898438,
+            519.5492553710938,
+            652.1516723632812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "sal wil gebruik om die sokkeruitslae en/of die prestasies van die spelers te ",
+          "bbox": [
+            101.82333374023438,
+            652.5596923828125,
+            519.5528564453125,
+            665.95166015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "bespreek.  Skryf EEN sin oor elkeen om die gebruik daarvan te verduidelik.  ",
+          "bbox": [
+            101.82331848144531,
+            666.3597412109375,
+            507.3467102050781,
+            679.751708984375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "haar gemeenskap na afloop van die Wêreldbeker-sokkertoernooi kan gebruik.",
+          "bbox": [
+            101.81521606445312,
+            707.7597045898438,
+            515.2508544921875,
+            721.1516723632812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Inligtingstegnologie/V2 \n10 \nDoE/November 2009 \n \nNSS \nKopiereg voorbehou \n \nBlaai om asseblief \n \n \nAFDELING D: \nPROGRAMMERING EN ONTWIKKELING VAN PROGRAMMATUUR \n \n \nVRAAG 5:  ALGORITMES EN BEPLANNING \n  \n \nPhumzile wil hê dat jy deel moet wees van 'n span programmeerders wat gevra is om \nprogrammatuur te ontwikkel wat gebruik sal word om te help om die administratiewe \ndeel van die besigheid by die gastehuis te bestuur. \n  \n \n5.1 \nDie programmatuur moet, onder andere, help om navrae te hanteer.  Om in \nstaat te wees om konsekwente antwoorde op navrae te verskaf, moet die \ndata geldig en betroubaar wees. \n \n \n \n \n5.1.1 \nDie ID-nommers van gaste sal gewoonlik van die sleutelbord af \ningelees \nword. \nBespreek \nkortliks \nDRIE \ntoetse \nwat \nmet \nprogrammeringskode gedoen kan word om seker te maak dat die \ngeboortedatumgedeelte van die ID-nommer (die eerste 6 syfers) \ngeldig is. \n \n \n \n \n(3) \n \n \n5.1.2 \nToevoer, soos die geboortedatumgedeelte van die ID-nommer, kan \nsteeds \nfoutief \ningesleutel \nword, \nselfs \nal \nis \ndaar \nprogrammeringskode in plek, om te toets vir die geldigheid van die \ntoevoer van die gebruiker.   \n \n \n \n \n(a) \n \n(b) \n \n \nGee EEN voorbeeld om die bostaande stelling te bevestig. \n \nBeskryf kortliks TWEE strategieë wat gevolg kan word om te \nprobeer om die aantal toevoerfoute wat nie raakgesien word \nnie, sover moontlik te verminder. \n(1) \n \n \n \n(2) \n \n \n5.2 \n'n Nuwe tekslêer word daagliks geskep met die name en die aankomstye van \ngaste sodat navrae beantwoord kan word.  \n \nDie formaat van die inhoud van die tekslêer is soos volg: \n \n• \nDie eerste reël bevat die datum waarop die lêer geskep is. \n \n• \nElke reël daarna het die volgende formaat: \n \n \n- \nNaam van die gas#tyd van aankoms \n \nVoorbeeld van die inhoud van die tekslêer: \n \n \n \n \n \n \n \n \n \n12/10/2009 \nPeter#10:15 \nSam#14:40 \nJoe#08:00 \nEn so aan … \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            157.2803955078125,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3694763183594,
+            36.17158508300781,
+            538.4992065429688,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Die ID-nommers van gaste sal gewoonlik van die sleutelbord af ",
+          "bbox": [
+            158.44090270996094,
+            255.4197235107422,
+            519.47998046875,
+            268.8117370605469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "geboortedatumgedeelte van die ID-nommer (die eerste 6 syfers) ",
+          "bbox": [
+            158.46487426757812,
+            296.8197021484375,
+            519.5159912109375,
+            310.2117004394531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Toevoer, soos die geboortedatumgedeelte van die ID-nommer, kan ",
+          "bbox": [
+            158.43429565429688,
+            338.2197265625,
+            519.5835571289062,
+            351.6117248535156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            124.74240112304688,
+            615.7797241210938,
+            132.07200622558594,
+            629.1716918945312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "12/10/2009 ",
+          "bbox": [
+            360.3599853515625,
+            655.4757080078125,
+            439.54791259765625,
+            669.0596923828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Inligtingstegnologie/V2 \n11 \nDoE/November 2009 \n \nNSS \nKopiereg voorbehou \n \nBlaai om asseblief \n \n \n \nEen van die navrae is van die kombuispersoneel wat wil weet hoeveel mense \nmiddagete en hoeveel mense aandete gaan nuttig. Hulle benodig 'n lys met \nname vir middagete en 'n ander lys vir aandete. Middagete word om 13:00 \nbedien en aandete om 19:00.  \n \nDie lyste word ten minste een uur voor elke ete gesluit.  Die name van gaste \nwat ten minste een uur voor middagete arriveer, se name word op beide die \nlyste vir middag- en aandete geplaas. Die name van gaste wat arriveer nadat \ndie lys vir middagete gesluit het tot en met een uur voor aandete, se name \nword slegs op die lys vir aandete geplaas. \n \n \n \nDie volgende algoritme is geskep in 'n poging om die lyste vir middagete en \naandete te skep. Die volgende woorde in die algoritme sal as veranderlikes in \ndie program gebruik word: eenLyn, naam, tyd, datum. \n \n1. Maak die lêer oop \n2. Lees die eerste reël en ken dit toe aan datum  \n3. Herhaal tot einde van lêer  \n4.  \nLees die volgende rëel en ken dit toe aan eenLyn \n5.  \nKry die posisie van # in eenLyn \n6.  \nHaal die naam uit eenLyn \n7.  \nHaal die tyd uit eenLyn \n8.  \nAs die tyd minder of gelyk aan 12:00 is \n9.  \n \nvoeg naam by middagete se lys \n10.  \n \nvoeg naam by aandete se lys \n11.  \nAs die tyd minder of gelyk aan 18:00 is \n12.  \n \nvoeg naam by aandete se lys \n \n13. Einde van lus \n14. Maak die lêer toe \n \n \n \nDie gegewe algoritme gee 'n logikafout ('logical error') wanneer dit \ngeprogrammeer en uitgevoer word. \n  \n \n \n5.2.1 \nVoltooi die opspoortabel in ANTWOORDBLAD A om die logikafout \nin die gegewe algoritme te identifiseer.  Skryf jou eksamennommer \nen sentrumnommer in die gegewe ruimtes op ANTWOORDBLAD A \nen lewer dit saam met jou ANTWOORDEBOEK in.  Gebruik die \nvolgende toetsdata:  \n \n12/10/2009 \nPeter#10:15 \nSam#14:40 \nJoe#08:00   \n \n \n \n \n \n \n \n \n(6) \n \n \n5.2.2 \nIdentifiseer die stelling in die algoritme wat die logikafout \nveroorsaak en skryf die stelling oor sodat dit korrek is. \n \n(3) \n \n \n5.2.3 \nVerduidelik die verskil tussen 'n looptydfout ('runtime error') en 'n \nlogikafout in 'n program.  \n \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            157.2803955078125,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3694763183594,
+            36.17158508300781,
+            538.4992065429688,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "lyste vir middag- en aandete geplaas. Die name van gaste wat arriveer nadat ",
+          "bbox": [
+            101.82000732421875,
+            183.41966247558594,
+            519.5111694335938,
+            196.81166076660156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "12/10/2009 ",
+          "bbox": [
+            157.86000061035156,
+            625.0197143554688,
+            221.2439727783203,
+            638.4116821289062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Inligtingstegnologie/V2 \n12 \nDoE/November 2009 \n \nNSS \nKopiereg voorbehou \n \nBlaai om asseblief \n \n \n5.3 \nBestudeer die volgende klasdiagram wat 'n Gasobjek voorstel. \n \nLET WEL: 'n Minusteken (-) dui 'n privaat verklaring aan en 'n plus (+) dui 'n \n \n       openbare verklaring aan. \n \nGAS \nVELDE \nMETODES \n-  fID:String \n- \nfNaam:String \n- \nfAantDae:byte \n- \nfKlaarBetaal:boolean \n- \nfBedragVerskuldig:double \n \n+   constructor (ID, naam) \n+ getID():String \n+ getNaam():String \n+ getBedragVerskuldig():double \n+ berekenBedrag(tariefPerDag) \n- \nsetAantDae (dae) \n \n \n \n \n \n5.3.1 \n(a) \n \n(b) \nWat is die doel van die konstruktormetode van 'n klas? \n \nIs dit aanvaarbaar vir 'n klas om nie 'n gebruikergedefinieerde \nkonstruktor te bevat nie?  Ondersteun jou antwoord met 'n kort \nverduideliking. \n(2) \n \n \n \n(2) \n \n \n5.3.2 \nDie setmetode ('mutator') is gedefinieer as 'n privaat metode. \n \n \n \n \n(a) \n \n(b) \n \n(c) \nDink jy dat hierdie metode as privaat gedefinieer moet word? \n \nOndersteun jou antwoord op VRAAG 5.3.2(a). \n \nSkryf 'n stelling in pseudokode wat tipies van die inhoud van \ndie setAantDae-metode sal wees.  Gebruik die inligting in die \ngegewe klasdiagram. \n(1) \n \n(2) \n \n \n \n(2) \n \n5.4 \nPhumzile het spesifiek gevra dat die programmatuur gebruikersvriendelik \nmoet wees. \n \n \n \n \n \n5.4.1 \nNoem \nDRIE \nriglyne \nwat \noorweeg \nmoet \nword \nwanneer \nprogrammatuur ontwerp word, wat navigering (byvoorbeeld om \nvan een skerm na 'n ander te beweeg of die regte opsies uit die \nkeuselys te kies) makliker sal maak vir die gebruiker. \n \n \n \n(3) \n \n \n5.4.2 \nGoeie programmeringsbeginsels moet toegepas word wanneer die \nprogrammatuur wat aangevra is, geprogrammeer word.  \n \n \n \n \n(a) \n \n \n \n(b) \nEen van die goeie programmeringsbeginsels is modulêre \nprogrammering.  Noem TWEE voordele van modulêre \nprogrammering. \n \nNoem enige TWEE ander goeie programmeringsbeginsels \nwat in ag geneem moet word tydens programmering. \n \n \n(2) \n \n \n(2) \n \n \n5.4.3 \nLooptydfoute ('Runtime errors') sal die vertoon van foutboodskappe \ntot gevolg hê.  Noem DRIE riglyne vir die konstruering van \ngebruikersvriendelike en bruikbare foutboodskappe. \n \n \n(3) \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            157.2803955078125,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3694763183594,
+            36.17158508300781,
+            538.4992065429688,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "LET WEL: 'n Minusteken (-) dui 'n privaat verklaring aan en 'n plus (+) dui 'n ",
+          "bbox": [
+            101.81999969482422,
+            109.85972595214844,
+            519.5878295898438,
+            123.25172424316406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            107.94000244140625,
+            177.88771057128906,
+            111.93600463867188,
+            191.1717071533203
+          ],
+          "font": "TimesNewRomanPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            107.94000244140625,
+            191.6876983642578,
+            111.93600463867188,
+            204.97169494628906
+          ],
+          "font": "TimesNewRomanPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            107.94000244140625,
+            205.48768615722656,
+            111.93600463867188,
+            218.7716827392578
+          ],
+          "font": "TimesNewRomanPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            107.94000244140625,
+            219.2876739501953,
+            111.93600463867188,
+            232.57167053222656
+          ],
+          "font": "TimesNewRomanPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            107.94000244140625,
+            233.0877227783203,
+            111.93600463867188,
+            246.37171936035156
+          ],
+          "font": "TimesNewRomanPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "+   constructor (ID, naam) ",
+          "bbox": [
+            279.5400085449219,
+            177.71971130371094,
+            419.7070007324219,
+            191.11170959472656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+ getID():String ",
+          "bbox": [
+            279.5400085449219,
+            191.5196990966797,
+            372.2183837890625,
+            204.9116973876953
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+ getNaam():String ",
+          "bbox": [
+            279.5400085449219,
+            205.31968688964844,
+            392.1814270019531,
+            218.71168518066406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+ getBedragVerskuldig():double ",
+          "bbox": [
+            279.5400085449219,
+            219.1196746826172,
+            459.5690612792969,
+            232.5116729736328
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+ berekenBedrag(tariefPerDag) ",
+          "bbox": [
+            279.5400085449219,
+            232.9197235107422,
+            458.1908874511719,
+            246.3117218017578
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            279.4200134277344,
+            246.88771057128906,
+            283.416015625,
+            260.1717224121094
+          ],
+          "font": "TimesNewRomanPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "die setAantDae-metode sal wees.  Gebruik die inligting in die ",
+          "bbox": [
+            183.0600128173828,
+            455.2196960449219,
+            519.8447875976562,
+            468.6116943359375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Inligtingstegnologie/V2 \n13 \nDoE/November 2009 \n \nNSS \nKopiereg voorbehou \n \nBlaai om asseblief \n \n \n5.5 \nDie tabel hieronder is ontwerp om die inligting te hanteer van skoonmakers \nen die kamers waarvoor hulle in die gastehuis verantwoordelik is. Elke \nskoonmaker is verantwoordelik vir 'n aantal kamers in die gastehuis. \n \n \n \n \n \nFIGUUR 5.1 \n \n \n5.5.1 \nDaar is voorgestel dat al die velde in die gegewe tabel \n(FIGUUR 5.1) nie slegs teks-tipe velde moet wees nie. Vir elk van \ndie datatipes hieronder, noem 'n veld uit die tabel wat van dié \ndatatipe behoort te wees: \n \n \n \n \n \n \n(a) \n \n(b) \n \n(c) \nGetal ('Number') \n \nBoolse ('Boolean') \n \nDatum/Tyd ('Date/Time') \n(1) \n \n(1) \n \n(1) \n \n \n5.5.2 \nDie tabel in FIGUUR 5.1 bevat inligting omtrent twee groepe of \nkategorieё data, naamlik tblKamers en tblSkoonmakers en daarom \nmoet die tabel genormaliseer word.  Deur die volgende diagram te \ngebruik, dui aan hoe jy die data in die gegewe tabel (FIGUUR 5.1) \nkan normaliseer na die Tweede Genormaliseerde Vorm ('2NF'). \n \n \n \n \n \n \n \n \n \n \nDui die volgende op die diagram aan: \n \n \n \n \n(a) \n \n(b) \n \n(c) \n \n \n \n(d) \nDie velde wat elkeen van die tabelle sal bevat \n \nDie primêre sleutel van elke tabel \n \nDie vreemde sleutel en die tabel wat die vreemde sleutel sal \nbevat om 'n een-tot-baie-verwantskap/-koppeling tussen die \ntabelle te bewerkstellig \n \ntblSkoonmakers \ntblKamers \n(4) \n \n(2) \n \n \n \n(2) \n \n(1) \nDie een-tot-baie-verwantskap tussen die tabelle \n \nTOTAAL AFDELING D:\n 48 \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            157.2803955078125,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3694763183594,
+            36.17158508300781,
+            538.4992065429688,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "(FIGUUR 5.1) nie slegs teks-tipe velde moet wees nie. Vir elk van ",
+          "bbox": [
+            158.45867919921875,
+            264.65972900390625,
+            519.5216674804688,
+            278.0517272949219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Datum/Tyd ('Date/Time') ",
+          "bbox": [
+            183.05999755859375,
+            372.7197265625,
+            316.3583679199219,
+            386.1117248535156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "bevat om 'n een-tot-baie-verwantskap/-koppeling tussen die ",
+          "bbox": [
+            182.94000244140625,
+            652.1397094726562,
+            519.8668212890625,
+            665.5316772460938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Die een-tot-baie-verwantskap tussen die tabelle ",
+          "bbox": [
+            182.94000244140625,
+            693.5397338867188,
+            439.6154479980469,
+            706.9317016601562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Inligtingstegnologie/V2 \n14 \nDoE/November 2009 \n \nNSS \nKopiereg voorbehou \n \nBlaai om asseblief \n \n \nAFDELING E:  GEÏNTEGREERDE SCENARIO  \n  \n \nVRAAG  6 \n  \n \nDie AmaNdlovhu maatskappy beplan om gedurende die Wêreldbeker-sokkertoernooi \nverskeie dienste aan lede van die media te lewer.  Hulle sal vervoer, hotelbesprekings \nen kommunikasiefasiliteite verskaf aan joernaliste, fotograwe en TV-verslaggewers. \nHulle beplan om 'n mediavriendelike mediakamer by elk van die 2010-sokkerstadions \nin die land te hê.  Jy is ingeroep as konsultant om hulle planne te ondersoek, daaroor \nkommentaar te lewer en advies te gee. \n  \n \n6.1 \nElke mediakamer sal tot 30 mense op 'n slag moet kan akkommodeer en sal \nInternetkonneksie moet verskaf. AmaNdlovhu moet besluit op die tipe \nInternetkonneksie wat hulle in elke mediakamer wil bewerkstellig.  Sommige \nvan die opsies wat oorweeg word, is ADSL, 3G en iBurst. \n \n \n \n6.1.1 \nDui die tipe kommunikasiemedium aan wat deur elkeen van die \nvolgende DRIE tipes Internetkonneksies gebruik word: \n \n \n \n \n(a) \n \n(b) \n \n(c) \nADSL \n \n3G  \n \niBurst   \n(1) \n \n(1) \n \n(1) \n \n \n6.1.2 \nDie verskillende behoeftes van die mediamense sal 'n rol speel in \ndie besluit oor die tipe Internetkonneksie wat gebruik gaan word. \n \n \n \n \n(a) \n \n \n \n \n \n(b) \nJoernaliste het gewoonlik hulle eie skootrekenaars vir hulle \nwerk.  Hulle moet gewoonlik aan die Internet koppel om kort \ne-posboodskappe \nmet \nteksgebaseerde \naanhangsels \n('attachments') te stuur.  Watter EEN van die drie opsies wat in \nVRAAG 6.1.1 genoem is, sal vir hulle die geskikste wees? \n \nFotograwe en TV-verslaggewers moet groter lêers stuur wat \nhoё-resolusie foto's/videogrepe bevat.  Watter EEN van die \ndrie opsies wat in VRAAG 6.1.1 genoem is, sal vir hulle die \ngeskikste wees? \n \n \n \n \n(1) \n \n \n \n \n(1) \n \n \n6.1.3 \n'n Netwerk wat die rekenaars in elke mediakamer sal koppel, sal \nopgestel word.  Die rekenaars in die netwerk het 'n protokol nodig \nom kommunikasie te kan fasiliteer.  \n \n \n \n \n \n(a) \n \n \n \n \n(b) \nTCP/IP is die protokolsuite ('suite of protocols') wat meestal \ngebruik word vir Internetkommunikasie. Noem en verduidelik \nkortliks die basiese eienskap van enige DRIE van die \nprotokolle wat in die TCP/IP-protokolsuite ingesluit is. \n \nADSL maak gebruik van pakkieskakeling ('packet-switching'). \nVerduidelik kortliks hoe pakkieskakeling werk. \n \n \n \n(3) \n \n \n(3) \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            157.2803955078125,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3694763183594,
+            36.17158508300781,
+            538.4992065429688,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Die AmaNdlovhu maatskappy beplan om gedurende die Wêreldbeker-sokkertoernooi ",
+          "bbox": [
+            53.880001068115234,
+            143.5196990966797,
+            519.5999755859375,
+            156.9116973876953
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "en kommunikasiefasiliteite verskaf aan joernaliste, fotograwe en TV-verslaggewers. ",
+          "bbox": [
+            53.879974365234375,
+            171.1196746826172,
+            519.637939453125,
+            184.5116729736328
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Hulle beplan om 'n mediavriendelike mediakamer by elk van die 2010-sokkerstadions ",
+          "bbox": [
+            53.879974365234375,
+            184.91966247558594,
+            519.62109375,
+            198.31166076660156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "e-posboodskappe ",
+          "bbox": [
+            183.05999755859375,
+            503.8197021484375,
+            281.7120361328125,
+            517.211669921875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Fotograwe en TV-verslaggewers moet groter lêers stuur wat ",
+          "bbox": [
+            183.05999755859375,
+            559.0197143554688,
+            519.8953857421875,
+            572.4116821289062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "hoё-resolusie foto's/videogrepe bevat.  Watter EEN van die ",
+          "bbox": [
+            183.05999755859375,
+            572.8197021484375,
+            519.9600219726562,
+            586.211669921875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "TCP/IP is die protokolsuite ('suite of protocols') wat meestal ",
+          "bbox": [
+            182.94000244140625,
+            683.1597290039062,
+            519.887939453125,
+            696.5516967773438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "protokolle wat in die TCP/IP-protokolsuite ingesluit is. ",
+          "bbox": [
+            182.9399871826172,
+            724.5596923828125,
+            469.2239685058594,
+            737.95166015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "ADSL maak gebruik van pakkieskakeling ('packet-switching'). ",
+          "bbox": [
+            182.94000244140625,
+            752.1597290039062,
+            519.8109741210938,
+            765.5516967773438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Inligtingstegnologie/V2 \n15 \nDoE/November 2009 \n \nNSS \nKopiereg voorbehou \n \nBlaai om asseblief \n \n \n \n6.1.4 \nOmdat Internetkonneksie 'n prioriteit is, sal die mediakamer by elke \nstadion die nodige toerusting moet bevat om elke netwerk aan die \nInternet te koppel.  Hierdie toerusting sluit in: \n \n• \n'n Roeteerder \n• \n'n Netskans ('Firewall') \n \n \n \n \n(a) \n \n(b) \n \n \n \n \n(c) \nBeskryf kortliks DRIE funksies van 'n roeteerder. \n \nEen van die maatskappy se direkteure stel voor dat die \nnetskans \nnie \nnodig \nsal \nwees \nnie \nomdat \nantivirusprogrammatuur op elke rekenaar geïnstalleer sal \nwees.  Is hierdie stelling korrek? \n \nVerduidelik kortliks hoe 'n netskans 'n rekenaar beskerm. \n(3) \n \n \n \n \n(1) \n \n(2) \n \n6.2 \nAl sal die mediakamer duur wees om op te stel, het AmaNdlovhu besluit om \ndaarmee voort te gaan omdat alle belanghebbendes voordeel daaruit sal trek. \n \n \n \n \n6.2.1 \nNoem DRIE ekonomiese voordele wat die mediakamers vir die \nmense van die pers sal inhou. \n \n(3) \n \n \n6.2.2 \nAmaNdlovhu besef dat die opstel van hierdie mediakamers \nwerksgeleenthede sal skep.  Noem DRIE IT-verwante beroepe wat \ndeur die opstel en bedryf van die mediakamers geskep sal word.  \n \n \n(3) \n \n6.3 \nDie \nmaatskappy \nmoet \nbesluit \nop \n'n \neweknienetwerk \nof \n'n  \nkliënt-bediener-netwerk in elkeen van die mediakamers.  Jy moet bewus \nwees daarvan dat die mediakamer baie joernaliste by elke wedstryd sal moet \nhuisves en dat daar waarskynlik verskillende joernaliste by elke wedstryd sal \nwees (die joernaliste sal waarskynlik hulle land se span volg).  Joernaliste sal \nslegs die Internet gebruik. \n \n \n \n \n6.3.1 \nWat is die hoofkenmerke van 'n kliënt-bediener-netwerk wat dit \nanders maak as 'n eweknienetwerk? \n \n(4) \n \n \n6.3.2 \nDie maatskappy het op 'n kliënt-bediener-netwerk besluit.  Gee \nTWEE moontlike redes vir hulle keuse. \n \n(2) \n \n6.4 \nDie Internet en hulle rekenaars sal die vernaamste manier wees waarop die \nmense van die media in kontak sal bly met hulle families by die huis.  Hulle \nmoet bewus wees van sekuriteit- en veiligheidskwessies. Die maatskappy wil \naan hulle 'n memo gee oor sommige van hierdie kwessies. \n \n \n \n \n6.4.1 \nSkryf kort notas oor spioenware wat sê ... \n \n \n \n \n(a) wat dit is. \n \n(b) hoe om dit te vermy. \n(1) \n \n(1) \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            157.2803955078125,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3694763183594,
+            36.17158508300781,
+            538.4992065429688,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "werksgeleenthede sal skep.  Noem DRIE IT-verwante beroepe wat ",
+          "bbox": [
+            160.13868713378906,
+            405.8396911621094,
+            519.5364990234375,
+            419.231689453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "kliënt-bediener-netwerk in elkeen van die mediakamers.  Jy moet bewus ",
+          "bbox": [
+            101.82328796386719,
+            461.0397033691406,
+            519.5963745117188,
+            474.43170166015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Wat is die hoofkenmerke van 'n kliënt-bediener-netwerk wat dit ",
+          "bbox": [
+            158.44090270996094,
+            543.8397216796875,
+            519.5901489257812,
+            557.231689453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Die maatskappy het op 'n kliënt-bediener-netwerk besluit.  Gee ",
+          "bbox": [
+            158.45919799804688,
+            585.23974609375,
+            519.5916748046875,
+            598.6317138671875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "moet bewus wees van sekuriteit- en veiligheidskwessies. Die maatskappy wil ",
+          "bbox": [
+            101.82009887695312,
+            654.1796875,
+            519.537353515625,
+            667.5716552734375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Inligtingstegnologie/V2 \n16 \nDoE/November 2009 \n \nNSS \nKopiereg voorbehou \n \n \n \n6.4.2 \nTrojaanseperd- (Trojan horse) programmatuur kan problematies \nwees.  Verduidelik kortliks ... \n \n \n \n \n(a) wat Trojaanse perd-programmatuur is. \n \n(b)  hoe om dit te vermy. \n(2) \n \n(2) \n \n6.5 \nDie maatskappy wil rugsteunfasiliteite in elke mediakamer voorsien.  Baie \nmense gaan rugsteunkopieё maak en baie van die lêers sal groot wees. \n \n \n \n6.5.1 \nWat word die tegnologie genoem wat jou toelaat om veelvuldige \nskywe te kombineer in 'n enkele, groot hoëspoedskyf? \n \n(1) \n \n \n6.5.2 \nHierdie tegnologie het baie verskillende formate of 'vlakke'.  Noem \ndie tegniek wat gebruik word om 'n rugsteun op vlak 1 te doen. \n \n(1) \n \n6.6 \nBaie van die mediamense laat die publiek toe om hulle werk te volg deur \ngebruik te maak van sosialenetwerk-webtuistes.  Die gewildste een is \nFacebook.  \n \n \n \n6.6.1 \nVerduidelik kortliks wat 'n sosialenetwerk-webtuiste soos Facebook \nis. \n \n(2) \n \n \n6.6.2 \nEen van die risiko's as jy Facebook gebruik, is identiteitsdiefstal. \nDeur \ngebruik \nte \nmaak \nvan \n'n \nvoorbeeld, \nbeskryf \nwat \nidentiteitsdiefstal is en hoe dit op 'n webtuiste soos Facebook kan \nvoorkom. \n \n \n \n(3) \n \n6.7 \nOm seker te maak dat geen ander joernalis hulle data kan steel nie, wil die \nmediamense SSL-konneksies tot sommige webtuistes hê.  \n \n \n \n6.7.1 \nWaarvoor staan SSL? \n(1) \n \n \n6.7.2 \nFeitlik alle rekenaarsekuriteit maak staat op wagwoorde.  Noem \nDRIE reëls om te volg om 'n wagwoord te skep wat baie veilig is. \n \n(3) \n \n \n6.7.3 \nSommige nuwe hardeskywe het enkripsie ingebou op die \nhardewarevlak. Verduidelik kortliks wat enkripsie is. \n \n(2) \n \nTOTAAL AFDELING E:\n 48 \n \nGROOTTOTAAL:\n 180 \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            157.2803955078125,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3694763183594,
+            36.17158508300781,
+            538.4992065429688,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Trojaanseperd- (Trojan horse)",
+          "bbox": [
+            158.44619750976562,
+            86.81968688964844,
+            325.471923828125,
+            100.21168518066406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Trojaanse perd-",
+          "bbox": [
+            200.82460021972656,
+            128.21971130371094,
+            285.484619140625,
+            141.61170959472656
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "gebruik te maak van sosialenetwerk-webtuistes.  Die gewildste een is ",
+          "bbox": [
+            101.82339477539062,
+            321.419677734375,
+            519.5109252929688,
+            334.8116760253906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "sosialenetwerk-webtuiste",
+          "bbox": [
+            296.93280029296875,
+            362.8197021484375,
+            431.0880432128906,
+            376.2117004394531
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "mediamense SSL-konneksies tot sommige webtuistes hê.  ",
+          "bbox": [
+            101.82150268554688,
+            487.01971435546875,
+            416.0606689453125,
+            500.4117126464844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Inligtingstegnologie/V2 \n \nDoE/November 2009 \n \nNSS \nKopiereg voorbehou \n \nANTWOORDBLAD A \n \nEksamennommer:  ___________________________________ \n \nSentrumnommer:  ____________________________________ \n \nVRAAG 5.2.1 \n \nStelling-\nnommer \nDatum \neenLyn \nNaam \nTyd \nTyd <= \n12:00? \nTyd <= \n18:00? \nLys vir \nmiddagete \nLys vir  \naandete \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            36.17190170288086,
+            684.8121337890625,
+            47.35422134399414,
+            788.1895141601562
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            36.17190170288086,
+            62.573204040527344,
+            47.35422134399414,
+            158.69195556640625
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Stelling-",
+          "bbox": [
+            185.0030975341797,
+            739.4031372070312,
+            197.25677490234375,
+            782.7894897460938
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "Tyd <= ",
+          "bbox": [
+            185.0030975341797,
+            347.3729248046875,
+            197.25677490234375,
+            385.82708740234375
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "Tyd <= ",
+          "bbox": [
+            185.0030975341797,
+            283.59368896484375,
+            197.25677490234375,
+            322.04998779296875
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "Inligtingstegnologie/V2 \n \nDoE/November 2009 \n \nNSS \nKopiereg voorbehou \n \nEksamennommer:  ___________________________________ \n \nSentrumnommer:  ____________________________________ \n \nVRAAG 5.2.1 (vervolg) \n \nStelling-\nnommer \nDatum \neenLyn \nNaam \nTyd \nTyd <= \n12:00? \nTyd <= \n18:00? \nLys vir \nmiddagete \nLys vir  \naandete \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            36.17190170288086,
+            684.8121337890625,
+            47.35422134399414,
+            788.1895141601562
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            36.17190170288086,
+            62.573204040527344,
+            47.35422134399414,
+            158.69195556640625
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Stelling-",
+          "bbox": [
+            157.40309143066406,
+            739.4031372070312,
+            169.65676879882812,
+            782.7894897460938
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "Tyd <= ",
+          "bbox": [
+            157.40309143066406,
+            347.3729248046875,
+            169.65676879882812,
+            385.82708740234375
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        },
+        {
+          "text": "Tyd <= ",
+          "bbox": [
+            157.40309143066406,
+            283.59368896484375,
+            169.65676879882812,
+            322.04998779296875
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.979999542236328
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

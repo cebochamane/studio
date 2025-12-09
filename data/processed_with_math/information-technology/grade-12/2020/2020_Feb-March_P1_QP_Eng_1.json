@@ -1,0 +1,1049 @@
+{
+  "file": "information-technology\\grade-12\\2020\\2020_Feb-March_P1_QP_Eng_1.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Copyright reserved \n \nPlease turn over \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nMARKS:  150 \n \nTIME:  3 hours \n \n   \n \n \n \n \n \n \nThis question paper consists of 19 pages. \n \nINFORMATION TECHNOLOGY P1 \n \nFEBRUARY/MARCH 2015 \nNATIONAL \nSENIOR CERTIFICATE \nGRADE 12 \n",
+      "math_regions": [
+        {
+          "text": "FEBRUARY/MARCH 2015 ",
+          "bbox": [
+            212.39364624023438,
+            441.58306884765625,
+            385.01544189453125,
+            461.15484619140625
+          ],
+          "font": "Arial-BoldMT",
+          "size": 14.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Information Technology/P1 \n2 \nDBE/Feb.–Mar. 2015 \n \nNSC \nCopyright reserved \n \nPlease turn over \n \n \nINSTRUCTIONS AND INFORMATION \n \n \n \n1. \nThis question paper is divided into THREE sections. Candidates must answer \nALL THREE sections. \n \n \n2. \nThe duration of this examination is three hours. Because of the nature of this \nexamination it is important to note that you will not be permitted to leave the \nexamination room before the end of the examination session. \n \n \n3. \nThis paper is set in programming terms that are not specific to any particular \nprogramming language (Delphi/Java (using the Netbeans IDE)). \n \n \n4. \nMake sure that you answer the questions according to the specifications that are \ngiven in each question. Marks will only be awarded according to the set \nrequirements. \n \n \n5. \nAnswer only what is asked in each question. For example, if the question does \nnot ask for data validation, then no marks will be awarded for data validation. \n \n \n6. \nYour programs must be coded in such a way that they will work with any data \nand not just the sample data supplied or any data extracts that appear in the \nquestion paper. \n \n \n7. \nRoutines such as search, sort and selection must be developed from first \nprinciples. You may not use the built-in features of a programming language for \nany of these routines. \n \n \n8. \nAll data structures must be defined by you, the programmer. You may not use \ncomponents provided within the interface to store and later retrieve data. \n \n \n9. \nYou must save your work regularly on the disk you have been given, or the disk \nspace allocated to you for this examination. \n \n \n10. \nMake sure that your examination number appears as a comment in every \nprogram that you code as well as on every event indicated. \n \n \n11. \nIf required, print the programming code of all the programs/classes that you \ncompleted. You will be given half an hour printing time after the examination \nsession. \n \n \n12. \nAt the end of this examination session, you must hand in a disk/CD/DVD/flash \ndisk with all your work saved on it OR you must make sure that all your work has \nbeen saved on the disk space allocated to you for this examination session. \nEnsure that all files can be read. \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2015 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "programming language (Delphi/Java (using the Netbeans IDE)). ",
+          "bbox": [
+            87.5999984741211,
+            223.6079864501953,
+            429.8160095214844,
+            239.57998657226562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "principles. You may not use the built-in features of a programming language for ",
+          "bbox": [
+            87.5999984741211,
+            416.68798828125,
+            519.5762329101562,
+            432.65997314453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "If required, print the programming code of all the programs/classes that you ",
+          "bbox": [
+            87.5999984741211,
+            582.2879638671875,
+            519.5762329101562,
+            598.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "At the end of this examination session, you must hand in a disk/CD/DVD/flash ",
+          "bbox": [
+            87.5999984741211,
+            637.4879760742188,
+            519.5762329101562,
+            653.4600219726562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Information Technology/P1 \n3 \nDBE/Feb.–Mar. 2015 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n13. \nThe files you need to complete this question paper have been given to you on a \ndisk/CD/DVD/flash disk or on the disk space allocated to you in the form of a \npassword-protected executable file:  \n \n• \nDelphi learners must use the file DelphiDataENG.exe. \n• \nJava learners must use the file JavaDataENG.exe.  \n \nDo the following: \n \n• \nDouble click on the file. \n• \nClick on the extract button.  \n• \nEnter the following password:  ProperTies87&%  \n \nOnce the file has been extracted, the following list of files will be available in the \nfolder DelphiDataENG/JavaDataENG: \n \n \nDelphi files \nJava (Netbeans) files \n  \n \n \n \n  \n \nQuestion1: \nQuestion1: \n  \n \nQuestion1_P.dpr \nQuestion1_P.res \nQuestion1_U.dfm \nQuestion1_U.pas \nmetre1.png \nQuestion1.form \nQuestion1.java \n \n  \n \n \n \n  \n \nQuestion2:  \nQuestion2: \n  \n \nAbdul Brouwer.txt \nHomeLoan_U.pas \nPaula Redhat.txt \nQuestion2_P.dpr \nQuestion2_P.res \nQuestion2_U.dfm \nQuestion2_U.pas \nXavier Outland.txt \nAbdul Brouwer.txt \nPaula Redhat.txt \nXavier Outland.txt \n \nHomeLoan.java \nQuestion2.form \nQuestion2.java \n \n  \n \n \n \n  \n \nQuestion3: \nQuestion3: \n  \n \nQuestion3_P.dpr \nQuestion3_P.res \nQuestion3_U.dfm \nQuestion3_U.pas \nPopulateArrays.java \nQuestion3.form \nQuestion3.java \n \n  \n \n \n \n  \n \n \n \n  \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.10023498535156,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.",
+          "bbox": [
+            436.92169189453125,
+            35.10023498535156,
+            480.12823486328125,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "disk/CD/DVD/flash disk or on the disk space allocated to you in the form of a ",
+          "bbox": [
+            87.5999984741211,
+            99.4079818725586,
+            519.5762939453125,
+            115.3799819946289
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "password-protected executable file:  ",
+          "bbox": [
+            87.5999984741211,
+            113.20796966552734,
+            283.05596923828125,
+            129.17996215820312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " DelphiDataENG/JavaDataENG:",
+          "bbox": [
+            117.72000122070312,
+            282.62396240234375,
+            295.7160339355469,
+            299.3519592285156
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Information Technology/P1 \n4 \nDBE/Feb.–Mar. 2015 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nSCENARIO \n \nYou are employed as a software developer at a company that buys, renovates and \nsells properties. \n  \n \nSECTION A \n  \n \nQUESTION 1:  GENERAL PROGRAMMING SKILLS \n \n  \nINSTRUCTIONS: \n \n  \nDelphi programmers \nJava programmers \n• \nThe project Question1 is provided in \nthe Delphi folder.  \n• The project Question1 is provided in \nthe Netbeans folder.  \n \n \n• \nOpen the incomplete project file \nQuestion1_P.dpr in the Question1 \nfolder. \n• \nOpen the incomplete class called \nQuestion1.java in the folders Source \nPackages (src) and \nQuestion1Package. \n \n \n• \nAdd your examination number as a \ncomment in the first line of the main \nform unit Question1_U.pas. \n• \nAdd your examination number as a \ncomment in the first line of the class \nQuestion1.java. \n \n  \nDo the following: \n \n  \n• \nCompile and execute the program. The interface displays three different tabs, \nnamely Advertisement, Living room renovation and Water and electricity. \n \nExample of the tab sheets: \n \n \n \n• \nComplete the code for each tab as described in QUESTION 1.1 to QUESTION 1.3.  \n \nNOTE: QUESTION 1.1 refers to the tab Advertisement. \n \nQUESTION 1.2 refers to the tab Living room renovation. \n \nQUESTION 1.3 refers to the tab Water and electricity. \n  \n \n  \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.10023498535156,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.",
+          "bbox": [
+            436.92169189453125,
+            35.10023498535156,
+            480.12823486328125,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Information Technology/P1 \n5 \nDBE/Feb.–Mar. 2015 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n1.1 \nInterface for the Advertisement tab \n \n  \n \n \n  \n \nNOTE: The market value of a property is the municipal value that the \nproperty is assessed for. \n \n  \n \n \nThe selling price of a property is the value of the sale of the property.   \n \n \n[Button – Generate advertisement] \n \nWrite code to do the following: \n  \n \n \n  \n \n• \nUse information from the provided text boxes to compile an advertisement \nin the following format: \n \n \n \n \n \nHouse for sale: \n \n<selling price>#<number of bedrooms>Bed#<number of bathrooms>Bath#  \n \n \nUse the following information to compile the advertisement: \n  \n \n \no \nThe selling price contained in the advertisement must be formatted to \na currency. Do not display any decimal values. \n \no \nIf the Pool check box is selected, the text 'Pool#' must be added to the \nadvertisement text. \n \no \nIf the selling price of the property is less than the market value, the \nword 'Bargain' must be added to the advertisement text. \n  \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.10023498535156,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.",
+          "bbox": [
+            436.92169189453125,
+            35.10023498535156,
+            480.12823486328125,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Information Technology/P1 \n6 \nDBE/Feb.–Mar. 2015 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n• \nDisplay the advertisement information in the output area provided.  \n \nExamples of compiled advertisements: \n  \n \n \nExample 1: \nIf the market value of the property is R950 000, the selling price \nis R850 000 and the house has three bedrooms, two bathrooms \nand a pool, the advertisement should be displayed as follows: \n \n \n  \n \n \n  \n \nExample 2: \nIf the market value of the property is R750 000, the selling price \nis R800 000 and the house has two bedrooms, one bathroom \nand no pool, the advertisement should be displayed as follows: \n \n \n \n(11) \n \n1.2 \nInterface for the Living room renovation tab \n \n \n \n \n \n \n \n \n \n \n \n \nWrite code to do the following: \n \n \n \n \n1.2.1 \n[Radio Button – Painting] \n \n  \n \n \nIf the radio button Painting is selected, use a variable to save the \nselected type of renovation as the character P. \n \n(1) \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.10023498535156,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.",
+          "bbox": [
+            436.92169189453125,
+            35.10023498535156,
+            480.12823486328125,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Display the advertisement information in the output area provided.  ",
+          "bbox": [
+            116.63999938964844,
+            86.44795989990234,
+            473.4959716796875,
+            102.41996002197266
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Information Technology/P1 \n7 \nDBE/Feb.–Mar. 2015 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n1.2.2 \n[Radio Button – Tiling] \n \n  \n \n \nIf the radio button Tiling is selected, use a variable to save the \nselected type of renovation option as the character T.  \n \n(1) \n \n \n \n  \n \n \n1.2.3 \n[Button – Calculate and display renovation cost] \n \n  \n \n \nThe user is required to enter the number of square metres to be \nrenovated as an integer value and select the type of renovation to be \ndone. The cost of each type of renovation must be calculated as \nexplained below. \n  \n \n \n \n \n \n \n(a) If the type of renovation is Painting, use the following information \nto calculate how much paint will be required as well as the total \ncost: \n \n• \nOne litre of paint is used to paint an area of eight square \nmetres. \n• \nThe pricing structure of paint per drum is as follows: \n \no \n1-litre drum R 55.50 \no \n2-litre drum R 92.30 \no \n5-litre drum R 199.00 \n \nDisplay the calculated values in the provided output area using \nthe following format: \n \nArea: <area> square metres \nVolume of paint required: <volume> litre \n \n1-litre drums:    <number of 1-litre drums> \n2-litre drums:    <number of 2-litre drums> \n5-litre drums:    <number of 5-litre drums> \n \nTotal cost: <Total cost of paint> \n \nThe total cost must be displayed rounded to two decimal places. \n \n  \n \n \nExample: \nIf the area entered is 148 m2, the output will be as \nfollows: \n \nArea: 148 square metres \nVolume of paint required: 18.5 litres \n \n1-litre drums:    0 \n2-litre drums:    2 \n5-litre drums:    3 \n \nTotal cost: R 781.60 \n \n(17) \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.10023498535156,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.",
+          "bbox": [
+            436.92169189453125,
+            35.10023498535156,
+            480.12823486328125,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "One litre of paint is used to paint an area of eight square ",
+          "bbox": [
+            186.9600067138672,
+            306.0480041503906,
+            519.5759887695312,
+            322.0199890136719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "1-litre drum R 55.50 ",
+          "bbox": [
+            209.760009765625,
+            360.88800048828125,
+            319.1759948730469,
+            376.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "2-litre drum R 92.30 ",
+          "bbox": [
+            209.760009765625,
+            374.68798828125,
+            319.1759948730469,
+            390.65997314453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "5-litre drum R 199.00 ",
+          "bbox": [
+            209.760009765625,
+            388.48797607421875,
+            325.7760009765625,
+            404.4599609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Display the calculated values in the provided output area using ",
+          "bbox": [
+            165.60000610351562,
+            414.88800048828125,
+            519.5760498046875,
+            430.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Area: ",
+          "bbox": [
+            165.60000610351562,
+            455.3280029296875,
+            197.7360076904297,
+            471.29998779296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "<area> ",
+          "bbox": [
+            197.760009765625,
+            452.74798583984375,
+            248.1599884033203,
+            475.91998291015625
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "1-litre drums:    ",
+          "bbox": [
+            165.60000610351562,
+            497.68798828125,
+            249.09600830078125,
+            513.6599731445312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "<number of 1-litre drums>",
+          "bbox": [
+            249.12001037597656,
+            495.10797119140625,
+            429.00030517578125,
+            518.2799682617188
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "2-litre drums:    ",
+          "bbox": [
+            165.60000610351562,
+            512.447998046875,
+            249.09600830078125,
+            528.4200439453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "<number of 2-litre drums>",
+          "bbox": [
+            249.12001037597656,
+            509.8680114746094,
+            429.00030517578125,
+            533.0400390625
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "5-litre drums:    ",
+          "bbox": [
+            165.60000610351562,
+            527.3280029296875,
+            249.0960235595703,
+            543.300048828125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "<number of 5-litre drums>",
+          "bbox": [
+            249.12002563476562,
+            524.748046875,
+            429.0003356933594,
+            547.9200439453125
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "If the area entered is 148 m",
+          "bbox": [
+            231.0,
+            609.887939453125,
+            389.4360046386719,
+            625.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Area: 148 square metres ",
+          "bbox": [
+            231.0,
+            651.2879638671875,
+            366.45599365234375,
+            667.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "1-litre drums:    ",
+          "bbox": [
+            230.99998474121094,
+            692.8079833984375,
+            314.49591064453125,
+            708.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "2-litre drums:    ",
+          "bbox": [
+            230.99996948242188,
+            707.5679931640625,
+            314.4960632324219,
+            723.5400390625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "5-litre drums:    ",
+          "bbox": [
+            230.99996948242188,
+            722.447998046875,
+            314.4960632324219,
+            738.4200439453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Information Technology/P1 \n8 \nDBE/Feb.–Mar. 2015 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n(b) If the type of renovation is Tiling, a dialog box must be used to \nallow the user to enter the cost of tiling per square metre. Add five \nsquare metres to the original square metre value that was entered \nto provide for breakages, and then calculate the cost. Display the \narea to be tiled in square metres. The total cost must be \ndisplayed rounded to two decimal places. \n \nExample: \nIf the area entered is 100 m2 and the cost of tiling is \n \nR50,00 per square metre, the following will be \n \ndisplayed: \n \nArea: 100 square metres \nTotal cost: R 5250.00 \n \n(6) \n \n1.3 \nInterface for the Water and electricity tab \n \n  \n \n \n  \n \n \nWrite code to do the following: \n \n \n \n \n1.3.1 \n[Button – Calculate amount due] \n \n  \n \n \nThe previous reading for electricity used is supplied in a text box as an \ninteger. The user must enter the current reading in a text box as an \ninteger. \n  \n \n \n \n \n \n \n \n• \nIf the current reading entered by the user is less than the previous \nreading, display a suitable message and clear the current reading \ntext box. \n  \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.10023498535156,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.",
+          "bbox": [
+            436.92169189453125,
+            35.10023498535156,
+            480.12823486328125,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "area to be tiled in square metres. The total cost must be ",
+          "bbox": [
+            165.60000610351562,
+            140.8079376220703,
+            519.5761108398438,
+            156.77999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "If the area entered is 100 m",
+          "bbox": [
+            231.00001525878906,
+            182.2079620361328,
+            383.79608154296875,
+            198.17996215820312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Area: 100 square metres ",
+          "bbox": [
+            231.0,
+            237.40797424316406,
+            366.45599365234375,
+            253.37997436523438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Information Technology/P1 \n9 \nDBE/Feb.–Mar. 2015 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n \n \n \n \n \n• \nIf the current reading is equal to or greater than the previous \nreading, use the following tariffs to calculate the amount due for \nelectricity used: \n \nUnits \nTariffs \n0–600 \nR1,00 per unit \n>600 \nR600 + R1,50 per unit for all units that \nexceed 600 \n \n• \nDisplay the amount in the label provided in a format that includes a \ncurrency correct two decimal places. \n  \n \n \n \n  \n \n \nExample: \n \n \n \n(11) \n \n \n \n  \n \n1.3.2 \n[Button – List geysers] \n  \n \n \n \n  \n \n \nIn an effort to save electricity, solar geysers are investigated as a \npossibility. Three sizes of solar geysers are available based on their \ncapacity in litres. The user is required to enter one of the three sizes: \n50 (litres), 100 (litres) or 150 (litres).   \n \nAn array that contains strings of text which each describes a type of \ngeyser is provided as part of the supplied code. \n \nThe description of each type of geyser starts with the capacity of the \ngeyser in litres, followed by a dash and the brand name of the geyser.  \n \nExample: The geyser described as '50-Small Wonder' can hold \n50 litres of water and the brand name of the geyser is \n'Small Wonder'. \n \nWrite code to display the types of geysers in the array that matches \nthe capacity entered by the user when the List geysers button is \nclicked. No validation of the input value is required. \n  \n  \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.10023498535156,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.",
+          "bbox": [
+            436.92169189453125,
+            35.10023498535156,
+            480.12823486328125,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "R600 + R1,50 per unit for all units that ",
+          "bbox": [
+            245.75999450683594,
+            171.64796447753906,
+            451.65625,
+            187.61996459960938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Example: The geyser described as '50-Small Wonder' can hold ",
+          "bbox": [
+            140.03997802734375,
+            520.60791015625,
+            519.6959838867188,
+            536.5799560546875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Information Technology/P1 \n10 \nDBE/Feb.–Mar. 2015 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n \nExample:  List of geysers when the value 50 is entered: \n \n \n \n \n \n \n(6) \n \n• Ensure that your examination number is entered as a comment in the first line of \nthe program file. \n• Save your program. \n• A printout of the code may be required. \n \n \n \nTOTAL SECTION A:  53 \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.10023498535156,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.",
+          "bbox": [
+            436.9217224121094,
+            35.10023498535156,
+            480.1282653808594,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Information Technology/P1 \n11 \nDBE/Feb.–Mar. 2015 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nSECTION B \n \nQUESTION 2:  OBJECT-ORIENTATED PROGRAMMING \n \nClients who want to buy properties usually apply for home loans. The following \ninformation about submitted applications are usually required: \n \n• \nDoes the applicant qualify for a home loan? \n• \nWhat is the status of the application based on the duration of the loan in years and \nthe interest rate? \n• \nWhat is the instalment amount to be paid each month? \n \nINSTRUCTIONS: \n  \n \n \n \nDelphi programmers \nJava programmers \n• \nThe project Question2 is provided in \nthe Delphi folder which contains: \n \no \nA main form file called \nQuestion2_U.pas \no \nAn incomplete unit file called \nHomeLoan_U.pas  \no \nA text file for each applicant \n• \nThe project Question2 is provided in \nthe Netbeans folder which contains:  \n \no \nA GUI class file called \nQuestion2.java \no \nAn incomplete object class called \nHomeLoan.java  \no \nA text file for each applicant \n \n \n• \nOpen the incomplete project file \ncalled Question2_P.dpr in the \nQuestion2 folder. \n• \nOpen the incomplete file called \nQuestion2.java and HomeLoan.java \nin the folders Source Packages (src) \nand Question2Package.  \n \n \n• \nView (Ctrl+F12) the unit file \nHomeLoan_U.pas and add your \nexamination number as a comment in \nthe first line of both unit files \nQuestion2_U.pas and \nHomeLoan_U.pas. \n• \nAdd your examination number as a \ncomment in the first line of the \nclasses Question2.java and \nHomeLoan.java. \n \n \nDo the following: \n  \n \n• \nCompile and execute the program. Currently the program has no functionality. \n \nExample of the interface (see next page): \n \n \n \n \n \n  \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.10023498535156,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.",
+          "bbox": [
+            436.9217224121094,
+            35.10023498535156,
+            480.1282653808594,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION 2:  OBJECT-ORIENTATED PROGRAMMING",
+          "bbox": [
+            53.880001068115234,
+            113.06396484375,
+            365.13616943359375,
+            129.79196166992188
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "View (Ctrl+F12) the unit file ",
+          "bbox": [
+            76.44000244140625,
+            504.2879943847656,
+            224.8560333251953,
+            520.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Information Technology/P1 \n12 \nDBE/Feb.–Mar. 2015 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n \n \n \n• \nComplete the code as described in QUESTION 2.1 and QUESTION 2.2 to add \nfunctionality to the program. \n  \n \n2.1 \nComplete the code in the home loan class THomeLoan/HomeLoan as \ndescribed below. \n  \n \n \n2.1.1 \nWrite code to add the following five attributes to the class: \n  \n \n \nDescription \nNames of attributes \n \n \n \nDelphi \nJava \n \n \n \nName of applicant \nfApplicantName \napplicantName \n \n \n \nDisposable income \nfDisposableIncome \ndisposableIncome \n \n \n \nHome loan amount applied for \nfLoanAmount \nloanAmount \n \n \n \nNumber of years to repay  \nthe home loan \nfYears \nyears \n \n \n \nInterest rate  \nfInterestRate \ninterestRate \n \n(4) \n \n \n \n \n \n \n2.1.2 \nWrite code to create a constructor which receives the following \nparameter values:  \n \n \n  \nname of applicant  \n \n  \ndisposable income  \n \n  \nloan amount applied for \n \nInitialise the relevant attributes using the parameter values.  \nInitialise the attributes for the number of years and the interest rate \nto 0.  \n \n(5) \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.10023498535156,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.",
+          "bbox": [
+            436.9217224121094,
+            35.10023498535156,
+            480.1282653808594,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "THomeLoan/HomeLoan",
+          "bbox": [
+            360.7200012207031,
+            398.3039855957031,
+            495.3721008300781,
+            415.031982421875
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Information Technology/P1 \n13 \nDBE/Feb.–Mar. 2015 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n2.1.3 \nWrite an accessor method for the name of the applicant. \n \n(2) \n \n \n \n \n \n \n2.1.4 \nWrite mutator methods for the attributes Years and Interest rate. \n \n(4) \n \n \n2.1.5 \nA method called calculateInstalmentAmount has been provided. \nUncomment the code that calculates the monthly instalments in order \nto make the method functional. \n \n(1) \n \n \n \n \n \n \n2.1.6 \nWrite code for a method called isApproved to return a Boolean value \nindicating whether the home loan has been approved or not. \n \nA home loan will only be approved if the following criteria are met:  \n \n• \nLoans of more than R800 000 must be repaid over a period of \nmore than 20 years (25 or 30 years). \n \n• \nThe monthly disposable income of an applicant who applies for a \nloan up to R600 000 must be at least 130% of the monthly \ninstalments. \n \n(9) \n \n \n \n \n \n \n2.1.7 \nWrite code to create a toString method to return a string formatted as \nfollows: \n \n \n \n \n \n \n \nName of applicant: <applicant name> \nDisposable income: <disposable income> \nLoan amount: <loan amount> \nNumber of years: <number of years> \nInterest rate: <interest rate> %  \n \n \n(5) \n \n2.2 \nYou have been provided with three text files which each contains information \nabout a different home loan application. The name of each text file is the name \nof the applicant. \n \n \n \n \nExample: \nIf the applicant's name is 'Abdul Brouwer', the name of the text file \n \nis Abdul Brouwer.txt. \n \nEach text file contains four lines of information about a home loan applicant in \nthe following format:  \n \n<name and surname of applicant> \n<monthly income> \n<monthly expenditure> \n<home loan amount applied for> \n \n \n \n \nContent of the three text files for each of the following applicants: \nAbdul Brouwer, Paula Redhat and Xavier Outland \n \n \n \n \nAbdul Brouwer \n28000 \n12500 \n750000 \nPaula Redhat \n25785 \n11190 \n888000 \nXavier Outland \n44741 \n20384 \n978000 \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.10023498535156,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.",
+          "bbox": [
+            436.9217224121094,
+            35.10023498535156,
+            480.1282653808594,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Information Technology/P1 \n14 \nDBE/Feb.–Mar. 2015 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \nThe GUI is supplied with the names of different applicants stored in the combo \nbox that is provided. An object of the THomeLoan/HomeLoan class has been \ndeclared globally. \n  \n \n \n2.2.1 \n[Button – Find applicant] \n \n \n \n \n \n \n \n \n \nThe user is required to select the name of an applicant from the \ncombo box. \n \n \n \n \n \nWrite code to do the following: \n \n• Test whether an applicant was selected or not and display a \nsuitable message. \n \n \n \n \n \n• Test whether a text file with the applicant's name exists or not, and \ndisplay a suitable message which includes the applicant's name, \nand whether an application was submitted or not.  \n \no \nIf a text file is not found for the applicant selected from the \ncombo box, no home loan application was submitted.  \n \n \n \n \n \n \nExample of output of a home loan application by John Smith \nthat was not submitted: \n \n \n \n \n \n \n \n \n \n \nNo home loan application was submitted by \nJohn Smith. \n \n \n \n \n \n \nIf a home loan application was not submitted, disable the \n'Evaluate application' button. \n \n \n \n \n \no \nIf a text file with the applicant's name exists (was submitted), \ndo the following:  \n  \n- \nRead the income, expenditure and loan amount from the \ntext file. \n- \nCalculate the disposable income by subtracting the \nexpenses from the income. \n- \nInstantiate a THomeLoan/HomeLoan object for the \napplicant. \n- \nEnable the button 'Evaluate application'. \n \n(18) \n \n \n2.2.2 \n[Button – Evaluate application] \n  \n \n \n \n  \n \n \nThe user must select the number of years for the loan to be repaid \nfrom the combo box provided and enter the interest rate in the text \nbox provided for this purpose. \n  \n \n \n \nWrite code to do the following: \n \n  \n \n \n• Use the mutator methods and the information provided by the user \nto update the applicable attributes of the home loan object for the \napplicant. \n  \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.10023498535156,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.",
+          "bbox": [
+            436.9217224121094,
+            35.10023498535156,
+            480.1282653808594,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/",
+          "bbox": [
+            366.12005615234375,
+            94.72798919677734,
+            369.4560546875,
+            110.69998931884766
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            188.8800048828125,
+            526.7279663085938,
+            196.17601013183594,
+            542.7000122070312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            188.8800048828125,
+            554.3280029296875,
+            196.17601013183594,
+            570.300048828125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            188.8800048828125,
+            581.927978515625,
+            196.17601013183594,
+            597.9000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            358.3200378417969,
+            581.927978515625,
+            361.6560363769531,
+            597.9000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            188.8800048828125,
+            609.5279541015625,
+            196.17599487304688,
+            625.5
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Information Technology/P1 \n15 \nDBE/Feb.–Mar. 2015 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n \n• Test whether the loan was approved (adhered to the \nrequirements) or not. \n \no \nIf the loan was approved, display the details of the loan \napplication in the output area using the toString method. \nDisplay a message with the following format: \n \nLoan APPROVED with a monthly instalment of <monthly \ninstalment> \n  \n \n \n \n \nExample of output for the approved home loan application by \nAbdul Brouwer for R750 000 over 20 years at an interest rate \nof 9%: \n  \n \n \n \n \n \n \n \n \n \nName of applicant: Abdul Brouwer \nDisposable income: R 15500.00 \nLoan amount: R 750000.00 \nNumber of years: 20 \nInterest rate: 9.0%  \n \nLoan APPROVED with a monthly instalment of  \nR 6847.00 \n  \n \n \n \n \n \n \n \no \nIf the home loan was not approved, display the applicant's \nname and surname and a message indicating that the loan \nwas not approved. \n  \n \n \n \n \n \n \n \n \nExample of output for the home loan application by Xavier \nOutland for R870 000 over 20 years at an interest rate of 9%, \nwhich was not approved: \n  \n \n \n \n \n \n \n \n \n \nName of applicant: Xavier Outland \nLoan NOT APPROVED \n (12) \n \n \n \n  \n• Ensure that your examination number is entered as a comment in the first line of \nthe class and the form.   \n• Save all the files. \n• A printout of the code in both classes/units may be required.  \n \n \n \nTOTAL SECTION B:  60 \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.10023498535156,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.",
+          "bbox": [
+            436.9217224121094,
+            35.10023498535156,
+            480.1282653808594,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "application in the output area using the ",
+          "bbox": [
+            188.16000366210938,
+            139.2480010986328,
+            417.3360900878906,
+            155.22000122070312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " A printout of the code in both classes/units may be required.  ",
+          "bbox": [
+            59.400001525878906,
+            603.407958984375,
+            397.4159851074219,
+            619.3800048828125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Information Technology/P1 \n16 \nDBE/Feb.–Mar. 2015 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nSECTION C \n  \n \nQUESTION 3:  PROBLEM-SOLVING PROGRAMMING  \n \n \n \nSix estate agents are employed at a local estate agency. The manager of the agency \nrequires software that is able to evaluate the profiles of their sales agents annually.  \n  \n \nINSTRUCTIONS: \n \n  \nDelphi programmers \nJava programmers \n• \nThe project Question3 is provided in \nthe Delphi folder.  \n \n• \nThe project Question3 is provided in \nthe Netbeans folder.  \n \n• \nOpen the incomplete project file \nQuestion3_P.dpr in the Question3 \nfolder.  \n• \nOpen the incomplete classes called \nQuestion3.java and \nPopulateArrays.java in the folders \nSource Packages (src) and \nQuestion3Package. \n \n \n• \nAdd your examination number as a \ncomment in the first line of the main \nform unit file Question3_U.pas. \n• \nAdd your examination number as a \ncomment in the first line of the class \nfile Question3.java. \n \n  \nDo the following: \n \n• Compile and execute the program. Currently the program has no functionality.      \n \nExample of interface: \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.10023498535156,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.",
+          "bbox": [
+            436.9217224121094,
+            35.10023498535156,
+            480.1282653808594,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION 3:  PROBLEM-SOLVING PROGRAMMING  ",
+          "bbox": [
+            53.880001068115234,
+            113.06396484375,
+            359.3760070800781,
+            129.79196166992188
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Information Technology/P1 \n17 \nDBE/Feb.–Mar. 2015 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nTwo arrays called arrAgents and arrSales are supplied. You may create and use \nadditional arrays as part of your solution.  \n  \n \nThe array arrAgents stores the codes and names of a number of sales agents in \nthe following format: \n \n \n \n \n<Agent's code>:<Agent's name> \n \nExample: \n \n \n \nA120:Wes Seelig    \n \nNOTE:   The information of sales agents with agent's codes A120–A125 is supplied. \n  \n \n  \nThe array arrSales stores information about sold properties in the following format: \n \n \n \n \n<month>#<type>#<agent's code>;<price> \n \nDescription of information provided in one line of text: \n \no \nmonth:   \nThe number of the month of the year in which the sale \ntransaction was conducted \no \ntype:  \n \nThe type of property sold: \n \n- \nC:  \nCommercial \n- \nR:  \nResidential \n- \nA:  \nAgricultural \n \no \nagent's code:   The code of the agent who sold the property \no \nprice:    \nThe price at which the property was sold  \n \n  \nExample:       \n \n \n \n02#C#A123;650000         \n  \n         \n  \n• Complete the code for QUESTION 3 as described in QUESTION 3.1 and \nQUESTION 3.2 below. \n  \n \n3.1 \n[Button – Find agent's name] \n  \n \n \nThe user is required to enter the code for an agent in the text box provided. \n  \n \n \nWrite code that will search the arrAgents array for the code of the agent that \nwas entered by the user. The search process should be constructed in such a \nway that the search process stops when the agent's code is found. \n \nIf the agent's code is found, display the agent's name in the label provided for \nthe name of the agent.  \n \n \n \n \nIf the agent's code is not found, display the message 'Invalid agent's code' in \nthe label which is provided for the name of the agent and clear the text box \nprovided for entering the agent's code. \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.10023498535156,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.",
+          "bbox": [
+            436.9217224121094,
+            35.10023498535156,
+            480.1282653808594,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            174.36000061035156,
+            389.68798828125,
+            181.656005859375,
+            405.65997314453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            174.36001586914062,
+            403.48797607421875,
+            181.65602111816406,
+            419.4599609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            174.36001586914062,
+            417.2879638671875,
+            181.65602111816406,
+            433.25994873046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "Information Technology/P1 \n18 \nDBE/Feb.–Mar. 2015 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \nExample of output if the agent's code entered is A123: \n \n \n \n \n \n \n \n \n \n \nExample of output if the agent's code entered is B123:  \n \n \n \n \n \n \n \n \n \n \n(11) \n \n3.2 \n[Button – Agent's sales] \n \n \n \n \n3.2.1 \nAdd a suitable output component in the Display area on the GUI to \nprovide for the output for QUESTION 3.2.2. Rename the component \nwith an appropriate name. \n \n(2) \n \n \n3.2.2 \nA summary of the sales conducted by the sales agent identified in \nQUESTION 3.1 must be displayed in the component added in the \nGUI in QUESTION 3.2.1. Use the information in the arrSales array \nand summarise the sales of the agent as shown below. \n  \n \n \n \nExample of output if the agent's code is A123: \n \n \n \n \nNOTE: \nThe values displayed in the last column indicate the total number of \nthe different types of properties sold by this agent. \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.10023498535156,
+            176.16888427734375,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.",
+          "bbox": [
+            436.9217224121094,
+            35.10023498535156,
+            480.1282653808594,
+            48.35699462890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Display area",
+          "bbox": [
+            364.67999267578125,
+            406.2239685058594,
+            436.511962890625,
+            422.95196533203125
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "text": "Information Technology/P1 \n19 \nDBE/Feb.–Mar. 2015 \n \nNSC \nCopyright reserved \n \n \n \n \n \n \n \nThe total value of sales displayed below the summary indicates the \ntotal value of all properties sold by this agent. \n \n \nAny other suitable output component may be used other than the one \nused in the given example. \n \n \n \n \n \n(24) \n \n• Ensure that your examination number is entered as a comment in the first line of \nthe program file.   \n• Save your program. \n• A printout of the code may be required. \n \n \n \nTOTAL SECTION C:  37 \n \nGRAND TOTAL:  150 \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2015 ",
+          "bbox": [
+            441.8419494628906,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

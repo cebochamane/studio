@@ -1,0 +1,4236 @@
+{
+  "file": "information-technology\\grade-12\\2020\\2020_November_P1_MEMO_Afr.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Kopiereg voorbehou \n \nBlaai om asseblief  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nPUNTE:  150 \n \n \n \n \n \n \n \n \nHierdie nasienriglyne bestaan uit 26 bladsye. \n \n \n \nINLIGTINGSTEGNOLOGIE V1 \n \nNOVEMBER 2017 \n \nNASIENRIGLYNE \nNASIONALE \nSENIOR SERTIFIKAAT \nGRAAD 12 \n",
+      "math_regions": []
+    },
+    {
+      "page": 3,
+      "text": "Inligtingstegnologie/V1 \n2 \nDBE/November 2017 \n \nNSS – Nasienriglyne \nKopiereg voorbehou \n \nBlaai om asseblief  \n \n \nALGEMENE INLIGTING: \n  \n \n  \n• \nHierdie nasienriglyne moet as die basis vir die nasiensessie gebruik word. Dit is \nvoorberei om deur nasieners gebruik te word. Daar word na alle nasieners \nverwag om 'n deeglike standaardiseringsvergadering by te woon om seker te \nmaak dat die riglyne konsekwent geïnterpreteer en tydens die nasien van die \nkandidate se werk toegepas word.  \n  \n \n  \n• \nLet op dat leerders wat 'n alternatiewe korrekte oplossing as wat as voorbeeld \nvan 'n oplossing in die nasienriglyne gegee word verskaf, volle krediet vir die \nrelevante oplossing moet kry tensy die spesifieke instruksies in die vraestel nie \ngevolg is nie of die vereistes van die vraag nie nagekom is nie. \n  \n \n  \n• \nBylaag A, B en C (bladsy 3–11) sluit die nasienrubriek vir elke om te gebruik vir \nenigeen van die twee programmeringstale in.  \n  \n \n  \n• \nBylaag D, E en F (bladsy 12–26) bevat voorbeelde in programmeringskode van \noplossings vir VRAAG 1 tot VRAAG 3. \n  \n \n  \n• \nKopieë van Bylaag A, B en C (bladsy 3–10) en die opsomming van \nleerderpunte (bladsy 11) moet vir elke leerder gemaak word en tydens die \nnasiensessie voltooi word. \n  \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.2723083496094,
+            35.22023010253906,
+            531.4818725585938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Inligtingstegnologie/V1 \n3 \nDBE/November 2017 \n \nNSS – Nasienriglyne \nKopiereg voorbehou \n \nBlaai om asseblief  \n \nBYLAAG A  \n \nAFDELING A \n \nVRAAG 1: NASIENRUBRIEK - ALGEMENE PROGRAMMERINGSVAARDIGHEDE \nAlgemene notas: \n• \n'n Leerder moet slegs eenmaal gepenaliseer word as dieselfde fout herhaal word. \n• \nBegin en End moet as deel van die struktuur waar van toepassing nagesien word \n(Lusse, If stellings).  \nDit beteken: As die begin en end nie gekodeer is waar dit vereis word om reg te \nwerk nie moet die punt vir die struktuur (lus of if) nie toegeken word nie. \n \nSENTRUMNOMMER: \nEKSAMENNOMMER: \nVRAAG \nBESKRYWING \nMAKS. \nPUNTE \nLEERDER- \nPUNT \n1.1 \nProsedure FormCreate  \nStel 'caption'  \nStel skrifgrootte  \nStel kleur van agtergrond van paneel op  lemmetjie  \n(of enige ander kleur)  \nGetalle wat kleure verteenwoordig is aanvaarbaar \nGeen punte vir verander van eienskappe van Object Inspector \n3 \n \n1.2.1 \n[Knoppie] Groter getal \nOnttrek getal 1 en getal 2 as heelgetalle  \nToets of getal 1 > getal 2  \n    Stel die resultaat-editblokkie op getal1  \nToets of getal 2 > getal 1  \n    Stel die resultaat-editblokkie op getal2  \nToets of getal 1 = getal 2  \n    Stel die resultaat-editblokkie op ‘Gelyk’  \n \nNOTA: Aanvaar: \n            Die korrekte gebruik van if..else \n            Die korrekte gebruik van Max(getal1,getal2) \n4 \n \n1.2.2 \n[Knoppie] Ruil woorde om \nOnttrek woord 1 en woord 2 uit die editblokkies  \nStoor woord 1 in tydelike stoorplek  \nKen woord 1 toe aan woord 2  \nKen woord 2 toe aan die tydelike stoorplek  \nVertoon beide woorde in die edit-blokkies  \n \nAanvaar ook: \nAs woord 2 gestoor word in tydelik met korrekte kode \nDie gebruik van die edit-blokkie as tydelike stoorplek \n \nAlternatiewe oplossing: \nOnttrek woord 1 en woord 2 uit die editblokkies (1 punt) \nKen woord 1 toe aan woord 2 ( 2 punte) \nKen woord 2 toe aan die tydelike stoorplek/edit-blokkie (1 punt) \nVertoon beide woorde in die edit-blokkies (1 punt) \n5 \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.2723083496094,
+            35.22023010253906,
+            531.4818725585938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "VRAAG 1: NASIENRUBRIEK - ALGEMENE PROGRAMMERINGSVAARDIGHEDE ",
+          "bbox": [
+            53.880001068115234,
+            122.1839599609375,
+            507.33599853515625,
+            138.91195678710938
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "LEERDER- ",
+          "bbox": [
+            511.67999267578125,
+            255.28123474121094,
+            570.9091186523438,
+            270.6709899902344
+          ],
+          "font": "Arial-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    Stel die resultaat-editblokkie op getal1 ",
+          "bbox": [
+            115.91998291015625,
+            426.64794921875,
+            335.49603271484375,
+            442.61993408203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "    Stel die resultaat-editblokkie op getal2 ",
+          "bbox": [
+            115.91998291015625,
+            454.2479248046875,
+            335.49603271484375,
+            470.21990966796875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Toets of getal 1 = getal 2  ",
+          "bbox": [
+            115.91998291015625,
+            468.04791259765625,
+            254.97598266601562,
+            484.0198974609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "    Stel die resultaat-editblokkie op ‘Gelyk’ ",
+          "bbox": [
+            115.91998291015625,
+            481.847900390625,
+            338.7360534667969,
+            497.81988525390625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Vertoon beide woorde in die edit-blokkies ",
+          "bbox": [
+            115.91987609863281,
+            626.8079833984375,
+            338.8558654785156,
+            642.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Die gebruik van die edit-blokkie as tydelike stoorplek ",
+          "bbox": [
+            115.91983032226562,
+            682.0079956054688,
+            398.01580810546875,
+            697.9800415039062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Ken woord 2 toe aan die tydelike stoorplek/edit-blokkie (1 punt) ",
+          "bbox": [
+            115.9197998046875,
+            751.0079956054688,
+            454.0557861328125,
+            766.9800415039062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Vertoon beide woorde in die edit-blokkies (1 punt) ",
+          "bbox": [
+            115.91999816894531,
+            764.8079833984375,
+            383.3760070800781,
+            780.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Inligtingstegnologie/V1 \n4 \nDBE/November 2017 \n \nNSS – Nasienriglyne \nKopiereg voorbehou \n \nBlaai om asseblief  \n \n \n1.3.1 \n[Kombinasielys] \nOnttrek indeks van getal koeke uit kombinasielys en tel 1 by  \n(Of onttrek getal koeke uit kombinasielys as getal) \nRegte gebruik van kode om img-lêer in img-komponent te laai  \nRegte lêernaam  \nRegte formule om koste van koeke te bereken  \nVertoon koste as geldeenheid en twee desimale plekke  \nAanvaar ook: \nGebruik van waarde van die konstante in die formule \nEnige aanvaarbare manier om afvoer na geldeenheid te \nformateer, ingesluit die gebruik van R en formatering van die \nwaarde na twee desimale plekke. \n \nNota: Maak seker dat die korrekte datatipes gebruik word  \n5 \n \n1.3.2 \nKnoppie [1.3.2 – Bereken die hoeveelheid suiker] \nRegte formule om die suiker in gram te bereken  \nVertoon die suiker in gram in die edit-blokkie  \nBereken pakke suiker wat aangekoop moet word   \nopwaarts afgerond  \nVertoon die aantal pakke suiker  \nAanvaar ook: \n4 If-stellings \n>0 en <=1000: 1 \n>1000 en <=2000: 2 \n>2000 en <= 3000: 3 \n>3000 en <= 4000: 4 \n5  \n \n1.4.1 \nRadiogroup [Tipe gebruiker] \nAs die eerste indeks of derde indeks geselekteer is  \n    Vertoon paneel  \nAnders (As die tweede indeks geselekteer is)  \n    Steek paneel weg  \nRiglyn vir nasien: \nLogiese konstrukte om te verseker dat vertoon en wegsteek \nkorrek gebruik word (2 punte) \nDie kode wat gebruik is om die paneel korrek te vertoon of \nweg te steek (2 punte) \nAanvaar ook: \nCase voorwaarde \n0 indeks – Vertoon \n1 indeks – Steek weg \n2 indeks – Vertoon \n4 \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.2723083496094,
+            35.22023010253906,
+            531.4818725585938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Regte gebruik van kode om img-lêer in img-komponent te laai ",
+          "bbox": [
+            115.919921875,
+            133.9679718017578,
+            446.8559875488281,
+            149.93997192382812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Vertoon die suiker in gram in die edit-blokkie ",
+          "bbox": [
+            115.91995239257812,
+            320.3279724121094,
+            355.53594970703125,
+            336.2999572753906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "4 If-stellings ",
+          "bbox": [
+            115.919921875,
+            389.3279113769531,
+            183.3359375,
+            405.2998962402344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": ">0 en <=1000: 1 ",
+          "bbox": [
+            115.91993713378906,
+            403.1278991699219,
+            206.97592163085938,
+            419.0998840332031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": ">1000 en <=2000: 2 ",
+          "bbox": [
+            115.919921875,
+            416.9278869628906,
+            227.01593017578125,
+            432.8998718261719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": ">2000 en <= 3000: 3 ",
+          "bbox": [
+            115.91993713378906,
+            430.7278747558594,
+            230.37591552734375,
+            446.6998596191406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": ">3000 en <= 4000: 4 ",
+          "bbox": [
+            115.91999816894531,
+            444.5279846191406,
+            230.37599182128906,
+            460.4999694824219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Inligtingstegnologie/V1 \n5 \nDBE/November 2017 \n \nNSS – Nasienriglyne \nKopiereg voorbehou \n \nBlaai om asseblief  \n \n1.4.2 \nKnoppie [1.4.2 – Valideer wagwoord] \nStel teller op 0  \nOnttrek wagwoord uit edit-blokkie  \nToets of die lengte 6 of meer is  \nToets of die eerste letter 'n hoofletter is  \nLus van (1 of 2) tot lengte van wagwoord  \n         Toets of karakter 'n spesiale karakter is (in lys)  \n                  Vermeerder teller vir spesiale karakters  \nToets of al drie die voorwaardes waar is (genes, vlag, ens.)  \n      Vertoon boodskap ('Geldige Wagwoord')  \n      Maak knoppie beskikbaar    \nanders  \n     Vertoon boodskap ('Ongeldige wagwoord')  \n     Maak wagwoordveld skoon \nAlternatief: Om te toets vir spesiale karakters met case \n11 \n \n1.4.3 \nKnoppie [1.4.3 – Enkripteer wagwoord] \nInkrement die eerste karakter  na die volgende karakter  \nVerander ‘Z’ na 'A'  \nVervang slegs die eerste karakter met die nuwe karakter    \nVertoon nuwe wagwoord  \nAanvaar ook: Die gebruik van die case-stelling \n5 \n \n1.5.1 \nKnoppie [1.5.1 – Volkome vierkant] \nGebruik 'n toevoerblokkie om 'n getal in te sleutel  \nSkakel om na ‘n getal  \nToets of die vierkantswortel =  trunc (vierkantswortel)   \n  \n \n \n \n (of enige ander korrekte metode) \n    Vertoon boodskap dat getal 'n volkome vierkant is  \nAnders \n    Vertoon boodskap dat getal nie 'n volkome vierkant is nie  \nAanvaar ook: \nAfvoerboodskap sonder om die getal te vertoon \nToets of die vierkanstwortel ‘n punt(.) bevat  \nTrunc of enige ander funksie om die desimale punt te verwyder. \n6 \n \n1.5.2 \nKnoppie [1.5.2 – Reeks getalle] \nStel die vertoon reeks veranderlike na 1 of null \nSom veranderlike  = 0 of 1 – afhangende van oplossing  \nStel eerste getal in reeks op 1 \nHerhaal  (lus - of while) \n     Voeg getal by vertoon veranderlike /vertoon getal  \n     Tel getal by som  \n     Vermenigvuldig getal met konstante veranderlike/waarde 3  \nTotdat som > 1000  (Korrekte voorwaarde) \nVertoon reeks getalle as string wat saamgestel is of vertoon een-\nvir-een binne die lus   \nDie reeks kan vertikaal en horisontaal vertoon word  \nAanvaar ook: \nWhile som <= 1000  \nWhile som < 1000 \nRepeat until som >= 1000 \n7 \n \n \nTOTAAL AFDELING A: \n55 \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.2723083496094,
+            35.22023010253906,
+            531.4818725585938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Onttrek wagwoord uit edit-blokkie ",
+          "bbox": [
+            115.91999816894531,
+            100.3679428100586,
+            296.8560485839844,
+            116.3399429321289
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Die gebruik van die case-stelling ",
+          "bbox": [
+            192.0,
+            349.7279968261719,
+            371.3760070800781,
+            365.6999816894531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "=  trunc (vierkantswortel) ",
+          "bbox": [
+            274.9199523925781,
+            405.8879699707031,
+            409.7759094238281,
+            421.8599548339844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Som veranderlike  = 0 of 1 – afhangende van oplossing ",
+          "bbox": [
+            115.91999816894531,
+            557.5679931640625,
+            413.135986328125,
+            573.5400390625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " (lus - of while) ",
+          "bbox": [
+            170.7599639892578,
+            585.16796875,
+            252.09596252441406,
+            601.1400146484375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Voeg getal by vertoon veranderlike /vertoon getal ",
+          "bbox": [
+            132.72000122070312,
+            599.1820068359375,
+            375.379150390625,
+            613.7879638671875
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "     Vermenigvuldig getal met konstante veranderlike/waarde 3 ",
+          "bbox": [
+            115.91996765136719,
+            625.3679809570312,
+            448.2959899902344,
+            641.3400268554688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Vertoon reeks getalle as string wat saamgestel is of vertoon een-",
+          "bbox": [
+            115.91996765136719,
+            652.9679565429688,
+            460.9562072753906,
+            668.9400024414062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "vir-een binne die lus ",
+          "bbox": [
+            115.91996765136719,
+            666.7679443359375,
+            226.77598571777344,
+            682.739990234375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "While som <= 1000  ",
+          "bbox": [
+            115.91999816894531,
+            708.16796875,
+            225.93600463867188,
+            724.1400146484375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Repeat until som >= 1000 ",
+          "bbox": [
+            115.91999816894531,
+            735.7679443359375,
+            256.656005859375,
+            751.739990234375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Inligtingstegnologie/V1 \n6 \nDBE/November 2017 \n \nNSS – Nasienriglyne \nKopiereg voorbehou \n \nBlaai om asseblief  \n \n \nBYLAAG B  \n \nAFDELING B \n \nVRAAG 2: NASIENRUBRIEK - OBJEK-GEÖRIENTEERDE PROGRAMMERING \n \nSENTRUMNOMMER: \nEKSAMENNOMMER: \nVRAAG \nBESKRYWING \nMAKS. \nPUNTE \nLEERDER- \nPUNT \n2.1.1 \nKonstruktor: \nConstructor  Create \nDrie string parameters  en een 'n heelgetal parameter  \nKen parameterwaardes aan attribute toe  \n \n4 \n \n2.1.2 \nvermeerderUitreikNom Procedure: \nProsedure  (Nie funksie) \nInkrementeer fUitreikNom met 1 \n \nMoet nie aanvaar: \nResult := fIssueNr + 1  \n2 \n \n2.1.3 \nherstelVervalDatum Procedure: \nOnttrek die jaar uit die stelsel se datum (sDatum)  \nTel 1 by die jaar  \nOnttrek maand en dag uit stelseldatum  en voeg jaar by  \nKen nuwe datum aan fVervalDatum-attribuut toe  \n \nAanvaar ook: \nEnige ander manier om die datum te bepaal en jaar te \nvermeerder \nfVervalDatum := DateToStr(StrToDate(sSysDatum)+ 365) \nfVervalDatum := DateToStr(Date+ 365) \n4 \n \n2.1.4 \nhetVerval FUNKSIE: \nSkakel stringe om na datum-formaat  \nVergelyk  vervaldatum en stelseldatum  (< of >) \n    Resultaat gebasseer op die voorwaarde  \nanders \n    Omgekeerde Resultaat  \n \nAanvaar ook <= of >= \n5 \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.2723083496094,
+            35.22023010253906,
+            531.4818725585938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "- OBJEK-GEÖRIENTEERDE PROGRAMMERING ",
+          "bbox": [
+            217.44000244140625,
+            140.66400146484375,
+            491.6159973144531,
+            157.39199829101562
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "LEERDER- ",
+          "bbox": [
+            504.1199951171875,
+            190.8412322998047,
+            563.34912109375,
+            206.2310028076172
+          ],
+          "font": "Arial-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "Result := fIssueNr + 1 ",
+          "bbox": [
+            117.72000122070312,
+            368.2079772949219,
+            237.21603393554688,
+            384.1799621582031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Ken nuwe datum aan fVervalDatum-attribuut toe ",
+          "bbox": [
+            117.719970703125,
+            444.2879638671875,
+            377.9759521484375,
+            460.25994873046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "fVervalDatum := DateToStr(StrToDate(sSysDatum)+ 365) ",
+          "bbox": [
+            117.7199478149414,
+            513.287841796875,
+            427.89593505859375,
+            529.2598876953125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "fVervalDatum := DateToStr(Date+ 365) ",
+          "bbox": [
+            117.72000122070312,
+            527.0879516601562,
+            329.135986328125,
+            543.0599975585938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Skakel stringe om na datum-formaat ",
+          "bbox": [
+            117.72000122070312,
+            561.64794921875,
+            314.4959716796875,
+            577.6199951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Aanvaar ook <= of >= ",
+          "bbox": [
+            117.72000122070312,
+            644.4479370117188,
+            236.49600219726562,
+            660.4199829101562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Inligtingstegnologie/V1 \n7 \nDBE/November 2017 \n \nNSS – Nasienriglyne \nKopiereg voorbehou \n \nBlaai om asseblief  \n \n \n2.1.5 \ngenereerSekuriteitsKode METODE: \nInisialiseer sekuriteitskode na 'n leë string  \nSkep string met karakters 0..9 en A..F  \n                                            sKar := '0123456789ABCDEF' \n                                           (Case, Array, String) \nLus met teller van 1 tot 5  (of enige toepaslike reeks) \n     Genereer waarde ewekansig in reeks van 1 tot 16   \n                                                       en onttrek ‘n karakter  \n      Herhaal vir tweede karakter  \n      Voeg die twee karakters by die sekuriteitskode  \n      As teller < 5 (of enige korrekte metode om die laaste  \n      dubbelpunt te verwyder/of nie as laaste karakter in te  \n                                                                            sluit nie) \n      Voeg dubbelpunt by die sekuriteitskode  \nKen sekuriteitskode aan fSekuriteitsKode-attribuut toe  \n \nNota: \nKandidaat verloor twee punte as die eerste karackter wat \ngegenereer word altyd ‘n karakter is en die tweede karakter \naltyd ‘n getal is or andersom. \n \n10 \n \n2.1.6 \nToString METODE \nVoeg die: sertifikaathouer, vervaldatum, sekuriteitskode \nVoeg uitreiknommer attribute by as ‘n string   \nEnige kode om attribute in kolomme te vertoon bv. #9  \n \n3 \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.2723083496094,
+            35.22023010253906,
+            531.4818725585938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "                                            sKar := '0123456789ABCDEF' ",
+          "bbox": [
+            117.71994018554688,
+            133.9679718017578,
+            429.4559326171875,
+            149.93997192382812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "      dubbelpunt te verwyder/of nie as laaste karakter in te  ",
+          "bbox": [
+            117.71975708007812,
+            244.3678741455078,
+            425.9759521484375,
+            260.3398742675781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Ken sekuriteitskode aan fSekuriteitsKode-attribuut toe ",
+          "bbox": [
+            117.71966552734375,
+            285.7678527832031,
+            407.37567138671875,
+            301.7398376464844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Inligtingstegnologie/V1 \n8 \nDBE/November 2017 \n \nNSS – Nasienriglyne \nKopiereg voorbehou \n \nBlaai om asseblief  \n \n2.2.1 \nKnoppie – [2.2.1 – Soek sertifikaathouer]: \nStel bGevind op false  \nLees naam van sertifikaathouer uit edit-veld  \nTekslêer:  Fouthantering (try..except OF File exists) \n                Assign, Reset,   \n                Vertoon boodskap  en verlaat program                 \nLus deur tekslêer  \n   Lees reël  \n   As reël naam van sertifikaathouer bevat  \n     Stel gevind op true  \n     Kry posisie van ; in reël en verkry/verwyder  \n                                     sertifikaathouer se naam uit  reël  \n     Kry pososie van # in reël  en kopieer uitreikNom  uit  \n     reël, skakel om na heelgetal   \n                                            (kan toeken aan veranderlike) \n \n     Onttrek vervaldatum  (kan toeken aan veranderlike)  \n     Onttrek sekuriteitskode (kan toeken aan veranderlike)  \n  \n     Instansieer objDigSert  met al vier argumente  \n    (naam van sertifikaathouer, vervaldatum en uitreikNom)  \n    Vertoon paneel met knoppies   \nEindig lus \nCloseFile \nAs naam van sertifikaathouer NIE in tekslêer is nie (Gevind \nis false) \n   Die panel met knoppie moet nie sigbaar wees nie en  \n   vertoon geskikte boodskap      \n19 \n \n \n2.2.2 \nKnoppie – [2.2.2 - Vertoon]: \nMaak afvoerarea skoon  \nGebruik toString-metode om objek se inligting te vertoon \n3 \n \n2.2.3 \nKnoppie – [2.2.3 – Toets of sertifikaat verval het]: \nToets of sertifikaat geldig is deur die hetVerval-funksie te \ngebruik  \n     Vra of die digitale sertifikaat hernu moet word  \n     deur gebruik te maak van input box of message dialog  \n     box met die regte aantal parameters  \n        As die digitale sertifikaat hernu moet word  \n           Roep metodes deur die objek se naam te gebruik  \n             vermeerderUitreikNom  \n             genereerSekuriteitsKode  \n             stelVervalDatum  \nAnders  \n        Vertoon boodskap om aan te dui dat die digitale \nsertifikaat nie verval het nie  \nGebruik die toString metode om objek te vertoon  of deur \ndie btn2_2_2 knoppie te roep. \n8 \n \n \nTOTAAL AFDELING B \n58 \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.2723083496094,
+            35.22023010253906,
+            531.4818725585938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Lees naam van sertifikaathouer uit edit-veld ",
+          "bbox": [
+            117.72000122070312,
+            106.3679428100586,
+            353.2559814453125,
+            122.3399429321289
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "in reël en verkry/verwyder  ",
+          "bbox": [
+            235.3199462890625,
+            216.76783752441406,
+            379.1759338378906,
+            232.73983764648438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Knoppie – [2.2.2 - Vertoon]: ",
+          "bbox": [
+            117.72000122070312,
+            465.9839782714844,
+            277.0559997558594,
+            482.71197509765625
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Gebruik toString-metode ",
+          "bbox": [
+            117.72000122070312,
+            499.72796630859375,
+            251.85601806640625,
+            515.699951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Toets of sertifikaat geldig is deur die hetVerval-funksie te ",
+          "bbox": [
+            117.72000122070312,
+            535.4879150390625,
+            422.6160583496094,
+            551.4599609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Inligtingstegnologie/V1 \n9 \nDBE/November 2017 \n \nNSS – Nasienriglyne \nKopiereg voorbehou \n \nBlaai om asseblief  \n \n \nBYLAAG C  \n \nAFDELING C \n \nVRAAG 3: NASIENRUBRIEK - PROBLEEMOPLOSSING \n \nSENTRUMNOMMER: \nEKSAMENNOMMER: \nVRAAG  \nBESKRYWING \nMAKS. \nPUNTE \nLEERDER\n- PUNT \n3.1 \nKnoppie [3.1 - Verkoopsinligting] \nOpskrif: Voeg 'Afdeling' by week se nommer  \nVertoon opskrif  \n \nHerhaal (Lus) vir elke afdeling  {iRy}   (1 to 8) \n   Stel die reël veranderlike op die afdeling se naam  \n      Herhaal (Lus) vir elke week  {iKolom}  (1 to 6) \nVoeg verkoopsyfer uit 2D-skikking by die reël  \n      Vertoon die reël veranderlike  \n \nAanvaar ‘hardcoding’ as na die indekswaardes van die \nskikking verwys word. \nTrek twee punte af as die String grid gebruik is: \n    Stel die reël veranderlike op afdeling se naam – 1 punt \n    Voeg verkoopsyfer uit 2D-skikking by die reël – 1 punt \n \n7 \n \n3.2 \nKnoppie [3.2 - Vertoon afdelings wat onderpresteer] \nVertoon die opskrif  \nHerhaal (Lus) vir elke week  {kolom} (1 tot 6) \n      Inisialiseer totaal na nul  \n      Herhaal (Lus) vir elke afdeling  (1 tot 8) geneste lus  \n          Inkrementeer die totaal  met verkoopsyfer  \n      Gemiddeld = totaal / 8 (getal afdelings)   \n      Vertoon week se opskrif met gemiddelde verkoopsyfer  \n      Herhaal (Lus) vir elke afdeling  {ry} (1 tot 8) \n          Toets of verkoopsyfer  minder is as gemiddeld  \n              Vertoon afdeling se naam  \n              en verkoopsyfer in geldeenheid  \n14 \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.2723083496094,
+            35.22023010253906,
+            531.4818725585938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "VRAAG 3: NASIENRUBRIEK - PROBLEEMOPLOSSING ",
+          "bbox": [
+            53.8800048828125,
+            140.66387939453125,
+            368.0160217285156,
+            157.39187622070312
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "- PUNT ",
+          "bbox": [
+            513.9600219726562,
+            197.78399658203125,
+            557.2559814453125,
+            214.51199340820312
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Knoppie [3.1 - Verkoopsinligting]",
+          "bbox": [
+            122.27999877929688,
+            212.66400146484375,
+            310.3559875488281,
+            229.39199829101562
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Voeg verkoopsyfer uit 2D-skikking by die reël ",
+          "bbox": [
+            157.6798095703125,
+            315.2879333496094,
+            401.1358337402344,
+            331.2599182128906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "    Voeg verkoopsyfer uit 2D-skikking by die reël – 1 punt ",
+          "bbox": [
+            122.27975463867188,
+            411.8878479003906,
+            425.85577392578125,
+            427.8598327636719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Knoppie [3.2 - Vertoon afdelings",
+          "bbox": [
+            122.27999877929688,
+            440.4239807128906,
+            306.4320068359375,
+            457.1519775390625
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "      Gemiddeld = totaal / 8 (getal afdelings) ",
+          "bbox": [
+            122.27981567382812,
+            529.367919921875,
+            352.0557861328125,
+            545.3399658203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Inligtingstegnologie/V1 \n10 \nDBE/November 2017 \n \nNSS – Nasienriglyne \nKopiereg voorbehou \n \nBlaai om asseblief  \n \n \n3.3 \nKnoppie [Nuwe week] \nSkep tekslêer (AssignFile) met die naam 'Week' en die  \n                              regte weeknommer  (aanvaar Week 1) \nRewrite-stelling  \nHerhaal (Lus) van 1 tot getal afdelings  \n    Skryf afdeling se naam en verkoopsyfer na die lêer  \nMaak lêer toe  \n \nVermeerder beginweek veranderlike   of ‘n ander gepaste \nveranderlike \nHerhaal (Lus) van 1 tot getal afdelings  (1 tot 8) \n      Herhaal (Lus) van 1 tot getal weke – 1   (5 keer) \n           Skuif verkoopsyfer een posisie na links   \n \nHerhaal (Lus) van 1 tot getal afdelings  (1 tot 8) \n    Vul arrVerkope in kolom 6  met ewekansige getalle in  \n \ndie reeks 500 – 5000  \n \nVertoon opgedateerde skikkings  \n \nAanvaar enige manier om data te genereer in die gegewe \nreeks. \nAanvaar heelgetal of reëel \nAanvaar ewekansige getalle van 499 tot 5001 (ingesluit) \n \n16 \n \n \nTOTAAL AFDELING C \n37 \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.2723083496094,
+            35.22023010253906,
+            531.4818725585938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Rewrite-stelling ",
+          "bbox": [
+            122.27996826171875,
+            133.9679718017578,
+            207.57595825195312,
+            149.93997192382812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Inligtingstegnologie/V1 \n11 \nDBE/November 2017 \n \nNSS – Nasienriglyne \nKopiereg voorbehou \n \nBlaai om asseblief  \n \n \nOPSOMMING VAN LEERDERPUNTE: \n \nSENTRUMNOMMER:  \nEKSAMENNOMMER:  \n \nAFDELING A \nAFDELING B \nAFDELING C \n \n \nVRAAG 1 \nVRAAG 2 \nVRAAG 3 \nGROOT-\nTOTAAL \nMAKS. \nPUNTE \n55 \n58 \n37 \n150 \n \nLEERDER PUNTE \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.2723083496094,
+            35.22023010253906,
+            531.4818725585938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "GROOT-",
+          "bbox": [
+            489.0,
+            172.6012420654297,
+            532.996337890625,
+            187.9910125732422
+          ],
+          "font": "Arial-BoldMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Inligtingstegnologie/V1 \n12 \nDBE/November 2017 \n \nNSS – Nasienriglyne \nKopiereg voorbehou \n \nBlaai om asseblief  \n \nBYLAAG D:   OPLOSSING VIR VRAAG 1 \n \nunit Vraag1_U; \n \ninterface \n \nuses \n  Windows, Messages, SysUtils, Variants, Classes, Graphics, Controls, \nForms,Dialogs, ComCtrls, StdCtrls, pngimage, ExtCtrls, Buttons, Spin, \nMath; \n \ntype \n  TfrmVraag1 = class(TForm) \n    btnClose: TBitBtn; \n    PageControl1: TPageControl; \n    tabVraag1_1: TTabSheet; \n    pnlV1_1: TPanel; \n    tabVraag1_2: TTabSheet; \n    btnV1_2_2: TButton; \n    tabVraag1_4: TTabSheet; \n    tabVraag1_5: TTabSheet; \n    pnlV1_5_1: TPanel; \n    btnV1_5_1: TButton; \n    redV1_5_1: TRichEdit; \n    pnlV1_5_2: TPanel; \n    btnV1_5_2: TButton; \n    redV1_5_2: TRichEdit; \n    tabVraag1_3: TTabSheet; \n    imgKoekePic: TImage; \n    lblGetalKoeke: TLabel; \n    btnV1_3: TButton; \n    cmbGetalKoeke: TComboBox; \n    Panel4: TPanel; \n    edtGetal1: TEdit; \n    edtGetal2: TEdit; \n    lblGetal1: TLabel; \n    lbGetal2: TLabel; \n    btnV1_2_1: TButton; \n    edtV1_2_1: TEdit; \n    Panel5: TPanel; \n    edtWoord1: TEdit; \n    edtWoord2: TEdit; \n    lblWoord1: TLabel; \n    lblWoord2: TLabel; \n    Panel1: TPanel; \n    rgpV1_4_1: TRadioGroup; \n    pnlV1_4: TPanel; \n    edtWagwoord: TEdit; \n    lblWagwoord: TLabel; \n    btnV1_4_2: TButton; \n    pnlHeadingQ1_3: TPanel; \n    lblKoste: TLabel; \n    edtKoste: TEdit; \n    edtPakkeSuiker: TEdit; \n    lblPakkeSuiker: TLabel; \n    lblSuikerInGram: TLabel; \n    edtSuikerInGram: TEdit; \n    btnV1_4_3: TButton; \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.2723083496094,
+            35.22023010253906,
+            531.4818725585938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "  TfrmVraag1 = class(TForm) ",
+          "bbox": [
+            53.880001068115234,
+            212.65296936035156,
+            238.7557373046875,
+            231.4320068359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Inligtingstegnologie/V1 \n13 \nDBE/November 2017 \n \nNSS – Nasienriglyne \nKopiereg voorbehou \n \nBlaai om asseblief  \n \n \n    procedure btnV1_2_2Click(Sender: TObject); \n    procedure FormCreate(Sender: TObject); \n    procedure btnV1_3Click(Sender: TObject); \n    procedure btnV1_5_2Click(Sender: TObject); \n    procedure btnV1_5_1Click(Sender: TObject); \n    procedure cmbGetalKoekeChange(Sender: TObject); \n    procedure btnV1_2_1Click(Sender: TObject); \n    procedure rgpV1_4_1Click(Sender: TObject); \n    procedure btnV1_4_2Click(Sender: TObject); \n    procedure btnV1_4_3Click(Sender: TObject); \n \n  private \n    { Private declarations } \n  public \n    { Public declarations } \n  end; \n \nvar \n  frmVraag1: TfrmVraag1; \n  iGetalKoeke: integer; \n  sWagwoord: String; \n \nimplementation \n \n{$R *.dfm} \n \n//====================================================================== \n// Vraag 1.1 \n  \n(3 punte) \n//====================================================================== \nprocedure TfrmVraag1.FormCreate(Sender: TObject); \nbegin \n  pnlV1_4.Hide; \n  btnV1_4_3.Enabled := false; \n \n  pnlV1_1.Color := clLime;  \n  pnlV1_1.Font.Size := 15;  pnlV1_1.Caption := 'IT is PRET!' \nend; \n \n//====================================================================== \n// Vraag 1.2.1 \n \n(4 punte) \n//====================================================================== \nprocedure TfrmVraag1.btnV1_2_1Click(Sender: TObject); \nvar \n    iGetal1, iGetal2: integer; \nbegin \n  iGetal1 := StrToInt(edtGetal1.Text);  \n  iGetal2 := StrToInt(edtGetal2.Text);   \n \n  if (iGetal1 > iGetal2) then            \n    edtV1_2_1.Text := IntToStr(iGetal1)  \n  else \n    if (iGetal2 > iGetal1) then  \n      edtV1_2_1.Text := IntToStr(iGetal2) \n    else \n       edtV1_2_1.Text := 'Gelyk'; \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.2723083496094,
+            35.22023010253906,
+            531.4818725585938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "{$R *.dfm} ",
+          "bbox": [
+            53.880001068115234,
+            381.0420227050781,
+            126.52320861816406,
+            399.8210754394531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.880001068115234,
+            405.88201904296875,
+            535.8424682617188,
+            424.66107177734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Vraag 1.1 ",
+          "bbox": [
+            53.880001068115234,
+            418.0039367675781,
+            139.72703552246094,
+            436.7829895019531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.87998962402344,
+            430.84344482421875,
+            535.8424682617188,
+            449.62249755859375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  btnV1_4_3.Enabled := false; ",
+          "bbox": [
+            53.87998962402344,
+            480.6338195800781,
+            251.95956420898438,
+            499.4128723144531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  pnlV1_1.Color := clLime;  ",
+          "bbox": [
+            53.87998962402344,
+            505.584228515625,
+            238.7557373046875,
+            524.36328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  pnlV1_1.Font.Size := 15;  pnlV1_1.Caption := 'IT is PRET!' ",
+          "bbox": [
+            53.87998962402344,
+            518.0593872070312,
+            456.5087890625,
+            536.8384399414062
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.8800048828125,
+            555.3745727539062,
+            535.842529296875,
+            574.1536254882812
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Vraag 1.2.1 ",
+          "bbox": [
+            53.8800048828125,
+            567.4964599609375,
+            152.93087768554688,
+            586.2755126953125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.89103698730469,
+            580.3359985351562,
+            535.853515625,
+            599.1150512695312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  iGetal1 := StrToInt(edtGetal1.Text);  ",
+          "bbox": [
+            53.89103698730469,
+            642.6016235351562,
+            317.9898681640625,
+            661.3806762695312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  iGetal2 := StrToInt(edtGetal2.Text);   ",
+          "bbox": [
+            53.89103698730469,
+            655.0768432617188,
+            324.591796875,
+            673.8558959960938
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    edtV1_2_1.Text := IntToStr(iGetal1)  ",
+          "bbox": [
+            53.89103698730469,
+            692.50244140625,
+            324.591796875,
+            711.281494140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      edtV1_2_1.Text := IntToStr(iGetal2) ",
+          "bbox": [
+            53.89103698730469,
+            729.817626953125,
+            331.1937255859375,
+            748.5966796875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "       edtV1_2_1.Text := 'Gelyk'; ",
+          "bbox": [
+            53.89103698730469,
+            754.76806640625,
+            278.3121643066406,
+            773.547119140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Inligtingstegnologie/V1 \n14 \nDBE/November 2017 \n \nNSS – Nasienriglyne \nKopiereg voorbehou \n \nBlaai om asseblief  \n \n{OF \n  if (iGetal1 = iGetal2) then \n    edtV1_2_1.Text := 'Gelyk' \n  else \n   edtV1_2_1.Text:= IntToStr(Max(iGetal1,iGetal2));} \nend; \n \n//====================================================================== \n// Vraag 1.2.2 \n \n(5 punte) \n//====================================================================== \nprocedure TfrmVraag1.btnV1_2_2Click(Sender: TObject); \n// Kode wat voorsien is \nvar \n  sWoord1, sWoord2: String; \n  sTempWoord: String; \nbegin \n  sWoord1 := edtWoord1.Text; \n  sWoord2 := edtWoord2.Text; \n  sTempWoord := sWoord1; \n  sWoord1 := sWoord2; \n  sWoord2 := sTempWoord; \n \n  edtWoord1.Text := sWoord1; \n  edtWoord2.Text := sWoord2; \nend; \n \n//====================================================================== \n// Vraag 1.3.1 \n \n(5 punte) \n//====================================================================== \nprocedure TfrmVraag1.cmbGetalKoekeChange(Sender: TObject); \n// Kode wat voorsien is \nconst \n  PRYS = 159.50; \nvar \n  rKoste: Real; \nbegin \n  iGetalKoeke := cmbGetalKoeke.ItemIndex + 1;  \n  imgKoekePic.Picture.LoadFromFile('Pict' + IntToStr(iGetalKoeke) + \n'.PNG');  \n  rKoste:= iGetalKoeke * PRYS; \n  edtKoste.Text := FloatToStrF(rKoste, ffCurrency, 6, 2);  \nend; \n \n//====================================================================== \n// Vraag 1.3.2 \n \n(5 punte) \n//====================================================================== \nprocedure TfrmVraag1.btnV1_3Click(Sender: TObject); \n// Kode wat voorsien is \nconst \n  SUIKER = 375; \nvar \n iSuikerGram, iSuikerPakke: integer; \nbegin \n iSuikerGram := iGetalKoeke * SUIKER;    \n edtSuikerInGram.Text:= IntToStr(iSuikerGram); \n iSuikerPakke := Ceil (iSuikerGram / 1000);    \n edtPakkeSuiker.Text := IntToStr(iSuikerPakke);  \nend; \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.2723083496094,
+            35.22023010253906,
+            531.4818725585938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "  if (iGetal1 = iGetal2) then ",
+          "bbox": [
+            53.880001068115234,
+            82.19998931884766,
+            251.95956420898438,
+            96.26495361328125
+          ],
+          "font": "CourierNewPS-ItalicMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    edtV1_2_1.Text := 'Gelyk' ",
+          "bbox": [
+            53.880001068115234,
+            94.67520904541016,
+            251.95956420898438,
+            108.74017333984375
+          ],
+          "font": "CourierNewPS-ItalicMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "   edtV1_2_1.Text:= IntToStr(Max(iGetal1,iGetal2));",
+          "bbox": [
+            53.880001068115234,
+            119.62564849853516,
+            390.60003662109375,
+            133.69061279296875
+          ],
+          "font": "CourierNewPS-ItalicMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.8800048828125,
+            156.7090606689453,
+            535.842529296875,
+            175.48809814453125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Vraag 1.2.2 ",
+          "bbox": [
+            53.8800048828125,
+            168.8310089111328,
+            152.93087768554688,
+            187.61004638671875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.89103698730469,
+            181.67054748535156,
+            535.853515625,
+            200.4495849609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Kode wat voorsien is ",
+          "bbox": [
+            53.89103698730469,
+            206.62098693847656,
+            212.359130859375,
+            225.4000244140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sWoord1 := edtWoord1.Text; ",
+          "bbox": [
+            53.89103698730469,
+            268.88665771484375,
+            245.3686981201172,
+            287.66571044921875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sWoord2 := edtWoord2.Text; ",
+          "bbox": [
+            53.89103698730469,
+            281.36187744140625,
+            245.3686981201172,
+            300.14093017578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sTempWoord := sWoord1; ",
+          "bbox": [
+            53.89103698730469,
+            293.83709716796875,
+            218.96104431152344,
+            312.61614990234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sWoord1 := sWoord2; ",
+          "bbox": [
+            53.89103698730469,
+            306.201904296875,
+            199.15530395507812,
+            324.98095703125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sWoord2 := sTempWoord; ",
+          "bbox": [
+            53.89103698730469,
+            318.6771240234375,
+            218.96104431152344,
+            337.4561767578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  edtWoord1.Text := sWoord1; ",
+          "bbox": [
+            53.89103698730469,
+            343.62750244140625,
+            245.3686981201172,
+            362.40655517578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  edtWoord2.Text := sWoord2; ",
+          "bbox": [
+            53.89103698730469,
+            356.1026916503906,
+            245.3686981201172,
+            374.8817443847656
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.89103698730469,
+            393.4178771972656,
+            535.853515625,
+            412.1969299316406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Vraag 1.3.1 ",
+          "bbox": [
+            53.89103698730469,
+            405.539794921875,
+            152.94190979003906,
+            424.31884765625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.902069091796875,
+            418.3793029785156,
+            535.8424682617188,
+            437.1583557128906
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Kode wat voorsien is ",
+          "bbox": [
+            53.902069091796875,
+            443.3296813964844,
+            212.3701629638672,
+            462.1087341308594
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  PRYS = 159.50; ",
+          "bbox": [
+            53.902069091796875,
+            468.169677734375,
+            166.15676879882812,
+            486.94873046875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  iGetalKoeke := cmbGetalKoeke.ItemIndex + 1;  ",
+          "bbox": [
+            53.902069091796875,
+            518.0704345703125,
+            364.21441650390625,
+            536.8494873046875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  imgKoekePic.Picture.LoadFromFile('Pict' + IntToStr(iGetalKoeke) + ",
+          "bbox": [
+            53.902069091796875,
+            530.545654296875,
+            502.77764892578125,
+            549.32470703125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  rKoste:= iGetalKoeke * PRYS; ",
+          "bbox": [
+            53.902099609375,
+            555.3856201171875,
+            258.52850341796875,
+            574.1646728515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  edtKoste.Text := FloatToStrF(rKoste, ffCurrency, 6, 2);  ",
+          "bbox": [
+            53.90211486816406,
+            567.86083984375,
+            443.4375915527344,
+            586.639892578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.90211486816406,
+            605.2864379882812,
+            535.8646240234375,
+            624.0654907226562
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Vraag 1.3.2 ",
+          "bbox": [
+            53.90211486816406,
+            617.4083251953125,
+            152.95298767089844,
+            636.1873779296875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.91314697265625,
+            630.1264038085938,
+            535.8756713867188,
+            648.9054565429688
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Kode wat voorsien is ",
+          "bbox": [
+            53.91314697265625,
+            655.0768432617188,
+            212.38124084472656,
+            673.8558959960938
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  SUIKER = 375; ",
+          "bbox": [
+            53.91314697265625,
+            680.0272216796875,
+            159.56593322753906,
+            698.8062744140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": " iSuikerGram := iGetalKoeke * SUIKER;    ",
+          "bbox": [
+            53.92417907714844,
+            729.817626953125,
+            324.62493896484375,
+            748.5966796875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": " edtSuikerInGram.Text:= IntToStr(iSuikerGram); ",
+          "bbox": [
+            53.92417907714844,
+            742.2928466796875,
+            364.148193359375,
+            761.0718994140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": " iSuikerPakke := Ceil (iSuikerGram / 1000);    ",
+          "bbox": [
+            53.9241943359375,
+            754.7680053710938,
+            364.2365417480469,
+            773.5470581054688
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": " edtPakkeSuiker.Text := IntToStr(iSuikerPakke);  ",
+          "bbox": [
+            53.9241943359375,
+            767.2432250976562,
+            377.4403991699219,
+            786.0222778320312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Inligtingstegnologie/V1 \n15 \nDBE/November 2017 \n \nNSS – Nasienriglyne \nKopiereg voorbehou \n \nBlaai om asseblief  \n \n \n//====================================================================== \n// Vraag 1.4.1 \n \n(4 punte) \n//====================================================================== \nprocedure TfrmVraag1.rgpV1_4_1Click(Sender: TObject); \nbegin \n  if (rgpV1_4_1.ItemIndex = 0) OR (rgpV1_4_1.ItemIndex = 2) then \n    pnlV1_4.Show \n  else \n    pnlV1_4.Hide; \nend; \n \n//====================================================================== \n// Vraag 1.4.2 \n \n(11 punte) \n//====================================================================== \nprocedure TfrmVraag1.btnV1_4_2Click(Sender: TObject); \nvar \n  i, iTelKar: integer; \n  bGeldig: Boolean; \nbegin \n  bGeldig := false; \n  iTelKar := 0; \n  sWagwoord := edtWagwoord.Text; \n  if length(sWagwoord) >= 6 then \n   begin \n    if sWagwoord[1] in ['A' .. 'Z'] then \n      for i := 2 to length(sWagwoord) do \n        if sWagwoord[i] in ['$', '@', '#', '&'] then \n          Inc(iTelKar); \n     if iTelKar >= 2 then \n      begin \n         ShowMessage('Geldige Wagwoord'); \n         btnV1_4_3.Enabled := true; \n         bGeldig := true; \n      end; // if \n   end;  // if \n    if (bGeldig = false) then \n      begin \n        ShowMessage('Ongeldige Wagwoord'); \n        edtWagwoord.Text := ''; \n      end; \nend; \n//====================================================================== \n// Vraag 1.4.3 \n \n(5 punte) \n//====================================================================== \nprocedure TfrmVraag1.btnV1_4_3Click(Sender: TObject); \nbegin \n  if sWagwoord[1] = 'Z' then \n    sWagwoord[1] := 'A'   \n  else \n    sWagwoord[1] := char(ord(sWagwoord[1])+1);   \n  edtWagwoord.Text := sWagwoord;      \nend; \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.2723083496094,
+            35.22023010253906,
+            531.4818725585938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.880001068115234,
+            81.96814727783203,
+            535.8424682617188,
+            100.7471923828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Vraag 1.4.1 ",
+          "bbox": [
+            53.880001068115234,
+            94.09009552001953,
+            152.9308624267578,
+            112.869140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.89103698730469,
+            106.92963409423828,
+            535.853515625,
+            125.70867919921875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  if (rgpV1_4_1.ItemIndex = 0) OR (rgpV1_4_1.ItemIndex = 2) then ",
+          "bbox": [
+            53.89103698730469,
+            144.3553009033203,
+            483.0380859375,
+            163.13433837890625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.89103698730469,
+            219.09620666503906,
+            535.853515625,
+            237.875244140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Vraag 1.4.2 ",
+          "bbox": [
+            53.89103698730469,
+            231.09669494628906,
+            152.94190979003906,
+            249.875732421875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.902069091796875,
+            243.9362335205078,
+            535.8645629882812,
+            262.71527099609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  bGeldig := false; ",
+          "bbox": [
+            53.902069091796875,
+            318.6771240234375,
+            185.96250915527344,
+            337.4561767578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  iTelKar := 0; ",
+          "bbox": [
+            53.902069091796875,
+            331.1523132324219,
+            159.5548553466797,
+            349.9313659667969
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sWagwoord := edtWagwoord.Text; ",
+          "bbox": [
+            53.902069091796875,
+            343.62750244140625,
+            271.78741455078125,
+            362.40655517578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  if length(sWagwoord) >= 6 then ",
+          "bbox": [
+            53.902069091796875,
+            356.1026916503906,
+            271.78741455078125,
+            374.8817443847656
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      for i := 2 to length(sWagwoord) do ",
+          "bbox": [
+            53.913116455078125,
+            393.4178771972656,
+            324.6138916015625,
+            412.1969299316406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "     if iTelKar >= 2 then ",
+          "bbox": [
+            53.946258544921875,
+            430.84344482421875,
+            225.61817932128906,
+            449.62249755859375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "         btnV1_4_3.Enabled := true; ",
+          "bbox": [
+            53.946258544921875,
+            468.15863037109375,
+            291.63739013671875,
+            486.93768310546875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "         bGeldig := true; ",
+          "bbox": [
+            53.946258544921875,
+            480.6338195800781,
+            225.61817932128906,
+            499.4128723144531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      end; // if ",
+          "bbox": [
+            53.946258544921875,
+            493.1090087890625,
+            166.20095825195312,
+            511.8880615234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "   end;  // if ",
+          "bbox": [
+            53.946258544921875,
+            505.584228515625,
+            152.99713134765625,
+            524.36328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    if (bGeldig = false) then ",
+          "bbox": [
+            53.946258544921875,
+            518.0593872070312,
+            252.0258331298828,
+            536.8384399414062
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        edtWagwoord.Text := ''; ",
+          "bbox": [
+            53.93524169921875,
+            555.3745727539062,
+            265.1635437011719,
+            574.1536254882812
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.93522644042969,
+            592.8001708984375,
+            535.897705078125,
+            611.5792236328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Vraag 1.4.3 ",
+          "bbox": [
+            53.93522644042969,
+            604.922119140625,
+            152.98609924316406,
+            623.701171875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.946258544921875,
+            617.7615966796875,
+            535.9087524414062,
+            636.5406494140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  if sWagwoord[1] = 'Z' then ",
+          "bbox": [
+            53.946258544921875,
+            655.0768432617188,
+            245.3798065185547,
+            673.8558959960938
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    sWagwoord[1] := 'A'   ",
+          "bbox": [
+            53.94624328613281,
+            667.552001953125,
+            225.5740509033203,
+            686.3310546875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    sWagwoord[1] := char(ord(sWagwoord[1])+1);   ",
+          "bbox": [
+            53.94622802734375,
+            692.50244140625,
+            377.4624328613281,
+            711.281494140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  edtWagwoord.Text := sWagwoord;      ",
+          "bbox": [
+            53.946231842041016,
+            704.8672485351562,
+            304.8412170410156,
+            723.6463012695312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Inligtingstegnologie/V1 \n16 \nDBE/November 2017 \n \nNSS – Nasienriglyne \nKopiereg voorbehou \n \nBlaai om asseblief  \n \n \n//====================================================================== \n// Vraag 1.5.1 \n \n(6 punte) \n//====================================================================== \nprocedure TfrmVraag1.btnV1_5_1Click(Sender: TObject); \nvar \n  iGetal: integer; \n  rSquareRoot: Real; \nbegin \n  redV1_5_1.Clear; \n  iGetal := StrToInt(InputBox('Volkome Vierkant', 'Sleutel getal in', \n''));  \n  rSquareRoot := Sqrt(iGetal);  \n  if rSquareRoot = trunc(rSquareRoot) then  \n    redV1_5_1.Lines.Add(IntToStr(iGetal) + ' is ''n volkome vierkant.')  \n  else \n    redV1_5_1.Lines.Add(IntToStr(iGetal) + ' is nie ''n volkome vierkant \nnie.');  \nend; \n//====================================================================== \n// Vraag 1.5.2 \n \n(7 punte) \n//====================================================================== \nprocedure TfrmVraag1.btnV1_5_2Click(Sender: TObject); \n// Kode wat voorsien is \nconst \n    VERMENIGVULDIGER = 3; \nvar \n  iTotaal, iGetal: integer; \n  sAfvoer: String; \nbegin \n  redV1_5_2.Clear; \n  sAfvoer := ''; \n  iTotaal := 0; \n  iGetal := 1;   \n  repeat \n    sAfvoer := sAfvoer + IntToStr(iGetal) + '  ';  \n    iTotaal := iTotaal + iGetal;  \n    iGetal := iGetal * VERMENIGVULDIGER;  \n  until iTotaal > 1000; \n  redV1_5_2.Lines.Add(sAfvoer);  \nend; \n \n \nend. \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.2723083496094,
+            35.22023010253906,
+            531.4818725585938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.880001068115234,
+            81.96814727783203,
+            535.8424682617188,
+            100.7471923828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Vraag 1.5.1 ",
+          "bbox": [
+            53.880001068115234,
+            94.09009552001953,
+            152.9308624267578,
+            112.869140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.89103698730469,
+            106.92963409423828,
+            535.7208862304688,
+            125.70867919921875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  iGetal := StrToInt(InputBox('Volkome Vierkant', 'Sleutel getal in', ",
+          "bbox": [
+            53.88002014160156,
+            194.14576721191406,
+            515.9151000976562,
+            212.9248046875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  rSquareRoot := Sqrt(iGetal);  ",
+          "bbox": [
+            53.89105224609375,
+            219.09620666503906,
+            265.1744689941406,
+            237.875244140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  if rSquareRoot = trunc(rSquareRoot) then  ",
+          "bbox": [
+            53.89105224609375,
+            231.4610137939453,
+            344.3976135253906,
+            250.24005126953125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    redV1_5_1.Lines.Add(IntToStr(iGetal) + ' is ''n volkome vierkant.')  ",
+          "bbox": [
+            53.89105224609375,
+            243.9362335205078,
+            535.7098388671875,
+            262.71527099609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    redV1_5_1.Lines.Add(IntToStr(iGetal) + ' is nie ''n volkome vierkant ",
+          "bbox": [
+            53.88006591796875,
+            268.88665771484375,
+            535.7542724609375,
+            287.66571044921875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.86906433105469,
+            306.201904296875,
+            535.83154296875,
+            324.98095703125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Vraag 1.5.2 ",
+          "bbox": [
+            53.86906433105469,
+            318.3238525390625,
+            152.91993713378906,
+            337.1029052734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.880096435546875,
+            331.1633605957031,
+            535.8425903320312,
+            349.9424133300781
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Kode wat voorsien is ",
+          "bbox": [
+            53.880096435546875,
+            356.1137390136719,
+            212.3481903076172,
+            374.8927917480469
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    VERMENIGVULDIGER = 3; ",
+          "bbox": [
+            53.880096435546875,
+            381.0641174316406,
+            225.55201721191406,
+            399.8431701660156
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sAfvoer := ''; ",
+          "bbox": [
+            53.880096435546875,
+            455.80487060546875,
+            166.1016845703125,
+            474.58392333984375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  iTotaal := 0; ",
+          "bbox": [
+            53.880096435546875,
+            468.169677734375,
+            159.5328826904297,
+            486.94873046875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  iGetal := 1;   ",
+          "bbox": [
+            53.880096435546875,
+            480.6448669433594,
+            166.13479614257812,
+            499.4239196777344
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    sAfvoer := sAfvoer + IntToStr(iGetal) + '  ';  ",
+          "bbox": [
+            53.880096435546875,
+            505.59521484375,
+            390.5007019042969,
+            524.374267578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    iTotaal := iTotaal + iGetal;  ",
+          "bbox": [
+            53.88006591796875,
+            518.0704345703125,
+            278.3673400878906,
+            536.8494873046875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    iGetal := iGetal * VERMENIGVULDIGER;  ",
+          "bbox": [
+            53.88006591796875,
+            530.545654296875,
+            331.1827697753906,
+            549.32470703125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Inligtingstegnologie/V1 \n17 \nDBE/November 2017 \n \nNSS – Nasienriglyne \nKopiereg voorbehou \n \nBlaai om asseblief  \n \n \nBYLAAG E:   OPLOSSING VIR VRAAG 2 \n \nunit DSertifikaat_U; \n \ninterface \n \nuses Windows, Messages, SysUtils, Variants, Classes, Graphics, Controls, \nForms, \n  Dialogs, StdCtrls, ExtCtrls, ComCtrls, Spin, Math, DateUtils; \n \ntype \n  TDigSertifikaat = class(TObject) \n  private \n    fSertHouer: String; \n    fVervalDatum: String; \n    fSekuriteitsKode: String; \n    fUitreikNom: Integer; \n \n  public \n    constructor Create(sSertHouer, sVervalDat: String; sKode: String; \n \niUitreikNom: Integer); \n    procedure vermeerderUitreikNom; \n    procedure herstelVervalDatum; \n    function hetVerval: boolean; \n    procedure genereerSekuriteitsKode; \n    function toString: String; \n  end; \n \nimplementation \n \nvar \n  sSysDatum: String; \n  \n//======================================================================  \n// Vraag 2.1.1 \n \n(4 punte) \n//======================================================================  \nconstructor TDigSertifikaat.Create(sSertHouer, sVervalDat: String;  \n \nsKode: String; iUitreikNom: Integer); \nbegin \n  fSertHouer := sSertHouer; \n  fVervalDatum := sVervalDat; \n  fSekuriteitsKode := sKode; \n  fUitreikNom := iUitreikNom; \nend; \n \n//======================================================================  \n// Vraag 2.1.2 \n \n(2 punte) \n//======================================================================  \nprocedure TDigSertifikaat.vermeerderUitreikNom; \nbegin \n  inc(fUitreikNom); \nend; \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.2723083496094,
+            35.22023010253906,
+            531.4818725585938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "  TDigSertifikaat = class(TObject) ",
+          "bbox": [
+            53.880001068115234,
+            224.38429260253906,
+            284.96917724609375,
+            243.163330078125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//======================================================================  ",
+          "bbox": [
+            53.880001068115234,
+            498.5074768066406,
+            542.3006591796875,
+            517.2864990234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ",
+          "bbox": [
+            53.8800048828125,
+            510.62939453125,
+            73.70784759521484,
+            529.408447265625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//======================================================================  ",
+          "bbox": [
+            53.8800048828125,
+            523.3474731445312,
+            542.3006591796875,
+            542.1265258789062
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  fSertHouer := sSertHouer; ",
+          "bbox": [
+            53.880001068115234,
+            573.2482299804688,
+            238.7557373046875,
+            592.0272827148438
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  fVervalDatum := sVervalDat; ",
+          "bbox": [
+            53.880001068115234,
+            585.7234497070312,
+            251.95956420898438,
+            604.5025024414062
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  fSekuriteitsKode := sKode; ",
+          "bbox": [
+            53.880001068115234,
+            598.0882568359375,
+            245.35765075683594,
+            616.8673095703125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  fUitreikNom := iUitreikNom; ",
+          "bbox": [
+            53.880001068115234,
+            610.5634765625,
+            251.95956420898438,
+            629.342529296875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//======================================================================  ",
+          "bbox": [
+            53.880001068115234,
+            647.9890747070312,
+            542.3006591796875,
+            666.7681274414062
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ",
+          "bbox": [
+            53.8800048828125,
+            660.1109619140625,
+            73.70784759521484,
+            678.8900146484375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//======================================================================  ",
+          "bbox": [
+            53.8800048828125,
+            672.8290405273438,
+            542.3006591796875,
+            691.6080932617188
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "Inligtingstegnologie/V1 \n18 \nDBE/November 2017 \n \nNSS – Nasienriglyne \nKopiereg voorbehou \n \nBlaai om asseblief  \n \n//======================================================================  \n// Vraag 2.1.3 \n \n(4 punte) \n//======================================================================  \nprocedure TDigSertifikaat.herstelVervalDatum; \nvar \n  sJaar: String; \n  iJaar: Integer; \nbegin \n  // Kode wat voorsien is \n  ShortDateFormat := ('dd/mm/yyyy'); \n  sSysDatum := FormatDateTime('dd/mm/yyyy', Date); \n \n  sJaar := Copy(sSysDatum, 7, 4); \n  iJaar := StrToInt(sJaar) + 1; \n  fVervalDatum := Copy(sSysDatum, 1, 6) + IntToStr(iJaar); \n  // OF \n  // fVervalDatum := DateToStr(incYear(StrToDate(sSysDatum), 1)); \nend; \n \n//======================================================================  \n// Vraag 2.1.4 \n \n(5 punte) \n//======================================================================  \nfunction TDigSertifikaat.hetVerval: boolean; \nvar \n  bGeldig: boolean; \nbegin \n  // Kode wat voorsien is \n  sSysDatum := FormatDateTime('dd/mm/yyyy', Date); \n  ShowMessage(sSysDatum); \n \n  if StrToDate(fVervalDatum) > StrToDate(sSysDatum) then \n  begin \n    Result := true; \n  end \n    Result := false; \nend; \n \n//======================================================================  \n// Vraag 2.1.5 \n \n(10 punte) \n//======================================================================  \nprocedure TDigSertifikaat.genereerSekuriteitsKode; \nvar \n  iRandomNom, I: Integer; \n  sSekuriteitsKode: String; \n  sKarakters: String; \n  // sKarakter : String; \n  // iRandomNom: Integer; \nbegin \n  sSekuriteitsKode := ''; \n  sKarakters := '0123456789ABCDEF'; \n  for I := 1 to 14 do \n    if (I mod 3 = 0) then \n      sSekuriteitsKode := sSekuriteitsKode + ':' \n    else \n    begin \n      iRandomNom := random(16) + 1; \n      sSekuriteitsKode := sSekuriteitsKode + sKarakters[iRandomNom]; \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.2723083496094,
+            35.22023010253906,
+            531.4818725585938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "//======================================================================  ",
+          "bbox": [
+            53.880001068115234,
+            69.49292755126953,
+            542.3006591796875,
+            88.27197265625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ",
+          "bbox": [
+            53.8800048828125,
+            81.61487579345703,
+            73.70784759521484,
+            100.3939208984375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//======================================================================  ",
+          "bbox": [
+            53.8800048828125,
+            94.45441436767578,
+            542.3006591796875,
+            113.23345947265625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  // Kode wat voorsien is ",
+          "bbox": [
+            53.8800048828125,
+            169.19532775878906,
+            225.5519256591797,
+            187.974365234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  ShortDateFormat := ('dd/mm/yyyy'); ",
+          "bbox": [
+            53.8800048828125,
+            181.67054748535156,
+            298.1069030761719,
+            200.4495849609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sSysDatum := FormatDateTime('dd/mm/yyyy', Date); ",
+          "bbox": [
+            53.8800048828125,
+            194.14576721191406,
+            390.5227966308594,
+            212.9248046875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sJaar := Copy(sSysDatum, 7, 4); ",
+          "bbox": [
+            53.880035400390625,
+            219.09620666503906,
+            278.3673095703125,
+            237.875244140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  iJaar := StrToInt(sJaar) + 1; ",
+          "bbox": [
+            53.880035400390625,
+            231.4610137939453,
+            265.1634521484375,
+            250.24005126953125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  fVervalDatum := Copy(sSysDatum, 1, 6) + IntToStr(iJaar); ",
+          "bbox": [
+            53.880035400390625,
+            243.9362335205078,
+            443.41552734375,
+            262.71527099609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  // OF ",
+          "bbox": [
+            53.880035400390625,
+            256.41143798828125,
+            106.71748352050781,
+            275.19049072265625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  // fVervalDatum := DateToStr(incYear(StrToDate(sSysDatum), 1)); ",
+          "bbox": [
+            53.880035400390625,
+            268.88665771484375,
+            489.6290283203125,
+            287.66571044921875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//======================================================================  ",
+          "bbox": [
+            53.880035400390625,
+            306.201904296875,
+            542.3006591796875,
+            324.98095703125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ",
+          "bbox": [
+            53.8800048828125,
+            318.3238525390625,
+            73.70784759521484,
+            337.1029052734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//======================================================================  ",
+          "bbox": [
+            53.8800048828125,
+            331.1633605957031,
+            542.3006591796875,
+            349.9424133300781
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  // Kode wat voorsien is ",
+          "bbox": [
+            53.8800048828125,
+            393.4289245605469,
+            225.5519256591797,
+            412.2079772949219
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sSysDatum := FormatDateTime('dd/mm/yyyy', Date); ",
+          "bbox": [
+            53.8800048828125,
+            405.90411376953125,
+            390.5227966308594,
+            424.68316650390625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    Result := true; ",
+          "bbox": [
+            53.880035400390625,
+            468.169677734375,
+            185.9183807373047,
+            486.94873046875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    Result := false; ",
+          "bbox": [
+            53.880035400390625,
+            493.12005615234375,
+            192.49827575683594,
+            511.89910888671875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//======================================================================  ",
+          "bbox": [
+            53.86900329589844,
+            530.545654296875,
+            542.2896728515625,
+            549.32470703125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ",
+          "bbox": [
+            53.8690185546875,
+            542.546142578125,
+            73.69686126708984,
+            561.3251953125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//======================================================================  ",
+          "bbox": [
+            53.8690185546875,
+            555.3856201171875,
+            542.2896728515625,
+            574.1646728515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  // sKarakter : String; ",
+          "bbox": [
+            53.8690185546875,
+            630.12646484375,
+            218.93902587890625,
+            648.905517578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  // iRandomNom: Integer; ",
+          "bbox": [
+            53.8690185546875,
+            642.6016235351562,
+            225.5409393310547,
+            661.3806762695312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sSekuriteitsKode := ''; ",
+          "bbox": [
+            53.8690185546875,
+            667.5520629882812,
+            225.49685668945312,
+            686.3311157226562
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sKarakters := '0123456789ABCDEF'; ",
+          "bbox": [
+            53.8690185546875,
+            680.0272216796875,
+            291.4939880371094,
+            698.8062744140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  for I := 1 to 14 do ",
+          "bbox": [
+            53.86903381347656,
+            692.50244140625,
+            199.13330078125,
+            711.281494140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    if (I mod 3 = 0) then ",
+          "bbox": [
+            53.86903381347656,
+            704.8672485351562,
+            225.54095458984375,
+            723.6463012695312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      sSekuriteitsKode := sSekuriteitsKode + ':' ",
+          "bbox": [
+            53.86903381347656,
+            717.3424682617188,
+            377.2969055175781,
+            736.1215209960938
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      iRandomNom := random(16) + 1; ",
+          "bbox": [
+            53.86907958984375,
+            754.76806640625,
+            291.5602111816406,
+            773.547119140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      sSekuriteitsKode := sSekuriteitsKode + sKarakters[iRandomNom]; ",
+          "bbox": [
+            53.86907958984375,
+            767.2432250976562,
+            509.4238586425781,
+            786.0222778320312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "text": "Inligtingstegnologie/V1 \n19 \nDBE/November 2017 \n \nNSS – Nasienriglyne \nKopiereg voorbehou \n \nBlaai om asseblief  \n \n \n    end; \n  \n fSekuriteitsKode := sSekuriteitsKode; \n \n  // Alternatiewe oplossing \n  { for I := 1 to 10 do \n     begin \n      iRandomNom := Random(16); \n      case iRandomNom of \n      0 .. 9: sKarakter  := IntToStr(iRandomNom); \n      10:     sKarakter  := 'A'; \n      11:     sKarakter  := 'B'; \n      12:     sKarakter  := 'C'; \n      13:     sKarakter  := 'D'; \n      14:     sKarakter  := 'E'; \n      15:     sKarakter  := 'F'; \n    end; \n \n    // OF   sKarakter := IntToHex(iRandomNom,1); \n \n    if (I mod 2 = 0) AND NOT(I = 10) then \n        sSekuriteitsKode := sSekuriteitsKode + sKarakter  + ':' \n    else \n        sSekuriteitsKode := sSekuriteitsKode + sKarakter ; \n    end; } \n \nend; \n \n//======================================================================  \n// Vraag 2.1.6 \n \n(3 punte) \n//======================================================================  \nfunction TDigSertifikaat.toString; \nvar \n  sAfvoer: String; \nbegin \n  sAfvoer := 'Inligting oor digitale sertifikaat:' + #13#13; \n  sAfvoer := sAfvoer + 'Sertifikaathouer: ' + #9 + fSertHouer + #13#13; \n  sAfvoer := sAfvoer + 'Vervaldatum: ' + #9 + fVervalDatum + #13#13; \n  sAfvoer := sAfvoer + 'Sekuriteitskode: ' + #9 + fSekuriteitsKode + \n#13#13; \n  sAfvoer := sAfvoer + 'Uitreiknommer: ' + #9 + IntToStr(fUitreikNom); \n  result := sAfvoer; \nend; \n \nend. \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.2723083496094,
+            35.22023010253906,
+            531.4818725585938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " fSekuriteitsKode := sSekuriteitsKode; ",
+          "bbox": [
+            53.880001068115234,
+            106.91858673095703,
+            311.37689208984375,
+            125.6976318359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  // Alternatiewe oplossing ",
+          "bbox": [
+            53.880001068115234,
+            131.86903381347656,
+            238.7557373046875,
+            150.6480712890625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  { for I := 1 to 10 do ",
+          "bbox": [
+            53.880001068115234,
+            144.34425354003906,
+            212.34808349609375,
+            163.123291015625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      iRandomNom := Random(16); ",
+          "bbox": [
+            53.880001068115234,
+            169.1842803955078,
+            265.16339111328125,
+            187.96331787109375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      0 .. 9: sKarakter  := IntToStr(iRandomNom); ",
+          "bbox": [
+            53.880001068115234,
+            194.1347198486328,
+            383.99810791015625,
+            212.91375732421875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      10:     sKarakter  := 'A'; ",
+          "bbox": [
+            53.880001068115234,
+            206.6099395751953,
+            271.7102355957031,
+            225.38897705078125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      11:     sKarakter  := 'B'; ",
+          "bbox": [
+            53.89105224609375,
+            219.0851593017578,
+            271.7212829589844,
+            237.86419677734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      12:     sKarakter  := 'C'; ",
+          "bbox": [
+            53.902099609375,
+            231.44996643066406,
+            271.7323303222656,
+            250.22900390625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      13:     sKarakter  := 'D'; ",
+          "bbox": [
+            53.91314697265625,
+            243.92518615722656,
+            271.7433776855469,
+            262.7042236328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      14:     sKarakter  := 'E'; ",
+          "bbox": [
+            53.9241943359375,
+            256.400390625,
+            271.7544250488281,
+            275.179443359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      15:     sKarakter  := 'F'; ",
+          "bbox": [
+            53.93524169921875,
+            268.8756103515625,
+            271.7654724121094,
+            287.6546630859375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    // OF   sKarakter := IntToHex(iRandomNom,1); ",
+          "bbox": [
+            53.9462890625,
+            306.19085693359375,
+            377.4624938964844,
+            324.96990966796875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    if (I mod 2 = 0) AND NOT(I = 10) then ",
+          "bbox": [
+            53.9462890625,
+            331.1412658691406,
+            331.2489929199219,
+            349.9203186035156
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        sSekuriteitsKode := sSekuriteitsKode + sKarakter  + ':' ",
+          "bbox": [
+            53.9462890625,
+            343.616455078125,
+            476.36981201171875,
+            362.3955078125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        sSekuriteitsKode := sSekuriteitsKode + sKarakter ; ",
+          "bbox": [
+            53.946319580078125,
+            368.56683349609375,
+            443.4818115234375,
+            387.34588623046875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//======================================================================  ",
+          "bbox": [
+            53.946319580078125,
+            430.8323974609375,
+            542.366943359375,
+            449.6114501953125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ",
+          "bbox": [
+            53.9462890625,
+            442.9543151855469,
+            73.77413177490234,
+            461.7333679199219
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//======================================================================  ",
+          "bbox": [
+            53.9462890625,
+            455.7938232421875,
+            542.366943359375,
+            474.5728759765625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sAfvoer := 'Inligting oor digitale sertifikaat:' + #13#13; ",
+          "bbox": [
+            53.9462890625,
+            518.0593872070312,
+            456.5972595214844,
+            536.8384399414062
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sAfvoer := sAfvoer + 'Sertifikaathouer: ' + #9 + fSertHouer + #13#13; ",
+          "bbox": [
+            53.95733642578125,
+            530.5345458984375,
+            529.2406616210938,
+            549.3135986328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sAfvoer := sAfvoer + 'Vervaldatum: ' + #9 + fVervalDatum + #13#13; ",
+          "bbox": [
+            53.9683837890625,
+            542.8994140625,
+            509.45697021484375,
+            561.678466796875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sAfvoer := sAfvoer + 'Sekuriteitskode: ' + #9 + fSekuriteitsKode + ",
+          "bbox": [
+            53.97943115234375,
+            555.3745727539062,
+            509.4569396972656,
+            574.1536254882812
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sAfvoer := sAfvoer + 'Uitreiknommer: ' + #9 + IntToStr(fUitreikNom); ",
+          "bbox": [
+            53.97943115234375,
+            580.324951171875,
+            522.6608276367188,
+            599.10400390625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  result := sAfvoer; ",
+          "bbox": [
+            53.97943115234375,
+            592.8001708984375,
+            192.64178466796875,
+            611.5792236328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "text": "Inligtingstegnologie/V1 \n20 \nDBE/November 2017 \n \nNSS – Nasienriglyne \nKopiereg voorbehou \n \nBlaai om asseblief  \n \nHOOFVORMEENHEID: VRAAG2_U.PAS \n \nunit Vraag2_U; \n \ninterface \n \nuses \n  Windows, Messages, SysUtils, Variants, Classes, Graphics, Controls, \nForms, Dialogs, DSertifikaat_U, StdCtrls, ExtCtrls, ComCtrls, DateUtils, \nButtons; \n \ntype \n  TfrmVraag2 = class(TForm) \n    Panel1: TPanel; \n    Panel2: TPanel; \n    Label1: TLabel; \n    Panel3: TPanel; \n    Panel4: TPanel; \n    btnV2_2_1: TButton; \n    btnV2_2_2: TButton; \n    redAfvoer: TRichEdit; \n    btnClose: TBitBtn; \n    btnReset: TBitBtn; \n    pnlDatum: TPanel; \n    edtSertHouer: TEdit; \n    pnlV2_Buttons: TPanel; \n    btnV2_2_3: TButton; \n    procedure btnV2_2_1Click(Sender: TObject); \n    procedure btnV2_2_2Click(Sender: TObject); \n    procedure FormCreate(Sender: TObject); \n    procedure btnResetClick(Sender: TObject); \n    procedure btnV2_2_3Click(Sender: TObject); \n  private \n    { Private declarations } \n    objDigSert: TDigSertifikaat; \n  public \n    { Public declarations } \n  end; \n \nvar \n  frmVraag2: TfrmVraag2; \n  sSysDatum: String; \n \nimplementation \n \n{$R *.dfm} \n \n// ===================================================================== \n// Vraag 2.2.1 \n \n(19 Punte) \n// ===================================================================== \nprocedure TfrmVraag2.btnV2_2_1Click(Sender: TObject); \nvar \n  tLeer: TextFile; \n  sReel, sSertHouer, sHouer, sVervalDatum, sKode: String; \n  iUitreikNr, iPos, iPosHash, iPosHash2: Integer; \n  bGevind: boolean; \nbegin \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.2723083496094,
+            35.22023010253906,
+            531.4818725585938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "  TfrmVraag2 = class(TForm) ",
+          "bbox": [
+            53.880001068115234,
+            221.73475646972656,
+            238.7557373046875,
+            240.5137939453125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "{$R *.dfm} ",
+          "bbox": [
+            53.880001068115234,
+            632.8643188476562,
+            126.51216888427734,
+            651.6433715820312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ===================================================================== ",
+          "bbox": [
+            53.880001068115234,
+            657.704345703125,
+            535.8424682617188,
+            676.4833984375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ",
+          "bbox": [
+            53.880001068115234,
+            669.8262939453125,
+            73.70783996582031,
+            688.6053466796875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ===================================================================== ",
+          "bbox": [
+            53.87998962402344,
+            682.665771484375,
+            535.8424682617188,
+            701.44482421875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "text": "Inligtingstegnologie/V1 \n21 \nDBE/November 2017 \n \nNSS – Nasienriglyne \nKopiereg voorbehou \n \nBlaai om asseblief  \n \n \n  iUitreikNr := 0; \n  bGevind := false; \n  sSertHouer := edtSertHouer.Text; \n \n  AssignFile(tLeer, 'DigitaleSertifikate.txt'); \n  try \n    reset(tLeer); \n  except \n    ShowMessage('Lêer is nie gevind nie'); \n    EXIT; \n  end; \n \n  while Not eof(tLeer) and NOT(bGevind) do \n   begin \n    readln(tLeer, sReel); \n    iPos := pos(';', sReel); \n    sHouer := copy(sReel, 1, iPos - 1); \n    if sSertHouer = sHouer then \n     begin \n      bGevind := true; \n      Delete(sReel, 1, iPos); \n      iPosHash := pos('#', sReel); \n      iUitreikNr := strToInt(copy(sReel, 1, iPosHash - 1)); \n      Delete(sReel, 1, iPosHash); \n      iPosHash := pos('#', sReel); \n      sVervalDatum := copy(sReel, 1, iPosHash - 1); \n      sKode := copy(sReel, iPosHash + 1); \n \n    end; \n  end; \n  closefile(tLeer); \n  if bGevind then \n   begin \n    objDigSert := TDigSertifikaat.Create(sSertHouer,  \n \n \nsVervalDatum, sKode, iUitreikNr); \n    pnlV2_Buttons.Visible := true; \n   end \n  else \n   begin \n    pnlV2_Buttons.Visible := false; \n    ShowMessage('Digitale sertifikaat is nie gevind'); \n   end; \nend; \n \n// ===================================================================== \n// Vraag 2.2.2 \n \n(3 punte) \n// ===================================================================== \nprocedure TfrmVraag2.btnV2_2_2Click(Sender: TObject); \nbegin \n  redAfvoer.Lines.Clear; \n  redAfvoer.Lines.Add(objDigSert.toString); \nend; \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.2723083496094,
+            35.22023010253906,
+            531.4818725585938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "  iUitreikNr := 0; ",
+          "bbox": [
+            53.880001068115234,
+            81.96814727783203,
+            179.33851623535156,
+            100.7471923828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  bGevind := false; ",
+          "bbox": [
+            53.880001068115234,
+            94.44336700439453,
+            185.9404296875,
+            113.222412109375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sSertHouer := edtSertHouer.Text; ",
+          "bbox": [
+            53.880001068115234,
+            106.91858673095703,
+            284.96917724609375,
+            125.6976318359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    iPos := pos(';', sReel); ",
+          "bbox": [
+            53.89105224609375,
+            268.8756103515625,
+            245.3356170654297,
+            287.6546630859375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    sHouer := copy(sReel, 1, iPos - 1); ",
+          "bbox": [
+            53.89104461669922,
+            281.350830078125,
+            317.9237365722656,
+            300.1298828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    if sSertHouer = sHouer then ",
+          "bbox": [
+            53.891082763671875,
+            293.8260498046875,
+            265.119384765625,
+            312.6051025390625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      bGevind := true; ",
+          "bbox": [
+            53.891082763671875,
+            318.66607666015625,
+            205.75726318359375,
+            337.44512939453125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      iPosHash := pos('#', sReel); ",
+          "bbox": [
+            53.891082763671875,
+            343.616455078125,
+            284.9361877441406,
+            362.3955078125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      iUitreikNr := strToInt(copy(sReel, 1, iPosHash - 1)); ",
+          "bbox": [
+            53.89106750488281,
+            356.0916442871094,
+            449.9290466308594,
+            374.8706970214844
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      iPosHash := pos('#', sReel); ",
+          "bbox": [
+            53.902130126953125,
+            381.0420227050781,
+            284.9472351074219,
+            399.8210754394531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      sVervalDatum := copy(sReel, 1, iPosHash - 1); ",
+          "bbox": [
+            53.90211486816406,
+            393.4068298339844,
+            397.1357116699219,
+            412.1858825683594
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      sKode := copy(sReel, iPosHash + 1); ",
+          "bbox": [
+            53.902099609375,
+            405.88201904296875,
+            331.2048034667969,
+            424.66107177734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    objDigSert := TDigSertifikaat.Create(sSertHouer,  ",
+          "bbox": [
+            53.902099609375,
+            493.09796142578125,
+            410.4279479980469,
+            511.87701416015625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    pnlV2_Buttons.Visible := true; ",
+          "bbox": [
+            53.90209197998047,
+            518.04833984375,
+            284.99127197265625,
+            536.827392578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    pnlV2_Buttons.Visible := false; ",
+          "bbox": [
+            53.90209197998047,
+            567.8387451171875,
+            291.59320068359375,
+            586.6177978515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ===================================================================== ",
+          "bbox": [
+            53.902130126953125,
+            630.1043701171875,
+            535.8646240234375,
+            648.8834228515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ",
+          "bbox": [
+            53.902130126953125,
+            642.2262573242188,
+            73.72997283935547,
+            661.0053100585938
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ===================================================================== ",
+          "bbox": [
+            53.902130126953125,
+            655.0657958984375,
+            535.8646240234375,
+            673.8448486328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "text": "Inligtingstegnologie/V1 \n22 \nDBE/November 2017 \n \nNSS – Nasienriglyne \nKopiereg voorbehou \n \nBlaai om asseblief  \n \n \n// ===================================================================== \n// Vraag 2.2.3 \n \n(8 punte) \n// ===================================================================== \nprocedure TfrmVraag2.btnV2_2_3Click(Sender: TObject); \nvar \n  sAntw: String; \nbegin \n  if objDigSert.hetVerval then \n    ShowMessage('Geldige digitale sertifikaat') \n  else \n  begin \n    sAntw := InputBox('Validering', 'Digitale sertifikaat het verval.' + \n#13 + \n        'Wil jy jou digitale sertifikaat hernu (J/N)?', 'J'); \n    if UpperCase(sAntw) = 'J' then \n    begin \n      objDigSert.herstelVervalDatum; \n      objDigSert.vermeerderUitreikNom; \n      objDigSert.genereerSekuriteitsKode; \n    end; \n  end; \n  btnV2_2_2.Click; \nend; \n \n// ===================================================================== \n// Kode wat voorsien is \n// ===================================================================== \nprocedure TfrmVraag2.FormCreate(Sender: TObject); \nbegin \n  ShortDateFormat := ('dd/mm/yyyy'); \n  DateSeparator := '/'; \n  sSysDatum := FormatDateTime('dd/mm/yyyy', Date); \n  pnlDatum.Caption := sSysDatum; \n  redAfvoer.Paragraph.TabCount := 1; \n  redAfvoer.Paragraph.Tab[0] := 120; \n  pnlV2_Buttons.Visible := false; \n  //pnlDatum.Caption := '17/10/2017'; //Stel datum vir toetsdoeleindes \nend; \n \nprocedure TfrmVraag2.btnResetClick(Sender: TObject); \nbegin \n  pnlV2_Buttons.Visible := false; \n  edtSertHouer.Clear; \n  edtSertHouer.SetFocus; \n  redAfvoer.Clear; \nend; \n \n// ===================================================================== \nend. \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.2723083496094,
+            35.22023010253906,
+            531.4818725585938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "// ===================================================================== ",
+          "bbox": [
+            53.880001068115234,
+            81.96814727783203,
+            535.8314819335938,
+            100.7471923828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ",
+          "bbox": [
+            53.880001068115234,
+            94.09009552001953,
+            73.70783996582031,
+            112.869140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ===================================================================== ",
+          "bbox": [
+            53.87998962402344,
+            106.92963409423828,
+            535.8424682617188,
+            125.70867919921875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    sAntw := InputBox('Validering', 'Digitale sertifikaat het verval.' + ",
+          "bbox": [
+            53.8800048828125,
+            219.09620666503906,
+            538.2158813476562,
+            237.875244140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "#13 + ",
+          "bbox": [
+            53.868988037109375,
+            231.4610137939453,
+            93.50259399414062,
+            250.24005126953125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        'Wil jy jou digitale sertifikaat hernu (J/N)?', 'J'); ",
+          "bbox": [
+            53.868988037109375,
+            243.9362335205078,
+            463.0997314453125,
+            262.71527099609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    if UpperCase(sAntw) = 'J' then ",
+          "bbox": [
+            53.8690185546875,
+            256.41143798828125,
+            284.9031066894531,
+            275.19049072265625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ===================================================================== ",
+          "bbox": [
+            53.86900329589844,
+            381.0530700683594,
+            535.8314819335938,
+            399.8321228027344
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// Kode wat voorsien is ",
+          "bbox": [
+            53.86900329589844,
+            393.4178771972656,
+            212.33709716796875,
+            412.1969299316406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ===================================================================== ",
+          "bbox": [
+            53.86900329589844,
+            405.89306640625,
+            535.8314819335938,
+            424.672119140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  ShortDateFormat := ('dd/mm/yyyy'); ",
+          "bbox": [
+            53.86900329589844,
+            443.3186340332031,
+            298.0959167480469,
+            462.0976867675781
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  DateSeparator := '/'; ",
+          "bbox": [
+            53.8690185546875,
+            455.7938232421875,
+            212.3040313720703,
+            474.5728759765625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sSysDatum := FormatDateTime('dd/mm/yyyy', Date); ",
+          "bbox": [
+            53.880035400390625,
+            468.15863037109375,
+            390.5228576660156,
+            486.93768310546875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  pnlDatum.Caption := sSysDatum; ",
+          "bbox": [
+            53.880096435546875,
+            480.6338195800781,
+            271.76544189453125,
+            499.4128723144531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  redAfvoer.Paragraph.TabCount := 1; ",
+          "bbox": [
+            53.880096435546875,
+            493.1090087890625,
+            298.17315673828125,
+            511.8880615234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  redAfvoer.Paragraph.Tab[0] := 120; ",
+          "bbox": [
+            53.880096435546875,
+            505.584228515625,
+            298.17315673828125,
+            524.36328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  pnlV2_Buttons.Visible := false; ",
+          "bbox": [
+            53.880096435546875,
+            518.0593872070312,
+            278.36737060546875,
+            536.8384399414062
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  //pnlDatum.Caption := '17/10/2017'; //Stel datum vir toetsdoeleindes ",
+          "bbox": [
+            53.880096435546875,
+            530.5345458984375,
+            522.5725708007812,
+            549.3135986328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  pnlV2_Buttons.Visible := false; ",
+          "bbox": [
+            53.880096435546875,
+            592.8001708984375,
+            278.30120849609375,
+            611.5792236328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "// ===================================================================== ",
+          "bbox": [
+            53.880096435546875,
+            667.541015625,
+            535.8425903320312,
+            686.320068359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "text": "Inligtingstegnologie/V1 \n23 \nDBE/November 2017 \n \nNSS – Nasienriglyne \nKopiereg voorbehou \n \nBlaai om asseblief  \n \n \nBYLAAG F:   OPLOSSING VIR VRAAG 3 \n \nunit Vraag3_U; \ninterface \n \nuses \n  Windows, Messages, SysUtils, Variants, Classes, Graphics, Controls, \nForms, Dialogs, StdCtrls, Buttons, ExtCtrls, Grids, ComCtrls, Math; \ntype \n  TfrmVraag3 = class(TForm) \n    btnV3_1: TButton; \n    btnV3_3: TButton; \n    btnV3_2: TButton; \n    pnlOpskrif: TPanel; \n    redV3: TRichEdit; \n    pnlButtons: TPanel; \n    BitBtn1: TBitBtn; \n    procedure FormCreate(Sender: TObject); \n    procedure btnV3_1Click(Sender: TObject); \n    procedure btnV3_2Click(Sender: TObject); \n    procedure Vertoon(iBeginWeek: integer); \n    procedure SkryfNaLeer(iWeekNommer: integer); \n    procedure btnV3_3Click(Sender: TObject); \n  private \n    { Private declarations } \n  public \n    { Public declarations } \n  end; \nvar \n  frmVraag3: TfrmVraag3; \nimplementation \n{$R *.dfm} \n{$R+} \n//====================================================================== \n//Kode wat voorsien is \n//====================================================================== \nvar \n  arrAfdelings: array [1..8] of String = ( \n    'PC''s & Skootrekenaars', 'Tablette & eLesers', 'Sagteware', \n    'Drukkers, Drukstof en Ink', 'Selfone', 'Speletjies & Hommeltuie', \n    'Netwerktoerusting', 'Bykomstighede'); \n \n  arrVerkope: array [1..8, 1..6] of Real = ( \n  (935.89, 965.99, 4056.77,5023.89, 3802.66, 1146.98), \n  (2667.78, 2491.78, 1989.65, 2647.88,1601.56, 1921.99), \n  (6702.45, 4271.56, 3424.45, 3924.55, 3085.45,3359.77), \n  (6662.34, 6658.45, 8075.43, 2360.66, 2635.44, 7365.69), \n  (16405.33, 9741.37, 13381.56, 18969.76, 8604.55, 20207.56), \n  (10515.29, 7582.66, 9856.56, 7537.68, 9115.67, 8401.55), \n  (7590.99, 9212.65, 9070.98, 6439.99, 7984.88, 8767.45), \n  (9220.65, 8097.99, 10067.44, 9960.87, 10109.56, 6571.66)); \n \n  iBeginWeek: Integer = 1; \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.2723083496094,
+            35.22023010253906,
+            531.4818725585938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "  TfrmVraag3 = class(TForm) ",
+          "bbox": [
+            53.880001068115234,
+            198.1090850830078,
+            238.7557373046875,
+            216.88812255859375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "{$R *.dfm} ",
+          "bbox": [
+            53.880001068115234,
+            472.2323303222656,
+            126.52320861816406,
+            491.0113830566406
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "{$R+} ",
+          "bbox": [
+            53.880001068115234,
+            484.70751953125,
+            93.51360321044922,
+            503.486572265625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.880001068115234,
+            497.1827087402344,
+            535.8424682617188,
+            515.9617309570312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//",
+          "bbox": [
+            53.880001068115234,
+            509.1832275390625,
+            67.10591888427734,
+            527.9622802734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.880001068115234,
+            522.022705078125,
+            535.8424682617188,
+            540.8017578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  arrAfdelings: array [1..8] of String = ( ",
+          "bbox": [
+            53.880001068115234,
+            546.9730834960938,
+            337.78460693359375,
+            565.7521362304688
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  arrVerkope: array [1..8, 1..6] of Real = ( ",
+          "bbox": [
+            53.91314697265625,
+            609.2386474609375,
+            351.0216369628906,
+            628.0177001953125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  iBeginWeek: Integer = 1; ",
+          "bbox": [
+            53.91314697265625,
+            733.8803100585938,
+            232.18698120117188,
+            752.6593627929688
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "text": "Inligtingstegnologie/V1 \n24 \nDBE/November 2017 \n \nNSS – Nasienriglyne \nKopiereg voorbehou \n \nBlaai om asseblief  \n \n//====================================================================== \n// Vraag 3.1 \n \n(7 punte) \n//====================================================================== \nprocedure TfrmVraag3.btnV3_1Click(Sender: TObject); \nvar \n  iRy, iKolom: Integer; \n  sReel  \n  : String; \nbegin \n   Vertoon(iBeginWeek);  // Vertoon opskrifte \nend; \n//====================================================================== \n// Prosedure om te vertoon \n//====================================================================== \nprocedure TfrmVraag3.Vertoon(iBeginWeek: integer); \nvar \n  sReel: String; \n  iRy, iKolom: integer; \n  I: integer; \nbegin \n  sReel := 'Afdeling' + #9; \n  for I := iBeginWeek to iBeginWeek + 5 do \n    sReel := sReel + 'Week ' + IntToStr(I) + #9; \n  redV3.Lines.Add(sReel); \n \n  for iRy := 1 to Length(arrAfdelings) do \n  begin \n    sReel := arrAfdelings[iRy] + #9; \n    for iKolom := 1 to 6 do \n    begin \n      sReel := sReel + FloatToStrF(arrVerkope[iRy, iKolom],  \n \n \n \nffCurrency, 8, 2) + #9; \n    end; \n    redV3.Lines.Add(sReel); \n  end; \nend; \n//====================================================================== \n// Vraag 3.2 \n \n(14 punte) \n//====================================================================== \nprocedure TfrmVraag3.btnV3_2Click(Sender: TObject); \n \n  function GemVirWeekX(WeekNr: Integer): Real; \n  // Lokale funksie \n  var \n    iRy: Integer; \n    rTotaal, rGem: Real; \n  begin \n    rTotaal := 0; \n    for iRy := 1 to Length(arrAfdelings) do \n      rTotaal := rTotaal + arrVerkope[iRy, WeekNr]; \n \n    rGem := rTotaal / Length(arrAfdelings); \n    Result = rGem; \n  end; \n \nvar \n  iRy, iKolom, iTelWeek: Integer; \n  rGem: Real; \n   \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.2723083496094,
+            35.22023010253906,
+            531.4818725585938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.880001068115234,
+            69.49292755126953,
+            535.8424682617188,
+            88.27197265625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//",
+          "bbox": [
+            53.880001068115234,
+            81.61487579345703,
+            67.10591888427734,
+            100.3939208984375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.86894226074219,
+            94.45441436767578,
+            535.8314208984375,
+            113.23345947265625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "   Vertoon(iBeginWeek);  // Vertoon opskrifte ",
+          "bbox": [
+            53.86894989013672,
+            169.19532775878906,
+            357.579345703125,
+            187.974365234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.86894989013672,
+            194.14576721191406,
+            535.8314208984375,
+            212.9248046875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//",
+          "bbox": [
+            53.86894989013672,
+            206.26771545410156,
+            67.0948715209961,
+            225.0467529296875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.85791778564453,
+            219.1072540283203,
+            535.8204345703125,
+            237.88629150390625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  sReel := 'Afdeling' + #9; ",
+          "bbox": [
+            53.85791778564453,
+            306.21295166015625,
+            238.68954467773438,
+            324.99200439453125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  for I := iBeginWeek to iBeginWeek + 5 do ",
+          "bbox": [
+            53.85789489746094,
+            318.68817138671875,
+            337.76251220703125,
+            337.46722412109375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    sReel := sReel + 'Week ' + IntToStr(I) + #9; ",
+          "bbox": [
+            53.85789489746094,
+            331.1633605957031,
+            377.3190002441406,
+            349.9424133300781
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  for iRy := 1 to Length(arrAfdelings) do ",
+          "bbox": [
+            53.85789489746094,
+            368.58892822265625,
+            331.16058349609375,
+            387.36798095703125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    sReel := arrAfdelings[iRy] + #9; ",
+          "bbox": [
+            53.85789489746094,
+            393.4289245605469,
+            298.15093994140625,
+            412.2079772949219
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    for iKolom := 1 to 6 do ",
+          "bbox": [
+            53.85789489746094,
+            405.90411376953125,
+            238.733642578125,
+            424.68316650390625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      sReel := sReel + FloatToStrF(arrVerkope[iRy, iKolom],  ",
+          "bbox": [
+            53.85789489746094,
+            430.8544921875,
+            456.59722900390625,
+            449.633544921875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "ffCurrency, 8, 2) + #9; ",
+          "bbox": [
+            161.86219787597656,
+            443.3296813964844,
+            320.330322265625,
+            462.1087341308594
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.857879638671875,
+            505.59521484375,
+            535.8203735351562,
+            524.374267578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//",
+          "bbox": [
+            53.857879638671875,
+            517.7171630859375,
+            67.08380126953125,
+            536.4962158203125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.857879638671875,
+            530.556640625,
+            535.8203735351562,
+            549.335693359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  // Lokale funksie ",
+          "bbox": [
+            53.857879638671875,
+            580.3470458984375,
+            185.91831970214844,
+            599.1260986328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    rTotaal := 0; ",
+          "bbox": [
+            53.857879638671875,
+            642.6126708984375,
+            172.71449279785156,
+            661.3917236328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    for iRy := 1 to Length(arrAfdelings) do ",
+          "bbox": [
+            53.857879638671875,
+            655.087890625,
+            344.36444091796875,
+            673.866943359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      rTotaal := rTotaal + arrVerkope[iRy, WeekNr]; ",
+          "bbox": [
+            53.857879638671875,
+            667.5631103515625,
+            397.17987060546875,
+            686.3421630859375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    rGem := rTotaal / Length(arrAfdelings); ",
+          "bbox": [
+            53.857879638671875,
+            692.5134887695312,
+            344.36444091796875,
+            711.2925415039062
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    Result = rGem; ",
+          "bbox": [
+            53.857879638671875,
+            704.8782958984375,
+            179.31640625,
+            723.6573486328125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "text": "Inligtingstegnologie/V1 \n25 \nDBE/November 2017 \n \nNSS – Nasienriglyne \nKopiereg voorbehou \n \nBlaai om asseblief  \n \n \nbegin \n  // Vertoon afdelings wat onderpresteer per week. \n  redV3.Clear; \n  iTelWeek := iBeginWeek; \n  redV3.Lines.Add('Afdelings wat per week onderpresteer:'); \n  for iKolom := 1 to 6 do \n  begin \n    rGem := GemVirWeekX(iKolom); \n    redV3.Lines.Add('Week ' + IntToStr(iTelWeek) \n        + ':  ' + 'Gemiddelde verkoopsyfer: ' +  \nFloatToStrF(rGem, ffCurrency, 8, 2)); \n    for iRy := 1 to Length(arrAfdelings) do \n    begin \n      if arrVerkope[iRy, iKolom] < rGem then \n      begin \n        redV3.Lines.Add(arrAfdelings[iRy] + #9 +  \nFloatToStrF(arrVerkope[iRy, iKolom], ffCurrency, 8, 2)); \n      end; \n    end; // for iRy \n    redV3.Lines.Add(' '); \n    Inc(iTelWeek); \n  end; // for iKolom \nend; \n \n//====================================================================== \n// Vraag 3.3 \n \n(16 punte) \n//====================================================================== \nprocedure TfrmVraag3.btnV3_3Click(Sender: TObject); \nvar \n  iRy, iKolom: integer; \nbegin \n  SkryfNaLeer(iBeginWeek); \n  Inc(iBeginWeek); \n  for iRy := 1 to Length(arrAfdelings) do \n    for iKolom := 1 to 5 do \n      arrVerkope[iRy, iKolom] := arrVerkope[iRy, iKolom + 1]; \n  for iRy := 1 to Length(arrAfdelings) do \n    arrVerkope[iRy, 6] := random(4501) + 500 + random; \n  redV3.Clear; \n  Vertoon(iBeginWeek); \nend; \n \nprocedure TfrmVraag3.SkryfNaLeer(iWeekNommer: integer); \nvar \n  tLeer: TextFile; \n  iRy : integer; \nbegin \n  AssignFile(tLeer, 'Week ' + IntToStr(iWeekNommer) + '.txt'); \n  Rewrite(tLeer); \n  for iRy := 1 to Length(arrAfdelings) do \n    Writeln(tLeer, arrAfdelings[iRy] + ': ' +  \n \n \nFloatToStrF(arrVerkope[iRy, 1], ffCurrency, 6, 2)); \n  CloseFile(tLeer); \nend; \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            434.2723083496094,
+            35.22023010253906,
+            531.4818725585938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "  // Vertoon afdelings wat onderpresteer per week. ",
+          "bbox": [
+            53.880001068115234,
+            94.44336700439453,
+            390.55596923828125,
+            113.222412109375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  iTelWeek := iBeginWeek; ",
+          "bbox": [
+            53.8800048828125,
+            119.39380645751953,
+            225.5519256591797,
+            138.1728515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  for iKolom := 1 to 6 do ",
+          "bbox": [
+            53.8800048828125,
+            144.34425354003906,
+            225.5519256591797,
+            163.123291015625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    rGem := GemVirWeekX(iKolom); ",
+          "bbox": [
+            53.8800048828125,
+            169.1842803955078,
+            271.7653503417969,
+            187.96331787109375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    redV3.Lines.Add('Week ' + IntToStr(iTelWeek) ",
+          "bbox": [
+            53.8800048828125,
+            181.6595001220703,
+            377.3410949707031,
+            200.43853759765625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        + ':  ' + 'Gemiddelde verkoopsyfer: ' +  ",
+          "bbox": [
+            53.87998962402344,
+            194.1347198486328,
+            377.30780029296875,
+            212.91375732421875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    for iRy := 1 to Length(arrAfdelings) do ",
+          "bbox": [
+            53.879966735839844,
+            219.0851593017578,
+            344.36444091796875,
+            237.86419677734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "        redV3.Lines.Add(arrAfdelings[iRy] + #9 +  ",
+          "bbox": [
+            53.879974365234375,
+            268.8756103515625,
+            383.99810791015625,
+            287.6546630859375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    end; // for iRy ",
+          "bbox": [
+            53.879974365234375,
+            306.19085693359375,
+            185.94041442871094,
+            324.96990966796875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  end; // for iKolom ",
+          "bbox": [
+            53.87995910644531,
+            343.616455078125,
+            192.5423126220703,
+            362.3955078125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.87995910644531,
+            381.0420227050781,
+            535.8424682617188,
+            399.8210754394531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//",
+          "bbox": [
+            53.87995910644531,
+            393.0425109863281,
+            67.10588073730469,
+            411.8215637207031
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.87994384765625,
+            405.88201904296875,
+            535.8424682617188,
+            424.66107177734375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  for iRy := 1 to Length(arrAfdelings) do ",
+          "bbox": [
+            53.87994384765625,
+            493.09796142578125,
+            331.1826477050781,
+            511.87701416015625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    for iKolom := 1 to 5 do ",
+          "bbox": [
+            53.87994384765625,
+            505.5731201171875,
+            238.7556915283203,
+            524.3521728515625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "      arrVerkope[iRy, iKolom] := arrVerkope[iRy, iKolom + 1]; ",
+          "bbox": [
+            53.87994384765625,
+            518.04833984375,
+            463.2212219238281,
+            536.827392578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  for iRy := 1 to Length(arrAfdelings) do ",
+          "bbox": [
+            53.87994384765625,
+            530.5235595703125,
+            331.1826477050781,
+            549.3026123046875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    arrVerkope[iRy, 6] := random(4501) + 500 + random; ",
+          "bbox": [
+            53.87994384765625,
+            542.8883056640625,
+            417.0077209472656,
+            561.6673583984375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  AssignFile(tLeer, 'Week ' + IntToStr(iWeekNommer) + '.txt'); ",
+          "bbox": [
+            53.87994384765625,
+            667.5299682617188,
+            469.71258544921875,
+            686.3090209960938
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  for iRy := 1 to Length(arrAfdelings) do ",
+          "bbox": [
+            53.87994384765625,
+            692.4803466796875,
+            331.1826477050781,
+            711.2593994140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    Writeln(tLeer, arrAfdelings[iRy] + ': ' +  ",
+          "bbox": [
+            53.87994384765625,
+            704.8451538085938,
+            364.1149597167969,
+            723.6242065429688
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "text": "Inligtingstegnologie/V1 \n26 \nDBE/November 2017 \n \nNSS – Nasienriglyne \nKopiereg voorbehou  \n \n \n//====================================================================== \n// Kode wat voorsien is \n//====================================================================== \nprocedure TfrmVraag3.FormCreate(Sender: TObject); \nvar \n  iKolom: integer; \nbegin \n  // ***  KODE WAT VOORSIEN IS  >> MOET DIT NIE VERANDER NIE !!!  *** \n{$REGION Kode wat voorsien is} \n  // Opstel van kolomme in die richEdit \n  frmVraag3.Width := 780; \n  redV3.Paragraph.TabCount := 6; \n  redV3.Paragraph.Tab[0] := 175; \n  for iKolom := 1 to 6 do \n    redV3.Paragraph.Tab[iKolom] := 175 + (65 * iKolom); \n{$ENDREGION} \n  CurrencyString := 'R '; \n  ThousandSeparator := ' '; \nend; \n \nend. \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.34393310546875,
+            35.22023010253906,
+            538.5535278320312,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.880001068115234,
+            81.96814727783203,
+            535.8424682617188,
+            100.7471923828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//",
+          "bbox": [
+            53.880001068115234,
+            94.09009552001953,
+            67.10591888427734,
+            112.869140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "//====================================================================== ",
+          "bbox": [
+            53.880001068115234,
+            106.92963409423828,
+            535.8424682617188,
+            125.70867919921875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  // ***  KODE WAT VOORSIEN IS  >> MOET DIT NIE VERANDER NIE !!!  *** ",
+          "bbox": [
+            53.880001068115234,
+            169.19532775878906,
+            515.9816284179688,
+            187.974365234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  // Opstel van kolomme in die richEdit ",
+          "bbox": [
+            53.86897277832031,
+            194.14576721191406,
+            317.9567565917969,
+            212.9248046875
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  frmVraag3.Width := 780; ",
+          "bbox": [
+            53.86897659301758,
+            206.62098693847656,
+            225.5408935546875,
+            225.4000244140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  redV3.Paragraph.TabCount := 6; ",
+          "bbox": [
+            53.86897659301758,
+            219.09620666503906,
+            271.7543029785156,
+            237.875244140625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  redV3.Paragraph.Tab[0] := 175; ",
+          "bbox": [
+            53.86897659301758,
+            231.4610137939453,
+            271.7543029785156,
+            250.24005126953125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  for iKolom := 1 to 6 do ",
+          "bbox": [
+            53.86897659301758,
+            243.9362335205078,
+            225.5408935546875,
+            262.71527099609375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "    redV3.Paragraph.Tab[iKolom] := 175 + (65 * iKolom); ",
+          "bbox": [
+            53.86897659301758,
+            256.41143798828125,
+            423.5986633300781,
+            275.19049072265625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  CurrencyString := 'R '; ",
+          "bbox": [
+            53.86897659301758,
+            281.36187744140625,
+            225.49679565429688,
+            300.14093017578125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "  ThousandSeparator := ' '; ",
+          "bbox": [
+            53.86895751953125,
+            293.83709716796875,
+            238.7006072998047,
+            312.61614990234375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.039999961853027
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

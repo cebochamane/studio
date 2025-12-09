@@ -1,0 +1,1303 @@
+{
+  "file": "information-technology\\grade-12\\2022\\2022_Feb-March_P2_QP_Afr.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Kopiereg voorbehou \n \n      Blaai om asseblief \n \n \n \n \nPUNTE:  180 \n \nTYD:  3 uur \n \n \n \n \n \n \n \nHierdie vraestel bestaan uit 21 bladsye. \n \n \nINLIGTINGSTEGNOLOGIE V2 \n \nFEBRUARIE/MAART 2014 \nNASIONALE \nSENIOR SERTIFIKAAT \nGRAAD 12 \n",
+      "math_regions": [
+        {
+          "text": "FEBRUARIE/MAART 2014 ",
+          "bbox": [
+            206.75387573242188,
+            445.7830505371094,
+            381.9028625488281,
+            465.3548278808594
+          ],
+          "font": "Arial-BoldMT",
+          "size": 14.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Inligtingstegnologie/V2 \n2 \nDBE/Feb.–Mrt. 2014 \n    NSS \nKopiereg voorbehou \n \n      Blaai om asseblief \n \n \nINSTRUKSIES EN INLIGTING \n  \n \n1. \nHierdie vraestel bestaan uit VYF afdelings wat soos volg verdeel is: \n   \nAFDELING A:   Meervoudigekeuse-vrae \n(10) \nAFDELING B:   Apparatuur en programmatuur \n(50) \nAFDELING C:  Toepassings en implikasies \n(24) \nAFDELING D:   Programmering en programmatuurontwikkeling  (47) \nAFDELING E:   Geïntegreerde scenario \n(49) \n  \n \n2. \nBeantwoord AL die vrae. \n  \n \n3. \nLees AL die vrae aandagtig deur.   \n  \n \n4. \nIn die algemeen gee die puntetoekenning 'n aanduiding van die getal \nfeite/redes wat verlang word. \n  \n \n5. \nNommer die antwoorde korrek volgens die nommeringstelsel wat in hierdie \nvraestel gebruik is. \n  \n \n6. \nSkryf netjies en leesbaar. \n  \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "AFDELING A:   Meervoudigekeuse-vrae ",
+          "bbox": [
+            101.76000213623047,
+            140.8079376220703,
+            320.6159973144531,
+            156.77993774414062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "feite/redes wat verlang word. ",
+          "bbox": [
+            103.44000244140625,
+            292.4880065917969,
+            260.135986328125,
+            308.4599914550781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Inligtingstegnologie/V2 \n3 \nDBE/Feb.–Mrt. 2014 \nNSS \nKopiereg voorbehou \n \n      Blaai om asseblief \n \n \nAFDELING A:  MEERVOUDIGEKEUSE-VRAE \n  \n \nVRAAG 1  \n  \n \nVerskeie opsies word as moontlike antwoorde op die volgende vrae gegee. Kies die \nantwoord en skryf slegs die letter (A–D) langs die vraagnommer (1.1–1.10) in die \nANTWOORDEBOEK neer. \n  \n \n1.1 \n'n Kwaadwillige program wat in jou rekenaar voorkom en deur netwerk- en \nInternetkonneksies versprei, staan bekend as … \n  \n \n \nA \n'n advertensieprogram ('adware'). \n  \n \nB \n'n spinnekop ('spider'). \n  \n \nC \n'n wurm ('worm'). \n  \n \nD \n'n sleutelvaslegger ('key logger'). \n (1) \n \n1.2 \nWatter van die volgende verwys na 'n tipe lêerstelsel? \n   \n \n \nA \nNTFS ('NTLS') \n  \n \nB \nSMTP ('EPOP') \n  \n \nC \nTBP ('TCP')/IP \n  \n \nD \nIRC ('IAG') \n (1) \n \n1.3 \nIn die volgende pseudokode van 'n IF-stelling is die inkrementering van 'n \nteller afhanklik van die waarde van B: \n  \n \n \n  \n \nIF (B < 4) AND (B > 12)  \n  \nvermeerder teller met 5 \nElse \nvertoon boodskap  \n \n \n  \n \nDie waarde van die teller sal nooit geïnkrementeer word nie, want … \n  \n \n \nA \ndie waarde van B is kleiner as 4 en kleiner as 12, byvoorbeeld 3. \n  \n \nB \n'n negatiewe waarde is aan B toegeken. \n  \n \nC \ndie waarde van B is groter as 12. \n  \n \nD \nbeide voorwaardes sal nooit gelyktydig waar wees nie. \n (1) \n \n1.4 \nWatter van die volgende is die domeingedeelte ('domain part') van die  \ne-posadres user1@mybusiness.co.za? \n  \n \n \nA \nco.za  \n  \n \nB \nuser1 \n  \n \nC \nmybusiness \n  \n \nD \nuser1@mybusiness.co.za \n (1) \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "AFDELING A:  MEERVOUDIGEKEUSE-VRAE ",
+          "bbox": [
+            54.0,
+            85.4639892578125,
+            309.9360046386719,
+            102.1919937133789
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "'n Kwaadwillige program wat in jou rekenaar voorkom en deur netwerk- en ",
+          "bbox": [
+            101.76000213623047,
+            196.00794982910156,
+            519.5759887695312,
+            211.97994995117188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "TBP ('TCP')/IP ",
+          "bbox": [
+            137.27999877929688,
+            361.48797607421875,
+            218.49600219726562,
+            377.4599609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "In die volgende pseudokode van 'n IF-stelling is die inkrementering van 'n ",
+          "bbox": [
+            101.76000213623047,
+            402.88800048828125,
+            519.5759887695312,
+            418.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "e-posadres user1@mybusiness.co.za? ",
+          "bbox": [
+            101.76000213623047,
+            625.8479614257812,
+            312.69598388671875,
+            641.8200073242188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Inligtingstegnologie/V2 \n4 \nDBE/Feb.–Mrt. 2014 \nNSS \nKopiereg voorbehou \n \n      Blaai om asseblief \n \n \n1.5 \nDie verskil tussen 'n netskans ('firewall') en 'n proksiebediener ('proxy server') \nis dat … \n  \n \n \nA \n'n proksiebediener ongewenste verkeer blokkeer en 'n netskans \nrondblaai op die Internet bestuur. \n  \n \nB \n'n netskans ongewenste verkeer blokkeer en 'n proksiebediener \nrondblaai op die Internet bestuur. \n  \n \nC \n'n netskans inkomende verkeer bestuur en 'n proksiebediener \nuitgaande verkeer bestuur. \n  \n \nD \n'n netskans uitgaande verkeer bestuur en 'n proksiebediener \ninkomende verkeer bestuur. \n  \n(1) \n \n1.6 \nWatter lusstruktuur sal die geskikste wees om die inligting van 'n kliënt in die \ndatabasis van 'n groot maatskappy met meer as 100 000 rekords op te \nspoor? \n  \n \n \nA \nEnkellus \n  \n \nB \nOnvoorwaardelike lus \n  \n \nC \nVoorwaardelike lus \n  \n \nD \nOneindige lus \n (1) \n \n1.7 \nIdentiteitsdiefstal is … \n  \n \n \nA \nbedrog waar 'n gebruiker se groen ID-boek gesteel word terwyl hy/sy \naanlyn is. \n  \n \nB \ndie gebruik van drywer ('driver')-programmatuur om outomaties \ntoegang tot privaat inligting op 'n netwerk toe te laat.  \n  \n \nC \ndie kopiëring van 'n gebruiker se gebruikersnaam ('username') en \nwagwoord ('password') op 'n aanlyninkopiewebblad ('shopping site'). \n  \n \nD \nbedrog waar genoeg persoonlike inligting oor 'n individu versamel word \nom sy/haar identiteit aan te neem. \n \n(1) \n \n1.8 \nWatter van die volgende kan as stelselprogrammatuur geklassifiseer word? \n  \n \n \nA \nNotepad \n  \n \nB \nAdobe Reader 8 \n  \n \nC \nGestruktureerde navraagtaal ('Structured Query Language (SQL)') \n  \n \nD \nScandisk \n (1) \n \n1.9 \n'n Virtuele masjien is … \n  \n \n \nA \n'n nuwe prototipe vir 'n rekenaar. \n  \n \nB \n'n teoretiese rekenaar soos die Turing-masjien. \n  \n \nC \nprogrammatuur wat 'n rekenaar emuleer. \n  \n \nD \n'n rekenaar wat veelvuldige bedryfstelsels laat uitvoer. \n (1) \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "bedrog waar 'n gebruiker se groen ID-boek gesteel word terwyl hy/sy ",
+          "bbox": [
+            137.27999877929688,
+            402.88800048828125,
+            519.5760498046875,
+            418.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "die gebruik van drywer ('driver')-programmatuur om outomaties ",
+          "bbox": [
+            137.27999877929688,
+            430.48797607421875,
+            519.5760498046875,
+            446.4599609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "om sy/haar identiteit aan te neem. ",
+          "bbox": [
+            137.27999877929688,
+            499.48797607421875,
+            321.33599853515625,
+            515.4599609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "'n teoretiese rekenaar soos die Turing-masjien. ",
+          "bbox": [
+            137.27999877929688,
+            665.0879516601562,
+            390.33599853515625,
+            681.0599975585938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Inligtingstegnologie/V2 \n5 \nDBE/Feb.–Mrt. 2014 \nNSS \nKopiereg voorbehou \n \n      Blaai om asseblief \n \n \n1.10 \nWatter van die take wat (i), (ii) en (iii) genommer is, is die verantwoordelikheid \nvan 'n netwerkadministrateur? \n  \n \n \n(i) \nInstalleer netwerkkabels. \n  \n \n(ii) \nStel gebruikerprofiele vir die netwerk op. \n  \n \n(iii) \nAnaliseer die netwerk om effektiewe data-oordrag te verseker. \n  \n \n \nA \nSlegs (i) \n  \n \nB \nSlegs (ii) \n  \n \nC \n(i) en (ii) \n  \n \nD \n(ii) en (iii) \n (1) \n \nTOTAAL AFDELING A:  10 \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Analiseer die netwerk om effektiewe data-oordrag te verseker. ",
+          "bbox": [
+            137.16000366210938,
+            154.6079864501953,
+            470.6159973144531,
+            170.57998657226562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Inligtingstegnologie/V2 \n6 \nDBE/Feb.–Mrt. 2014 \nNSS \nKopiereg voorbehou \n \n      Blaai om asseblief \n \n \nSCENARIO \n \nSkole gaan aan 'n aantal atletiekbyeenkomste deelneem wat in sommige van die groot \nstede regoor die land georganiseer word as deel van 'n nasionale kompetisie.  \n \nAFDELING B:  APPARATUUR EN PROGRAMMATUUR \n  \n \nVRAAG 2 \n  \n \nDie organiseerders in elke groot stad moet rekenaarstelsels opstel om die groot \nhoeveelheid data wat tydens die registrasie van die atlete sowel as die uitslae vir elke \nitem ingewin word, te kan bestuur en verwerk. Vrywilligers van die plaaslike \ngemeenskappe en skole het hul hulp aangebied. \n \n \n \n2.1 \nDie volgende diagram wat 'n paar van die komponente op 'n moederbord \nvoorstel, is aan een van die vrywilligers wat meer wou uitvind oor hoe 'n \nrekenaar werk, gegee:  \n  \n \n \n \n  \n \n \nSommige konsepte wat in die diagram aangedui is, moet aan die vrywilliger \nverduidelik word deur die volgende vrae te beantwoord:  \n  \n \n \n2.1.1 \nDie vrywilliger let op dat die SVE ('CPU') registers bevat. \nVerduidelik kortliks wat die funksie van registers is.   \n \n(2) \n \n \n2.1.2 \nVerduidelik hoekom instruksies wat in die kasgeheue gelaai word, \nvinniger deur die SVE ('CPU') verwerk word as instruksies wat in \nETG ('RAM') gestoor word. \n \n(2) \n \n \n2.1.3 \nDie basiese proses van die werking van 'n SVE ('CPU') bestaan uit \nvier stappe, naamlik haal, dekodeer, uitvoer en stoor. Verduidelik \nkortliks wat gedurende die DEKODEER-fase plaasvind. \n  \n \n(2) \n \nSVE ('CPU') \n• BE ('CU') \n• Kasgeheue  \n• Registers \n• RLE ('ALU') \n• WPE ('FPU') \n \nSuidbrug \n('South bridge') \n \nETG \n('RAM') \n \nBTAS \n('BIOS') \n \nNoordbrug \n('North bridge') \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "kortliks wat gedurende die DEKODEER-fase plaasvind. ",
+          "bbox": [
+            158.52000427246094,
+            711.2879638671875,
+            455.97601318359375,
+            727.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Inligtingstegnologie/V2 \n7 \nDBE/Feb.–Mrt. 2014 \nNSS \nKopiereg voorbehou \n \n      Blaai om asseblief \n \n \n \n2.1.4 \nWat word die fisiese konneksie tussen die SVE ('CPU') en die \nnoordbrug genoem? \n \n(1) \n \n \n2.1.5 \nVerskillende gleuwe, soos VGP ('AGP') en 'PCI Express', kom op \ndie moederbord voor. \n  \n \n \n \n(a) \nWat is die doel van die VPG ('AGP')-gleuf?  \n (1) \n \n \n \n(b) \nAan watter brug (noord of suid) is 'n VGP ('AGP')-gleuf \ngekonnekteer? \n  \n(1) \n \n \n \n(c) \nIemand het vir die vrywilliger gesê dat die 'PCI Express'-gleuf \ningebed \n('on-board') \nis \nen \nnie \nwarminpropbaar  \n('hot-pluggable') nie. \n  \n \n \n \n \n \n  \n \n \n \n(i) \nWat beteken ingebed ('on-board')? \n (1) \n \n \n \n \n \n  \n \n \n \n(ii) \nWat beteken dit as 'n toestel NIE warminpropbaar \n('hot-pluggable') is NIE? \n \n(1) \n \n \n2.1.6 \nAlle rekenaarstelsels bevat ETG ('RAM') en LAG ('ROM').  \n  \n \n \n \n(a) \nNoem TWEE groot verskille tussen ETG ('RAM') en LAG \n('ROM'). \n  \n(2) \n \n \n \n(b) \nVerduidelik die doel van LAG ('ROM'). \n (1) \n \n2.2 \nGroot hoeveelhede data wat met die atlete verband hou, moet op \nhardeskyfaandrywers ('HDD') gestoor word. \n  \n \n \n2.2.1 \nWatter EEN skyfbeheerder, 'EIDE' of 'SATA', sal jy aanbeveel om \nhoëwerkverrigting-hardeskywe te konnekteer? \n \n(1) \n \n \n2.2.2 \nVerduidelik TWEE aspekte wat die toegangstyd van 'n 'HDD' \nbeïnvloed. \n \n(2) \n \n \n2.2.3 \n'Disk caching' sal werkverrigting in terme van die stoor en opspoor \nvan data verbeter. Verduidelik wat 'disk caching' is. \n \n(2) \n \n \n2.2.4 \nSparteling ('thrashing') kan voorkom wanneer data vasgelê en \nverwerk word.  \n \n \n \n \n \n(a) \nVerduidelik wat sparteling ('thrashing') is. \n (2) \n \n \n \n(b) \nWat kan gedoen word om te voorkom dat sparteling \n('thrashing') plaasvind? \n \n(1) \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Wat is die doel van die VPG ('AGP')-gleuf?  ",
+          "bbox": [
+            186.83999633789062,
+            168.40797424316406,
+            420.8160095214844,
+            184.37997436523438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Aan watter brug (noord of suid) is 'n VGP ('AGP')-gleuf ",
+          "bbox": [
+            186.83999633789062,
+            196.00794982910156,
+            519.5759887695312,
+            211.97994995117188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Iemand het vir die vrywilliger gesê dat die 'PCI Express'-gleuf ",
+          "bbox": [
+            186.83999633789062,
+            237.40797424316406,
+            519.5759887695312,
+            253.37997436523438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "('on-board') ",
+          "bbox": [
+            249.9600067138672,
+            251.2079620361328,
+            313.7760009765625,
+            267.1799621582031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "('hot-pluggable') nie. ",
+          "bbox": [
+            186.83999633789062,
+            265.0079650878906,
+            298.1759948730469,
+            280.9799499511719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " ('on-board')? ",
+          "bbox": [
+            335.8800048828125,
+            292.3680114746094,
+            409.656005859375,
+            308.3399963378906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "('hot-pluggable') is NIE? ",
+          "bbox": [
+            222.36000061035156,
+            333.88800048828125,
+            353.0159912109375,
+            349.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "hoëwerkverrigting-hardeskywe te konnekteer? ",
+          "bbox": [
+            158.52000427246094,
+            513.2879638671875,
+            407.3760070800781,
+            529.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Inligtingstegnologie/V2 \n8 \nDBE/Feb.–Mrt. 2014 \nNSS \nKopiereg voorbehou \n \n      Blaai om asseblief \n \n \n2.3 \nEen van die organiseerders is 'n entoesiastiese ondersteuner van \noopbronprogrammatuur (OBP) ('OSS'). \n  \n \n \n2.3.1 \nTabuleer die verskil tussen oopbronprogrammatuur en gratis \nprogrammatuur ('freeware') in terme van enige DRIE van die \nvolgende aspekte: \n \n• Wat by die pakket ingesluit is  \n• Metode van verspreiding \n• Ondersteuning \n• Beskikbaarheid van opgraderings \n \n(3) \n \n \n2.3.2 \nVerduidelik die verskil tussen die lisensiëring van gratis \nprogrammatuur ('freeware') en deelprogrammatuur. \n \n(2) \n \n2.4 \n'n Selfoonmaatskappy het aangebied om slimfone aan die organiseerders by \ndie verskillende sentrums te voorsien.  \n  \n \n \n2.4.1 \nNoem EEN bedryfstelsel wat ontwikkel is om uitsluitlik op slimfone \ngebruik te word. \n \n(1) \n \n \n2.4.2 \nBeskryf DRIE verantwoordelikhede van die bedryfstelsel van 'n \nrekenaarstelsel wat die bestuur van geheue betref.  \n \n(3) \n \n \n2.4.3 \n'n Paar van die organiseerders het gekla dat sommige webtuistes \nminder inhoud vertoon wanneer dit op 'n slimfoon vertoon word, in \nvergelyking met wanneer dit op 'n gewone PR ('PC') vertoon word. \n \nGee 'n moontlike rede vir die oënskynlik verlore inhoud. \n \n(2) \n \n2.5 \nData van die atlete wat gestoor is, moet beskerm word sodat dit nie verlore \ngaan of beskadig word nie. Alhoewel rugsteunkopieë gereeld gemaak sal \nword, kan data steeds as gevolg van onverwagse kragonderbrekings verlore \ngaan. \n  \n \n \n2.5.1 \nStel voor hoe die verlies van data as gevolg van onvoorsiene \nkragonderbrekings voorkom kan word.   \n  \n(2) \n \n \n2.5.2 \nGee TWEE redes, buiten kragonderbrekings, vir die verlies aan of \nbeskadiging van data. Stel vir elke rede 'n maatreël voor wat getref \nkan word om die verlies of beskadiging van data te voorkom.   \n \n(4) \n \n \n2.5.3 \nGee TWEE redes waarom die lokale hardeskyf van 'n PR ('PC') nie \nvir rugsteundoeleindes geskik sal wees nie. \n \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Inligtingstegnologie/V2 \n9 \nDBE/Feb.–Mrt. 2014 \nNSS \nKopiereg voorbehou \n \n      Blaai om asseblief \n \n \n2.6 \nDie sentrums in elke stad wat atletiekbyeenkomste gaan aanbied, het 'n stel \nrekenaars wat in 'n LAN verbind is en wat 'n skakelaar ('switch') gebruik. \n  \n \n \n2.6.1 \nUit die organiseerders se oogpunt, noem DRIE voordele daarvan \nom 'n lokale netwerk by elk van die sentrums te hê. \n \n(3) \n \n \n2.6.2 \nWatter tipe topologie sal waarskynlik met hierdie netwerke gebruik \nword? \n  \n(1) \n \n \n2.6.3 \nIn die konteks van rekenaars, verduidelik die verskil tussen 'n \nroeteerder en 'n skakelaar. \n \n(2) \n \n2.7 \nDie organiseerders het 'n hulptoonbank ('help desk') geskep om die \nvrywilligers by die verskillende sentrums te ondersteun. Die volgende gesprek \nhet tussen een van die vrywilligers en die hulptoonbank plaasgevind:  \n  \n \n \nHulptoonbank:  Watter antivirusprogram is op jou rekenaar geïnstalleer? \n  \n \nVrywilliger: \nFirefox. \n  \n \nHulptoonbank: Dit is nie 'n antivirusprogram nie. \n  \n \nVrywilliger: \nO, jammer ... Internet Explorer. \n  \n \n \n2.7.1 \nNóg \nFirefox \nnóg \nInternet \nExplorer \nis \n'n \nantivirus-\ntoepassingsprogram. \nIdentifiseer \ndie \nprogrammatuurkategorie \nwaaraan beide hierdie toepassings behoort. \n \n(1) \n \n \n2.7.2 \nBuiten om 'n rekenaar teen virusse te beskerm, noem TWEE ander \nvorme van nuttige beskerming wat antivirusprogrammatuur \nnormaalweg bied. \n \n(2) \n \nTOTAAL AFDELING B:  50 \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "antivirus-",
+          "bbox": [
+            467.6399841308594,
+            378.2879943847656,
+            516.2760009765625,
+            394.2599792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Inligtingstegnologie/V2 \n10 \nDBE/Feb.–Mrt. 2014 \nNSS \nKopiereg voorbehou \n \n      Blaai om asseblief \n \n \n \nAFDELING C:  TOEPASSINGS EN IMPLIKASIES \n  \n \nVRAAG 3:  e-KOMMUNIKASIE \n \n \n \nDie organiseerders het versoek dat 'n aanlynwebtuisteportaal ('online website portal') \nontwikkel moet word waar atlete hul resultate kan besigtig en hul persoonlike inligting \nkan onderhou. \n  \n \n3.1 \nDie webtuiste gebruik koekies ('cookies'). \n  \n \n \n3.1.1 \nWat is 'n koekie? \n (2) \n \n \n3.1.2 \nVerduidelik hoe en waarom koekies misbruik kan word.  \n (2) \n \n3.2 \nEen van die organiseerders se rekenaars stuur gemorspos ('spam e-mails') \nsonder sy toestemming aan al die atlete. \n  \n \n \n3.2.1 \nVerduidelik wat gemorspos ('spam e-mails') is. \n (1) \n \n \n3.2.2 \nWat kan gedoen word om te verhoed dat 'n rekenaar gemorspos \n('spam e-mails') stuur? \n  \n(1) \n \n \n3.2.3 \nStel TWEE maniere voor waarop die ontvangs van gemorspos \n('spam e-mails') beperk kan word. \n  \n(2) \n \n3.3 \nDie organiseerders wil seker maak dat die atlete se inligting veilig is wanneer \nhulle op hul profiele op die webtuiste aanteken. Dit kan gedoen word deur \nenkripsie te gebruik. \n  \n \n \n3.3.1 \nDefinieer enkripsie. \n (2) \n \n \n3.3.2 \n'n Digitale sertifikaat word benodig om BSL ('SSL') as 'n \nenkripsieprotokol te gebruik.  \n \n \n \n \n \n(a) \nWatter tipe enkripsie gebruik BSL ('SSL')? \n (1) \n \n \n \n(b) \nDefinieer die konsep digitale sertifikaat. \n (2) \n \n \n \n(c) \nNoem EEN maatskappy wat digitale sertifikate uitreik. \n (1) \n[14] \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "VRAAG 3:  e-KOMMUNIKASIE ",
+          "bbox": [
+            53.880001068115234,
+            115.343994140625,
+            227.25599670410156,
+            132.07199096679688
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Een van die organiseerders se rekenaars stuur gemorspos ('spam e-mails') ",
+          "bbox": [
+            101.76000213623047,
+            284.0879821777344,
+            519.5759887695312,
+            300.0599670410156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "('spam e-mails')",
+          "bbox": [
+            306.0,
+            325.4639587402344,
+            389.6760559082031,
+            341.3399658203125
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "('spam e-mails') stuur? ",
+          "bbox": [
+            158.52000427246094,
+            366.88800048828125,
+            282.45599365234375,
+            382.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "('spam e-mails') beperk kan word. ",
+          "bbox": [
+            158.52000427246094,
+            408.2879943847656,
+            341.135986328125,
+            424.2599792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Inligtingstegnologie/V2 \n11 \nDBE/Feb.–Mrt. 2014 \nNSS \nKopiereg voorbehou \n \n      Blaai om asseblief \n \n \n \nVRAAG 4:  SOSIALE EN ETIESE KWESSIES  \n  \n \n'n Entrepreneur het besluit om hierdie geleentheid te gebruik om bemarkingsmateriaal \nte verkoop om die verskillende atletiekbyeenkomste te bevorder.   \n  \n \n4.1 \nDie entrepreneur het T-hemde en oortrektruie ontwerp en vervaardig wat hy \nop sy webtuiste geadverteer het. \n \n \n \n4.1.1 \nWat is die term wat gebruik word om die aangaan van transaksies, \nsoos die koop en verkoop van produkte, op die Internet te beskryf? \n \n(1) \n \n \n4.1.2 \nNoem TWEE voordele van die adverteer en verkoop van hierdie \nprodukte op die Internet, in plaas van in 'n winkel. \n \n(2) \n \n \n4.1.3 \nDoS-aanvalle kan 'n negatiewe invloed op sy besigheid hê. \nVerduidelik wat 'n DoS-aanval is en hoekom dit sy besigheid \nnegatief kan beïnvloed. \n \n(2) \n \n4.2 \nDie entrepreneur gebruik Google om jong atlete in Suid-Afrika op te spoor om \nte help om sy produkte bekend te stel. Hy kry die volgende resultate:  \n  \n \n \n \n4.2.1 \nHoekom sal die soekfrase wat in hierdie voorbeeld gebruik is, \nander resultate oplewer indien dit in 'n ander soekenjin gebruik \nword?  \n \n(1) \n \n \n4.2.2 \nStel 'n manier voor om die soekresultate te verbeter vir die inligting \nwat hy wil hê.  \n \n(1) \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Die entrepreneur het T-hemde en oortrektruie ontwerp en vervaardig wat hy ",
+          "bbox": [
+            101.76000213623047,
+            160.9679718017578,
+            519.5760498046875,
+            176.93997192382812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "DoS-aanvalle kan 'n negatiewe invloed op sy besigheid hê. ",
+          "bbox": [
+            158.52000427246094,
+            285.1679992675781,
+            519.5759887695312,
+            301.1399841308594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "DoS-aanval",
+          "bbox": [
+            267.8399963378906,
+            298.9439697265625,
+            330.7439880371094,
+            314.8199768066406
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "Die entrepreneur gebruik Google om jong atlete in Suid-Afrika op te spoor om ",
+          "bbox": [
+            101.76000213623047,
+            340.36798095703125,
+            519.5760498046875,
+            356.3399658203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Inligtingstegnologie/V2 \n12 \nDBE/Feb.–Mrt. 2014 \nNSS \nKopiereg voorbehou \n \n      Blaai om asseblief \n \n \n4.3 \nDie entrepreneur wil graag sy besigheid so omgewingsvriendelik as moontlik \nmaak.   \n  \n \n \n4.3.1 \nIn rekenaarterme, beskryf TWEE maniere hoe hy sy besigheid so \nomgewingsvriendelik as moontlik kan maak. \n \n(2) \n \n \n4.3.2 \nHy het onlangs die nuutste rekenaartoerusting vir sy besigheid \ngekoop. Wat sou jy voorstel moet die entrepreneur met sy \nverouderde rekenaartoerusting doen? \n \n(1) \n \n \n \n [10] \n \nTOTAAL AFDELING C:  24 \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Inligtingstegnologie/V2 \n13 \nDBE/Feb.–Mrt. 2014 \nNSS \nKopiereg voorbehou \n \n      Blaai om asseblief \n \n \n \nAFDELING D:  PROGRAMMERING EN PROGRAMMATUURONTWIKKELING \n  \n \nVRAAG 5:  ALGORITMES EN BEPLANNING \n  \n \nDie data van atlete word deur doelgemaakte programmatuur wat vir die \natletiekbyeenkomste ontwikkel is, bestuur en in 'n databasis gestoor. 'n Aparte GGK \n('GUI') is vir gebruikerstoegang geskep. \n  \n \n5.1 \nDie tblAtlete-tabel hieronder word tans gebruik om inligting oor atlete en die \nuitslae van items te stoor. \n \n \n \n \n \nField Name \nData Type Description \nAtleetNommer \nNumber \nUnieke nommer wat aan elke atleet \ntoegeken word  \nAtleetNaam \nText \nAtleet se naam \nGeboortedatum \nText \nAtleet se geboortedatum  \nKlub \nText \nDie klub waarvan die atleet 'n lid is \nTelefoonnommer \nNumber \nAtleet se telefoonnommer \nItem \nText \nItem waarvoor die atleet ingeskryf het  \nUitslag \nText \nNumeriese uitslag vir die item \n  \n \n \n5.1.1 \nWatter veld in hierdie tabel is die mees gepaste primêre sleutel? \n (1) \n \n \n5.1.2 \nIdentifiseer TWEE velde in die tabel waar onvanpaste datatipes \ngekies is en stel meer gepaste datatipes voor. Skryf slegs die \nnaam van die veld en die voorgestelde datatipe neer. \n \n(2) \n \n \n5.1.3 \nHoe kan hulle verseker dat die geboortedatum altyd in die formaat \nDD/MM/YYYY ingesleutel word? \n \n(1) \n \n \n5.1.4 \nWatter maatreël kan getref word om te verseker dat die veld wat \ndie atleet se naam bevat, nooit oopgelaat sal word nie? \n \n(1) \n \n \n5.1.5 \nAtlete mag aan 'n maksimum van ses items deelneem.  \n  \n \n \n \n(a) Verduidelik \nhoekom \ndie \nhuidige \nontwerp \nvan \ndie \ndatabasistabel nie geskik is om die items waaraan die atlete \nwil deelneem en die resultate vas te lê nie.  \n \n(2) \n \n \n \n(b) Beskryf die beste manier waarop die ontwerp van die \ndatabasis verander kan word om alle moontlike uitslae/items \nvas te lê vir 'n atleet wat aan meer as een item deelneem. \n \n(3) \n \n5.2 \nGebruikers- en tegniese dokumentasie is voorsien saam met die \nprogrammatuur wat gebruik word om atlete se inligting te bestuur.  \n \n \n \n \n5.2.1 \nBeskryf TWEE eienskappe van goeie gebruikersdokumentasie, \nbuiten die uitleg van die bladsy en die formaat van die teks. \n \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-tabel hieronder word tans gebruik om inligting oor atlete en die ",
+          "bbox": [
+            171.9600067138672,
+            200.0879669189453,
+            519.5759887695312,
+            216.05996704101562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "DD/MM/YYYY ingesleutel word? ",
+          "bbox": [
+            158.52000427246094,
+            472.24798583984375,
+            334.5360107421875,
+            488.219970703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "databasis verander kan word om alle moontlike uitslae/items ",
+          "bbox": [
+            183.0,
+            637.8479614257812,
+            519.696044921875,
+            653.8200073242188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Gebruikers- en tegniese dokumentasie is voorsien saam met die ",
+          "bbox": [
+            101.76000213623047,
+            679.2479248046875,
+            519.5760498046875,
+            695.219970703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Inligtingstegnologie/V2 \n14 \nDBE/Feb.–Mrt. 2014 \nNSS \nKopiereg voorbehou \n \n      Blaai om asseblief \n \n \n \n5.2.2 \nDie \ntegniese \ndokumentasie \nmoet \n'n \ndrukstuk \nvan \ndie \nprogrammeringskode bevat. \n \n \n \n \n \n(a) Gee \nTWEE \nredes \nhoekom \nkommentaar \nin \nprogrammeringskode ingesluit moet word.  \n \n(2) \n \n \n \n \n(b) Noem \nTWEE \nander \nonderwerpe, \nbuiten \ndie \nprogrammeringskode, wat by die tegniese dokumentasie \ningesluit moet word. \n \n(2) \n \n5.3 \nDie \nprogrammeerders \nhet \ndefensiewe \nprogrammeringstegnieke \nen \nfouthantering in hul programmeringskode gebruik. \n \n \n \n \n5.3.1 \nWat is defensiewe programmering? \n (1) \n \n \n5.3.2 \nTydens 'n toetslopie van die programmatuur wat ontwikkel is, het \ndie program ophou werk en die volgende foutboodskap vertoon:  \n \n       'execution halted – an overflow error occurred' \n  \n \n \n \n(a) \nVerduidelik waarom oorloopfoute ('overflow errors') gewoonlik \nvoorkom. \n  \n(1) \n \n \n \n(b) \nStel TWEE maniere voor waarop programmeringskode \ngebruik kan word om te voorkom dat 'n looptydfout ('run-time \nerror') soos hierdie een voorkom. \n \n(2) \n \n5.4 \nDie koppelvlak hieronder word gebruik om inligting van atlete vas te lê.  \nBestudeer die diagram en beantwoord die vrae wat volg. \n  \n \n  \n \n \n5.4.1 \nDie koppelvlak bevat kontekssensitiewe hulp. Wat is konteks-\nsensitiewe hulp? \n \n(1) \n \nSleutel inligting in \nNaam: \nGebDat: \nAdres: \nGeslag: \nDien inligting in \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "gebruik kan word om te voorkom dat 'n looptydfout ('run-time ",
+          "bbox": [
+            186.83999633789062,
+            417.88800048828125,
+            519.8160400390625,
+            433.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "konteks-",
+          "bbox": [
+            471.0,
+            720.6239624023438,
+            516.39599609375,
+            736.5
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Inligtingstegnologie/V2 \n15 \nDBE/Feb.–Mrt. 2014 \nNSS \nKopiereg voorbehou \n \n      Blaai om asseblief \n \n \n \n5.4.2 \nLewer \nkrities \nkommentaar \nop \nTWEE \naspekte \nvan \ndie \ngebruikersvriendelikheid van die gebruikerskoppelvlak in die \ndiagram op die vorige bladsy, buiten die gebruik van konteks-\nsensitiewe hulp.  \n \n(2) \n \n \n5.4.3 \nBeskryf TWEE maniere, buiten die gebruik van kontekssensitiewe \nhulp, waarop die gebruikerskoppelvlak verbeter kan word om te \nverseker dat geldige data ingesleutel word. \n \n(2) \n \n5.5 \n'n Algoritme moet ontwikkel word as deel van die bestuursprogrammatuur wat \ndie programmeerders besig is om te ontwikkel. \n \n \n \n \n5.5.1 \nVerduidelik waarom dit belangrik is om 'n algoritme te ontwikkel \nvoordat 'n program gekodeer word. \n \n(2) \n \n \n5.5.2 \nDie volgende algoritme is ontwerp om die uitslae van 'n spesifieke \natleet op te spoor en te vertoon, maar dit bevat 'n paar logikafoute: \n \n \n \n \n \nReël \n \n  \n1 \nLees die naam van die atleet in \n2 \ngevind  vals \n3 \nken die indeks van die eerste element in die skikking aan \ndie teller toe \n4 \nHerhaal solank nie gevind \n5 \n \nAs naam wat ingelees word, gelyk is aan die naam \nin die skikking by die posisie wat deur die teller \naangedui word \n6 \n \n \ngevind  waar \n7 \n \n \nVermeerder teller met een \n8 \n \ngevind  vals \n9 \nEinde van herhaallus \n10 \nAs gevind  \n11 \n \nVertoon naam en uitslag \n \n \n \nGebruik die toetsdata wat volg en die name 'John' en 'Dave' as \ntoevoerdata om die algoritme te toets.  \n \nGebruik reëlnommers om die logikafoute wat jy teëkom, te \nidentifiseer en te verduidelik. \n  \n \n \n \n  \n \n \nToetsdata: \n  \n \n \n \nPeter \nSam \nJohn \nWayne \nGarry \n \n(6) \n \n \n \n \n \n11.3 \n10.9 \n12.4 \n11.7 \n10.5 \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "diagram op die vorige bladsy, buiten die gebruik van konteks-",
+          "bbox": [
+            158.51998901367188,
+            113.20796966552734,
+            516.39599609375,
+            129.17996215820312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Inligtingstegnologie/V2 \n16 \nDBE/Feb.–Mrt. 2014 \nNSS \nKopiereg voorbehou \n \n      Blaai om asseblief \n \n \n \n5.5.3 \nNadat die programmatuur sonder enige logikafoute ontwikkel is, kla \ngebruikers dat name wat hulle insleutel, nie opgespoor kan word \nnie, al kom die name in die skikking voor.  \n \n \n \n \n \n(a) Wat kan die rede wees waarom 'n naam in die skikking nie \nopgespoor kan word nie? \n \n(1) \n \n \n \n(b) Verduidelik kortliks hoekom defensiewe programmering nie sal \nkan keer dat hierdie probleem voorkom nie. \n \n(1) \n \n5.6 \nDie programmeerder wat die toepassingsprogrammatuur geskep het, het die \nbeginsels \nvan \nobjek-georiënteerde \nprogrammering \n('OOP') \ngebruik. \nBestudeer die klasdiagram hieronder en beantwoord die vrae wat volg. \n \n \n \n \nATLEET  \n \n  -  Naam \n  -  Adres \n  -  Geboortedatum \n  +  Geslag \n  +  Klub \nAttribute \n  +  Konstruktor() \n  +  Konstruktor(Naam, Adres, Geboortedatum) \n  -  getNaam():string \n  -  getAdres():string \n  +  setAdres(Adres) \n  +  IsGeldigGeboortedatum(Geboortedatum):boolean \n  +  toString():string \nMetodes \n \n \n \n \n \n5.6.1 \nIdentifiseer 'n geskikte datastruktuur wat gebruik kan word om 'n \nversameling atleetobjekte te stoor. \n \n(1) \n \n \n5.6.2 \nVerduidelik waarom die klas wat in die diagram getoon word, die \nbeginsel van data-enkapsulering verbreek.  \n \n(1) \n \n \n5.6.3 \nAdres is 'n parameter in die konstruktor van die klas. Hoekom is dit \nnodig om 'n setAdres(Adres)-metode ook te hê?  \n \n(1) \n \n \n5.6.4 \nTwee konstruktors is in die klasdiagram ingesluit. Dit staan as \noorlading ('overloading') bekend. \n \n \n \n \n \n(a) Verduidelik \nhoekom \ndit \nuit \ndie \noogpunt \nvan \ntoepassingsontwikkeling raadsaam is om hierdie twee \nkonstruktors te hê. \n \n(2) \n \n \n \n(b) Kan ander metodes, buiten konstruktors, ook oorlaai word? \n (1) \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "objek-georiënteerde ",
+          "bbox": [
+            201.60000610351562,
+            237.40797424316406,
+            311.73602294921875,
+            253.37997436523438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "  -  Naam ",
+          "bbox": [
+            110.16000366210938,
+            291.8279724121094,
+            182.16000366210938,
+            314.9999694824219
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "  -  Adres ",
+          "bbox": [
+            110.16000366210938,
+            305.5079650878906,
+            189.35997009277344,
+            328.6799621582031
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "  -  Geboortedatum ",
+          "bbox": [
+            110.16000366210938,
+            319.0679626464844,
+            246.95994567871094,
+            342.2399597167969
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "  +  Geslag ",
+          "bbox": [
+            110.16000366210938,
+            332.6279602050781,
+            196.55996704101562,
+            355.7999572753906
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "  +  Klub ",
+          "bbox": [
+            110.16000366210938,
+            346.3079833984375,
+            182.16000366210938,
+            369.47998046875
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "  +  Konstruktor() ",
+          "bbox": [
+            110.16000366210938,
+            361.3079833984375,
+            246.95999145507812,
+            384.47998046875
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "  +  Konstruktor(Naam, Adres, Geboortedatum) ",
+          "bbox": [
+            110.16000366210938,
+            374.98797607421875,
+            434.1602478027344,
+            398.15997314453125
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "  -  getNaam():string ",
+          "bbox": [
+            110.16000366210938,
+            388.5479736328125,
+            268.5599670410156,
+            411.719970703125
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "  -  getAdres():string ",
+          "bbox": [
+            110.16000366210938,
+            402.10797119140625,
+            275.7599792480469,
+            425.27996826171875
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "  +  setAdres(Adres) ",
+          "bbox": [
+            110.16000366210938,
+            415.7879638671875,
+            261.3599548339844,
+            438.9599609375
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "  +  IsGeldigGeboortedatum(Geboortedatum):boolean ",
+          "bbox": [
+            110.16000366210938,
+            429.34796142578125,
+            470.1603088378906,
+            452.51995849609375
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "  +  toString():string ",
+          "bbox": [
+            110.16000366210938,
+            442.907958984375,
+            275.760009765625,
+            466.0799560546875
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "beginsel van data-enkapsulering verbreek.  ",
+          "bbox": [
+            158.52000427246094,
+            530.68798828125,
+            391.4159851074219,
+            546.6600341796875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-metode ook te hê?  ",
+          "bbox": [
+            316.79998779296875,
+            572.0879516601562,
+            427.0559997558594,
+            588.0599975585938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Inligtingstegnologie/V2 \n17 \nDBE/Feb.–Mrt. 2014 \nNSS \nKopiereg voorbehou \n \n      Blaai om asseblief \n \n \n \n5.6.5 \nDie volgende metoderoep is gedoen: \n \n      IsGeldigGeboortedatum(dag,maand,jaar) \n \nVerduidelik hoekom 'n foutboodskap vertoon sal word wanneer \nhierdie metoderoep uitgevoer word. \n \n(2) \n \n5.7 \nDie volgende datastrukture kan gebruik word om data te stoor en in 'n \nprogram te manipuleer: \n \n• 'n Tweedimensionele skikking \n• 'n Skikking van die stringtipe  \n• 'n String \n• 'n Skikking van objekte \n \nIn elk van die volgende gevalle, besluit watter EEN van die bogenoemde die \nbeste sal wees om te gebruik: \n \n \n \n \n5.7.1 \n'n Lys met name van die 15 stede waar sommige van die \natletiekbyeenkomste gaan plaasvind \n \n(1) \n \n \n5.7.2 \nAl die besonderhede van elk van die 15 organiseerders van die \natletiekbyeenkomste, insluitend hul name en kontakbesonderhede \n \n(1) \n \n \n5.7.3 \nDie naam van 'n atletiekbyeenkoms \n (1) \n \n \n5.7.4 \nBesprekings vir sitplekke by een van die atletiekbyeenkomste \n (1) \n \nTOTAAL AFDELING D:  47 \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "Inligtingstegnologie/V2 \n18 \nDBE/Feb.–Mrt. 2014 \nNSS \nKopiereg voorbehou \n \n      Blaai om asseblief \n \nAFDELING E:  GEÏNTEGREERDE SCENARIO \n \nVRAAG 6 \n  \n \nSes kliëntrekenaars en een bedienerrekenaar wat in 'n netwerk verbind moet word, is \nby die hoofkantoor geïnstalleer. 'n Administratiewe kantoor is in elke stad waar \natletiekbyeenkomste gaan plaasvind, opgestel om uitslae noukeurig te vergelyk en na \ndie hoofkantoor te stuur. \n \n \n \n6.1 \nDie organiseerders is óf 'n ADHL ('ADSL')- óf 'n 3G-Internetkonneksie \naangebied om die verskillende administratiewe kantore met die hoofkantoor \nte verbind sodat 'n VPN geskep kan word.  \n  \n \n \n6.1.1 \nBrei die akroniem 3G uit.  \n (1) \n \n \n6.1.2 \nNoem TWEE moontlike probleme wat kan voorkom indien 'n  \n3G-konneksie gebruik word. \n  \n(2) \n \n \n6.1.3 \nADHL ('ADSL') is 'n asimmetriese diens ('asymmetric service'). \nVerduidelik kortliks wat met asimmetriese diens ('asymmetric \nservice') bedoel word. \n  \n \n(1) \n \n \n6.1.4 \nVerduidelik wat 'n VPN is. \n (2) \n \n6.2 \nDie organiseerders het na die werkverrigting van een van die rekenaars in die \nnuutgeïnstalleerde \nnetwerk \ngekyk \ndeur \ndie \nWindows-taakbestuurder \n('Windows Task Manager') te gebruik.  \n \n  \n \n  \n3% \n679 MG ('MB') \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Die organiseerders is óf 'n ADHL ('ADSL')- óf 'n 3G-Internetkonneksie ",
+          "bbox": [
+            101.76000213623047,
+            188.5679473876953,
+            519.5759887695312,
+            204.53994750976562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "3G-konneksie gebruik word. ",
+          "bbox": [
+            158.52000427246094,
+            280.6080017089844,
+            311.3760070800781,
+            296.5799865722656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Windows-taakbestuurder ",
+          "bbox": [
+            383.3999938964844,
+            397.8479919433594,
+            519.5760498046875,
+            413.8199768066406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "text": "Inligtingstegnologie/V2 \n19 \nDBE/Feb.–Mrt. 2014 \nNSS \nKopiereg voorbehou \n \n      Blaai om asseblief \n \n \n \n6.2.1 \nDaar is 'n verwysing na stelselkasgeheue ('system cache') in die \ndiagram op die vorige bladsy. Wat is die grootte van die kasgeheue \nvan hierdie rekenaar in MG ('MB')? \n \n(1) \n \n \n6.2.2 \nDie organiseerders is bekommerd oor die groot getal rafels \n('threads'). Verduidelik in rekenaarterme wat 'n rafel ('thread') is. \n \n(2) \n \n \n6.2.3 \n'n Rekenaarstelsel kan verskeie verskillende verwerkingstegnieke \ngebruik. Verduidelik die volgende verwerkingstegnieke: \n  \n \n \n \n(a) \nMultitaakverwerking ('multitasking') \n (3) \n \n \n \n(b) \nMultiverwerking ('multiprocessing') \n (2) \n \n \n6.2.4 \nHoekom is dit vir hierdie rekenaar moontlik om multiverwerking \n('multiprocessing') te doen? \n \n(1) \n \n \n6.2.5 \nDie skermkopie van die taakbestuurder ('task manager') is tydens \ndie normale werking van die rekenaar geneem. Hoekom het hierdie \nrekenaar nie noodwendig 'n vinniger SVE ('CPU') nodig nie? \n \n(1) \n \n6.3 \nNie al die atlete kan 'n persoonlike afrigter bekostig nie. Die organiseerders \nhet besluit om 'n ekspertstelsel ('expert system') te gebruik wat kunsmatige \nintelligensie ('artificial intelligence') gebruik, wat kan help om hierdie jong \natlete af te rig.  \n  \n \n \n6.3.1 \nVerduidelik \ndie \nterm \nkunsmatige \nintelligensie \n('artificial \nintelligence'). \n \n(1) \n \n \n6.3.2 \nWaaruit bestaan 'n ekspertstelsel ('expert system')? \n (2) \n \n6.4 \nElke atleet wat in die halfmaraton-item deelneem, sal 'n RFID-etiket ontvang. \n  \n \n \n6.4.1 \nVerduidelik kortliks hoe 'n RFID-etiket werk. \n (2) \n \n \n6.4.2 \nNoem TWEE voordele van die gebruik van RFID-etikette uit die \nitembestuurder se oogpunt. \n \n(2) \n \n \n6.4.3 \nBeamptes wat by strategiese plekke op die roete aan diens is, het \ningestem om hul slimfone te gebruik om gedurende die item met \ndie ander beamptes op die roete te kan kommunikeer.  \n  \n \n \n \n(a) \nVerduidelik hoekom Wi-Fi NIE 'n gepaste tipe verbinding sal \nwees NIE.  \n \n(1) \n \n \n \n(b) \nStel TWEE maniere voor waarop die beamptes met hulle \nslimfone kan kommunikeer teen 'n minimale of geen \naddisionele koste nie. \n \n(2) \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Elke atleet wat in die halfmaraton-item deelneem, sal 'n RFID-etiket ontvang. ",
+          "bbox": [
+            101.76000213623047,
+            513.2879638671875,
+            512.3760375976562,
+            529.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Verduidelik kortliks hoe 'n RFID-etiket werk. ",
+          "bbox": [
+            158.52000427246094,
+            540.887939453125,
+            393.57598876953125,
+            556.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Noem TWEE voordele van die gebruik van RFID-etikette uit die ",
+          "bbox": [
+            158.52000427246094,
+            568.4879150390625,
+            519.5761108398438,
+            584.4599609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Verduidelik hoekom Wi-Fi NIE 'n gepaste tipe verbinding sal ",
+          "bbox": [
+            186.83999633789062,
+            665.0879516601562,
+            519.5760498046875,
+            681.0599975585938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "text": "Inligtingstegnologie/V2 \n20 \nDBE/Feb.–Mrt. 2014 \nNSS \nKopiereg voorbehou \n \n      Blaai om asseblief \n \n6.5 \nEen van die organiseerders het per toeval op 'n sosialemedia-webtuiste op \ninligting afgekom wat aandui dat 'n spesifieke atleet 'n verbode middel gebruik \nhet. \n  \n \n \n6.5.1 \nGee 'n voorbeeld van 'n sosialemedia-webtuiste wat gebruik kon \nword om hierdie inligting oor die atleet te publiseer. \n \n(1) \n \n \n6.5.2 \nMag die organiseerder op grond van hierdie inligting optree?  \nMotiveer jou antwoord. \n \n(2) \n \n \n6.5.3 \nDit is vasgestel dat die profiel nie aan die atleet wat geïmpliseer is, \nbehoort nie. Watter soort rekenaarmisdaad is in hierdie geval teen \ndie atleet gepleeg? \n \n \n(1) \n \n6.6 \nDie organiseerders onderhou 'n webtuiste met inligting oor die verskillende \natletiekbyeenkomste. Daar is voorgestel dat die webtuiste hiperskakels \n('hyperlinks') moet bevat. \n  \n \n \n6.6.1 \nVerduidelik die voordeel van die gebruik van hiperskakels. \n (1) \n \n \n6.6.2 \nNoem TWEE ander eienskappe van 'n goed ontwerpte webtuiste.  \n (2) \n \n \n6.6.3 \nToegang word normaalweg tot webtuistes verkry deur 'n \nwebdeurblaaier of 'n URL te gebruik. Verduidelik wat 'n URL is en \ngee 'n voorbeeld van 'n URL as deel van jou antwoord. \n \n(2) \n \n6.7 \nVingerafdruklesers word gebruik om gemagtigde organiseerders toegang tot \ndie administratiewe kantore te gee.  \n  \n \n \n6.7.1 \nWat word tegnologie soos 'n vingerafdrukleser genoem? \n (1) \n \n \n6.7.2 \nNoem TWEE ander voorbeelde van hierdie tipe tegnologie wat ook \ngebruik kan word. \n \n(2) \n \n6.8 \nDie netwerk by die hoofkantoor gebruik die kliënt-bediener-model. \n  \n \n \n6.8.1 \nNoem EEN ander tipe netwerkmodel. \n (1) \n \n \n6.8.2 \nNoem TWEE voordele van die kliënt-bediener-model. \n (2) \n \n6.9 \nDie Ethernet-netwerkkommunikasiestandaard word by die hoofkantoor \ngebruik. \n  \n \n \n6.9.1 \nEthernet gebruik pakkieskakeling. Verduidelik kortliks die konsep \npakkieskakeling. \n \n(3) \n \n \n6.9.2 \nEthernet gebruik 'n protokol om data te versend en te ontvang. \n  \n \n \n \n(a) \nWat is 'n protokol? \n (2) \n \n \n \n(b) \nNoem die protokol wat Ethernet gebruik. \n (1) \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Een van die organiseerders het per toeval op 'n sosialemedia-webtuiste op ",
+          "bbox": [
+            101.76000213623047,
+            79.84798431396484,
+            519.5759887695312,
+            95.81998443603516
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Gee 'n voorbeeld van 'n sosialemedia-webtuiste wat gebruik kon ",
+          "bbox": [
+            158.52000427246094,
+            135.04798889160156,
+            519.5760498046875,
+            151.01998901367188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Die netwerk by die hoofkantoor gebruik die kliënt-bediener-model. ",
+          "bbox": [
+            101.76000213623047,
+            548.927978515625,
+            454.656005859375,
+            564.9000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Noem TWEE voordele van die kliënt-bediener-model. ",
+          "bbox": [
+            158.52000427246094,
+            604.1279296875,
+            445.2959899902344,
+            620.0999755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Die Ethernet-netwerkkommunikasiestandaard word by die hoofkantoor ",
+          "bbox": [
+            101.76000213623047,
+            631.7279663085938,
+            519.576171875,
+            647.7000122070312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "text": "Inligtingstegnologie/V2 \n21 \nDBE/Feb.–Mrt. 2014 \n    NSS \nKopiereg voorbehou \n \n \n \n6.9.3 \nWatter topologie word gebruik waar Ethernet geïmplementeer \nword? \n  \n(1) \n \n \n6.9.4 \nWat is die naam van die organisasie wat netwerkstandaarde \nevalueer en goedkeur? \n  \n(1) \n \nTOTAAL AFDELING E:   49 \nGROOTTOTAAL:  180 \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            157.32455444335938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            437.50933837890625,
+            35.22023010253906,
+            531.4719848632812,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

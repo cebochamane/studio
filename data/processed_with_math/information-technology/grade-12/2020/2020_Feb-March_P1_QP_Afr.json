@@ -1,0 +1,1328 @@
+{
+  "file": "information-technology\\grade-12\\2020\\2020_Feb-March_P1_QP_Afr.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Kopiereg voorbehou \n \nBlaai om asseblief \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nPUNTE:  150 \n \nTYD:  3 uur \n \n \n \n \n \n \n \n \nHierdie vraestel bestaan uit 16 bladsye. \n \n \n \n \n \n \nINLIGTINGSTEGNOLOGIE V1 \n \nFEBRUARIE/MAART 2017  \nNASIONALE \nSENIOR SERTIFIKAAT \nGRAAD 12 \n",
+      "math_regions": [
+        {
+          "text": "FEBRUARIE/MAART 2017  ",
+          "bbox": [
+            210.00375366210938,
+            442.23974609375,
+            391.69140625,
+            462.104248046875
+          ],
+          "font": "Arial-BoldMT",
+          "size": 14.25
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Inligtingstegnologie/V1 \n2  \nDBE/Feb.–Mrt. 2017 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \nINSTRUKSIES EN INLIGTING \n \n \n \n1. \nHierdie vraestel is in DRIE afdelings ingedeel. Kandidate moet AL DRIE \nafdelings beantwoord. \n \n \n2. \nDie duur van hierdie eksamen is drie uur. As gevolg van die aard van hierdie \neksamen is dit belangrik om daarop te let dat jy nie toegelaat sal word om die \neksamenlokaal voor die einde van die eksamensessie te verlaat nie. \n \n \n3. \nHierdie \nvraestel \nis \nopgestel \nmet \nprogrammeringsterme \nwat \nnie \nprogrammeringstaal-spesifiek is nie (Delphi/Java (deur die Netbeans IDE te \ngebruik)). \n \n \n4. \nMaak seker dat jy die vrae beantwoord volgens die spesifikasies wat in elke \nvraag gegee word. Punte sal volgens die voorgeskrewe vereistes toegeken \nword.  \n \n \n5. \nBeantwoord slegs wat in elke vraag gevra word. Byvoorbeeld, indien die vraag \nnie datavalidering vra nie, sal geen punte vir datavalidering toegeken word nie. \n \n \n6. \nJou programme moet op só 'n manier gekodeer word dat dit met enige data sal \nwerk en nie net met die voorbeelddata wat voorsien is of enige data-uittreksels \nwat in die vraestel verskyn nie. \n \n \n7. \nRoetines, soos soek, sorteer en seleksie, moet vanuit eerste beginsels \nontwikkel word. Jy mag NIE die ingeboude funksies van 'n programmeringstaal \nvir enige van hierdie roetines gebruik NIE. \n \n \n8. \nAlle datastrukture moet deur jou, die programmeerder, verklaar word, tensy die \ndatastrukture voorsien word. \n \n \n9. \nJy moet jou werk gereeld stoor op die disket/CD/DVD/geheuestokkie wat aan \njou gegee is, of op die skyfspasie wat vir hierdie eksamensessie aan jou \ntoegeken is.  \n \n  \n10. \nMaak seker dat jou eksamennommer as kommentaar verskyn in elke program \nwat jy kodeer, asook op elke gebeurtenis wat aangedui word. \n \n  \n11. \nIndien dit vereis word, druk die programmeringskode van al die programme/ \nklasse wat jy voltooi het. Jy sal ná die eksamensessie 'n halfuur tyd vir \ndrukwerk gegee word. \n \n \n12. \nAan die einde van hierdie eksamensessie moet jy 'n disket/CD/DVD/ \ngeheuestokkie inlewer met al jou werk daarop gestoor OF jy moet seker maak \ndat al jou werk op die skyfspasie gestoor is wat vir hierdie eksamensessie aan \njou toegeken is. Maak seker dat al die lêers gelees kan word. \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            157.2037353515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2017 ",
+          "bbox": [
+            438.7447509765625,
+            35.191497802734375,
+            531.46728515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "programmeringstaal-spesifiek is nie (Delphi/Java (deur die Netbeans IDE te ",
+          "bbox": [
+            94.5,
+            223.42799377441406,
+            519.16162109375,
+            239.39999389648438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "werk en nie net met die voorbeelddata wat voorsien is of enige data-uittreksels ",
+          "bbox": [
+            94.5,
+            375.6780090332031,
+            519.3119506835938,
+            391.6499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Jy moet jou werk gereeld stoor op die disket/CD/DVD/geheuestokkie wat aan ",
+          "bbox": [
+            94.5,
+            513.677978515625,
+            519.1317138671875,
+            529.6500244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Indien dit vereis word, druk die programmeringskode van al die programme/ ",
+          "bbox": [
+            94.5,
+            610.427978515625,
+            519.0956420898438,
+            626.4000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Aan die einde van hierdie eksamensessie moet jy 'n disket/CD/DVD/ ",
+          "bbox": [
+            94.5,
+            665.177978515625,
+            519.31201171875,
+            681.1500244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Inligtingstegnologie/V1 \n3  \nDBE/Feb.–Mrt. 2017 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \n13. \nDie lêers wat jy benodig om hierdie vraestel te voltooi, is aan jou gegee op die \ndisket/CD/DVD/geheuestokkie of op die skyfspasie wat aan jou toegeken is. Die \nlêers word in die vorm van wagwoordbeskermde, uitvoerbare lêers verskaf. \n \nLET WEL: \n \n• \nDelphi-kandidate moet die lêer DelphiDataAFRMaart2017.exe gebruik. \n• \nJava-kandidate moet die lêer JavaDataAFRMaart2017.exe gebruik. \n \nDoen die volgende: \n \n• \nDubbelklik op die wagwoordbeskermde uitvoerbare lêer. \n• \nKlik op die 'Extract'-knoppie. \n• \nSleutel die volgende wagwoord in: Prof4U@#! \n \nNadat dit onttrek ('extracted') is, sal die volgende lys met lêers in die lêergids \nDelphiDataAFRMaart2017-/JavaDataAFRMaart2017 beskikbaar wees: \n \n \nDELPHI-LÊERS \nJAVA (NETBEANS)-LÊERS \n  \n \n \n \n  \n \nVraag1: \nVraag1: \n  \n \nTipe1.PNG \nTipe2.PNG  \nVraag1_P.dpr \nVraag1_P.dproj \nVraag1_P.res \nVraag1_U.dfm \nVraag1_U.pas \nTipe1.PNG \nTipe2.PNG  \nVraag1.form \nVraag1.java \n \n  \n \n \n \n  \n \nVraag2: \nVraag2: \n  \n \nDataJanuarie2017.txt  \nKaartHouer_U.pas \nVraag2_P.dpr \nVraag2_P.dproj \nVraag2_P.res \nVraag2_U.dfm \nVraag2_U.pas \n \nDataJanuarie2017.txt \nKaartHouer.java \nVraag2.form \nVraag2.java \n \n  \n \n \n \n  \n \nVraag3: \nVraag3: \n  \n \nVraag3_P.dpr  \nVraag3_P.dproj \nVraag3_P.res \nVraag3_U.dfm \nVraag3_U.pas \nVraag3.form  \nVraag3.java \n  \n \n \n \n  \n \n \n \n  \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            157.2037353515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2017 ",
+          "bbox": [
+            438.7447509765625,
+            35.191497802734375,
+            531.46728515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "disket/CD/DVD/geheuestokkie of op die skyfspasie wat aan jou toegeken is. Die ",
+          "bbox": [
+            87.75,
+            99.6780014038086,
+            519.9056396484375,
+            115.6500015258789
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Delphi-kandidate moet die lêer ",
+          "bbox": [
+            111.0060043334961,
+            168.68397521972656,
+            277.04998779296875,
+            184.65597534179688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Java-kandidate moet die lêer ",
+          "bbox": [
+            111.04206848144531,
+            182.93995666503906,
+            268.0860595703125,
+            198.91195678710938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Klik op die 'Extract'-knoppie. ",
+          "bbox": [
+            111.07807922363281,
+            254.20790100097656,
+            262.18206787109375,
+            270.1799011230469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "DelphiDataAFRMaart2017-/JavaDataAFRMaart2017 ",
+          "bbox": [
+            87.75,
+            309.53399658203125,
+            380.58599853515625,
+            326.2619934082031
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "DELPHI-LÊERS ",
+          "bbox": [
+            86.25,
+            337.28399658203125,
+            179.58599853515625,
+            354.0119934082031
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "JAVA (NETBEANS)-LÊERS ",
+          "bbox": [
+            314.25,
+            337.28399658203125,
+            472.83599853515625,
+            354.0119934082031
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Inligtingstegnologie/V1 \n4  \nDBE/Feb.–Mrt. 2017 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \nSCENARIO \n \nLojaliteitskaarte word dikwels gebruik om klanteprofiele te skep. Dit is ook 'n gewilde \nmanier om klante te motiveer om winkels te besoek deur gereeld lojaliteitspunte toe te \nken vir aankope wat gedoen word. \n  \n \nAFDELING A \n  \n \nVRAAG 1: ALGEMENE PROGRAMMERINGSVAARDIGHEDE \n  \n \n  \n'n Aansoeker moet 'n aansoekvorm voltooi om 'n lojaliteitskaart te kry. \n  \n \nDoen die volgende: \n \n  \n• \nKompileer en voer die program uit wat in die Vraag1-lêergids voorkom. Die \ngebruikerskoppelvlak vertoon vier verskillende afdelings wat VRAAG 1_1 tot  \nVRAAG 1_4 genoem word. Die program het tans geen funksionaliteit nie.  \n \n \nVoorbeeld van grafiese gebruikerskoppelvlak (GGK) ('GUI'): \n  \n \n \n• \nVoltooi die kode vir elke afdeling van VRAAG 1, soos in VRAAG 1.1 tot VRAAG 1.4 op \ndie volgende bladsy beskryf word. \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            157.2037353515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2017 ",
+          "bbox": [
+            438.7447509765625,
+            35.191497802734375,
+            531.46728515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "-lêergids voorkom. Die ",
+          "bbox": [
+            388.5,
+            282.6780090332031,
+            519.3300170898438,
+            298.6499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Inligtingstegnologie/V1 \n5  \nDBE/Feb.–Mrt. 2017 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \n1.1 \nKnoppie [Vraag 1_1] \n \n'n Byskrif ('label') met die naam lblWelkomBoodskap is geskep en gestel om \nnie sigbaar te wees nie. Skryf kode om die inligting wat deur die gebruiker \ningesleutel word, soos volg te valideer: \n \n• \nNaam en van \n \nDie toevoer moet ten minste een spasie bevat om geldig te wees. As die \ntoevoer nie geldig is nie, vertoon 'n boodskap om die spesifieke fout aan te dui \ndeur 'n dialoogblokkie ('dialog box') te gebruik. \n \n \n \n \n \n \n \n• \nID-nommer \n \nDie asterisk-karakter (*) langs die teksblokkie dui aan dat die veld nie oop \ngelaat kan word nie. 'n ID-nommer moet uit 13 syfers bestaan om geldig te \nwees. As die ID-nommer-veld nie enige inligting bevat nie of die ingevulde  \nID-nommer nie uit 13 syfers bestaan nie, vertoon 'n boodskap om aan te dui \nwatter spesifieke fout voorgekom het deur 'n dialoogblokkie te gebruik. \n \n \n \n \nAs die inhoud in beide velde geldig is, moet die byskrif wat die \nverwelkomingsboodskap vertoon, op sigbaar gestel word. \n \n \n \n \n \n \n \n \nVoorbeeld van boodskap as geen spasie in die naam-en-van-veld ingesleutel \nis nie: \n \n \n \n \n \n \n \n \n \n \n \nVoorbeeld van boodskap as die ID-nommer-veld oop gelaat is: \n \n \n \n \n \n \n \n \n \n \n \nVoorbeeld van boodskap as die ID-nommer wat ingesleutel is, nie uit 13 syfers \nbestaan nie: \n \n \n \n \n \n(14) \n \n1.2 \nKnoppies met prentjies [Vraag 1_2] \n \n'n Klant moet die tipe lojaliteitskaart wat hy/sy verkies, selekteer. Die prentjies \nop die knoppies in hierdie afdeling van die GGK wys twee tipes lojaliteitskaarte. \nWanneer 'n spesifieke prentjie geselekteer word (knoppie geklik), moet die \nprogram die volgende doen: \n \n \n \n \n• \nDie opskrif in die byskrif ('label') bokant die geselekteerde prentjie moet na \nvetdruk ('bold') verander word. \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            157.2037353515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2017 ",
+          "bbox": [
+            438.7447509765625,
+            35.191497802734375,
+            531.46728515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "ID-nommer ",
+          "bbox": [
+            116.25,
+            239.17799377441406,
+            177.33599853515625,
+            255.14999389648438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Die asterisk-karakter (*) langs die teksblokkie dui aan dat die veld nie oop ",
+          "bbox": [
+            95.25,
+            264.6780090332031,
+            519.2698364257812,
+            280.6499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "gelaat kan word nie. 'n ID-nommer moet uit 13 syfers bestaan om geldig te ",
+          "bbox": [
+            95.26202392578125,
+            278.1780090332031,
+            519.2337646484375,
+            294.1499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "wees. As die ID-nommer-veld nie enige inligting bevat nie of die ingevulde  ",
+          "bbox": [
+            95.25,
+            292.4280090332031,
+            522.3359985351562,
+            308.3999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "ID-nommer nie uit 13 syfers bestaan nie, vertoon 'n boodskap om aan te dui ",
+          "bbox": [
+            95.25,
+            305.9280090332031,
+            519.2818603515625,
+            321.8999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Voorbeeld van boodskap as geen spasie in die naam-en-van-veld ingesleutel ",
+          "bbox": [
+            95.25,
+            452.9280090332031,
+            519.2819213867188,
+            468.8999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Voorbeeld van boodskap as die ID-nommer-veld oop gelaat is: ",
+          "bbox": [
+            95.25,
+            526.427978515625,
+            430.83599853515625,
+            542.4000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Voorbeeld van boodskap as die ID-nommer wat ingesleutel is, nie uit 13 syfers ",
+          "bbox": [
+            95.25,
+            584.177978515625,
+            519.3179321289062,
+            600.1500244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "'n Klant moet die tipe lojaliteitskaart wat hy/sy verkies, selekteer. Die prentjies ",
+          "bbox": [
+            95.25,
+            679.427978515625,
+            520.0499267578125,
+            695.4000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Inligtingstegnologie/V1 \n6  \nDBE/Feb.–Mrt. 2017 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \n \n• \n'n Kode vir die tipe lojaliteitskaart wat geselekteer is, moet aan die globale \nveranderlike tipeKaart wat verskaf is, toegeken word. Die kode AF \nverteenwoordig onmiddellike afslag en die kode LI verteenwoordig 'n \ndonasie vir liefdadigheid. \n \n \n \n \nLET WEL: Slegs die opskrif van die knoppie wat tans geselekteer is, moet in \nvetdruk ('bold') verskyn. As die gebruiker die ander tipe \nlojaliteitskaart selekteer, moet die opskrif van die lojaliteitskaart wat \nvoorheen geselekteer is, NIE in vetdruk ('bold') verskyn NIE.  \n \n(6) \n \n1.3 \nKnoppie [Vraag 1_3]  \n \nDie finale aankoopbedrag vir vandag moet in die teksblokkie ('text box') \ningesleutel word.  \n \n \n \n \n \n \n \nDie program moet die volgende voordeel toestaan aan die houer van die tipe \nlojaliteitskaart wat in VRAAG 1_2 geselekteer is: \n \n• \nOnmiddellike afslag (AF): \n \n1,5% afslag moet op die aankoopbedrag toegestaan word. \n \n \n \n \n \n \n \n• \nDonasie vir liefdadigheid (LI): \n \n'n Bedrag van R3 vir elke R100 of deel van R100 wat deur die \nlojaliteitskaarthouer gespandeer is, sal aan 'n liefdadigheidsorganisasie \ngeskenk word. \n \n \n \n \nVertoon 'n boodskap wat die voordeel wat toegestaan is, afhangend van die \ntipe lojaliteitskaart, sal beskryf. \n \nVoorbeeld van afvoer as die kode van die lojaliteitskaart AF en die \naankoopbedrag R1 200 is: \n \n \n \nLET WEL: Die afslagbedrag moet as 'n geldeenheid met twee desimale syfers \nvertoon word. \n \n \n \n \nVoorbeeld van afvoer as die kode van die lojaliteitskaart LI en die \naankoopbedrag R230 is: \n \n \n(15) \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            157.2037353515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2017 ",
+          "bbox": [
+            438.7447509765625,
+            35.191497802734375,
+            531.46728515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Inligtingstegnologie/V1 \n7  \nDBE/Feb.–Mrt. 2017 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \n1.4 \nKnoppie [Vraag 1_4] \n \n \n \n \n \n \n \nDie klant se ID-nommer wat in VRAAG 1_1 ingesleutel is en die tipe \nlojaliteitskaart wat in VRAAG 1_2 geselekteer is, word benodig om die klant se \nlojaliteitskaartnommer saam te stel. 'n Lojaliteitskaartnommer bestaan uit drie \ndele. Elke deel van die nommer moet soos volg saamgestel en in die \nkomponente wat verskaf is, vertoon word: \n \n \n \n \nDeel 1:  \n \nDie eerste deel van die lojaliteitskaartnommer moet óf uit die letter B bestaan \nas die besigheidskaart-kontroleblokkie ('check box') geselekteer is, óf die \nletter P as die besigheidskaart-kontroleblokkie ('check box') nie geselekteer is \nnie, gevolg deur die eerste drie syfers van die klant se ID-nommer.  \n \n \n \n \nDeel 2:  \n \n'n String met die naam karakString, wat die volgende 10 karakters bevat, is \nvoorsien as deel van die kode wat verskaf is: \n  \n        \n! @ # $ % ] & * ^ ~ \n \nElke karakter in die string verteenwoordig 'n syfer (0–9). Dit beteken dat die \neerste karakter (!) die syfer 0 verteenwoordig, die tweede karakter (@) die \nsyfer 1, en so aan. \n \nHierdie deel van die lojaliteitskaartnommer moet bestaan uit die laaste syfer \nvan die klant se ID-nommer, gevolg deur die karakter uit karakString wat \ndaardie syfer verteenwoordig. \n \nVoorbeeld van hierdie deel van die lojaliteitsnommer as die klant se  \nID-nommer 8802128756084 is:  \n \n4% \n \n \n \n \nDeel 3:  \n \nHierdie deel van die lojaliteitskaartnommer bestaan uit die kode wat die tipe \nlojaliteitskaart (AF of LI) verteenwoordig en in VRAAG 1_2 bepaal is.  \n \n \n \n \nVoorbeeld van die lojaliteitskaartnommer van 'n klant met die volgende profiel: \n \n• \nAansoek vir 'n besigheid \n• \nID-nommer: 9210140012083 \n• \nTipe kaart: AF \n \n \n \n \n \n(13) \n \n• Sleutel jou eksamennommer as kommentaar in die eerste reël van die programlêer \nin. \n• Stoor jou program. \n• Maak 'n drukstuk van die kode as dit vereis word. \n \n \n \nTOTAAL AFDELING A:  48 \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            157.2037353515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2017 ",
+          "bbox": [
+            438.7447509765625,
+            35.191497802734375,
+            531.46728515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "Die klant se ID-nommer wat in VRAAG 1_1 ingesleutel is en die tipe ",
+          "bbox": [
+            95.25,
+            105.6780014038086,
+            519.2276611328125,
+            121.6500015258789
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "as die besigheidskaart-kontroleblokkie ('check box') geselekteer is, óf die ",
+          "bbox": [
+            95.26202392578125,
+            220.42799377441406,
+            519.323974609375,
+            236.40597534179688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "letter P as die besigheidskaart-kontroleblokkie ('check box') nie geselekteer is ",
+          "bbox": [
+            95.25,
+            233.92799377441406,
+            519.3299560546875,
+            249.89999389648438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "nie, gevolg deur die eerste drie syfers van die klant se ID-nommer.",
+          "bbox": [
+            95.25,
+            248.17799377441406,
+            446.58599853515625,
+            264.1499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " & * ^ ~ ",
+          "bbox": [
+            246.75,
+            330.5137634277344,
+            306.0037536621094,
+            349.6499938964844
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.25
+        },
+        {
+          "text": "van die klant se ID-nommer, gevolg deur die karakter uit ",
+          "bbox": [
+            95.25,
+            416.9280090332031,
+            421.78173828125,
+            432.8999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "ID-nommer 8802128756084 is:  ",
+          "bbox": [
+            95.25,
+            468.6780090332031,
+            275.62200927734375,
+            484.6499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "ID-nommer: 9210140012083 ",
+          "bbox": [
+            116.27397918701172,
+            603.677978515625,
+            274.13397216796875,
+            619.6500244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Inligtingstegnologie/V1 \n8  \nDBE/Feb.–Mrt. 2017 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \nAFDELING B \n  \n \nVRAAG 2: OBJEK-GEÖRIENTEERDE PROGRAMMERING  \n  \n \nDie plaaslike supermark het 'n lojaliteitskaartstelsel waar klante belonings kan ontvang, \nafhangend van die aantal besoeke, die aantal lojaliteitspunte wat versamel is en die \npersentasie gesondheidskos wat aangekoop is.  \n \n \n \nDoen die volgende: \n \n  \nDelphi-programmeerders \nJava-programmeerders \n• \nMaak die onvoltooide program in die \nVraag2-lêergids oop. \n• \nMaak die onvoltooide program in die \nVraag2-lêergids oop.  \n \n• \nMaak die onvoltooide objekklas \nKaartHouer_U.pas oop.  \n \n• \nVoeg jou eksamennommer as \nkommentaar in die eerste reël van \nbeide lêer Vraag2_U.pas en \nKaartHouer_U.pas in.  \n• \nMaak die onvoltooide objekklas \nKaartHouer.java oop.  \n \n• \nVoeg jou eksamennommer as \nkommentaar in die eerste reël van \nbeide objekklas Vraag2.java en \nKaartHouer.java in. \n \n• \nKompileer en voer die program uit. Die program het tans geen funksionaliteit nie.  \n \nVoorbeeld van grafiese gebruikerskoppelvlak (GGK): \n  \n \n \n• \nVoltooi die kode vir hierdie program, soos in VRAAG 2.1 en VRAAG 2.2 hieronder \ngespesifiseer. \n  \n \n2.1 \nDie gegewe onvolledige objekklas (TKaartHouer/KaartHouer) bevat die \nverklaring van vyf attribute, die toString()-metode en 'n onvolledige  \nisReg()-metode.  \n  \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            157.2037353515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2017 ",
+          "bbox": [
+            438.7447509765625,
+            35.191497802734375,
+            531.46728515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "VRAAG 2: OBJEK-GEÖRIENTEERDE PROGRAMMERING ",
+          "bbox": [
+            54.0,
+            107.03399658203125,
+            382.77593994140625,
+            123.76200103759766
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Delphi-programmeerders",
+          "bbox": [
+            95.25,
+            217.28399658203125,
+            238.41000366210938,
+            234.01199340820312
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Java-programmeerders",
+          "bbox": [
+            336.0,
+            217.28399658203125,
+            469.40997314453125,
+            234.01199340820312
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêergids oop. ",
+          "bbox": [
+            116.98800659179688,
+            247.42799377441406,
+            192.36001586914062,
+            263.3999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêergids oop.  ",
+          "bbox": [
+            353.26800537109375,
+            247.42799377441406,
+            432.3960876464844,
+            263.3999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "TKaartHouer/KaartHouer",
+          "bbox": [
+            308.25,
+            743.7839965820312,
+            450.9119873046875,
+            760.5120239257812
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-metode en 'n onvolledige  ",
+          "bbox": [
+            358.5119934082031,
+            757.427978515625,
+            522.3359985351562,
+            773.4000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-metode.  ",
+          "bbox": [
+            142.5,
+            770.927978515625,
+            196.84799194335938,
+            786.9000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Inligtingstegnologie/V1 \n9  \nDBE/Feb.–Mrt. 2017 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \n \nDie gegewe attribute van die KaartHouer-objek: \n \n \n \nNAME VAN ATTRIBUTE \nBESKRYWING \nDelphi \nJava \nfKaartNommer \nkaartNommer \n'n Unieke nommer vir die kaarthouer \nfSelNommer \nselNommer \nDie selfoonnommer van die kaarthouer  \nfAantBesoeke \naantBesoeke \nDie aantal kere wat die kaarthouer die \nwinkel gedurende die maand besoek het \nfLojaliteitsPunte \nlojaliteitsPunte \nDie totale aantal lojaliteitspunte wat tot \nnou toe op hierdie kaart ontvang is  \nfGesondVlak \ngesondVlak \n'n Karakter wat die gesondheidsvlak van \ndie kaarthouer aandui op grond van  \ndie \nhoeveelheid gesondheidskos wat \ngedurende die maand aangekoop is: \nS – Silwer (Laagste vlak) \nG – Goud \nP – Platinum (Hoogste vlak) \n \n \nVoltooi die kode in die gegewe KaartHouer-klas (TKaartHouer/KaartHouer) \nsoos wat in VRAAG 2.1.1 tot VRAAG 2.1.6 hieronder beskryf word. \n \n \n \n \n \n \n \n \n2.1.1 \nSkryf \nkode \nvir 'n konstruktor-metode wat die kaartnommer, \nselfoonnommer en lojaliteitskaartpunte wat reeds ontvang is, as \nparameterwaardes sal ontvang. Ken hierdie waardes aan die relevante \nattribute toe.  \n \nDie laagste kode vir die vlak gesondheidskos (S) moet aan die \ngesondheidsvlak-attribuut toegeken word. Die aantal besoeke se \nattribuut moet op 0 gestel word. \n \n(5) \n \n \n \n \n \n \n2.1.2 \nSkryf 'n mutator-metode om die getal besoeke se attribuut op 'n \nwaarde wat as 'n parameter ontvang is, te kan stel. \n \n(2) \n \n \n \n \n \n \n2.1.3 \nSkryf kode vir 'n metode met die naam vermeerderLojaliteitsPunte \nwat die totale bedrag wat hierdie maand spandeer is, as 'n parameter \nontvang en die huidige aantal lojaliteitspunte sal vermeerder volgens \ndie bedrag wat ontvang is. \n \nGebruik die volgende kriteria:  \n \nVir elke vier rand (R4) wat gespandeer is, word een lojaliteitspunt \ntoegeken. \n \n(5) \n \n \n \n \n \n \n2.1.4 \nSkryf kode vir 'n metode met die naam opdateerGesondVlak wat die \ntotale bedrag wat hierdie maand gespandeer is en die bedrag wat aan \ngesondheidskos spandeer is, as parameters sal ontvang. Bereken die \npersentasie wat aan gesondheidskos spandeer is en stel die \ngesondheidsvlak-attribuut volgens die kriteria wat in die tabel hieronder \nverskaf is. \n \nKode van die vlak \nPersentasie-aanduiding \nS \nMinder as 10% \nG \n10% of meer, maar minder as 40% \nP \n40% of meer \n \n \n(7) \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            157.2037353515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2017 ",
+          "bbox": [
+            438.7447509765625,
+            35.191497802734375,
+            531.46728515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "-objek: ",
+          "bbox": [
+            324.0,
+            75.6780014038086,
+            362.58599853515625,
+            91.6500015258789
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-klas (",
+          "bbox": [
+            336.75,
+            322.4280090332031,
+            369.9840087890625,
+            338.3999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "TKaartHouer/KaartHouer",
+          "bbox": [
+            369.75,
+            322.28399658203125,
+            512.4119873046875,
+            339.0119934082031
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-metode wat die kaartnommer, ",
+          "bbox": [
+            327.75,
+            358.4280090332031,
+            519.2698974609375,
+            374.3999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "gesondheidsvlak-attribuut toegeken word. Die aantal besoeke se ",
+          "bbox": [
+            135.75,
+            436.4280090332031,
+            519.3780517578125,
+            452.3999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "mutator-",
+          "bbox": [
+            186.75,
+            470.78399658203125,
+            234.99600219726562,
+            487.5119934082031
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "gesondheidsvlak-attribuut volgens die kriteria wat in die tabel hieronder ",
+          "bbox": [
+            135.75,
+            683.177978515625,
+            519.2759399414062,
+            699.1500244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Persentasie-aanduiding ",
+          "bbox": [
+            326.25,
+            719.7839965820312,
+            465.33599853515625,
+            736.5120239257812
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Inligtingstegnologie/V1 \n10  \nDBE/Feb.–Mrt. 2017 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \n \n \n  \n \n2.1.5 \n'n Toegangskode is nodig om 'n klant se lojaliteitspunte op te dateer. \nDie klant se selfoonnommer is gebruik om die toegangskode saam te \nstel. \n \nSkryf kode om die isReg-metode wat verskaf is, te voltooi. Die metode \nmoet toets of die toegangskode, wat as 'n parameter ontvang is, korrek \nis deur die volgende instruksies op die selfoonnommer-attribuut toe te \npas: \n \n• \nVerwyder al die nulle (0) uit die selfoonnommer. \n \n \n \n \n \n• \nBepaal die som van die oorblywende syfers soos volg: \n \no As die getal oorblywende syfers ewe is, moet elke twee \nopeenvolgende syfers wat aan die linkerkant begin, as 'n \ntweesyferwaarde beskou word. Tel al hierdie tweesyferwaardes \nbymekaar. \n \nVoorbeeld: \n \nAs die oorspronklike selfoonnommer 082 340 2113 was, sal die \noorblywende syfers sonder nulle 82342113 wees. Die som van \ndie tweesyferwaardes is: \n \n \n82 + 34 + 21 + 13 = 150 \n \n \n \n \n \no As die getal oorblywende syfers onewe is, moet die eerste syfer \nas 'n eensyferwaarde beskou word en daarna moet elke twee \nopeenvolgende syfers as 'n tweesyferwaarde beskou word. Tel \nal hierdie waardes bymekaar. \n \n \nVoorbeeld:  \n \nAs die oorspronklike selfoonnommer 082 034 2101 was, sal die \noorblywende syfers sonder nulle 8234211 wees. Die som van \ndie waardes is: \n \n \n8 + 23 + 42 + 11 = 84 \n \n(13) \n \n \n2.1.6 \nSkryf kode vir 'n metode met die naam identifiseerSterKoper wat  \n'n string sal terugstuur wat aandui of die kaarthouer 'n STER-koper is, \nof nie. \n \n'n Kaarthouer is 'n STER-koper as die volgende van toepassing is: \n• \nDie kaarthouer het meer as 2 000 lojaliteitspunte verdien en die \nwinkel is gedurende die maand meer as 10 keer besoek. \nOF \n• \nDie gesondheidsvlak van die kaarthouer is platinum. \n \nDie string wat teruggestuur word, moet of 'STER-koper' of 'n leë  \nstring wees. \n \n(6) \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            157.2037353515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2017 ",
+          "bbox": [
+            438.7447509765625,
+            35.191497802734375,
+            531.46728515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "isReg-",
+          "bbox": [
+            239.20201110839844,
+            137.78399658203125,
+            276.25799560546875,
+            154.51199340820312
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "is deur die volgende instruksies op die selfoonnommer-attribuut toe te ",
+          "bbox": [
+            135.79806518554688,
+            166.43995666503906,
+            519.3541259765625,
+            182.41195678710938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "82 + 34 + 21 + 13 = 150 ",
+          "bbox": [
+            171.00599670410156,
+            402.6780090332031,
+            302.4899597167969,
+            418.6499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "8 + 23 + 42 + 11 = 84 ",
+          "bbox": [
+            171.0,
+            572.927978515625,
+            289.08599853515625,
+            588.9000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "'n string sal terugstuur wat aandui of die kaarthouer 'n STER-koper is, ",
+          "bbox": [
+            135.75,
+            614.177978515625,
+            519.3660278320312,
+            630.1500244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "'n Kaarthouer is 'n STER-koper as die volgende van toepassing is: ",
+          "bbox": [
+            135.75,
+            653.177978515625,
+            491.62200927734375,
+            669.1500244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Die string wat teruggestuur word, moet of 'STER-koper' of 'n leë  ",
+          "bbox": [
+            135.75,
+            743.177978515625,
+            522.3359985351562,
+            759.1500244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Inligtingstegnologie/V1 \n11  \nDBE/Feb.–Mrt. 2017 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \n \n \n \n2.2 \nInligting oor die besoeke en aankope van kaarthouers word slegs vir een \nmaand in 'n tekslêer gestoor. Die tekslêer met die naam DataJanuarie2017.txt \nbevat die transaksies wat gedurende Januarie deur vier van die kaarthouers \ngedoen is. \n \nDie inhoud van die tekslêer is soos volg: \n \nElke \ndrie \nreëls \nverteenwoordig \n'n \ntransaksie \nvir \n'n \nspesifieke \nlojaliteitskaarthouer: \n \nReël 1: Die kaartnommer van die kaarthouer, byvoorbeeld B921-3$-DI \nReël 2: Die totale bedrag van die aankope vir hierdie besoek, byvoorbeeld \n1459.30 \nReël 3: Die bedrag wat op gesondheidskos spandeer is, byvoorbeeld 72.30 \n \nVoorbeeld van die eerste 12 reëls van die DataJanuarie2017.txt-tekslêer: \n \nB921-3$-AF \n1459.30 \n72.30 \nB870-4%-LI \n899.80 \n22.50 \nP730-7*-AF \n299.30 \n62.85 \nB870-4%-LI \n869.30 \n182.55 \n \n \n \n \n \n \n \nDoen die volgende om die kode vir elke knoppie in die hoofvormeenheid \n(Delphi)/GGK-klas (Java) soos in die gedeelte wat volg, te voltooi. \n \n \n \n \n \n \n \nLET WEL: \nDie objek objKaartHouer is globaal verklaar as deel van die \nkode wat verskaf is. \n \n \n \n \n2.2.1 \nKnoppie – [2.2.1 – Kontroleer toegangskode] \n \n \n \n \n \nDie \ngebruiker \nmoet \n'n kaartnommer selekteer uit die vier \nkaartnommers wat in die kombinasieblokkie ('combo box') verskaf is. \n \nSodra 'n kaartnommer in die kombinasieblokkie geselekteer is, word \ndie kaarthouer se selfoonnommer en die aantal lojaliteitspunte wat \nreeds uit vorige aankope verdien is, vertoon met die kode wat verskaf \nis. \n \nDie gebruiker moet die korrekte toegangskode vir die kaartnommer \nwat geselekteer is, insleutel sodat die program die kaarthouer se \ndata, wat in die tekslêer gestoor is, kan verwerk.  \n \nSkryf kode om die volgende te doen: \n \n• Gebruik die kaarthouer se kaartnommer, selfoonnommer en \nlojaliteitspunte van die kaarthouer om 'n kaarthouer-objek te \ninstansieer.  \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            157.2037353515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2017 ",
+          "bbox": [
+            438.7447509765625,
+            35.191497802734375,
+            531.46728515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "Reël 1: Die kaartnommer van die kaarthouer, byvoorbeeld B921-3$-DI ",
+          "bbox": [
+            95.25,
+            211.42799377441406,
+            472.8900146484375,
+            227.39999389648438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "DataJanuarie2017.txt-",
+          "bbox": [
+            320.2619934082031,
+            275.78399658203125,
+            444.27001953125,
+            292.5119934082031
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "B921-3$-AF ",
+          "bbox": [
+            95.25,
+            299.0137634277344,
+            167.99249267578125,
+            318.1499938964844
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.25
+        },
+        {
+          "text": "B870-4%-LI ",
+          "bbox": [
+            95.23873901367188,
+            336.5100402832031,
+            167.98123168945312,
+            355.6462707519531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.25
+        },
+        {
+          "text": "P730-7*-AF ",
+          "bbox": [
+            95.22747802734375,
+            374.00628662109375,
+            167.969970703125,
+            393.14251708984375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.25
+        },
+        {
+          "text": "B870-4%-LI ",
+          "bbox": [
+            95.21621704101562,
+            411.5025329589844,
+            167.95870971679688,
+            430.6387634277344
+          ],
+          "font": "CourierNewPSMT",
+          "size": 11.25
+        },
+        {
+          "text": "(Delphi)/GGK-klas (Java) soos in die gedeelte wat volg, te voltooi. ",
+          "bbox": [
+            95.25,
+            474.6780090332031,
+            446.58599853515625,
+            490.6499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "lojaliteitspunte van die kaarthouer om 'n kaarthouer-objek te ",
+          "bbox": [
+            162.75,
+            754.427978515625,
+            519.3059692382812,
+            770.4000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Inligtingstegnologie/V1 \n12  \nDBE/Feb.–Mrt. 2017 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \n• Gebruik die metode isReg om te bepaal of die toegangskode wat \nvir hierdie kaarthouer ingesleutel is, die korrekte toegangskode is, \nof nie. \n \nAs die korrekte toegangskode ingesleutel is, gebruik die data in die \nDataJanuarie2017.txt-tekslêer om die volgende met betrekking tot \ndie kaarthouer se aankope te bepaal: \n \n• Die totale bedrag wat vir die maand spandeer is \n \n• Die bedrag wat aan gesondheidsverwante produkte spandeer is \n \n• Die aantal kere wat die gebruiker die winkel besoek en aankope \ngedoen het \n \nGebruik hierdie inligting en die relevante metodes uit die objekklas om \ndie aantal lojaliteitspunte, die gesondheidsvlakkode en die aantal kere \nwat die kaarthouer die winkel vir aankope besoek het, op te dateer. \nMaak die knoppie vir VRAAG 2.2.2 aktief. \n \nAs die toegangskode NIE korrek is NIE, vertoon 'n boodskap wat \naandui dat die aanteken ('login') nie suksesvol was nie en maak die \ntoegangskode-teksblokkie skoon. \n \n \n \n \n \n \n \nDie data in die tabel hieronder kan vir toetsdoeleindes gebruik word. \n \n \n \n \n \n \n \n \n \nKaartnommer \nToegangskode \nB921-3$-DI \n188 \nB870-4%-CH \n41 \nP730-7*-DI \n338 \nB810-2#-DI \n170 \n \n \n(24) \n \n \n2.2.2 \nKnoppie – [2.2.2 – Vertoon kaarthouer se besonderhede] \n \n \n \n \n \nSkryf kode om die toString-metode te gebruik om die data van die \nkaarthouer-objek in die afvoerarea wat verskaf is, te vertoon. \n \nDie metode wat in VRAAG 2.1.6 geskep is, moet gebruik word om \naan te dui of die kaarthouer 'n STER-koper is. \n \n \n \n \n \nVoorbeeld van afvoer vir kaartnommer B921-3$-AF: \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            157.2037353515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2017 ",
+          "bbox": [
+            438.7447509765625,
+            35.191497802734375,
+            531.46728515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "-tekslêer om die volgende met betrekking tot ",
+          "bbox": [
+            264.7860107421875,
+            147.68397521972656,
+            519.3780517578125,
+            163.65597534179688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "toegangskode-teksblokkie skoon. ",
+          "bbox": [
+            144.75,
+            374.1780090332031,
+            325.08599853515625,
+            390.1499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "B921-3$-DI ",
+          "bbox": [
+            225.75,
+            449.9280090332031,
+            289.83599853515625,
+            465.8999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "B870-4%-CH ",
+          "bbox": [
+            225.75,
+            470.1780090332031,
+            299.58599853515625,
+            486.1499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "P730-7*-DI ",
+          "bbox": [
+            225.75,
+            490.4280090332031,
+            287.58599853515625,
+            506.3999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "B810-2#-DI ",
+          "bbox": [
+            225.75,
+            509.9280090332031,
+            289.83599853515625,
+            525.9000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-metode te gebruik om die data van die ",
+          "bbox": [
+            297.0,
+            564.677978515625,
+            519.3119506835938,
+            580.6500244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "kaarthouer-objek in die afvoerarea wat verskaf is, te vertoon. ",
+          "bbox": [
+            144.75,
+            578.927978515625,
+            468.36602783203125,
+            594.9000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "aan te dui of die kaarthouer 'n STER-koper is. ",
+          "bbox": [
+            144.75,
+            617.927978515625,
+            391.08599853515625,
+            633.9000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Voorbeeld van afvoer vir kaartnommer B921-3$-AF: ",
+          "bbox": [
+            144.75,
+            643.427978515625,
+            424.08599853515625,
+            659.4000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Inligtingstegnologie/V1 \n13  \nDBE/Feb.–Mrt. 2017 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \n \n \nVoorbeeld van afvoer vir kaartnommer B870-4%-LI: \n \n \n \n(3) \n \n• Sleutel jou eksamennommer as kommentaar in die eerste reël van die klas en die \nvorm in.  \n• Stoor al die lêers. \n• Druk die kode van die klas en die vorm (Delphi)/albei klasse (Java) indien dit vereis \nword. \n \n \nTOTAAL AFDELING B:  \n65 \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            157.2037353515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2017 ",
+          "bbox": [
+            438.7447509765625,
+            35.191497802734375,
+            531.46728515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "Voorbeeld van afvoer vir kaartnommer B870-4%-LI: ",
+          "bbox": [
+            144.75,
+            85.4280014038086,
+            421.0980224609375,
+            101.4000015258789
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Druk die kode van die klas en die vorm (Delphi)/albei klasse (Java) indien dit vereis ",
+          "bbox": [
+            59.25600051879883,
+            248.17799377441406,
+            520.019775390625,
+            264.1499938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Inligtingstegnologie/V1 \n14  \nDBE/Feb.–Mrt. 2017 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \nAFDELING C \n  \n \nVRAAG 3: PROBLEEMOPLOSSINGPROGRAMMERING \n  \n \nSCENARIO \n \n'n Sosialemedia-vriendskapstoep ('app') met die naam Dine-Is-Fine is spesiaal vir die \n10 restaurante by jou plaaslike inkopiesentrum ontwerp. Jy en jou vriende is \ngeregistreerde gebruikers van hierdie toep. Die toep kan gebruik word om die plek \nwaar jy is, met ander geregistreerde gebruikers te deel. \n \nDoen die volgende: \n  \n \n  \n• \nKompileer en voer die program in die Vraag3-lêergids uit. Die program het tans \ngeen funksionaliteit nie.  \n  \n \n  \n• \nVoltooi die kode vir elke vraag, soos in VRAAG 3.1 tot VRAAG 3.3 beskryf is. \n  \n \nGGK ('GUI') wat voorsien is: \n \n \n \n \n \n \n \n \n \n \nData wat voorsien is: \n \n \n \n \n \nJy word voorsien van 'n tweedimensionele skikking met die naam arrSentrum wat \ngevul is met karakters wat die uitleg van die inkopiesentrum verteenwoordig.  \nDie karakters A tot J verteenwoordig 10 restaurante wat jy en jou vriende gereeld \nbesoek. \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            157.2037353515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2017 ",
+          "bbox": [
+            438.7447509765625,
+            35.191497802734375,
+            531.46728515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "'n Sosialemedia-vriendskapstoep ('app') met die naam ",
+          "bbox": [
+            54.0,
+            170.17799377441406,
+            349.8118896484375,
+            186.14999389648438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Dine-Is-Fine",
+          "bbox": [
+            350.97589111328125,
+            170.2740020751953,
+            416.9519958496094,
+            186.14999389648438
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêergids uit. Die program het tans ",
+          "bbox": [
+            329.280029296875,
+            268.4280090332031,
+            520.0078125,
+            284.3999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Inligtingstegnologie/V1 \n15  \nDBE/Feb.–Mrt. 2017 \n \nNSS \nKopiereg voorbehou  \nBlaai om asseblief \n \n \nAfvoerarea: \n \n \n \n \n \nBesluit op 'n geskikte afvoerkomponent wat in die afvoerarea wat verskaf is, geplaas \nmoet word om die inhoud van die tweedimensionele skikking te vertoon.  \n \n \n \nLET WEL: \n \n \n \n• Jy mag NIE die data wat voorsien is, met die hand verander NIE. Kode moet \ngeskryf word om die data wat voorsien is volgens die vereistes te manipuleer. \n \n \n \n \n \n• Goeie programmeringstegnieke en modulêre ontwerp moet in die ontwerp en \nkodering van jou oplossing toegepas word. \n \n \n \n \n \n• GEEN punte sal vir kodering met vaste waardes toegeken word NIE.  \nGebruik kontrolestrukture en veranderlikes waar nodig. \n \n \n \n3.1 \nKnoppie [Vertoon uitleg] \n \n \n \n \n \n \n \nDie program moet die uitleg van die inkopiesentrum vertoon. Skryf kode om die \ndata wat in die tweedimensionele skikking voorsien is, te gebruik om die uitleg \nin netjiese kolomme te vertoon.  \n \n \n \n \nVoorbeeld van afvoer: \n \n \n \n \n \n \n \n \n \n(5) \n \n \n \n \n \nVerduideliking van die data in die skikking: \n \n• Die karakters A tot J verteenwoordig die posisie van elk van die 10 \nrestaurante in die inkopiesentrum. \n• Die karakter X is 'n plekhouer wat aandui dat nie een van jou vriende tans in \n'n restaurant is nie. \n• Die karakter O dui die oop area aan waar jy kan rondbeweeg. \n• Die asterisk-karakter (*) dui jou posisie (eerste ry en vierde kolom) aan. \n \nLET WEL: Vir die doel van hierdie vraag sal jy altyd in dieselfde posisie bly. \n \n \n \n3.2 \nKombinasieblokkie ('Combo box') met restaurantkodes \n \n \n \n \nJy word versoek om 'n restaurant uit die kombinasieblokkie te selekteer waar \neen van jou vriende gaan eet.  \n \n \n \n \nSkryf kode om die X-plekhouer by die geselekteerde restaurant met 'n \nhutsmerk-simbool (#) te vervang om aan te dui dat 'n vriend by die restaurant is \nen vertoon 'n opgedateerde uitleg van die inkopiesentrum. \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            35.191497802734375,
+            157.2037353515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2017 ",
+          "bbox": [
+            438.7447509765625,
+            35.191497802734375,
+            531.46728515625,
+            48.16875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": " Die karakter O dui die oop area aan waar jy kan rondbeweeg. ",
+          "bbox": [
+            99.78001403808594,
+            587.1900024414062,
+            441.3840026855469,
+            603.1620483398438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Die asterisk-karakter (*) dui jou posisie (eerste ry en vierde kolom) aan. ",
+          "bbox": [
+            99.80400085449219,
+            602.1900024414062,
+            493.1519775390625,
+            618.1620483398438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Skryf kode om die X-plekhouer by die geselekteerde restaurant met 'n ",
+          "bbox": [
+            94.5,
+            721.427978515625,
+            519.9297485351562,
+            737.4000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "hutsmerk-simbool (#) te vervang om aan te dui dat 'n vriend by die restaurant is ",
+          "bbox": [
+            94.5,
+            735.677978515625,
+            520.0499267578125,
+            751.6500244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Inligtingstegnologie/V1 \n16  \nDBE/Feb.–Mrt. 2017 \n \nNSS \nKopiereg voorbehou \n \n \n \nVoorbeeld van afvoer as twee van jou vriende by restaurant C en F \nonderskeidelik eet: \n \n \n \n \n \n \n \n \n \n(13) \n \n3.3 \nKnoppie – [Spoor naaste vriend(e) op] \n \n \n \n  \n \n \n \nDie program moet bepaal by watter restaurant(e) in die inkopiesentrum jou \nvriende tans is en hoe ver hulle is van waar jy is. Elke vertikale of horisontale \nbeweging op die matriks verteenwoordig 'n afstand van 4,5 meter. Vanaf die \nrestaurant(e) waar jou vriende is, bepaal en vertoon die restaurant(e) wat die \nnaaste aan jou is. \n \n \n \n \n \n \n \nVoorbeeld van afvoer as jou vriende by restaurant C en F eet: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nVoorbeeld van afvoer as jou vriende by restaurant C, F en H eet: \n \n \n \n \n \n \n \n \n \n \nLET WEL:  Jy kan nie diagonaal op die matriks beweeg nie. \n \n \n \n \nPUNTETOEKENNING VIR VRAAG 3.3 \n \nSpoor vriende op  \n3 \n \nBepaal die naam van die restaurant  \n4 \n \nBereken die afstand \n6 \n \nVind die vriend(e) wat die naaste aan jou is \n3 \n \nAfvoer om die posisie van vriend(e) en afstand aan te dui \n2 \n \nKorrekte formaat van afvoer vir die vriend(e) wat die naaste aan jou is \n1 \n \nTOTAAL \n19 \n \n• Sleutel jou eksamennommer as kommentaar in die eerste reël van die programlêer \nin. \n• Stoor jou program. \n• Maak 'n drukstuk van die kode as dit vereis word. \n \n \n \n \nTOTAAL AFDELING C: \nGROOTTOTAAL: \n \n37 \n150 \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            34.441497802734375,
+            157.2037353515625,
+            47.41875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        },
+        {
+          "text": "DBE/Feb.–Mrt. 2017 ",
+          "bbox": [
+            438.7447509765625,
+            34.441497802734375,
+            531.46728515625,
+            47.41875076293945
+          ],
+          "font": "ArialMT",
+          "size": 9.75
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

@@ -1,0 +1,75 @@
+2025-11-12 22:34:12 | INFO     | __main__:run:393 - 
+==================================================
+2025-11-12 22:34:12 | INFO     | __main__:run:394 - Scraping: MATHEMATICS
+2025-11-12 22:34:12 | INFO     | __main__:run:395 - ==================================================
+2025-11-12 22:34:12 | INFO     | __main__:scrape_subject:311 - Starting to scrape content for: mathematics
+2025-11-12 22:34:12 | INFO     | __main__:scrape_subject:320 - Scraping from source: https://www.education.gov.za/Curriculum/Mathematics/tabid/426/Default.aspx
+2025-11-12 22:34:12 | INFO     | __main__:scrape_url:264 - Scraping: https://www.education.gov.za/Curriculum/Mathematics/tabid/426/Default.aspx (depth: 1)
+2025-11-12 22:34:12 | INFO     | __main__:save_content:255 - Saved: data\scraped\mathematics\user-log-in.json
+2025-11-12 22:34:12 | INFO     | __main__:scrape_subject:320 - Scraping from source: https://www.siyavula.com/read/maths
+2025-11-12 22:34:12 | INFO     | __main__:scrape_url:264 - Scraping: https://www.siyavula.com/read/maths (depth: 1)
+2025-11-12 22:34:13 | ERROR    | __main__:fetch_page:133 - Error fetching https://www.siyavula.com/read/maths: 404 Client Error: Not Found for url: https://www.siyavula.com/read/maths
+2025-11-12 22:34:13 | INFO     | __main__:scrape_subject:320 - Scraping from source: https://www.khanacademy.org/math
+2025-11-12 22:34:13 | INFO     | __main__:scrape_url:264 - Scraping: https://www.khanacademy.org/math (depth: 2)
+2025-11-12 22:34:14 | INFO     | __main__:run:404 - Scraped 1 pages for mathematics
+2025-11-12 22:34:19 | INFO     | __main__:run:393 - 
+==================================================
+2025-11-12 22:34:19 | INFO     | __main__:run:394 - Scraping: PHYSICAL_SCIENCES
+2025-11-12 22:34:19 | INFO     | __main__:run:395 - ==================================================
+2025-11-12 22:34:19 | INFO     | __main__:scrape_subject:311 - Starting to scrape content for: physical_sciences
+2025-11-12 22:34:19 | INFO     | __main__:scrape_subject:320 - Scraping from source: https://www.education.gov.za/Curriculum/PhysicalSciences/tabid/427/Default.aspx
+2025-11-12 22:34:19 | INFO     | __main__:scrape_url:264 - Scraping: https://www.education.gov.za/Curriculum/PhysicalSciences/tabid/427/Default.aspx (depth: 1)
+2025-11-12 22:34:21 | INFO     | __main__:save_content:255 - Saved: data\scraped\physical_sciences\national-department-of-basic-education-home.json
+2025-11-12 22:34:21 | INFO     | __main__:scrape_subject:320 - Scraping from source: https://www.siyavula.com/read/science
+2025-11-12 22:34:21 | INFO     | __main__:scrape_url:264 - Scraping: https://www.siyavula.com/read/science (depth: 1)
+2025-11-12 22:34:22 | ERROR    | __main__:fetch_page:133 - Error fetching https://www.siyavula.com/read/science: 404 Client Error: Not Found for url: https://www.siyavula.com/read/science
+2025-11-12 22:34:22 | INFO     | __main__:scrape_subject:320 - Scraping from source: https://www.khanacademy.org/science
+2025-11-12 22:34:22 | INFO     | __main__:scrape_url:264 - Scraping: https://www.khanacademy.org/science (depth: 2)
+2025-11-12 22:34:23 | INFO     | __main__:run:404 - Scraped 1 pages for physical_sciences
+2025-11-12 22:34:28 | INFO     | __main__:run:393 - 
+==================================================
+2025-11-12 22:34:28 | INFO     | __main__:run:394 - Scraping: ACCOUNTING
+2025-11-12 22:34:28 | INFO     | __main__:run:395 - ==================================================
+2025-11-12 22:34:28 | INFO     | __main__:scrape_subject:311 - Starting to scrape content for: accounting
+2025-11-12 22:34:28 | INFO     | __main__:scrape_subject:320 - Scraping from source: https://www.education.gov.za/Curriculum/Accounting/tabid/421/Default.aspx
+2025-11-12 22:34:28 | INFO     | __main__:scrape_url:264 - Scraping: https://www.education.gov.za/Curriculum/Accounting/tabid/421/Default.aspx (depth: 1)
+2025-11-12 22:34:28 | INFO     | __main__:save_content:255 - Saved: data\scraped\accounting\national-department-of-basic-education-home.json
+2025-11-12 22:34:28 | INFO     | __main__:scrape_subject:320 - Scraping from source: https://www.siyavula.com/read/accounting
+2025-11-12 22:34:28 | INFO     | __main__:scrape_url:264 - Scraping: https://www.siyavula.com/read/accounting (depth: 1)
+2025-11-12 22:34:29 | ERROR    | __main__:fetch_page:133 - Error fetching https://www.siyavula.com/read/accounting: 404 Client Error: Not Found for url: https://www.siyavula.com/read/accounting
+2025-11-12 22:34:29 | INFO     | __main__:run:404 - Scraped 1 pages for accounting
+2025-11-12 22:34:34 | INFO     | __main__:run:393 - 
+==================================================
+2025-11-12 22:34:34 | INFO     | __main__:run:394 - Scraping: LIFE_SCIENCES
+2025-11-12 22:34:34 | INFO     | __main__:run:395 - ==================================================
+2025-11-12 22:34:34 | INFO     | __main__:scrape_subject:311 - Starting to scrape content for: life_sciences
+2025-11-12 22:34:34 | INFO     | __main__:scrape_subject:320 - Scraping from source: https://www.education.gov.za/Curriculum/LifeSciences/tabid/424/Default.aspx
+2025-11-12 22:34:34 | INFO     | __main__:scrape_url:264 - Scraping: https://www.education.gov.za/Curriculum/LifeSciences/tabid/424/Default.aspx (depth: 1)
+2025-11-12 22:34:36 | INFO     | __main__:save_content:255 - Saved: data\scraped\life_sciences\anas.json
+2025-11-12 22:34:36 | INFO     | __main__:scrape_subject:320 - Scraping from source: https://www.siyavula.com/read/science/grade-10-lifesciences
+2025-11-12 22:34:36 | INFO     | __main__:scrape_url:264 - Scraping: https://www.siyavula.com/read/science/grade-10-lifesciences (depth: 1)
+2025-11-12 22:34:38 | INFO     | __main__:save_content:255 - Saved: data\scraped\life_sciences\life-sciences-grade-10-table-of-contents-siyavula.json
+2025-11-12 22:34:38 | INFO     | __main__:scrape_subject:320 - Scraping from source: https://www.khanacademy.org/science/biology
+2025-11-12 22:34:38 | INFO     | __main__:scrape_url:264 - Scraping: https://www.khanacademy.org/science/biology (depth: 2)
+2025-11-12 22:34:38 | INFO     | __main__:run:404 - Scraped 2 pages for life_sciences
+2025-11-12 22:34:43 | INFO     | __main__:run:393 - 
+==================================================
+2025-11-12 22:34:43 | INFO     | __main__:run:394 - Scraping: INFORMATION_TECHNOLOGY
+2025-11-12 22:34:43 | INFO     | __main__:run:395 - ==================================================
+2025-11-12 22:34:43 | INFO     | __main__:scrape_subject:311 - Starting to scrape content for: information_technology
+2025-11-12 22:34:43 | INFO     | __main__:scrape_subject:320 - Scraping from source: https://www.education.gov.za/Curriculum/InformationTechnology/tabid/425/Default.aspx
+2025-11-12 22:34:43 | INFO     | __main__:scrape_url:264 - Scraping: https://www.education.gov.za/Curriculum/InformationTechnology/tabid/425/Default.aspx (depth: 1)
+2025-11-12 22:34:44 | INFO     | __main__:save_content:255 - Saved: data\scraped\information_technology\ace.json
+2025-11-12 22:34:44 | INFO     | __main__:scrape_subject:320 - Scraping from source: https://www.khanacademy.org/computing
+2025-11-12 22:34:44 | INFO     | __main__:scrape_url:264 - Scraping: https://www.khanacademy.org/computing (depth: 2)
+2025-11-12 22:34:45 | INFO     | __main__:run:404 - Scraped 1 pages for information_technology
+2025-11-12 22:34:50 | INFO     | __main__:run:426 - 
+Scraping complete! Summary:
+- mathematics: 1 pages
+- physical_sciences: 1 pages
+- accounting: 1 pages
+- life_sciences: 2 pages
+- information_technology: 1 pages
+
+2025-11-12 22:34:50 | INFO     | __main__:<module>:450 - 
+Scraping completed successfully!

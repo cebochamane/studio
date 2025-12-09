@@ -1,0 +1,753 @@
+{
+  "file": "information-technology\\grade-12\\2020\\2020_Feb-March_P2_MEMO_Eng.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Copyright reserved \n \nPlease turn over \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nMARKS:  150 \n \n \n \n \n \n \n \n \nThis memorandum consists of 10 pages. \n \n \n \nINFORMATION TECHNOLOGY P2 \n \nFEBRUARY/MARCH 2017 \n \nMEMORANDUM \nNATIONAL \nSENIOR CERTIFICATE \nGRADE 12 \n",
+      "math_regions": [
+        {
+          "text": "FEBRUARY/MARCH 2017 ",
+          "bbox": [
+            213.5936279296875,
+            439.30938720703125,
+            386.21539306640625,
+            458.88116455078125
+          ],
+          "font": "Arial-BoldMT",
+          "size": 14.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Information Technology/P2 \n2 \nDBE/Feb.–Mar. 2017 \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nSECTION A: SHORT QUESTIONS \n \nQUESTION 1 \n  \n \n1.1 \n1.1.1 \nD  \n (1) \n \n1.1.2 \nB  \n (1) \n \n1.1.3 \nC  \n (1) \n \n1.1.4 \nA  \n (1) \n \n1.1.5 \nC  \n (1) \n \n1.1.6 \nB  \n (1) \n \n1.1.7 \nB  \n (1) \n \n1.1.8 \nA  \n (1) \n \n1.1.9 \nD  \n (1) \n \n1.1.10 \nD  \n (1) \n \n1.2 \n1.2.1 \nCreative Commons License  \n  \n \n1.2.2 \nWorld Wide Web consortium (W3C)  \n (1) \n \n1.2.3 \nClick farms  \n (1) \n \n1.2.4 \nOverclocking  \n (1) \n \n1.2.5 \nRobotics  \n (1) \n \nTOTAL SECTION A:  15 \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            441.8419494628906,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Information Technology/P2 \n3 \nDBE/Feb.–Mar. 2017 \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nSECTION B:  SYSTEMS TECHNOLOGIES  \n  \n \nQUESTION 2 \n  \n \n2.1 \n2.1.1 \nThreads are part of the same program  that runs simultaneously \nand independently.  \n \n(2) \n \n \n \n \n \n \n \n2.1.2 \nProcess management is the task of making sure that each process \ngets enough CPU time and access to memory, storage and other \nhardware so that it can work without interfering with, or being \ninterfered with, by other processes.  \n \nConcepts: \n• Access to CPU, memory, storage  \n• No interference with other processes  \n \n(2) \n \n \n \n \n \n \n2.1.3 \nNo   \nEach core can process one task at a speed of 1.58 GHz  \n \n(2) \n \n \n \n \n \n \n2.1.4 \n(a) \nCache memory is special high speed memory  close to or \non the CPU  \n \n(2) \n \n \n \n \n \n \n \n(b) \nTo prevent a slower medium  from slowing down the \nperformance  of a faster medium \nOR \nThe speed of the CPU is higher than most motherboards and \nRAM. So extensive use is made of cache to keep the CPU \nrunning at optimum capacity. \n \n(2) \n \n \n \n \n \n \n2.2 \n2.2.1 \nSolid state drive  \n \n(1) \n \n \n \n \n \n \n2.2.2 \n(a) \nThere is no physical moving parts when writing or reading on \nan SSD  \n \n(1) \n \n \n \n \n \n \n \n \n(b) \nThere is no time spent to move to the position where file is \nsaved/can access it immediately.  \n \n(1) \n \n \n \n \n \n \n \n2.2.3 \nSet up the SSD as the system/primary drive on which the \noperating system is installed for faster boot up and system \nperformance.  \nSet up the HDD as a secondary drive  which contains all your \nmusic/video files.  \n \n(4) \n \n \n \n \n \n2.3 \nAny TWO  \n• To ensure that the latest viruses will not attack the system \n• New features of the virus are added  \n• Update the virus database \n \n(2) \n \n \n \n  \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            441.8419494628906,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "saved/can access it immediately. ",
+          "bbox": [
+            188.39999389648438,
+            570.2879638671875,
+            367.1759948730469,
+            586.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Set up the SSD as the system/primary drive on which the ",
+          "bbox": [
+            160.1999969482422,
+            597.7679443359375,
+            519.8162841796875,
+            613.739990234375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "music/video files. ",
+          "bbox": [
+            160.0800018310547,
+            653.0879516601562,
+            254.85601806640625,
+            669.0599975585938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Information Technology/P2 \n4 \nDBE/Feb.–Mar. 2017 \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n2.4 \n2.4.1 \nPCI-E expansion slot on the motherboard  \n (1) \n \n \n \n  \n \n2.4.2 \nThe built-in video card is used when doing routine tasks  \nbecause it uses much less power and battery life \nThe video adapter will be used when programs require high \nresolution/good graphics \n \n(2) \n \n2.5 \n2.5.1 \nAny ONE  \n• Too many applications open \n• Programs too large to run from available RAM \n \n(1) \n \n \n \n  \n \n2.5.2 \nNo,  access to virtual memory is slower than access to RAM  \n (2) \n \nTOTAL SECTION B:  25 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            441.8419494628906,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "PCI-E expansion slot on the motherboard ",
+          "bbox": [
+            157.9199981689453,
+            85.60799407958984,
+            381.45599365234375,
+            101.57999420166016
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "The built-in video card is used when doing routine tasks ",
+          "bbox": [
+            159.60000610351562,
+            113.20796966552734,
+            502.1761474609375,
+            129.17996215820312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "resolution/good graphics",
+          "bbox": [
+            159.60000610351562,
+            154.6079864501953,
+            290.4000244140625,
+            170.57998657226562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Information Technology/P2 \n5 \nDBE/Feb.–Mar. 2017 \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nSECTION C: \nCOMMUNICATION AND NETWORK TECHNOLOGIES \n  \n \nQUESTION 3 \n  \n \n3.1 \n3.1.1 \nAny TWO  \n• Short distance  \n• Cheap \n• Easy to install \n \n(2) \n \n \n \n \n \n \n3.1.2 \nA router makes communication possible between different \nnetworks/Allows access to the Internet.  \nA switch makes communication possible between devices on a \nnetwork   \nSchool needs both router and switch since there may be gamers \nwho will participant online from outside the school's network.  \n \n(3) \n \n \n \n \n \n \n3.1.3 \nTCP/IP is primarily used for a point-to-point set up, meaning it \nallows for communication from one point (server)  in the network \nto another point (client).  \n \n(2) \n \n3.2 \n3.2.1 \nA cellular network  \n \nAlso accept: WAN and 4G \n \n(1) \n \n \n3.2.2 \nAny TWO  \n• Microwaves \n• Light \n \nAlso accept Electro-magnetic waves \n \n(2) \n \n \n \n \n \n3.3 \n3.3.1 \nGlobal positioning system  \n \n(1) \n \n \n \n \n \n \n3.3.2 \nThe GPS will receive signals sent by at least three satellites and \ntriangulate the position using trilateration.  \n \n(2) \n \n \n \n \n \n3.4 \n3.4.1 \nIt is storage space in the cloud  to which you are given access \nonce you purchased the media.  \n \n(2) \n \n \n \n \n \n \n3.4.2 \nHigh bandwidth and a lot of data are required to watch movies \nonline  \n \n(2) \n \n3.5 \n3.5.1 \nA Rich Internet Application is a web application  that is designed \nto deliver the functions and features of a traditional desktop \napplication.  \n \n(2) \n \n \n3.5.2 \nAny ONE  \n• Google Docs \n• Microsoft Office Live  \n \n(1) \n \nTOTAL SECTION C:  20 \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            441.8419494628906,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "networks/Allows access to the Internet. ",
+          "bbox": [
+            158.52000427246094,
+            226.3679962158203,
+            369.3360900878906,
+            242.33999633789062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "TCP/IP is primarily used for a point-to-point set up, meaning it ",
+          "bbox": [
+            158.52000427246094,
+            309.1679992675781,
+            519.5760498046875,
+            325.1399841308594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Also accept Electro-magnetic waves ",
+          "bbox": [
+            158.27999877929688,
+            469.48797607421875,
+            354.45599365234375,
+            485.4599609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Information Technology/P2 \n6 \nDBE/Feb.–Mar. 2017 \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nSECTION D:  DATA AND INFORMATION MANAGEMENT \n  \n \nQUESTION 4 \n  \n \n4.1 \n4.1.1 \nForeign key  \n (1) \n \n \n \n  \n \n4.1.2 \nAnswer C – any number of games per day  \n (1) \n \n \n \n  \n \n4.1.3(a) \nThere \nis \na \nrelationship \nbetween \ntblPlayers \ntable \nand \ntblGamesPlayed table.  The PlayerID F566 is contained in the \ntblGamesPlayed table and therefore cannot be deleted from the \ntable where it is a primary key.  \n \n(2) \n \n \n \n  \n \n4.1.3(b) \nAll records containing PlayerID F566 must first be deleted from \ntblGamesPlayed table  and then only can this record be deleted \nfrom tblPlayers table.  \n \n(2) \n \n4.2 \n4.2.1 \nSELECT * FROM tblGames WHERE TimePlayed  >= #12:00#  \nAND TimePlayed  <= #15:00# \n \n SELECT *   \n FROM tblGames   \n WHERE TimePlayed  >= #12:00#    \n AND TimePlayed  <= #15:00# \n \n(4) \n \n \n \n  \n \n4.2.2 \nUPDATE tblGamesPlayed SET Score = Score * 1.15 WHERE \nGameID = \"G103\"  \n \n UPDATE tblGamesPlayed  \n SET Score \n = Score * 1.15   \n WHERE GameID = \"G103\"   \n \n(4) \n \n4.3 \n4.3.1 \nThe highest score  achieved for each game  sorted from \nhighest to lowest according to the score  \n \n(3) \n \n \n \n  \n \n4.3.2 \n1  MF  s-  156  \n (4) \n \n4.4 \nWe only need the IDNumber field since the date of birth can be derived  \nfrom the first six digits of the IDNumber field.   \n \n(2) \n \n4.5 \nAny TWO  \nValidate data fields. \nAvoid entering SQL statements into data fields. \nRestrict access to the database. \nAvoid disclosing database error information. \n \n(2) \n \nTOTAL SECTION D:  25 \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            441.8419494628906,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "SELECT * FROM tblGames WHERE TimePlayed  >= #12:00#  ",
+          "bbox": [
+            158.52000427246094,
+            320.0879821777344,
+            495.33599853515625,
+            336.0599670410156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "AND TimePlayed  <= #15:00# ",
+          "bbox": [
+            158.52000427246094,
+            333.88800048828125,
+            321.33599853515625,
+            349.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " SELECT *   ",
+          "bbox": [
+            168.0,
+            361.48797607421875,
+            236.01600646972656,
+            377.4599609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " WHERE TimePlayed  >= #12:00#    ",
+          "bbox": [
+            168.00001525878906,
+            389.08795166015625,
+            363.45599365234375,
+            405.0599365234375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " AND TimePlayed  <= #15:00# ",
+          "bbox": [
+            168.0,
+            402.88800048828125,
+            334.0559997558594,
+            418.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "UPDATE tblGamesPlayed SET Score = Score * 1.15 WHERE ",
+          "bbox": [
+            158.52000427246094,
+            430.48797607421875,
+            519.5760498046875,
+            446.4599609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "GameID = \"G103\"  ",
+          "bbox": [
+            158.52000427246094,
+            444.2879943847656,
+            261.45599365234375,
+            460.2599792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " = Score * 1.15   ",
+          "bbox": [
+            168.0,
+            499.4879455566406,
+            257.7359924316406,
+            515.4599609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " WHERE GameID = \"G103\"   ",
+          "bbox": [
+            168.0,
+            513.2879638671875,
+            325.5360107421875,
+            529.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " s- ",
+          "bbox": [
+            211.44000244140625,
+            582.2879638671875,
+            228.0959930419922,
+            598.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Information Technology/P2 \n7 \nDBE/Feb.–Mar. 2017 \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nSECTION E:  SOLUTION DEVELOPMENT \n  \n \nQUESTION 5 \n  \n \n5.1 \n5.1.1 \nText file  \n (1) \n \n \n \n  \n \n5.1.2 \nOne-dimensional array  \n (1) \n \n \n \n  \n \n5.1.3 \nTwo-dimensional array  \n (1) \n \n \n \n  \n \n5.1.4 \nVariable  \n (1) \n \n5.2 \n5.2.1 \nRestricting access to a class's attributes  by declaring the \nattributes as private  \n \n(2) \n \n \n \n  \n \n5.2.2 \nAny TWO  \n• Developers can work on separate modules of the software \nindependently/save time/get the project done faster \n• Code can be written once and re-used \n• Code can be debugged easily/Less code to work through with \ndebugging.  \n \n(2) \n \n \n \n  \n \n5.2.3(a) \nTRUE  \n (1) \n \n \n \n  \n \n5.2.3(b) \nFALSE  \n (1) \n \n5.3 \nCounter  1  \nNumberOfRows input from keyboard            Any order \nLoop K from 1 to NumberOfRows  \n   RowLine   \"\"  \n   Loop L from 1   to 2 * K – 1  \n       RowLine  RowLine + Counter + \" \"     Must be in this order \n       Increment (Counter)  \n   Display RowLine  \n \n(10) \n \n5.4 \n5.4.1 \nnumber sum Loop \nindex \nnumber \nmodulus  \nindex = 0? \nnumber = \nsum? \n \nDisplay \n4 \n0 \n1 \nTrue \n \n \n \n \n1 \n2 \nTrue \n \n \n \n \n3 \n3 \nFalse \n \n \n \n \n \n \n \nFalse \nNot a \nperfect \nnumber \n \n \n  \n  \n  \n \n \n \n \n \n(5) \n \n \nAlso accept Yes for True and No for False \n  \n \n \n \n  \n \n5.4.2 \nLine 6:   If number = sum – number   \n (2) \n \nTOTAL SECTION E:  27 \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            441.8419494628906,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "One-dimensional array ",
+          "bbox": [
+            158.52000427246094,
+            168.40797424316406,
+            283.2959899902344,
+            184.37997436523438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Two-dimensional array ",
+          "bbox": [
+            158.52000427246094,
+            196.00794982910156,
+            283.2959899902344,
+            211.97994995117188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "independently/save time/get the project done faster ",
+          "bbox": [
+            176.51998901367188,
+            320.9279479980469,
+            452.0159912109375,
+            336.8999328613281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Code can be written once and re-used ",
+          "bbox": [
+            164.0399932861328,
+            335.5679626464844,
+            383.3760070800781,
+            351.5399475097656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Code can be debugged easily/Less code to work through with ",
+          "bbox": [
+            164.04000854492188,
+            350.2079772949219,
+            519.575927734375,
+            366.1799621582031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "  to 2 * K – 1 ",
+          "bbox": [
+            198.7200164794922,
+            502.0079650878906,
+            268.0560302734375,
+            517.97998046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+ Counter + \" \" ",
+          "bbox": [
+            249.83998107910156,
+            515.8079223632812,
+            331.6559753417969,
+            531.7799682617188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "index = 0? ",
+          "bbox": [
+            288.7200012207031,
+            598.9439697265625,
+            351.09600830078125,
+            615.6719970703125
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "number = ",
+          "bbox": [
+            360.239990234375,
+            571.3439331054688,
+            417.9360046386719,
+            588.0719604492188
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "  If number = sum – number  ",
+          "bbox": [
+            207.36000061035156,
+            738.0479736328125,
+            361.89599609375,
+            754.02001953125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Information Technology/P2 \n8 \nDBE/Feb.–Mar. 2017 \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nSECTION F:  INTEGRATED SCENARIO \n  \n \nQUESTION 6 \n  \n \n6.1 \n6.1.1 \nwindermere.co.za  \n (1) \n \n \n6.1.2 \nMarlene Heyns and Kerry Mansen  \n (1) \n \n \n6.1.3 \nSpoofing  \n (1) \n \n6.2 \n6.2.1 \nSecure Sockets Layer is an encryption protocol  for managing the \ntransmission of sensitive data over the Internet.  \n \n(2) \n \n \n \n  \n \n6.2.2 \nAny TWO  \n• Identification information of the user \n• Identification details of the website used \n• The validity period of the digital certificate \n• Serial number of digital certificate \n• Digital signature of issuer \n• Name of issuer \n• Owners of public key \n \n(2) \n \n6.3 \n6.3.1 \nFiles are compressed on the same disk  and the original file is \ndeleted thereby creating space.  \nOR  \nOld/unused files are usually moved to a secondary storage device \n(other computer/hard drive dedicated for this purpose \n \nConcepts: \n• Compressed/moved to secondary storage \n• Original files deleted \n \n(2) \n \n \n \n  \n \n6.3.2 \nNo,  a virtual server will not save space as it uses the resources \nof the existing machine  \nOR \nYes, If the cloud is used as a server. \n \nNOTE: \nThe first mark is only awarded if the justification is correct. \n \n(2) \n \n6.4 \n6.4.1 \nAny ONE  \n• Turn down the quality settings to a lower setting. \n• Adjust the operating systems built-in content distribution \nnetwork used for streaming large files. \n \n(1) \n \n \n \n  \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            441.8419494628906,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Old/unused files are usually moved to a secondary storage device ",
+          "bbox": [
+            158.39999389648438,
+            436.24798583984375,
+            512.0160522460938,
+            452.219970703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "(other computer/hard drive dedicated for this purpose ",
+          "bbox": [
+            158.39999389648438,
+            450.0479736328125,
+            444.45599365234375,
+            466.01995849609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Compressed/moved to secondary storage ",
+          "bbox": [
+            163.9199981689453,
+            492.2879638671875,
+            402.5761413574219,
+            508.25994873046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Adjust the operating systems built-in content distribution ",
+          "bbox": [
+            163.32000732421875,
+            674.0879516601562,
+            519.8161010742188,
+            690.0599975585938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Information Technology/P2 \n9 \nDBE/Feb.–Mar. 2017 \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n \n6.4.2 \nA firewall could be configured to allow specific/authorised  \nincoming/outgoing traffic.   \n \nAlso accept \n \nA firewall could be configured to block specific/unauthorised  \nincoming/outgoing traffic.  \n \n(2) \n \n \n \n  \n \n6.4.3 \nWith BitTorrent parts of the file are downloaded from multiple \nclients.  \n \n(2) \n \n \n \n  \n \n6.4.4 \nNo, BitTorrent itself is merely a file sharing protocol  and is not \nillegal to use however the user must guard against downloading \nillegal software.  \n \n(2) \n \n6.5 \n6.5.1 \nNFC is a set of communication standards which allow peer-to-peer \ndata exchanges  between two closely held end points.  \n \n(2) \n \n \n \n  \n \n6.5.2 \nRFID (Radio Frequency Identification)  \n (1) \n \n6.6 \n6.6.1 \nEach Operating system uses different architectures and has \ndifferent ways of interfacing with software so a different 'version' \nhas to be written for each OS platform. \n \n(2) \n \n \n \n  \n \n6.6.2 \nAn example would be if a game was installed using Windows 7  it \nmust still work if the operating system was updated to Windows 8 \nor Windows 10.  \n \n(2) \n \n6.7 \n6.7.1 \nThe ability of the server to access more resources when required  \nand to decrease the use when no longer required so that the game \ndoes not hang/stop when many users  are playing. \n \nConcepts: \n• Adapt to requirements \n• Continuous changes \n \n(2) \n \n \n \n  \n \n6.7.2 \nThe data does not pass through any central point.  \n (1) \n \n6.8 \n6.8.1 \nApps are programs designed to run on mobile devices.  \n (1) \n \n \n \n  \n \n6.8.2 \nAny TWO  \n• Dedicated access/immediate access/faster access.  \n• Can register from anywhere using a mobile device.  \n• Allows users to receive automatic notification as soon as the \nregistration has been done/immediate notification.  \n \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            441.8419494628906,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "A firewall could be configured to allow specific/authorised ",
+          "bbox": [
+            157.8000030517578,
+            85.60799407958984,
+            501.8160400390625,
+            101.57999420166016
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "incoming/outgoing traffic. ",
+          "bbox": [
+            157.8000030517578,
+            99.4079818725586,
+            294.57598876953125,
+            115.3799819946289
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "A firewall could be configured to block specific/unauthorised  ",
+          "bbox": [
+            157.8000030517578,
+            154.6079864501953,
+            523.176025390625,
+            170.57998657226562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "incoming/outgoing traffic.  ",
+          "bbox": [
+            157.8000030517578,
+            168.40797424316406,
+            297.9360046386719,
+            184.37997436523438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "NFC is a set of communication standards which allow peer-to-peer ",
+          "bbox": [
+            157.8000030517578,
+            292.4880065917969,
+            519.8160400390625,
+            308.4599914550781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "does not hang/stop when many users ",
+          "bbox": [
+            157.8000030517578,
+            499.48797607421875,
+            360.6961364746094,
+            515.4599609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Dedicated access/immediate access/faster access.  ",
+          "bbox": [
+            164.04000854492188,
+            653.8079833984375,
+            454.6560363769531,
+            669.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "registration has been done/immediate notification.  ",
+          "bbox": [
+            176.52000427246094,
+            696.7679443359375,
+            448.0559997558594,
+            712.739990234375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Information Technology/P2 \n10 \nDBE/Feb.–Mar. 2017 \n \nNSC – Memorandum \nCopyright reserved \n \n \n \n \n6.9 \n6.9.1 \nSoftware  that is permanently installed  on a ROM chip.  \n (2) \n \n \n \n  \n \n6.9.2(a) \nA plug in is software that adds a specific feature/functionality  to \nan existing software.  \n \n(1) \n \n \n \n  \n \n6.9.2(b) \nIf this device supports plug-ins, a program from the web can be \nused to play embedded audio and video files without the need for a \ndedicated media player.  \n \n(1) \n \n \n \n  \n \n6.9.3 \nAny TWO  \n• Movement \n• Sound \n• Light \n \n(2) \n \n \n \n  \n \n6.9.4 \nArtificial Intelligence  \n (1) \n \nTOTAL SECTION F: \nGRAND TOTAL: \n 38 \n150 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2017 ",
+          "bbox": [
+            441.8419494628906,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "A plug in is software that adds a specific feature/functionality ",
+          "bbox": [
+            157.8000030517578,
+            113.20796966552734,
+            491.6159973144531,
+            129.17996215820312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "If this device supports plug-ins, a program from the web can be ",
+          "bbox": [
+            157.8000030517578,
+            154.6079864501953,
+            519.8160400390625,
+            170.57998657226562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

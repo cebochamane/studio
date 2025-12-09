@@ -1,0 +1,1275 @@
+{
+  "file": "information-technology\\grade-12\\2020\\2020_P1_QP_Eng.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Copyright reserved  \n Please turn over \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nMARKS:  150 \n \nTIME:  3 hours \n \n \n \n \n \n \n \nThis question paper consists of 22 pages.\nINFORMATION TECHNOLOGY P1 \n \nNOVEMBER 2015 \nNATIONAL \nSENIOR CERTIFICATE \nGRADE 12 \n",
+      "math_regions": []
+    },
+    {
+      "page": 3,
+      "text": "Information Technology/P1 \n2 \nDBE/November 2015 \nNSC \nCopyright reserved  \n \n Please turn over \n \n \nINSTRUCTIONS AND INFORMATION \n \n \n \n1. \nThis question paper is divided into THREE sections. Candidates must answer \nALL THREE sections. \n \n \n2. \nThe duration of this examination is three hours. Because of the nature of this \nexamination it is important to note that you will not be permitted to leave the \nexamination room before the end of the examination session. \n \n \n3. \nThis question paper is set in programming terms that are not specific to any \nparticular programming language (Delphi/Java (using the Netbeans IDE)). \n \n \n4. \nMake sure that you answer the questions according to the specifications that are \ngiven in each question. Marks will be awarded according to the set \nrequirements. \n \n \n5. \nAnswer only what is asked in each question. For example, if the question does \nnot ask for data validation, then no marks will be awarded for data validation. \n \n \n6. \nYour programs must be coded in such a way that they will work with any data \nand not just the sample data supplied or any data extracts that appear in the \nquestion paper. \n \n \n7. \nRoutines such as search, sort and selection must be developed from first \nprinciples. You may NOT use the built-in features of a programming \nlanguage for any of these routines. \n \n \n8. \nData structures which are not supplied must be defined by you, the programmer.  \n \n \n9. \nYou must save your work regularly on the disk/CD/DVD/flash disk you have \nbeen given, or on the disk space allocated to you for this examination session. \n \n \n10. \nMake sure that your examination number appears as a comment in every \nprogram that you code, as well as on every event indicated. \n \n \n11. \nIf required, print the programming code of all the programs/classes that you \ncompleted. You will be given half an hour printing time after the examination \nsession. \n \n \n12. \nAt the end of this examination session you must hand in a disk/CD/DVD/flash \ndisk with all your work saved on it OR you must make sure that all your work has \nbeen saved on the disk space allocated to you for this examination session. \nEnsure that all files can be read. \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2015 ",
+          "bbox": [
+            437.0412292480469,
+            35.22023010253906,
+            534.2507934570312,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "particular programming language (Delphi/Java (using the Netbeans IDE)). ",
+          "bbox": [
+            87.5999984741211,
+            224.2079620361328,
+            482.4960021972656,
+            240.17996215820312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "principles. You may NOT use the built-in features of a programming ",
+          "bbox": [
+            87.5999984741211,
+            417.26397705078125,
+            519.5761108398438,
+            433.9919738769531
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "You must save your work regularly on the disk/CD/DVD/flash disk you have ",
+          "bbox": [
+            87.5999984741211,
+            486.4079895019531,
+            519.5759887695312,
+            502.3799743652344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "If required, print the programming code of all the programs/classes that you ",
+          "bbox": [
+            87.5999984741211,
+            569.2079467773438,
+            519.5762329101562,
+            585.1799926757812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "At the end of this examination session you must hand in a disk/CD/DVD/flash ",
+          "bbox": [
+            87.5999984741211,
+            624.407958984375,
+            519.5763549804688,
+            640.3800048828125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Information Technology/P1 \n3 \nDBE/November 2015 \nNSC \nCopyright reserved  \n \n Please turn over \n \n \n13. \nThe files that you need to complete this question paper have been given to \nyou on a disk/CD/DVD/flash disk or on the disk space allocated to you. The \nfiles are provided in the form of password-protected executable files. \n \nNOTE:   \n \n• \nDelphi candidates must use the file DelphiDataENGNov2015.exe. \n• \nJava candidates must use the file JavaDataENGNov2015.exe. \n \nDo the following: \n \n• \nDouble click on the password-protected executable file. \n• \nClick on the extract button. \n• \nEnter the following password: GymCentre54#$ \n \nOnce extracted, the following list of files will be available in the folder \nDelphiDataENGNov2015/JavaDataENGNov2015: \n \n \nDelphi Files \nJava (Netbeans) Files \n  \n \n \n \n  \n \nQuestion1:  \nQuestion1: \n  \n \nQuestion1P.dpr  \nQuestion1P.res \nQuestion1U.dfm \nQuestion1U.pas \nQuestion1.form \nQuestion1.java \n \n  \n \n \n \n  \n \nQuestion2:  \nQuestion2: \n  \n \nDataQ2.txt \nQuestion2P.dpr \nQuestion2P.res \nQuestion2U.dfm \nQuestion2U.pas \nStudentU.pas \nDataQ2.txt \nQuestion2.form \nQuestion2.java \nStudent.java \n  \n \n \n \n  \n \nQuestion3: \nQuestion3: \n  \n \nQuestion3P.dpr \nQuestion3P.res \nQuestion3U.dfm \nQuestion3U.pas \nQuestion3.form \nQuestion3.java \n \n  \n \n \n \n  \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2015 ",
+          "bbox": [
+            437.0412292480469,
+            35.22023010253906,
+            534.2507934570312,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "you on a disk/CD/DVD/flash disk or on the disk space allocated to you. The ",
+          "bbox": [
+            101.76000213623047,
+            99.4079818725586,
+            519.5761108398438,
+            115.3799819946289
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "files are provided in the form of password-protected executable files. ",
+          "bbox": [
+            101.76000213623047,
+            113.20796966552734,
+            467.97601318359375,
+            129.17996215820312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Double click on the password-protected executable file. ",
+          "bbox": [
+            124.68000030517578,
+            237.52796936035156,
+            421.5359802246094,
+            253.49996948242188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "DelphiDataENGNov2015/JavaDataENGNov2015",
+          "bbox": [
+            101.76000213623047,
+            307.9439697265625,
+            371.2320251464844,
+            324.6719665527344
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Information Technology/P1 \n4 \nDBE/November 2015 \nNSC \nCopyright reserved  \n \n Please turn over \n \n \nSECTION A \n  \n \nQUESTION 1:  GENERAL PROGRAMMING SKILLS \n  \n \nThe Eagle Star Gym at the local shopping mall is used by the community to keep fit. \n \nThis gymnasium has recently piloted a special weight-loss programme for a group of \ntwenty people. A computer program is being designed to assist in the administration of \nthis special weight-loss programme. \n \n \n \nINSTRUCTIONS: \n  \n \nDelphi programmers \nJava programmers \n• \nThe project Question1 is provided in \nthe DelphiDataENGNov2015 folder.  \n• \nThe project Question1 is provided in \nthe JavaDataENGNov2015 folder.  \n \n \n• \nOpen the incomplete project file called \nQuestion1P.dpr in the Question1 \nfolder. \n• \nOpen the incomplete class called \nQuestion1.java in the folder  \nSource Packages (src), \nQuestion1Package. \n \n \n• \nAdd your examination number as a \ncomment in the first line of the main \nform unit called Question1U.pas. \n• \nAdd your examination number as a \ncomment in the first line of the class \ncalled Question1.java. \n \nDo the following: \n \n  \n• \nCompile and execute the program. The GUI displays five sections labelled \nQUESTION 1.1 to QUESTION 1.5. The program has no functionality currently.  \nAn example of the GUI is given on the next page. \n  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2015 ",
+          "bbox": [
+            437.0412292480469,
+            35.22023010253906,
+            534.2507934570312,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "This gymnasium has recently piloted a special weight-loss programme for a group of ",
+          "bbox": [
+            53.880001068115234,
+            169.8479766845703,
+            519.5759887695312,
+            185.81997680664062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "this special weight-loss programme. ",
+          "bbox": [
+            53.880001068115234,
+            197.4479522705078,
+            248.0159912109375,
+            213.41995239257812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Information Technology/P1 \n5 \nDBE/November 2015 \nNSC \nCopyright reserved  \n \n Please turn over \n \n \n \n \n• \nComplete the code for each section of QUESTION 1 as described in \nQUESTION 1.1 to QUESTION 1.5 below. \n  \n \n1.1 \nWhen a group member enrols for the weight-loss programme, his/her body \nmass index (BMI) is calculated using the following formula: \n \nBMI = weight\nheight2 \n \n \n \n \n \n \n \nA group member is classified as being overweight, of normal weight or \nunderweight based on his/her BMI according to the criteria in the table below. \n \n \n \n \n \n \n \n \nBMI \nWEIGHT DESCRIPTION \n< 18,5 \nUnderweight \n18,5 to 25 \nNormal weight  \n> 25   \nOverweight \n \n \n \n \n \n \n \n \nThe user is required to enter the weight and height of the group member in \nkilograms and metres respectively in the text boxes provided. \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2015 ",
+          "bbox": [
+            437.0412292480469,
+            35.22023010253906,
+            534.2507934570312,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "When a group member enrols for the weight-loss programme, his/her body ",
+          "bbox": [
+            102.23999786376953,
+            491.0879821777344,
+            519.8159790039062,
+            507.0599670410156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "BMI=",
+          "bbox": [
+            271.9200134277344,
+            543.0,
+            305.2439880371094,
+            555.0
+          ],
+          "font": "CambriaMath",
+          "size": 12.0
+        },
+        {
+          "text": "underweight based on his/her BMI according to the criteria in the table below. ",
+          "bbox": [
+            102.23999786376953,
+            589.9679565429688,
+            515.8560180664062,
+            605.9400024414062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Information Technology/P1 \n6 \nDBE/November 2015 \nNSC \nCopyright reserved  \n \n Please turn over \n \n \n \nWrite code to obtain the weight and height from the text boxes provided and \ncalculate the BMI of the group member. Use the output area to display the \nBMI and a message indicating whether the member is underweight, of normal \nweight or overweight according to the classification in the given table. Format \nvalues to FIVE decimal places.  \n \n \n \n \n \n \n \nExample of output if the weight is 38 kg and the height is 1,4 m: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nExample of output if the weight is 90 kg and the height is 1,6 m: \n \n \n \n \n \n \n \n \n \n(8) \n \n1.2 \nA member who has enrolled for the weight-loss programme wants to know \nhow many days it would take to reach his goal weight. The user is required to \nenter his goal weight in the text box provided. \n \n \n \n \n \nWrite code to do the following: \n \n \n \n \n \nObtain the goal weight from the text box and use the current weight of the \nmember obtained in QUESTION 1.1 to calculate and display the output, as \nshown in the example of output on the next page.  \n \nThe following applies: \n \n \n \n• \nAssume that the weight loss is 375 grams (0,375 kg) per day, starting on \nthe first day. \n \n• \nIf the goal weight is less than the current weight, display the day number \nand the weight of the member from the first day until he reaches his goal \nweight.  \n \n• \nDisplay the message 'Invalid value entered' if the goal weight is greater \nthan or equal to the member's current weight. \n \nRound off all weight values that are displayed to THREE decimal places. \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2015 ",
+          "bbox": [
+            437.0412292480469,
+            35.22023010253906,
+            534.2507934570312,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "calculate the BMI of the group member. Use the output area to display the ",
+          "bbox": [
+            102.23999786376953,
+            99.4079818725586,
+            519.8162231445312,
+            115.3799819946289
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "A member who has enrolled for the weight-loss programme wants to know ",
+          "bbox": [
+            102.23999786376953,
+            474.2879943847656,
+            519.8160400390625,
+            490.2599792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Information Technology/P1 \n7 \nDBE/November 2015 \nNSC \nCopyright reserved  \n \n Please turn over \n \n \nExample of output if the current weight is 90 kg and the goal weight is 85 kg: \n \n \n \n \n \n \n \n     \n \n \n \n \n \n \n \n \nExample of output if the current weight is 70 kg and the goal weight is 80 kg: \n \n \n \n \n \n \n \n \n(7) \n \n1.3 \nA membership code must be compiled for each person joining the weight-loss \nprogramme.  \n \nWrite code to do the following: \n \n• \nObtain the full name of the member from the text box provided.  \n• \nObtain the gender of the member from the radio buttons provided. \n• \nDetermine whether the check box for an allergy has been ticked. \n• \nThe membership code for the member consists of three parts that are \ncompiled as follows: \n \n \n \n \n \n \n \no \nPart 1 \n \nConvert the full name to upper case. \n \nRemove all vowels and spaces. \n \n \n \n \n \n \n \no \nPart 2 \n \nAdd the characters '-M-' or '-F-' to Part 1 of the membership code, \ndepending on whether the member is male or female. \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2015 ",
+          "bbox": [
+            437.0412292480469,
+            35.22023010253906,
+            534.2507934570312,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "A membership code must be compiled for each person joining the weight-loss ",
+          "bbox": [
+            102.23999786376953,
+            539.68798828125,
+            519.8159790039062,
+            555.6600341796875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Add the characters '-M-' or '-F-' to Part 1 of the membership code, ",
+          "bbox": [
+            167.27999877929688,
+            754.4879760742188,
+            519.8160400390625,
+            770.4600219726562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Information Technology/P1 \n8 \nDBE/November 2015 \nNSC \nCopyright reserved  \n \n Please turn over \n \n \n \n \n \n \no \nPart 3 \n \nAdd a check number to the membership code as a three-digit \nnumber. The check number is constructed as follows: \n \n \n \n \n• \nGenerate a random number in the range 1 to 9 (1 and 9 \nincluded). This will be the first digit. \n \n \n \n \n• \nAdd the value of 10 to the random number.  \n \n• \nDetermine the number of letters that the full name consists of \nwithout the vowels (first part of the member code). Add the \nvalue to the current value. The total value will be the last two \ndigits of the check number. \n \nExample:  In Part 1, the full name Peter Smith will become \n \nPTRSMTH (7 letters). \n \n \nIf the random number is 4, then the last two digits \n \nwill be 21 (4 + 10 + 7 = 21). \n \n \nThe check number will then be '421'. \n \n \nAdd the asterisk character (*) to the membership code if the \nmember has an allergy. \n \n \n \n \n \n \n \nExample of output for a female member named Margaret Hemingway, who \nhas an allergy: \n \n \n \n \n \n \n \n \n \n \n \n \n \nNOTE: Due to the random selection of membership codes, the membership \ncodes displayed in the screenshot above may differ from the \nmembership codes displayed by your program.  \n \n(14) \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2015 ",
+          "bbox": [
+            437.0412292480469,
+            35.22023010253906,
+            534.2507934570312,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Add a check number to the membership code as a three-digit ",
+          "bbox": [
+            167.27999877929688,
+            92.44795989990234,
+            519.8159790039062,
+            108.41996002197266
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "will be 21 (4 + 10 + 7 = 21). ",
+          "bbox": [
+            245.280029296875,
+            301.8479919433594,
+            394.41595458984375,
+            317.8199768066406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Add the asterisk character (*) to the membership code if the ",
+          "bbox": [
+            167.27999877929688,
+            338.68798828125,
+            519.8161010742188,
+            354.65997314453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Information Technology/P1 \n9 \nDBE/November 2015 \nNSC \nCopyright reserved  \n \n Please turn over \n \n \n1.4 \nAn array called arrMemberCodes containing 20 membership codes is \nprovided. \n \nThe first ten membership codes in the array are shown below. \n \nPRTHNMM-M-421 \nLYYHNBB-F-623* \nDFGQWJJK-M-220* \nNBVGTYY-F-926 \nNBGTRFSSD-F-322* \nNJKYTRRTG-M-928 \nJBHGTYGFTR-F-121 \nHGTYRJJ-F-522* \nKJHYTGFDDRWQ-M-830 \nNHYTRFDDD-M-221* \n \nTwo members from the group contained in the array must be randomly \nselected for Premium membership. Premium membership allows members \naccess to any Eagle Star Gym in South Africa.  \n \nWrite code to randomly select TWO membership codes. One of the selected \nmembers must be male and the other selected member must be female. \n \n \n \n \n \n \n \nDisplay the membership codes of the two randomly selected members in the \noutput area provided. \n \n \n \n \n \n \n \nExample of the contents of the output area: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nNOTE: Due to the random selection of membership codes, the membership \ncodes displayed in the screenshot above may differ from the \nmembership codes displayed by your program. \n \n(9) \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2015 ",
+          "bbox": [
+            437.0412292480469,
+            35.22023010253906,
+            534.2507934570312,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "PRTHNMM-M-421 ",
+          "bbox": [
+            137.63998413085938,
+            154.60792541503906,
+            240.3360137939453,
+            170.57992553710938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "LYYHNBB-F-623* ",
+          "bbox": [
+            137.6400146484375,
+            168.4079132080078,
+            236.9760284423828,
+            184.37991333007812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "DFGQWJJK-M-220* ",
+          "bbox": [
+            137.64002990722656,
+            182.20790100097656,
+            249.69606018066406,
+            198.17990112304688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "NBVGTYY-F-926 ",
+          "bbox": [
+            137.6400604248047,
+            196.0078887939453,
+            233.61607360839844,
+            211.97988891601562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "NBGTRFSSD-F-322* ",
+          "bbox": [
+            137.64007568359375,
+            209.80787658691406,
+            254.97610473632812,
+            225.77987670898438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "NJKYTRRTG-M-928 ",
+          "bbox": [
+            137.64010620117188,
+            223.6078643798828,
+            251.01611328125,
+            239.57986450195312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "JBHGTYGFTR-F-121 ",
+          "bbox": [
+            137.64010620117188,
+            237.40785217285156,
+            256.296142578125,
+            253.37985229492188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "HGTYRJJ-F-522* ",
+          "bbox": [
+            137.64013671875,
+            251.2078399658203,
+            235.05615234375,
+            267.1798400878906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "KJHYTGFDDRWQ-M-830 ",
+          "bbox": [
+            137.64015197753906,
+            265.0078430175781,
+            280.2961730957031,
+            280.9798278808594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "NHYTRFDDD-M-221* ",
+          "bbox": [
+            137.6401824951172,
+            278.6878356933594,
+            258.3362121582031,
+            294.6598205566406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "output area provided. ",
+          "bbox": [
+            102.23999786376953,
+            416.68798828125,
+            218.9759979248047,
+            432.65997314453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Example of the contents of the output area: ",
+          "bbox": [
+            102.23999786376953,
+            444.2879943847656,
+            335.135986328125,
+            460.2599792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Information Technology/P1 \n10 \nDBE/November 2015 \nNSC \nCopyright reserved  \n \n Please turn over \n \n \n1.5 \nThe organisers want the 20 membership codes in the arrMemberCodes \narray to be sorted in alphabetical order. They requested that all the members \nwith an allergy must be displayed at the top of the list. \n \n \n \n \n \n \n \nWrite code to sort the membership codes in the array in alphabetical order. \nFrom the sorted array, extract all members with an allergy and display these \nat the top of the list, followed by all the other members. \n \n \n \n \n \n \n \nExample of output of the first 13 membership codes after they have been \nsorted alphabetically: \n \n \n \n \n \n \n \n \n \n(12) \n \n• \nEnter your examination number as a comment in the first line of the program file. \n• \nSave your program. \n• \nA printout of the code may be required. \n \n \n \nTOTAL SECTION A:  50 \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2015 ",
+          "bbox": [
+            437.041259765625,
+            35.22023010253906,
+            534.2508544921875,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Information Technology/P1 \n11 \nDBE/November 2015 \nNSC \nCopyright reserved  \n \n Please turn over \n \n \nSECTION B \n  \n \nQUESTION 2:  OBJECT-ORIENTATED PROGRAMMING \n \n \n \nEagle Star Gym offers a variety of instructor courses to its members. A member can \nenrol for one instructor course at a time. Members who are enrolled for an instructor's \ncourse are referred to as students. \n \n \n \nINSTRUCTIONS: \n \nDelphi programmers \nJava programmers \n• \nThe project Question2 is provided in \nthe DelphiDataENGNov2015 folder, \nwhich contains: \n \no \nA main form unit called \nQuestion2U.pas \no \nAn incomplete unit file called \nStudentU.pas \no \nA text file called DataQ2.txt that \ncontains information on a member \nenrolled for an instructor course \n• \nThe project Question2 is provided in \nthe JavaDataENGNov2015 folder, \nwhich contains: \n \no \nA GUI class file called \nQuestion2.java \no \nAn incomplete object class file \ncalled Student.java \no \nA text file called DataQ2.txt that \ncontains information on a member \nenrolled for an instructor course \n \n \n• \nOpen the incomplete project file \ncalled Question2P.dpr and the class \ncalled StudentU.pas in the \nQuestion2 folder. \n• \nOpen the incomplete classes called \nQuestion2.java and Student.java in \nthe folder Source Packages (src), \nQuestion2Package. \n \n• \nAdd your examination number as a \ncomment in the first line of both files \nQuestion2U.pas and StudentU.pas. \n• \nAdd your examination number as a \ncomment in the first line of both \nclasses Question2.java and \nStudent.java. \n \nDo the following: \n \n• \nComplete the code for each section of QUESTION 2 as described in \nQUESTION 2.1 and QUESTION 2.2 below. \n \n2.1 \nA partially completed object class called TStudent/Student has been \nprovided.   \n \n \n \n \nComplete the code in the given student class called TStudent/Student, as \ndescribed in QUESTION 2.1.1 to QUESTION 2.1.6. \n  \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2015 ",
+          "bbox": [
+            437.041259765625,
+            35.22023010253906,
+            534.2508544921875,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION 2:  OBJECT-ORIENTATED PROGRAMMING ",
+          "bbox": [
+            53.880001068115234,
+            113.06396484375,
+            368.4960021972656,
+            129.79196166992188
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "TStudent/Student",
+          "bbox": [
+            351.9599914550781,
+            612.7439575195312,
+            451.9560546875,
+            629.4719848632812
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "TStudent/Student",
+          "bbox": [
+            395.1600036621094,
+            654.1439819335938,
+            495.0360412597656,
+            670.8720092773438
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Information Technology/P1 \n12 \nDBE/November 2015 \nNSC \nCopyright reserved  \n \n Please turn over \n \n \n \nThe table below contains descriptions of the attributes of a member enrolled \nas a student for an instructor course. \n \n \n \nNames of attributes \nDescription \nDelphi \nJava \nfName \nname  \nSurname and first name of the \nstudent \nfRegCode \nregCode \nUnique six-character registration \ncode assigned to each student \nenrolled for an instructor course \nfExpiryDate \nexpiryDate \nDate on which the registration for \nthe instructor course will expire, \nin the format YYYY/MM/DD \nfSessionsCompleted \nsessionsCompleted Number of training sessions that \nthe student has completed \n \n \n2.1.1 \nRemove the comment signs from the statements contained in the \nprivate method called determineExpDate. The method receives the \ndate on which the student registered for the instructor course as  \na parameter. The student has to complete the course in a period of \ntwo years from the date of registration. Therefore, registration for the \ncourse expires two years from the date of registration. Use the \nparameter value to determine and return the date on which the \nregistration expires. \n \n(4) \n \n \n2.1.2 \nWrite code for a constructor method to do the following: \n \n• \nReceive the name and the registration code of the student as \nwell as the date of registration as parameters. \n \n• \nAssign the relevant parameter values to the fName/name and \nfRegCode/regCode attributes. \n \n• \nUse the date of registration as an argument and call the private \nmethod determineExpDate to set the fExpiryDate/expiryDate \nattribute. \n \n• \nSet the fSessionsCompleted/sessionsCompleted attribute  \nto zero. \n \n(5) \n \n \n2.1.3 \nWrite a mutator method called setSessionsCompleted to receive a \nvalue as a parameter value and set the fSessionsCompleted/ \nsessionsCompleted attribute to the value. \n \n(2) \n \n \n2.1.4 \nWrite a method called increaseSessionsCompleted to increase the \nnumber of sessions completed by 1. \n \n(2) \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2015 ",
+          "bbox": [
+            437.041259765625,
+            35.22023010253906,
+            534.2508544921875,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Unique six-character registration ",
+          "bbox": [
+            342.7200012207031,
+            189.04798889160156,
+            518.8560180664062,
+            205.01998901367188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "in the format YYYY/MM/DD ",
+          "bbox": [
+            342.7200012207031,
+            258.5279846191406,
+            492.21600341796875,
+            274.4999694824219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "fName/name",
+          "bbox": [
+            420.1201477050781,
+            501.14398193359375,
+            491.5920104980469,
+            517.8720092773438
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "fRegCode/regCode",
+          "bbox": [
+            174.0,
+            514.9439697265625,
+            282.6720275878906,
+            531.6719970703125
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "fExpiryDate/expiryDate",
+          "bbox": [
+            385.0799865722656,
+            552.5039672851562,
+            516.31201171875,
+            569.2319946289062
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "fSessionsCompleted/sessionsCompleted",
+          "bbox": [
+            228.00001525878906,
+            590.1839599609375,
+            463.45220947265625,
+            606.9119873046875
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "fSessionsCompleted/ ",
+          "bbox": [
+            394.20001220703125,
+            645.3839721679688,
+            519.5760498046875,
+            662.1119995117188
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Information Technology/P1 \n13 \nDBE/November 2015 \nNSC \nCopyright reserved  \n \n Please turn over \n \n \n \n \n2.1.5 \nWrite a method called evaluateProgress that receives the total \nnumber of sessions that the instructor course consists of as a \nparameter and returns a string indicating the progress of a student.  \n \nThe string must be compiled as follows: \n \n• \nIf the percentage of sessions completed by a student is greater \nthan 75% of the total number of sessions, return a string \nformatted as follows: \n \n \n \n \n \n \n \n \n \n<Name of student> qualifies as an instructor \n  \n \n \n \n \n \n \n \nExample of the compiled string:  \n \n \n \n      Peter Drake qualifies as an instructor \n \n \n \n \n \n \n \n \n \n• \nIf the percentage of sessions completed by the student is less \nthan or equal to 75% of the total number of sessions, return a \nstring formatted as follows: \n \n \n \n \n \n \n \n \n \nPercentage completed:<percentage formatted to \ntwo decimal places>% \n \n \n \n \n \n \n \n \n \n Example of the compiled string: \n \n \n \n  Percentage completed: 67.24% \n \n(8) \n \n \n2.1.6 \nWrite a toString method to display the details of a student in the \nfollowing format: \n \n \n \n \n \n \n \n \n \n<name of student> [<registration code>] \nExpiry date: <expiry date> \nCompleted sessions: <number of sessions completed> \n \n \n \n \n \n \n \n \n \nExample of output: \n \n \n \n \n \n \n \n \n \n \n \n(4) \n \n2.2 \nThe text file DataQ2.txt contains an unknown number of lines of information \non students who attended the various instructor courses daily. Each line of \ninformation contains data for a single training session attended by a student in \nthe following format:   \n \n \n \n \n \n \n \n<registration code> trained on <date the student attended the training \nsession>#<session completed or not completed> \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2015 ",
+          "bbox": [
+            437.041259765625,
+            35.22023010253906,
+            534.2508544921875,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Information Technology/P1 \n14 \nDBE/November 2015 \nNSC \nCopyright reserved  \n \n Please turn over \n \n \n \nExample of the first six lines of data stored in the text file: \n \n \n \n \nPD1203 trained on 2013/12/07#Not completed \nCS3011 trained on 2015/10/19#Completed \nSM2102 trained on 2015/09/28#Not completed \nPD1203 trained on 2014/01/09#Completed \nSM2102 trained on 2015/10/03#Not completed \nCJ1506 trained on 2015/10/19#Completed \n \n \n \n \n \n \n \n \nThe data in the first two lines of text can be interpreted as follows: \n \n \n \n \nLine 1: PD1203 trained on 2013/12/07#Not completed \n \n \n \n \n \n \n \n• \nThe student with code PD1203 trained on 7 December 2013 and did not \ncomplete the session.  \n \n \n \n \n \n \n \nLine 2: CS3011 trained on 2015/10/19#Completed \n \n \n \n \n \n \n \n• \nThe student with code CS3011 trained on 19 October 2015 and \ncompleted the session.  \n \n \n \n Example of the GUI for QUESTION 2: \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2015 ",
+          "bbox": [
+            437.041259765625,
+            35.22023010253906,
+            534.2508544921875,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "PD1203 trained on 2013/12/07#Not completed ",
+          "bbox": [
+            101.76000213623047,
+            110.98795318603516,
+            411.3600158691406,
+            134.1599578857422
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "CS3011 trained on 2015/10/19#Completed ",
+          "bbox": [
+            101.76000213623047,
+            124.54801177978516,
+            382.5601501464844,
+            147.7200164794922
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "SM2102 trained on 2015/09/28#Not completed ",
+          "bbox": [
+            101.76000213623047,
+            138.22801208496094,
+            411.3601989746094,
+            161.40000915527344
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "PD1203 trained on 2014/01/09#Completed ",
+          "bbox": [
+            101.76000213623047,
+            151.7880096435547,
+            382.5601501464844,
+            174.9600067138672
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "SM2102 trained on 2015/10/03#Not completed ",
+          "bbox": [
+            101.76000213623047,
+            165.34800720214844,
+            411.3601989746094,
+            188.52000427246094
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "CJ1506 trained on 2015/10/19#Completed ",
+          "bbox": [
+            101.76000213623047,
+            179.0279998779297,
+            382.5601501464844,
+            202.1999969482422
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "PD1203 trained on 2013/12/07#Not completed",
+          "bbox": [
+            143.8800048828125,
+            250.30796813964844,
+            446.16021728515625,
+            273.4799499511719
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "CS3011 trained on 2015/10/19#Completed",
+          "bbox": [
+            143.8800048828125,
+            321.10797119140625,
+            417.3602294921875,
+            344.27996826171875
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Information Technology/P1 \n15 \nDBE/November 2015 \nNSC \nCopyright reserved  \n \n Please turn over \n \n \n \nDo the following to complete the code for the buttons in the main form unit \n(Delphi)/GUI class (Java) as described below. \n \n \n \n \n \n \n \n2.2.1 \nButton [Question 2.2.1] \n \n \n \n \n \n \n \n \n \nPeter Drake has registered for the 'Cardio and Muscle Building' \ninstructor course. A registration card that contains the following \ninformation was issued to him: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nWrite code to do the following: \n \n \n \n \n \n \n \n \n \n• \nUse the values provided in the relevant text boxes to instantiate \nthe object objStudent. \n \n \n \n \n \n \n \n \n \n• \nDisplay the details of the student using the toString method. \n \n \n \n \n \n \n \n \n \nExample of output for the student called Peter Drake: \n \n \n \n \n \n \n \n \n \n \n \n \n(3) \n \n \n \n \n \n \n2.2.2 \nButton [Question 2.2.2] \n \n \n \n \n \n \n \n \n \nWrite code to do the following: \n \n \n \n \n \n \n \n \n \n• \nCheck whether or not the DataQ2.txt text file exists. \n \n \n \n \n \n \n \n \n \n• \nIf the text file does NOT exist, display a suitable message and \nclose the program. \n \n \n \n \n \n \n \n \n \n• \nIf the text file exists, do the following: \n \n \n \n \n \n \n \n \n \no \nDisplay the name of the student. \n \n \n \n \n \no \nUse the registration code of the student object to search and \ncount the number of completed sessions of the student in \nthe text file. Display the date of each training session \ncompleted by the student. \n \n \n \n \n \nCourse:  Cardio and Muscle Building \n \nStudent:  Peter Drake \n \nRegistration code:  PD1203 \n \nRegistration date:   2013/11/12 \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2015 ",
+          "bbox": [
+            437.041259765625,
+            35.22023010253906,
+            534.2508544921875,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "(Delphi)/GUI class (Java) as described below. ",
+          "bbox": [
+            101.04000091552734,
+            99.4079818725586,
+            347.8559875488281,
+            115.3799819946289
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Registration date:   2013/11/12 ",
+          "bbox": [
+            229.3200225830078,
+            310.2478942871094,
+            399.09600830078125,
+            326.2198791503906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Information Technology/P1 \n16 \nDBE/November 2015 \nNSC \nCopyright reserved  \n \n Please turn over \n \n \n \n \no \nUse an appropriate method to set the attribute for the \nnumber of completed sessions to the latest number counted. \n \n \n \n \n \n \n \n \n \no \nEnable \nthe \nbuttons \nfor \nQUESTION \n2.2.3 \nand \nQUESTION 2.2.4. \n \n \n \n \n \n \n \n \n \nExample of output for Peter Drake: \n \n \n \n \n \n \n \n \n \n \nNOTE: The object can also be tested with the following student \ndata: \n \nName: Sannie Malan \nRegistration code: SM2102 \nRegistration date: 2013/05/12 \n \n \n \n \n \nExample of output for Sannie Malan: \n \n \n \n \n \n \n \n \n \n \n(16) \n \n \n2.2.3 \nButton [Question 2.2.3] \n \n \n \n \n \n \n \n \n \nThe student Peter Drake attended another training session. Enter \nthe date of the training session in the text box provided. Use the \ncheck box provided to indicate whether he completed the training \nsession or not. \n \nThe information of the new training session must be added to the \ntext file called DataQ2.txt in the same format as the lines of text \nalready saved in the text file. \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2015 ",
+          "bbox": [
+            437.041259765625,
+            35.22023010253906,
+            534.2508544921875,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Registration date: 2013/05/12 ",
+          "bbox": [
+            202.67999267578125,
+            428.0879821777344,
+            363.45599365234375,
+            444.0599670410156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Information Technology/P1 \n17 \nDBE/November 2015 \nNSC \nCopyright reserved  \n \n Please turn over \n \n \n \n \nThe format of each line in the text file is as follows: \n \n \n \n \n \n<Registration code> trained on <date when the \nstudent attended the training session>#<session \ncompleted or not completed> \n \n \n \n \n \n \n \n \n \nWrite code to do the following: \n \n \n \n \n \n \n \n \n \n• \nCompile a string to be written to the text file according to the \nrequired format. Add the string to the DataQ2.txt text file. \n \n \n \n \n \n \n \n \n \n• \nDisplay a message indicating that the information has been \nadded to the text file.  \n \n \n \n \n \n \n \n \n \n• \nUpdate the number of training sessions completed by the \nstudent if the session was completed. \n \n \n \n \n \n \n \n \n \n• \nUse the toString method to display the updated information of \nthe student. \n \n(10) \n \n \n2.2.4 \nButton [Question 2.2.4] \n \n \n \n \n \n \n \n \n \nA student qualifies as an instructor if he/she has completed more \nthan 75% of the total number of training sessions. The user is \nrequired to enter the total number of training sessions for the \ninstructor \ncourse \nin \nthe \ntext \nbox \nprovided. \nUse \nthe \nevaluateProgress method to determine the student's progress and \ndisplay the message returned by the method. \n \nDisplay the progress of the student in the 'Progress' label provided, \nas shown in the examples of output below. \n \n \n \n \n \n \n \n \n \nExample of 'Progress' label if the student has met the criteria and \ncompleted more than 75% of the total number of training sessions:  \n \n \n \n \n \n \n \n \n \n \n \nExample of 'Progress' label if the student only completed six out of a \ntotal of 20 training sessions:  \n \n \n(3) \n \n \n \n \n \n• \nEnter your examination number as a comment in the first line of both files \ncontaining your code. \n• \nSave all the files. \n• \nA printout of the code for both files may be required. \n \n \nTOTAL SECTION B:  \n57 \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2015 ",
+          "bbox": [
+            437.041259765625,
+            35.22023010253906,
+            534.2508544921875,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "A student qualifies as an instructor if he/she has completed more ",
+          "bbox": [
+            151.44000244140625,
+            378.6479797363281,
+            520.5360107421875,
+            394.6199645996094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "Information Technology/P1 \n18 \nDBE/November 2015 \nNSC \nCopyright reserved  \n \n Please turn over \n \n \nSECTION C \n  \n \nQUESTION 3:  PROBLEM-SOLVING PROGRAMMING \n \n \n \nEagle Star Gym is hosting a health and fitness seminar over a period of four days. Six \nworkshops on different topics will be conducted daily.  \n \nThe topics for the six workshops are Aerobics, Bodybuilding, Cardio, Dancing, Energy \nSupplements and First Aid.   \n \nA maximum of 20 members can book for any workshop on any given day. \n \nINSTRUCTIONS: \n \nDelphi programmers \nJava programmers \n• \nThe project Question3 is provided in \nthe DelphiDataENGNov2015 folder. \n \n• \nThe project Question3 is provided in \nthe JavaDataENGNov2015 folder. \n• \nOpen the incomplete project file called \nQuestion3P.dpr in the Question3 \nfolder. The main form unit is called \nQuestion3U.pas. \n \n• \nOpen the incomplete class called \nQuestion3.java in the folder Source \nPackages (src), Question3Package. \n• \nAdd your examination number as a \ncomment in the first line of the main \nform unit called Question3U.pas. \n• \nAdd your examination number as a \ncomment in the first line of the class \ncalled Question3.java. \n \nYou are required to design a program that must be able to do the following: \n \n \n \n \n \n• \nDisplay the bookings in neatly formatted rows and columns. \n \n \n \n \n \n• \nAllow the user to book for a workshop. \n \n \n \n \n \n• \nDetermine the number of cases of bottled water required. (Members who attend \nworkshops each receive a bottle of water per day.) \n \n \n \n \n \n• \nCancel a workshop and the bookings made for the workshop. \n \n \n \nRead the following sections before attempting the solution: \n \n \n \n \n \n• \nGUI and data supplied \n \n \n \n \n \n• \nProgram requirements \n \n \n \n \n \n• \nMark allocation \n \n \n \nNOTE: \n \n \n \n \n \n• \nYou may NOT modify data supplied manually. Code must be added to manipulate \nthe data supplied according to the requirements.  \n \n \n \n \n \n• \nThe use of good programming techniques and modular design must be applied in \nthe design and coding of your solution.  \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2015 ",
+          "bbox": [
+            437.041259765625,
+            35.22023010253906,
+            534.2508544921875,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION 3:  PROBLEM-SOLVING PROGRAMMING ",
+          "bbox": [
+            53.880001068115234,
+            102.62396240234375,
+            356.0159912109375,
+            119.35196685791016
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "text": "Information Technology/P1 \n19 \nDBE/November 2015 \nNSC \nCopyright reserved  \n \n Please turn over \n \n \nGUI AND DATA SUPPLIED \n \n \n \nGUI \n \n \n \nThe GUI contains components for user input only. Use the program requirements on \nthe next page to decide on suitable additional components required. Add these \ncomponents to the section on the GUI labelled Additional components. Add output \ncomponents to the section on the GUI labelled Output area.  \n \nExample of the GUI provided: \n \n \n \n \n \n \n \n \nDATA \n \n \n \n \n \nThe workshop topics are stored in a one-dimensional array called arrWorkshops.  \n \n \n \n \n \nThe number of bookings made for the various workshops is stored in a  \ntwo-dimensional array called arrBookings. The table below is a representation of the \nnumber of members who have booked for the various workshops already: \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2015 ",
+          "bbox": [
+            437.041259765625,
+            35.22023010253906,
+            534.2508544921875,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Output area",
+          "bbox": [
+            303.4801025390625,
+            182.06396484375,
+            370.8721923828125,
+            198.79196166992188
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "The workshop topics are stored in a one-dimensional array called ",
+          "bbox": [
+            53.880001068115234,
+            506.6880187988281,
+            404.256103515625,
+            522.6600341796875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "two-dimensional array called ",
+          "bbox": [
+            53.880001068115234,
+            548.0879516601562,
+            211.17601013183594,
+            564.0599975585938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "text": "Information Technology/P1 \n20 \nDBE/November 2015 \nNSC \nCopyright reserved  \n \n Please turn over \n \n \nPROGRAM REQUIREMENTS \n \n \n \nDisplay bookings: \n \n \n \n \n \n• \nThe program must provide a suitable method to display the contents of the arrays \narrWorkshops and arrBookings neatly in rows and columns. \n \n• \nProvide suitable headings and display the data neatly in rows and columns. \n \n \n \n \n \nExample of output that the method must provide to display the workshop topics \nand the number of bookings for each day: \n \n \n \n \n \n \n \n \n \n \nBook a workshop: \n \n \n \n \n \n• \nA workshop can accommodate a maximum of 20 bookings. \n \n \n \n \n \n• \nThe user has to select a workshop and a day for attending the workshop in order to \nmake a booking.  \n \n \n \n \n \n• \nIf the workshop is not fully booked, update the booking for the selected workshop. \nDisplay a suitable message indicating that the booking was made and display the \nupdated booking. \n \n \n \n \n \n• \nIf the selected workshop is fully booked, display a suitable message to inform the \nuser that the selected workshop is fully booked. \n \n \n \n \n \nExample of output if a member selects to book for the Aerobics workshop on \nDay 2: \n \n \n \n \n \n \n \n \n \n \n \n \nNOTE: The number of bookings for Aerobics on Day 2 increased from 14 to 15. \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2015 ",
+          "bbox": [
+            437.041259765625,
+            35.22023010253906,
+            534.2508544921875,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "text": "Information Technology/P1 \n21 \nDBE/November 2015 \nNSC \nCopyright reserved  \n \n Please turn over \n \n \n \n \nExample of output if a member selects to book for the Cardio workshop on Day 4, \nwhich is fully booked already: \n \n \n \n \n \n \n \n \n \n \nDetermine the number of cases of bottled water to be ordered: \n \n \n \n \n \n• \nAll members attending the workshops receive a free bottle of water every day. \nCalculate the number of bottles of water required for each day of the four-day \nperiod. Display the day numbers and the total number of bottles of water required \neach day.  \n \n \n \n \n \n• \nThe management also wants to know how many full cases of bottled water in total \nmust be purchased for the four-day period. Each full case contains 24 bottles  \nof water. \n \n \n \n \n \nExample of output of the number of bottles of water and the full cases of bottled \nwater needed, using the original data supplied: \n \n \n \n \n \n \n \n \n \n \n \nCancel a workshop: \n \n \n \n \n \n• \nManagement would sometimes need to cancel a workshop due to too few \nbookings or the instructor not being available. The user must select a workshop to \nbe cancelled. The selected workshop must be removed from the respective arrays \nand from the combo box.  \n \n \n \n \n \n• \nAll the bookings for the selected workshop for the four days must be removed so \nthat all output and calculated values exclude the cancelled workshop. \n \n \n \n \n \nExample of output if the Cardio workshop was removed (for original data supplied):  \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2015 ",
+          "bbox": [
+            437.041259765625,
+            35.22023010253906,
+            534.2508544921875,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Calculate the number of bottles of water required for each day of the four-day ",
+          "bbox": [
+            75.24005126953125,
+            200.0879669189453,
+            519.8160400390625,
+            216.05996704101562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "must be purchased for the four-day period. Each full case contains 24 bottles        ",
+          "bbox": [
+            75.239990234375,
+            265.2479553222656,
+            543.2160034179688,
+            281.2200012207031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "text": "Information Technology/P1 \n22 \nDBE/November 2015 \nNSC \nCopyright reserved  \n \n \n \n \nExample of output of the number of bottles of water needed if the Cardio  \nworkshop was removed (for original data supplied): \n \n \n \n \n \n \n \n \nMARK ALLOCATION \n \n \n \n \n \nREQUIREMENTS \nMAXIMUM MARKS \n \n \nUse appropriate processing and output components. \nRename components using suitable descriptive names. \n2 \n \n \nApply good programming techniques and modular design. \n2 \n \n \nDisplay content of arrays with headings. \n8 \n \n \nBook for a workshop. \n11 \n \n \nCalculate and display the number of bottles of water and \ncases of bottled water required. \n10 \n \n \nCancel a workshop and remove relevant data. \n10 \n \n \n \n• \nEnter your examination number as a comment in the first line of the program file.   \n• \nSave your program. \n• \nA printout of the code may be required. \n \n \n \n  \n \n \nTOTAL SECTION C: \nGRAND TOTAL: \n \n43 \n150 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2015 ",
+          "bbox": [
+            437.041259765625,
+            35.22023010253906,
+            534.2508544921875,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

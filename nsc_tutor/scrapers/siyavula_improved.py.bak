@@ -1,0 +1,461 @@
+"""
+Improved Siyavula Scraper
+
+This version includes better error handling, proper waits, and more robust selectors.
+"""
+
+import os
+import re
+import time
+import json
+import random
+import logging
+from pathlib import Path
+from typing import Dict, List, Optional, Set, Tuple
+from urllib.parse import urljoin, urlparse
+
+from selenium import webdriver
+from selenium.webdriver.common.by import By
+from selenium.webdriver.support.ui import WebDriverWait
+from selenium.webdriver.support import expected_conditions as EC
+from selenium.common.exceptions import (
+    TimeoutException, NoSuchElementException, WebDriverException
+)
+from bs4 import BeautifulSoup
+
+# Set up logging
+logging.basicConfig(
+    level=logging.INFO,
+    format='%(asctime)s - %(name)s - %(levelname)s - %(message)s'
+)
+logger = logging.getLogger(__name__)
+
+class SiyavulaScraper:
+    """Improved Siyavula content scraper with better error handling and robustness."""
+    
+    BASE_URL = "https://www.siyavula.com"
+    
+    def __init__(self, output_dir: str = "training/siyavula", headless: bool = True):
+        """Initialize the scraper with output directory and headless mode."""
+        self.output_dir = Path(output_dir)
+        self.headless = headless
+        self.driver = self._init_driver()
+        self.visited_urls: Set[str] = set()
+        
+    def _init_driver(self):
+        """Initialize and configure the Selenium WebDriver."""
+        from selenium.webdriver.chrome.service import Service
+        from selenium.webdriver.chrome.options import Options
+        from webdriver_manager.chrome import ChromeDriverManager
+        
+        chrome_options = Options()
+        if self.headless:
+            chrome_options.add_argument("--headless=new")
+        
+        # Add browser-like headers and settings
+        chrome_options.add_argument("--no-sandbox")
+        chrome_options.add_argument("--disable-dev-shm-usage")
+        chrome_options.add_argument("--window-size=1920,1080")
+        chrome_options.add_argument("--disable-blink-features=AutomationControlled")
+        chrome_options.add_experimental_option("excludeSwitches", ["enable-automation"])
+        chrome_options.add_experimental_option('useAutomationExtension', False)
+        
+        # Set a realistic user agent
+        user_agent = (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) "
+            "Chrome/120.0.0.0 Safari/537.36"
+        )
+        chrome_options.add_argument(f"user-agent={user_agent}")
+        
+        try:
+            service = Service(ChromeDriverManager().install())
+            driver = webdriver.Chrome(service=service, options=chrome_options)
+            driver.set_page_load_timeout(30)
+            
+            # Set additional browser-like headers
+            driver.execute_cdp_cmd(
+                'Network.setUserAgentOverride',
+                {"userAgent": user_agent}
+            )
+            
+            return driver
+        except Exception as e:
+            logger.error(f"Failed to initialize WebDriver: {e}")
+            raise
+    
+    def _wait_for_element(self, by: By, selector: str, timeout: int = 15):
+        """Wait for an element to be present on the page."""
+        try:
+            return WebDriverWait(self.driver, timeout).until(
+                EC.presence_of_element_located((by, selector))
+            )
+        except TimeoutException:
+            logger.warning(f"Timed out waiting for element: {selector}")
+            return None
+    
+    def _accept_cookies_if_present(self):
+        """Accept cookies if a consent banner is present."""
+        try:
+            # Try different selectors for cookie consent buttons
+            selectors = [
+                "button[aria-label*='Accept']",
+                "button.cookie-accept",
+                ".cc-approve",
+                "button:contains('Accept')",
+                "button:contains('I Agree')",
+                "#accept-cookies"
+            ]
+            
+            for selector in selectors:
+                try:
+                    btn = WebDriverWait(self.driver, 5).until(
+                        EC.element_to_be_clickable((By.CSS_SELECTOR, selector))
+                    )
+                    if btn.is_displayed():
+                        btn.click()
+                        logger.info("Accepted cookie consent")
+                        time.sleep(1)  # Wait for any animations
+                        return True
+                except:
+                    continue
+        except Exception as e:
+            logger.debug(f"No cookie banner found or error accepting: {e}")
+        
+        return False
+    
+    def _get_with_retry(self, url: str, max_retries: int = 3) -> bool:
+        """Load a URL with retries and handle common issues."""
+        for attempt in range(max_retries):
+            try:
+                self.driver.get(url)
+                
+                # Check for error pages or redirects
+                if "404" in self.driver.title.lower() or "not found" in self.driver.page_source.lower():
+                    logger.warning(f"Page not found (404): {url}")
+                    return False
+                    
+                # Check for rate limiting or access denied
+                if any(term in self.driver.page_source.lower() for term in ["access denied", "rate limit", "403"]):
+                    wait_time = (2 ** attempt) + random.uniform(0, 1)
+                    logger.warning(f"Rate limited or access denied. Waiting {wait_time:.1f}s before retry...")
+                    time.sleep(wait_time)
+                    continue
+                
+                # Accept cookies on first visit to a domain
+                if attempt == 0:
+                    self._accept_cookies_if_present()
+                
+                return True
+                
+            except WebDriverException as e:
+                wait_time = (2 ** attempt) + random.uniform(0, 1)
+                logger.warning(f"Attempt {attempt + 1} failed for {url}: {str(e)[:100]}... Waiting {wait_time:.1f}s")
+                if attempt == max_retries - 1:
+                    logger.error(f"Failed to load {url} after {max_retries} attempts")
+                    return False
+                time.sleep(wait_time)
+        
+        return False
+    
+    def scrape_subject(self, subject: str, grades: List[int] = None):
+        """Scrape content for a specific subject and grades."""
+        if grades is None:
+            grades = [10, 11, 12]
+            
+        logger.info(f"Starting to scrape {subject} for grades {grades}")
+        
+        for grade in grades:
+            grade_str = f"grade-{grade}"
+            logger.info(f"Scraping {subject} - {grade_str}")
+            
+            # Create output directory
+            output_dir = self.output_dir / subject / grade_str
+            output_dir.mkdir(parents=True, exist_ok=True)
+            
+            # Scrape the main content page for this grade
+            self._scrape_grade_content(subject, grade_str, output_dir)
+    
+    def _scrape_grade_content(self, subject: str, grade: str, output_dir: Path):
+        """Scrape content for a specific subject and grade."""
+        # Build the URL for the grade page
+        url = f"{self.BASE_URL}/read/za/{subject}/{grade}"
+        
+        if url in self.visited_urls:
+            logger.info(f"Already visited: {url}")
+            return
+            
+        logger.info(f"Scraping content from: {url}")
+        
+        # Load the page with retries
+        if not self._get_with_retry(url):
+            logger.error(f"Failed to load grade page: {url}")
+            return
+        
+        # Wait for the page to load completely
+        try:
+            WebDriverWait(self.driver, 20).until(
+                EC.any_of(
+                    EC.presence_of_element_located((By.CSS_SELECTOR, "nav.toc, .toc, .book-toc")),
+                    EC.presence_of_element_located((By.CSS_SELECTOR, "main, .content, article, .card, .chapter"))
+                )
+            )
+        except TimeoutException:
+            logger.warning(f"Timed out waiting for content at {url}")
+        
+        # Get the page source and parse it
+        page_source = self.driver.page_source
+        soup = BeautifulSoup(page_source, 'html.parser')
+        
+        # Try different selectors to find chapter links
+        chapter_links = []
+        
+        # 1. Try standard TOC selectors
+        toc_selectors = [
+            "nav.toc a", 
+            ".toc a", 
+            ".book-toc a", 
+            "nav[role='navigation'] a[href*='-00']", 
+            "a.toc__link"
+        ]
+        
+        for selector in toc_selectors:
+            chapter_links = soup.select(selector)
+            if chapter_links:
+                logger.info(f"Found {len(chapter_links)} chapters with selector: {selector}")
+                break
+        
+        # 2. Try card-based layout
+        if not chapter_links:
+            card_selectors = [
+                "a.card", 
+                "a.chapter-card", 
+                f"a[href*='{subject}/{grade}']",
+                ".grid a",
+                ".chapter-list a"
+            ]
+            
+            for selector in card_selectors:
+                chapter_links = soup.select(selector)
+                if chapter_links:
+                    logger.info(f"Found {len(chapter_links)} chapters with card selector: {selector}")
+                    break
+        
+        # 3. Last resort: find any links that might be chapters
+        if not chapter_links:
+            logger.warning("No chapters found with standard selectors, trying broader search...")
+            all_links = soup.find_all('a', href=True)
+            chapter_links = [
+                a for a in all_links 
+                if f"{subject}/{grade}" in a['href'] and 
+                   any(term in a.get_text().lower() for term in ['chapter', 'unit', 'section', 'topic'])
+            ]
+        
+        if not chapter_links:
+            logger.warning(f"No chapters found at {url}")
+            # Save the page source for debugging
+            debug_dir = output_dir / "_debug"
+            debug_dir.mkdir(exist_ok=True)
+            with open(debug_dir / "page_source.html", "w", encoding="utf-8") as f:
+                f.write(page_source)
+            self.driver.save_screenshot(str(debug_dir / "screenshot.png"))
+            return
+        
+        # Process each chapter
+        for i, link in enumerate(chapter_links, 1):
+            chapter_url = urljoin(url, link.get('href'))
+            chapter_title = link.get_text(strip=True) or f"Chapter {i}"
+            
+            # Skip if we've already visited this URL
+            if chapter_url in self.visited_urls:
+                continue
+                
+            self.visited_urls.add(chapter_url)
+            
+            logger.info(f"Processing chapter {i}/{len(chapter_links)}: {chapter_title}")
+            self._scrape_chapter(chapter_url, output_dir, chapter_title)
+            
+            # Be nice to the server
+            time.sleep(random.uniform(0.8, 1.6))
+    
+    def _scrape_chapter(self, url: str, output_dir: Path, chapter_title: str):
+        """Scrape a single chapter page and its sections."""
+        if not self._get_with_retry(url):
+            logger.error(f"Failed to load chapter: {url}")
+            return
+        
+        # Wait for the main content to load
+        try:
+            WebDriverWait(self.driver, 20).until(
+                EC.presence_of_element_located((By.CSS_SELECTOR, "article, main, .chapter, .content, .prose"))
+            )
+            
+            # Wait a bit more for dynamic content to load
+            time.sleep(2)
+            
+        except TimeoutException:
+            logger.warning(f"Timed out waiting for chapter content at {url}")
+        
+        # Get the page source and parse it
+        page_source = self.driver.page_source
+        soup = BeautifulSoup(page_source, 'html.parser')
+        
+        # Extract the main content
+        content_selectors = [
+            'article', 
+            'main .content', 
+            '.chapter', 
+            '.prose',
+            'div[role="main"]',
+            'div.container',
+            'div.row',
+            'div.col-md-8, div.col-lg-9'
+        ]
+        
+        content = None
+        for selector in content_selectors:
+            content = soup.select_one(selector)
+            if content:
+                break
+        
+        # If no content found, try to get the whole body
+        if not content:
+            content = soup.body or soup.html or soup
+        
+        # Clean up the content
+        for element in content.select('script, style, nav, footer, header, .nav, .footer, .header, .sidebar'):
+            element.decompose()
+        
+        # Extract text with some structure
+        text_parts = []
+        
+        # Add the title
+        title = soup.title.string if soup.title else chapter_title
+        text_parts.append(f"# {title}\n")
+        
+        # Add main content
+        for elem in content.find_all(['h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'p', 'li']):
+            if elem.name.startswith('h'):
+                level = int(elem.name[1])
+                text_parts.append(f"\n{'#' * level} {elem.get_text(strip=True)}\n")
+            elif elem.name == 'li':
+                text_parts.append(f"- {elem.get_text(strip=True)}")
+            else:
+                text_parts.append(f"{elem.get_text(strip=True)}\n")
+        
+        # Combine all text parts
+        text_content = '\n'.join(text_parts).strip()
+        
+        if not text_content:
+            logger.warning(f"No content found at {url}")
+            return
+        
+        # Create section data
+        section_data = {
+            'title': title,
+            'content': text_content,
+            'url': url,
+            'source': 'siyavula',
+            'scraped_at': time.strftime("%Y-%m-%d %H:%M:%S")
+        }
+        
+        # Save the section
+        safe_title = re.sub(r'[^\w\s-]', '', title).strip().lower()
+        safe_title = re.sub(r'[-\s]+', '-', safe_title)[:50]
+        
+        # Ensure the filename is unique
+        section_file = output_dir / f"{safe_title}.json"
+        counter = 1
+        while section_file.exists():
+            section_file = output_dir / f"{safe_title}-{counter}.json"
+            counter += 1
+        
+        # Save as JSON
+        with open(section_file, 'w', encoding='utf-8') as f:
+            json.dump(section_data, f, indent=2, ensure_ascii=False)
+        
+        logger.info(f"Saved chapter: {title}")
+        
+        # Look for subsections (e.g., 1.1, 1.2, etc.)
+        self._scrape_subsections(url, soup, output_dir, title)
+    
+    def _scrape_subsections(self, base_url: str, soup: BeautifulSoup, output_dir: Path, parent_title: str):
+        """Scrape subsections of a chapter."""
+        # Look for section links (e.g., -01, -02, etc. in the URL)
+        section_links = []
+        
+        # Try different patterns for section links
+        patterns = [
+            lambda a: any(f"-{i:02d}" in a.get('href', '') for i in range(1, 20)),
+            lambda a: any(f"-{i}" in a.get('href', '') for i in range(1, 20)),
+            lambda a: any(term in a.get_text().lower() for term in ['section', 'part', 'unit']),
+            lambda a: a.get('href', '').endswith(('.html', '.php', '/'))
+        ]
+        
+        # Find all links that might be subsections
+        all_links = soup.find_all('a', href=True)
+        
+        for pattern in patterns:
+            section_links = [a for a in all_links if pattern(a)]
+            if section_links:
+                break
+        
+        if not section_links:
+            return
+        
+        logger.info(f"Found {len(section_links)} subsections in {parent_title}")
+        
+        # Process each subsection
+        for link in section_links:
+            section_url = urljoin(base_url, link.get('href'))
+            section_title = link.get_text(strip=True) or "Untitled Section"
+            
+            # Skip if we've already visited this URL
+            if section_url in self.visited_urls:
+                continue
+                
+            self.visited_urls.add(section_url)
+            
+            # Process the subsection
+            logger.info(f"  Scraping subsection: {section_title}")
+            self._scrape_chapter(section_url, output_dir, f"{parent_title} - {section_title}")
+            
+            # Be nice to the server
+            time.sleep(random.uniform(0.5, 1.5))
+    
+    def close(self):
+        """Close the WebDriver."""
+        if hasattr(self, 'driver'):
+            self.driver.quit()
+    
+    def __enter__(self):
+        return self
+    
+    def __exit__(self, exc_type, exc_val, exc_tb):
+        self.close()
+
+
+def main():
+    """Main function to run the scraper."""
+    import argparse
+    
+    parser = argparse.ArgumentParser(description='Scrape Siyavula educational content with improved reliability.')
+    parser.add_argument('--subject', type=str, default='mathematics',
+                       help='Subject to scrape (default: mathematics)')
+    parser.add_argument('--grades', type=int, nargs='+', default=[10, 11, 12],
+                       help='Grades to scrape (default: 10 11 12)')
+    parser.add_argument('--output', type=str, default='training/siyavula',
+                       help='Output directory (default: training/siyavula)')
+    parser.add_argument('--headless', action='store_true', default=True,
+                       help='Run browser in headless mode (default: True)')
+    
+    args = parser.parse_args()
+    
+    with SiyavulaScraper(output_dir=args.output, headless=args.headless) as scraper:
+        scraper.scrape_subject(args.subject, args.grades)
+    
+    logger.info("Scraping completed successfully!")
+
+
+if __name__ == "__main__":
+    main()

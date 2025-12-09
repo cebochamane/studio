@@ -1,0 +1,1621 @@
+{
+  "file": "information-technology\\grade-12\\2022\\2022_Feb-March_P2_MEMO_Eng.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Copyright reserved \n \nPlease turn over \n \n \n \nMARKS:  180 \n \n \n \n \n \n \n \nThis memorandum consists of 19 pages. \n \n \nINFORMATION TECHNOLOGY P2 \n \nFEBRUARY/MARCH 2014  \n \nMEMORANDUM \nNATIONAL \nSENIOR CERTIFICATE \nGRADE 12 \n",
+      "math_regions": [
+        {
+          "text": "FEBRUARY/MARCH 2014  ",
+          "bbox": [
+            208.08131408691406,
+            445.9093933105469,
+            384.6764221191406,
+            465.4811706542969
+          ],
+          "font": "Arial-BoldMT",
+          "size": 14.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Information Technology/P2 \n2 \n DBE/Feb.–Mar. 2014 \n \nNSC – Memorandum \n \n \nCopyright reserved \n \nPlease turn over \nSECTION A:  MULTIPLE-CHOICE QUESTIONS  \n  \n \nQUESTION 1  \n  \n \n1.1 \nC  \n (1) \n \n1.2 \nA  \n (1) \n \n1.3 \nD  \n (1) \n \n1.4 \nC  \n (1) \n \n1.5 \nB  \n (1) \n \n1.6 \nC  \n (1) \n \n1.7 \nD  \n (1) \n \n1.8 \nD  \n (1) \n \n1.9 \nC  \n (1) \n \n1.10 \nD  \n (1) \n \nTOTAL SECTION A:  10 \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            176.28887939453125,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            432.1214599609375,
+            35.22023010253906,
+            531.6019287109375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "SECTION A:  MULTIPLE-CHOICE QUESTIONS",
+          "bbox": [
+            54.0,
+            80.78399658203125,
+            314.72406005859375,
+            97.51200103759766
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Information Technology/P2 \n3 \n DBE/Feb.–Mar. 2014 \n \nNSC – Memorandum \n \n \nCopyright reserved \n \nPlease turn over \n \nSECTION B:  HARDWARE AND SOFTWARE  \n  \n \nQUESTION 2 \n  \n \n2.1 \n2.1.1 \nA register acts as temporary storage to keep data and \ninstructions to be executed by the CPU. \n \n(2) \n \n \n2.1.2 \nAny TWO reasons why instructions in cache are processed faster  \nthan instruction in memory : \n• Cache is higher quality/faster type of memory/cache is static \nRAM compared to dynamic RAM \n• Cache is positioned on the CPU/Cache closer to CPU and \nthus fetches instructions faster \n• Data in RAM needs to be transferred via busses to the CPU \nbefore it can be processed/Fetching of instructions from \ncache is not restricted by slow speed of the motherboard \n \nAlso accept any other correct reason \n \n(2) \n \n \n2.1.3 \nDecode stage: \n• The instruction code is separated from the address of the \nmemory, i.e. where the data that is required has to be \nfetched/stored  \nOR \n• The instruction is broken up into two parts – the instruction \ncode and the address \n \nAlso accept any similar explanation \n \n(2) \n \n \n2.1.4 \nAny ONE of : \n• System bus \n• Internal bus \n• FSB (front-side-bus) \n \n(1) \n \n \n2.1.5 \n(a) \nTo plug in 3D graphics cards  \n (1) \n \n \n \n(b) \nNorth bridge  \n (1) \n \n \n \n(c) \n(i) \nThe hardware is physically part of the motherboard  \n (1) \n \n \n  \n(ii) \nThe computer has to be switched off and opened up to \nbe able to plug in devices. \n \nAlso accept any other correct explanation. \n \n(1) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            176.28887939453125,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            432.1214599609375,
+            35.22023010253906,
+            531.6019287109375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " Cache is higher quality/faster type of memory/cache is static ",
+          "bbox": [
+            182.16000366210938,
+            207.16798400878906,
+            519.6962890625,
+            223.13998413085938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Cache is positioned on the CPU/Cache closer to CPU and ",
+          "bbox": [
+            182.16000366210938,
+            235.6079864501953,
+            519.6959838867188,
+            251.57998657226562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "before it can be processed/Fetching of instructions from ",
+          "bbox": [
+            194.63999938964844,
+            277.7279968261719,
+            519.6961669921875,
+            293.6999816894531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "fetched/stored",
+          "bbox": [
+            194.63999938964844,
+            388.9679870605469,
+            270.7919921875,
+            404.9399719238281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Also accept any similar explanation ",
+          "bbox": [
+            158.63999938964844,
+            458.6639709472656,
+            349.4159851074219,
+            474.53997802734375
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": " FSB (front-side-bus) ",
+          "bbox": [
+            182.16000366210938,
+            530.2079467773438,
+            305.97601318359375,
+            546.1799926757812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Information Technology/P2 \n4 \n DBE/Feb.–Mar. 2014 \n \nNSC – Memorandum \n \n \nCopyright reserved \n \nPlease turn over \n \n2.1.6 \n(a) \nAny TWO differences between RAM and ROM : \n• ROM has smaller capacity than RAM \n• ROM takes physically less space than RAM \n• ROM slower than RAM/slower type of memory \n• ROM content stable even if computer is switched off – \nRAM loses its content (volatile) \n• ROM read only – RAM read and write access possible  \n• ROM is mounted on motherboard – RAM is mounted \non modules slotted into the motherboard \n \n(2) \n \n \n \n(b) \nPurpose of ROM (Any ONE of ): \n• ROM contains instructions to be executed when the \ncomputer is switched on \n• The software controlling non-computerised devices \nsuch as microwave ovens, etc. is stored in ROM-chips \n \nAlso accept any correct alternative explanation \n \n(1) \n \n2.2 \n2.2.1 \nSATA  \n (1) \n \n \n2.2.2 \n• Latency is the time during which the read/write head of the \nhard drive is idle while the platter spins to the correct \nsector. \n• Seek time is the time taken by the read/write head to find \nthe correct track  \n \n(2) \n \n \n2.2.3 \nDisk caching is when part of the RAM is used to store parts of the \napplication that must be saved on the hard drive so that faster \naccess to the software is possible.  \n \n(2) \n \n \n2.2.4 \n(a) \nThrashing:  \n• Occurs when the operating system spends so much \ntime exchanging pages between the RAM and hard \ndrive (virtual memory) that it seems there is no time \nto process any other task \nOR \n• When the amount of virtual memory is too small for the \namount of data that needs to be stored, it seems that \nthe hard drive light keeps flashing, while the exchange \nof pages occur between the RAM and smaller amount \nof virtual memory \n \nAlso accept similar explanation. \n \n(2) \n \n \n \n(b) \nPrevent thrashing (Any ONE of ): \n• Install more RAM \n• Close unused programs/documents to release more \nRAM \n• Allocate more hard drive space for virtual memory \n \n(1) \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            176.28887939453125,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            432.1214599609375,
+            35.22023010253906,
+            531.6019287109375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " ROM slower than RAM/slower type of memory ",
+          "bbox": [
+            210.47998046875,
+            124.84798431396484,
+            473.135986328125,
+            140.81997680664062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " The software controlling non-computerised devices ",
+          "bbox": [
+            210.48001098632812,
+            264.5279846191406,
+            519.6961059570312,
+            280.4999694824219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "such as microwave ovens, etc. is stored in ROM-chips ",
+          "bbox": [
+            222.9600067138672,
+            278.3279724121094,
+            514.416015625,
+            294.2999572753906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " is the time during which the read/write head of the ",
+          "bbox": [
+            236.75999450683594,
+            357.2879943847656,
+            519.6962280273438,
+            373.2599792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " is the time taken by the read/write head to find ",
+          "bbox": [
+            249.72003173828125,
+            399.4079895019531,
+            519.6962890625,
+            415.3799743652344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Also accept similar explanation",
+          "bbox": [
+            186.9600067138672,
+            658.7039794921875,
+            351.7921142578125,
+            674.5800170898438
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": " Close unused programs/documents to release more ",
+          "bbox": [
+            210.48001098632812,
+            715.6079711914062,
+            519.6959838867188,
+            731.5800170898438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Information Technology/P2 \n5 \n DBE/Feb.–Mar. 2014 \n \nNSC – Memorandum \n \n \nCopyright reserved \n \nPlease turn over \n \n2.3 \n2.3.1 \nAny THREE aspects compared  \nOne mark for each correct comparison  \n \n \n \n \n \nOSS \nFreeware \n \n(3) \nWhat is \nincluded? \nSource code of software \nis supplied. \nOnly executable program \nis made available. \nMeans of \ndistribution \nFree to download from \nInternet. \nPermission is granted to \nchange, \nmodify \nand \nredistribute the software \nAnyone can make a \ncopy and distribute the \ncopy free of charge/may \nnot resell the software \nSupport \nOnly if you buy the \nsupport \nOn-line communities \nNone  \nAvailability \nof Upgrades \nProgram is developed by \ncommunity and anyone \ncan \ncontribute \nto \nprogram \nOnly \navailable \nfrom \ndeveloper \nif \na \nnew \nversion is released \n \n \n2.3.2 \nWith shareware you have to buy a licence after a certain time \n(evaluation time) whereas with freeware the software is free to \nuse without any licence.  \n \nAccept any similar explanation \n \n(2) \n \n2.4 \n2.4.1 \nAny ONE smartphone operating system  \n• Symbian \n• Android \n• Windows 8 Phone \n• Apple iPhone/iOS 6/iOS 7 \n• Blackberry OS \n \n(1) \n \n \n2.4.2 \nMemory management: Any THREE facts  \nThe operating system must ensure that: \n• Each process in RAM has enough memory space \n• No process tries to use memory space allocated to another \nprocess \n• All the different types of memory in the computer are used \nefficiently \n• Used memory is released when it is no longer in use \n• All programs that are running are in RAM so that the CPU \ncan fetch their instructions and execute them \n \n(3) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            176.28887939453125,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            432.1214599609375,
+            35.22023010253906,
+            531.6019287109375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "copy free of charge/may ",
+          "bbox": [
+            381.8399963378906,
+            182.4479522705078,
+            519.696044921875,
+            198.41995239257812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "On-line communities ",
+          "bbox": [
+            236.63999938964844,
+            252.04798889160156,
+            349.2959899902344,
+            268.0199890136719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Accept any similar explanation ",
+          "bbox": [
+            158.63999938964844,
+            390.9839782714844,
+            324.09600830078125,
+            406.8599853515625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": " Apple iPhone/iOS 6/iOS 7 ",
+          "bbox": [
+            182.16001892089844,
+            477.0480041503906,
+            336.09600830078125,
+            493.0199890136719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Information Technology/P2 \n6 \n DBE/Feb.–Mar. 2014 \n \nNSC – Memorandum \n \n \nCopyright reserved \n \nPlease turn over \n \n \n2.4.3 \nAny \nTWO \nreasons \nfor \nmissing \ncontent \nof \nwebsite \non \nsmartphone: \n• Smartphones have much lower screen resolutions in \ncomparison to a standard computer \n• Some websites don't make mobile-browser-specific versions \nof the website available \n• Depending on web page content it can take substantially \nlonger to load a page on a mobile browser – and the images \nmay seem to be missing \n \n(2) \n \n2.5 \n2.5.1 \nMake use of a UPS to supply power to the PC for a limited time \nperiod so that the user can save/backup data being used and \nsafely shut down. \n \n(2) \n \n \n2.5.2 \nAny TWO reasons for data loss and the correct measure(s) of \nprevention:  \n(1 mark - reason for loss/damage, 1 mark for prevention)   \n• damaged equipment/computer crash – maintain computer \nequipment; keep computer free from dust \n• hacking/cracking – install firewalls \n• theft – protect data via passwords and restricted access \n• deletion of data by user - protect data via passwords and \nrestricted \naccess/set \nuser \nrights \nto prevent \nediting \ndocuments \n• deletion of data by viruses – have up to date anti-virus \nsoftware  \n \nAlso accept other correct alternative answers \n \n(4) \n \n \n2.5.3 \nAny TWO reasons why local hard drive not suitable for backup: \n• Difficult to remove and keep in a safe place somewhere \nelse. \n• Space can be a problem for  backup of large volumes of \ndata \n• Many copies on different local hard drives can become a \nproblem to manage \n• Local hard drive may be susceptible to virus attacks – \ndestroying the files \n• Computer crash – can cause read/write heads to damage \nhard drive platters while spinning \n \nAlso accept any other valid explanations \n \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            176.28887939453125,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            432.1214599609375,
+            35.22023010253906,
+            531.6019287109375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " Some websites don't make mobile-browser-specific versions ",
+          "bbox": [
+            182.16000366210938,
+            140.0879669189453,
+            519.6959838867188,
+            156.05996704101562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "period so that the user can save/backup data being used and ",
+          "bbox": [
+            158.63999938964844,
+            237.52796936035156,
+            519.6961059570312,
+            253.49996948242188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "(1 mark - reason for loss/damage, 1 mark for prevention)   ",
+          "bbox": [
+            158.63999938964844,
+            306.50396728515625,
+            469.5359802246094,
+            322.3799743652344
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": " damaged equipment/computer crash – maintain computer ",
+          "bbox": [
+            182.1599884033203,
+            321.1679992675781,
+            519.696044921875,
+            337.1399841308594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " hacking/cracking – install firewalls ",
+          "bbox": [
+            182.16001892089844,
+            349.4880065917969,
+            378.0959777832031,
+            365.4599914550781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " deletion of data by user - protect data via passwords and ",
+          "bbox": [
+            182.16000366210938,
+            378.7679748535156,
+            519.696044921875,
+            394.7399597167969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "access/set ",
+          "bbox": [
+            257.0400085449219,
+            392.447998046875,
+            317.0159912109375,
+            408.41998291015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " deletion of data by viruses – have up to date anti-virus ",
+          "bbox": [
+            182.16000366210938,
+            420.88800048828125,
+            519.6959838867188,
+            436.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Computer crash – can cause read/write heads to damage ",
+          "bbox": [
+            182.16000366210938,
+            618.16796875,
+            519.696044921875,
+            634.1400146484375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Information Technology/P2 \n7 \n DBE/Feb.–Mar. 2014 \n \nNSC – Memorandum \n \n \nCopyright reserved \n \nPlease turn over \n \n2.6 \n2.6.1 \nAny THREE advantages of local network from organisers \nviewpoint:  \n• Centralisation of data \n• Sharing of hardware – reduce operating cost \n• Improved security  \n• More efficient use of resources \n \nAlso accept any other valid explanation \n \n(3) \n \n \n2.6.2 \nStar \n (1) \n \n \n2.6.3 \nA switch is used for a specific type of network while a router is \nable to join and convert data packets from one type of network to \nanother.  \n \n(2) \n \n2.7 \n2.7.1 \nInternet browsers \n (1) \n \n \n2.7.2 \nAny TWO useful protections from anti-virus software:  \n• Scanning of e-mail \n• Prevent malware/backdoor software \n• Prevent adware/spyware \n• If file is infected by a virus – quarantine/sandbox mode the \nfile \n \nNOTE: Do not accept protection against virus \nAlso accept any correct alternative answers \n \n(2) \n \nTOTAL SECTION B:  50 \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            176.28887939453125,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            432.1214599609375,
+            35.22023010253906,
+            531.6019287109375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Any TWO useful protections from anti-virus software:",
+          "bbox": [
+            158.63999938964844,
+            321.0239562988281,
+            439.5360107421875,
+            336.89996337890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": " Scanning of e-mail ",
+          "bbox": [
+            182.16000366210938,
+            335.68798828125,
+            297.3359680175781,
+            351.65997314453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Prevent malware/backdoor software ",
+          "bbox": [
+            182.15997314453125,
+            350.3280029296875,
+            389.3760986328125,
+            366.29998779296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Prevent adware/spyware ",
+          "bbox": [
+            182.15997314453125,
+            364.968017578125,
+            330.0960388183594,
+            380.94000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " If file is infected by a virus – quarantine/sandbox mode the ",
+          "bbox": [
+            182.16000366210938,
+            379.48797607421875,
+            519.6961059570312,
+            395.4599609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Information Technology/P2 \n8 \n DBE/Feb.–Mar. 2014 \n \nNSC – Memorandum \n \n \nCopyright reserved \n \nPlease turn over \n \nSECTION C:  APPLICATIONS AND IMPLICATIONS  \n  \n \nQUESTION 3:  e-COMMUNICATION \n  \n \n3.1 \n3.1.1 \nA cookie is a small text file that is automatically saved to your \ncomputer by a website and contains information on your web \nactivity.  \n \n(2) \n \n \n3.1.2 \nHow and why cookies can be misused: \nWebsites can be programmed to read the cookies on your \ncomputer and analyse and establish your preferences in terms of \nwebsites. Due to this activity you can be targeted with spam.  \n \n(2) \n \n3.2 \n3.2.1 \nSpam is bulk distributed e-mails that usually advertise something \nthat you don't want or need.  \n \nAlso accept any other correct explanation \n \n(1) \n \n \n3.2.2 \nPrevent computer from sending spam: Any ONE of : \n• Make use of anti-spam software/content filtering software \n• Regularly scan your computer for any malicious software \nwith anti-spyware software \n• Scan and remove the virus sending spam using an anti-virus \nprogram.  \n• Do not accept invitations from unknown Internet sources \nasking for account details as this may hijack your e-mail \naccount for sending out spam. \n \nAlso accept correct alternative explanations \n \n(1) \n \n \n3.2.3 \nAny TWO ways to limit the receipt of spam : \n• Contact your ISP/network administrator and ask them to put \nfilters on the e-mail you receive \n• Do not supply your e-mail address to anybody \n• Install spam filters/content filtering software \n \nAlso accept any other applicable suggestion \n \n(2) \n \n3.3 \n3.3.1 \nEncryption is a method where text or data is scrambled to an \nunreadable format.  \n \n(2) \n \n \n3.3.2 \n(a) \nPublic Key Encryption \n (1) \n \n \n \n(b) \nDigital certificate is a certificate that verifies the authenticity \nof a company/person.  \n \n(2) \n \n \n \n(c) \nAny ONE of  \n• Thawte \n• VeriSign \n \nAlso accept any other correct alternative \n \n(1) \n \n \n [14] \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            176.28887939453125,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            432.1214599609375,
+            35.22023010253906,
+            531.6019287109375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION 3:  e-COMMUNICATION ",
+          "bbox": [
+            54.0,
+            110.66400146484375,
+            256.0559997558594,
+            127.39200592041016
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": " is bulk distributed e-mails that usually advertise something ",
+          "bbox": [
+            189.9600067138672,
+            262.4880065917969,
+            519.6962280273438,
+            278.4599914550781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Make use of anti-spam software/content filtering software ",
+          "bbox": [
+            182.16000366210938,
+            341.68798828125,
+            501.5762023925781,
+            357.65997314453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "with anti-spyware software ",
+          "bbox": [
+            194.63999938964844,
+            370.00799560546875,
+            339.45599365234375,
+            385.97998046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Scan and remove the virus sending spam using an anti-virus ",
+          "bbox": [
+            182.16000366210938,
+            384.6479797363281,
+            519.696044921875,
+            400.6199645996094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "asking for account details as this may hijack your e-mail ",
+          "bbox": [
+            194.63998413085938,
+            426.8879699707031,
+            519.6959838867188,
+            442.8599548339844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Contact your ISP/network administrator and ask them to put ",
+          "bbox": [
+            182.16000366210938,
+            504.7679748535156,
+            519.696044921875,
+            520.739990234375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "filters on the e-mail you receive ",
+          "bbox": [
+            194.63998413085938,
+            518.5679321289062,
+            364.0560607910156,
+            534.5399780273438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Do not supply your e-mail address to anybody ",
+          "bbox": [
+            182.1599884033203,
+            533.2079467773438,
+            442.1759948730469,
+            549.1799926757812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Install spam filters/content filtering software ",
+          "bbox": [
+            182.1599884033203,
+            547.7279052734375,
+            427.4161071777344,
+            563.699951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "of a company/person",
+          "bbox": [
+            186.9600067138672,
+            674.2079467773438,
+            299.11199951171875,
+            690.1799926757812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Information Technology/P2 \n9 \n DBE/Feb.–Mar. 2014 \n \nNSC – Memorandum \n \n \nCopyright reserved \n \nPlease turn over \n \nQUESTION 4:  SOCIAL AND ETHICAL ISSUES  \n  \n \n4.1 \n4.1.1 \nE-commerce  \n (1) \n \n \n4.1.2 \nAny TWO advantages for selling products over Internet:  \n• No need to have the expenses of opening and maintaining a \nshop \n• No need to have a lot of stock/no need to rent warehouses \nto house all the stock \n• Catalogue is available 24/7. \n• A new catalogue can be created and uploaded without the \nneed to print and distribute the new catalogues \n• Orders can be placed 24/7 \n \nAlso accept any other correct alternative \n \n(2) \n \n \n4.1.3 \nDoS-attack is when the website of the company is flooded with \nservice requests so that it becomes overloaded and is either \nslowed down or crashes completely.  \n \nNegative influence on business (Any ONE reason):  \n• Website becomes very slow and cannot accommodate \nonline traffic \n• Website crashes and is unavailable – no transactions can \ntake place/no goods can be sold or advertised \n \n(2) \n \n4.2 \n4.2.1 \nAny ONE reason why different results is obtained:  \n• Different search engines index results differently \n• Different search engines put different values on web pages \ndepending on the number of hits/searches a website/phrase \nit receives \n \nAlso accept any other correct alternative \n \n(1) \n \n \n4.2.2 \nAny ONE recommendation to improve search results of:  \n• Use more appropriate keywords to indicate what he was \nlooking for \n• Add more keywords to get more precise results \n \nAlso accept any other correct alternative \n \n(1) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            176.28887939453125,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            432.1214599609375,
+            35.22023010253906,
+            531.6019287109375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "E-commerce ",
+          "bbox": [
+            158.63999938964844,
+            110.8080062866211,
+            230.13601684570312,
+            126.7800064086914
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " No need to have a lot of stock/no need to rent warehouses ",
+          "bbox": [
+            182.16000366210938,
+            181.4879913330078,
+            519.6961669921875,
+            197.45999145507812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Catalogue is available 24/7. ",
+          "bbox": [
+            182.16000366210938,
+            209.92799377441406,
+            345.3359680175781,
+            225.89999389648438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Orders can be placed 24/7 ",
+          "bbox": [
+            182.16000366210938,
+            252.88795471191406,
+            339.45599365234375,
+            268.8599548339844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "DoS-attack",
+          "bbox": [
+            158.63999938964844,
+            308.06396484375,
+            218.16000366210938,
+            323.9399719238281
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "take place/no goods can be sold or advertised ",
+          "bbox": [
+            194.63999938964844,
+            420.0479736328125,
+            442.89599609375,
+            436.01995849609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "depending on the number of hits/searches a website/phrase ",
+          "bbox": [
+            194.63998413085938,
+            490.7279968261719,
+            519.6961059570312,
+            506.6999816894531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Information Technology/P2 \n10 \n DBE/Feb.–Mar. 2014 \n \nNSC – Memorandum \n \n \nCopyright reserved \n \nPlease turn over \n \n4.3 \n4.3.1 \nAny TWO ways of becoming more environmentally friendly:  \n• Make sure computers are switched off or reduce power \nusage/put computers in hibernation/lower power state \n• Buy and use energy saving computer components \n• Recycle paper that was printed on/try to run a paperless \noffice \n• Use flat screen monitors \n \nAlso accept any other correct alternative \n \n(2) \n \n \n4.3.2 \nAny ONE suitable/ethical way of disposing of outdated computers:  \n• Take it to an e-recycling plant \n• Dismantle old computers and use different parts for \ntraining/educational purposes \n \nAlso accept any viable alternative \n \nNOTE: Do not accept donating it to a charitable organisation \n \n(1) \n \n \n [10] \n \nTOTAL SECTION C:  24 \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            176.28887939453125,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            432.1214599609375,
+            35.22023010253906,
+            531.6019287109375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "usage/put computers in hibernation/lower power state ",
+          "bbox": [
+            194.63998413085938,
+            111.6479721069336,
+            482.8560485839844,
+            127.6199722290039
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Recycle paper that was printed on/try to run a paperless ",
+          "bbox": [
+            182.16000366210938,
+            140.92799377441406,
+            519.6959838867188,
+            156.89999389648438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Any ONE suitable/ethical way of disposing of outdated computers",
+          "bbox": [
+            158.63999938964844,
+            224.42396545410156,
+            506.1601867675781,
+            240.29995727539062
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": " Take it to an e-recycling plant ",
+          "bbox": [
+            182.16000366210938,
+            239.0879669189453,
+            354.6959533691406,
+            255.05996704101562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "training/educational purposes ",
+          "bbox": [
+            194.63999938964844,
+            267.5279846191406,
+            354.69598388671875,
+            283.4999694824219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Information Technology/P2 \n11 \n DBE/Feb.–Mar. 2014 \n \nNSC – Memorandum \n \n \nCopyright reserved \n \nPlease turn over \n \nSECTION D:  PROGRAMMING AND SOFTWARE DEVELOPMENT  \n  \n \nQUESTION 5:  ALGORITHMS AND PLANNING \n  \n \n5.1 \n5.1.1 \nAthleteNumber  \n (1) \n \n \n5.1.2 \nAny TWO FIELDS : \n(Mark allocation: 1 mark for database field AND correct data type) \n• PhoneNumber – Text  \n• DateOfBirth – Date/Time  \n• Result - Number  \n \n(2) \n \n \n5.1.3 \nAny ONE of ensuring format of date of birth:  \n• Use an Input Mask on the date field inside the database \n• Make use of data validation in the application software \n• Make \nuse \nof \nappropriate \ninput \ncomponents/control \nstructures in the application software \n \n(1) \n \n \n5.1.4 \nAny ONE of preventing field left blank  \n• Set the 'required' property of this field to YES  \n• Set the 'allow zero length' property of this field to NO \n• Set a validation rule for this property that doesn’t allow \nempty or zero length names \n• Use the field, AthleteName as part of a combined primary \nkey \n• Make use of defensive programming techniques in the \nsoftware/program making use of the database \n \n(1) \n \n \n5.1.5 \n(a) \nThe AthleteNumber number is unique which implies that a \nduplicate record for the athlete cannot be created to enter \nanother event. \n \n(2) \n \n \n \n(b) \nNormalise the database to at least 2NF by creating \nseparate tables for the athletes and the events. Link the two \ntables using athlete number in a one-to-many relationship. \n \nOR \nAlternative solution: \nNormalise the database to 3NF, creating three tables: an \nathletes table (AthleteID as primary key); an events table \n(EventID as primary key) and a events participation table \n(using a compound primary key: AthleteID and EventID). All \nthree tables are linked to one another in two one-to-many \nrelationships. \n \nNOTE: Do not accept: \n• Add extra fields to the table to accommodate the six \nevents and their results. \n• Restrict the athletes to only one item per event \n \nAlso accept any valid alternative description \n \n(3) \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            176.28887939453125,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            432.1214599609375,
+            35.22023010253906,
+            531.6019287109375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DateOfBirth – Date/Time  ",
+          "bbox": [
+            182.16000366210938,
+            202.2480010986328,
+            332.7359924316406,
+            218.22000122070312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Result - Number  ",
+          "bbox": [
+            182.16000366210938,
+            216.76795959472656,
+            288.69598388671875,
+            232.73995971679688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "components/control ",
+          "bbox": [
+            411.7200927734375,
+            285.8879699707031,
+            519.6961059570312,
+            301.8599548339844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "software/program making use of the database ",
+          "bbox": [
+            194.63999938964844,
+            439.48797607421875,
+            442.1759948730469,
+            455.4599609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " in a one-to-many relationship. ",
+          "bbox": [
+            343.9200134277344,
+            545.2079467773438,
+            508.6559753417969,
+            561.1799926757812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "three tables are linked to one another in two one-to-many ",
+          "bbox": [
+            186.95999145507812,
+            653.3279418945312,
+            519.6959838867188,
+            669.2999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Information Technology/P2 \n12 \n DBE/Feb.–Mar. 2014 \n \nNSC – Memorandum \n \n \nCopyright reserved \n \nPlease turn over \n5.2 \n5.2.1 \nAny TWO features of good documentation : \n• Provides a thorough walkthrough of the program \n• Provides a troubleshooting section \n• Is written in a non-technical way \n• Is easy for any level of user to understand \n \nNOTE: Do not accept page/font formatting. \n \n(2) \n \n \n5.2.2 \n(a) \nAny TWO reasons for including comments in code : \n• For programmers to understand what the code \ndoes/remind the programmer about the function of a \npiece of code \n• Easier to find specific code for debugging purposes \n• To \nidentify \nthe \nprogrammer/to \nadd \ncopyright \ninformation to the section of code \n \nAlso accept any other correct alternative \n \n(2) \n \n \n \n(b) \nAny TWO topics that need to be included in technical \ndocumentation : \n• Class diagrams. \n• Entity relationship diagram. \n• Thorough explanation of code. \n• Descriptions of specialised or unusual code. \n• Technical requirements of the computer system. \n \nAlso accept any other correct alternative \n \n(2) \n \n5.3 \n5.3.1 \nDefensive programming is programming to avoid errors that will \nprevent the normal execution of the program. \n \nAccept any similar explanation \n \n(1) \n \n \n5.3.2 \n(a) Any ONE reason for overflow errors to occur :  \n• It is an error that occurs when a value to be stored in a \nvariable is outside the range of the data type/is too \nlarge \n• The data type restricts the size of the value to be saved \nin the variable. \n• It happens when the maximum allowable value for that \ndata type is reached and if incrementing the value will \ncause the lowest negative value to be assigned to the \nvariable, e.g. saving 258 in 8 bits will be saved as 2. \n \nAlso accept any other correct answer \n \n(1) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            176.28887939453125,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            432.1214599609375,
+            35.22023010253906,
+            531.6019287109375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " Is written in a non-technical way ",
+          "bbox": [
+            182.1599884033203,
+            124.84798431396484,
+            368.0159912109375,
+            140.81997680664062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " page/font formatting. ",
+          "bbox": [
+            278.6400146484375,
+            166.9679718017578,
+            395.3760070800781,
+            182.93997192382812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "does/remind the programmer about the function of a ",
+          "bbox": [
+            222.9600067138672,
+            223.00794982910156,
+            519.6962280273438,
+            238.97994995117188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "programmer/to ",
+          "bbox": [
+            338.16009521484375,
+            266.0879821777344,
+            420.21612548828125,
+            282.0599670410156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Accept any similar explanation ",
+          "bbox": [
+            158.63999938964844,
+            518.4239501953125,
+            324.09600830078125,
+            534.2999877929688
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "variable is outside the range of the data type/is too ",
+          "bbox": [
+            219.47999572753906,
+            574.4879760742188,
+            519.9359741210938,
+            590.4600219726562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Information Technology/P2 \n13 \n DBE/Feb.–Mar. 2014 \n \nNSC – Memorandum \n \n \nCopyright reserved \n \nPlease turn over \n \n \n(b) Any TWO programming techniques to prevent runtime \nerror: \n• Validation of input  \n• Use control structures to test range of input (only \nexecute if conditions are met) \n• Use \nexception \nhandling \ntechniques \nsuch \nas \ntry…except/try…catch to handle conversion errors \n \nAlso accept any other similar correct explanation \n \n(2) \n \n5.4 \n5.4.1 \nContext sensitive help – these are tool tips that popup to display \ninformation about the current component on the interface that the \nuser is interacting with. \n \n(1) \n \n \n5.4.2 \nAny TWO aspects critically commented on : \nExamples: \n• No indication whether the input has to do with athletes – \ninclude in header \"Enter athlete's information\" \n• DOB – no explanation, rather write out the abbreviation/ No \nindication of the format of the date to be entered \n• Address field too small/Address field should be larger/No \nindication if address refers to physical or postal address \n• No indication of the format of the gender (F or M or Female \nor Male) \n \nNOTE: Do not accept any reference to context sensitive help \n \nAlso accept any other correct answer \n \n(2) \n \n \n5.4.3 \nAny TWO ways of improving valid data entry : \n• The DOB field can test for a valid date to be entered before \nsubmitting/Using calendar/text or edit-boxes for entering the \nday; month and year of date of birth with validation \n• Indicate if physical or postal address is required and allow \nfor extra inputs with validation on postal code \n• The Gender field can be a drop down list/radio group with \noptions for male/female \n \nNOTE: Do not accept any reference to context sensitive help \n \nAlso accept any other relevant explanations \n \n(2) \n \n5.5 \n5.5.1 \nCreating an algorithm helps to define a solution  so that code can \nbe implemented in an efficient and organised way. \n \nAlso accept any other correct explanation \n \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            176.28887939453125,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            432.1214599609375,
+            35.22023010253906,
+            531.6019287109375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "try…except/try…catch to handle conversion errors ",
+          "bbox": [
+            219.0,
+            166.12794494628906,
+            489.09600830078125,
+            182.09994506835938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Also accept any other similar correct explanation",
+          "bbox": [
+            183.0,
+            193.70399475097656,
+            441.19219970703125,
+            209.57998657226562
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": " DOB – no explanation, rather write out the abbreviation/ No ",
+          "bbox": [
+            182.1599578857422,
+            333.4079895019531,
+            519.696044921875,
+            349.3799743652344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Address field too small/Address field should be larger/No ",
+          "bbox": [
+            182.1599578857422,
+            361.8479919433594,
+            519.6959838867188,
+            377.8199768066406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "submitting/Using calendar/text or edit-boxes for entering the ",
+          "bbox": [
+            194.04000854492188,
+            515.2079467773438,
+            519.9360961914062,
+            531.1799926757812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " The Gender field can be a drop down list/radio group with ",
+          "bbox": [
+            181.55999755859375,
+            572.0879516601562,
+            519.93603515625,
+            588.0599975585938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "options for male/female ",
+          "bbox": [
+            194.0399932861328,
+            585.7679443359375,
+            322.17608642578125,
+            601.739990234375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Information Technology/P2 \n14 \n DBE/Feb.–Mar. 2014 \n \nNSC – Memorandum \n \n \nCopyright reserved \n \nPlease turn over \n \n \n5.5.2 \nLine  Explanation \n \n(6) \n4  \nAn additional test condition is required – need to test for the \nsize of the array with (counter < array size)  \n7  \nThe increase of the counter should not be part of the IF-\nstatement  \n8  \nAny ONE of:  \n• Setting the flag to false must be removed – because the \ncurrent loop will then be an infinite loop \n• with the correction to line 4 the loop will terminate when \nthe size of the array is reached and found will have the \nvalue of false  \n \n \n5.5.3 \n(a) \nAny ONE of :  \n• The program is case sensitive (upper and lower case \nletters)  \n• The user made a spelling mistake when entering the \nname of the athlete e.g. adding a space after the name  \n \n \n(1) \nNOTE: Do not accept any indication of logical errors \n \n \n \n(b) Any ONE reason why defensive programming will not be able \nto prevent the incorrect spelling of names : \n• the data entered will be valid but not correct \n• defensive programming is able to validate numerical \ndata ranges and not spelling of strings, unless \ncomprehensive use of dictionaries is used for validation \n \nAlso accept any correct alternative explanation \n \n(1) \n \n5.6 \n5.6.1 \nAny ONE suitable data structure for collection of athletes: \n• Array/List/Vector \n• Text file/binary file/file of records/XML-data files \n• Recordset based on a database table  \n \n(1) \n \n \n5.6.2 \nAny ONE of class violates data encapsulation:   \n• Data encapsulation requires data fields/attributes of a class \nto be private attributes \n• The gender and club attributes are declared as public \n(+ sign) and not as private \n \n \n(1) \nNOTE: Do not accept: mention of private methods (getName \nand getAddress) - a class may contain private methods \nwhich are accessible from inside the class implementation \nand as such doesn’t violate the data encapsulation \nprinciple. \n \n \n5.6.3 \nThe setAddress-method provides the opportunity to change the \ncontent of the address attribute of an instantiated object for \ninstance when the athlete is changing his/her residential/postal \naddress – the value needs to be updated. \n \n(1) \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            176.28887939453125,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            432.1214599609375,
+            35.22023010253906,
+            531.6019287109375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "The increase of the counter should not be part of the IF-",
+          "bbox": [
+            194.16000366210938,
+            126.1679916381836,
+            516.635986328125,
+            142.13998413085938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Array/List/Vector ",
+          "bbox": [
+            182.16000366210938,
+            505.3679504394531,
+            286.656005859375,
+            521.3399658203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Text file/binary file/file of records/XML-data files ",
+          "bbox": [
+            182.16000366210938,
+            520.0079345703125,
+            450.0959777832031,
+            535.97998046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " requires data fields/attributes of a class ",
+          "bbox": [
+            298.0800476074219,
+            576.7679443359375,
+            519.93603515625,
+            592.739990234375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "(+ sign) and not as private ",
+          "bbox": [
+            194.0399932861328,
+            619.0079345703125,
+            336.45599365234375,
+            634.97998046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": ") - a class may contain private methods ",
+          "bbox": [
+            298.91998291015625,
+            660.3839721679688,
+            519.9359741210938,
+            676.260009765625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "-method provides the opportunity to change the ",
+          "bbox": [
+            250.44000244140625,
+            728.2079467773438,
+            519.8162231445312,
+            744.1799926757812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "instance when the athlete is changing his/her residential/postal ",
+          "bbox": [
+            158.64004516601562,
+            755.8079833984375,
+            519.8160400390625,
+            771.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Information Technology/P2 \n15 \n DBE/Feb.–Mar. 2014 \n \nNSC – Memorandum \n \n \nCopyright reserved \n \nPlease turn over \n \n5.6.4 \n(a) Explain why overloading of constructors is required  \n• An object may need to be instantiated with or without \nvalues depending on if the values of the attributes are \nknown at the time of instantiation. \n• When setting up an athletics meeting the names of  all \nthe athletes going to participate are not always known \nand therefore it may require that a “blank/empty” athlete \nis created to allocate memory for the object – with \nregistration these data can be changed using mutator \nmethods \n \nAlso accept any correct alternative explanation \n \n(2) \n \n \n \n(b) Yes  \n (1) \n \n \n5.6.5 \nAny ONE reason for error:  \n• The list of parameters differs from the method declaration  \n• There is no overloaded version of this method with different \nsets of parameters. \n \n(2) \n \n5.7 \n5.7.1 \nArray of Strings \n (1) \n \n \n5.7.2 \nArray of objects \n (1) \n \n \n5.7.3 \nString \n (1) \n \n \n5.7.4 \nAny ONE of : \n• 2D array  \n• Array of objects \n \n(1) \n \nTOTAL SECTION D:  47 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            176.28887939453125,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            432.1214599609375,
+            35.22023010253906,
+            531.6019287109375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "and therefore it may require that a “blank/empty” athlete ",
+          "bbox": [
+            219.47999572753906,
+            165.40797424316406,
+            519.8162231445312,
+            181.37997436523438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Information Technology/P2 \n16 \n DBE/Feb.–Mar. 2014 \n \nNSC – Memorandum \n \n \nCopyright reserved \n \nPlease turn over \n \nSECTION E: INTEGRATED SCENARIO \n  \n \nQUESTION 6:  \n  \n \n6.1 \n6.1.1 \n3G: Third generation.  \n (1) \n \n \n6.1.2 \nAny TWO problems with 3G : \n• Not always available due to weather conditions, etc. \n• Eavesdropping can take place to get hold of results \n• There may be no coverage in the area \n \nAny other acceptable disadvantage \n \n(2) \n \n \n6.1.3 \nAsymmetric service: when the upload and download speeds are \ndifferent. \n \n(1) \n \n \n6.1.4 \nVPN is a private network that makes use of the Internet to \nconnect the computers as if they are connected in a LAN. \n \n(2) \n \n6.2 \n6.2.1 \n510.22 MB  (Calculated as: 522464/1024) \n \nAccept any value between 510 and 522 MB  \n \n(1) \n \n \n6.2.2 \nA thread is a part of the larger program that runs independently \nbut simultaneously with other parts of the program.   \n \n(2) \n \n \n6.2.3 \n(a) \nMultitasking is when a computer appears to run multiple \nprograms at the same time by splitting the CPU time \nbetween the tasks.  \n \n(3) \n \n \n \n(b) \nMultiprocessing is when there is more than one CPU or \ncoreand the operating system needs to divide the tasks \nbetween the processors.  \n \n(2) \n \n \n6.2.4 \nThere is more than one processor/core/virtual core.  \n (1) \n \n \n6.2.5 \nThe processor has barely been used/the processor usage is \ncurrently indicated as 3%  \n (1) \n \n6.3 \n6.3.1 \nArtificial intelligence refers to software that emulates human \nintelligence. \n \n(1) \n \n \n6.3.2 \nA large databasewith information supplied by an expert coach.  \n (2) \n \n6.4 \n6.4.1 \nHow does RFID tags function: \nThe tag sends radio signals to a receiver which identifies the \nwearer of the tag/user. \n \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            176.28887939453125,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            432.1214599609375,
+            35.22023010253906,
+            531.6019287109375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " There may be no coverage in the area ",
+          "bbox": [
+            182.1599578857422,
+            213.40797424316406,
+            401.4959411621094,
+            229.37997436523438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " (Calculated as: 522464/1024) ",
+          "bbox": [
+            229.55999755859375,
+            351.2879943847656,
+            393.57598876953125,
+            367.2599792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "There is more than one processor/core/virtual core. ",
+          "bbox": [
+            158.63999938964844,
+            558.2879638671875,
+            434.1361083984375,
+            574.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "The processor has barely been used/the processor usage is ",
+          "bbox": [
+            158.63999938964844,
+            585.887939453125,
+            519.696044921875,
+            601.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "wearer of the tag/user",
+          "bbox": [
+            158.63999938964844,
+            723.887939453125,
+            275.5559997558594,
+            739.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Information Technology/P2 \n17 \n DBE/Feb.–Mar. 2014 \n \nNSC – Memorandum \n \n \nCopyright reserved \n \nPlease turn over \n \n6.4.2 \nAny TWO advantages of using RFID tags in the marathon:  \n• Check progress of athletes during the race \n• Every athlete can be identified at certain points to ensure \nthat they completed the whole race and did not take \nshortcuts along the road.  \n• Most convenient way to track athletes \n \nAlso accept any other appropriate alternative \n \n(2) \n \n \n6.4.3 \n(a) \nAny ONE reason why Wi-Fi not suitable  \n• Wi-Fi has a short/limit range \n• Wi-Fi hotspots may not be available along the entire \nroute \n \nAlso accept any alternative explanation \n \n(1) \n \n \n \n(b) \nAny TWO of  \n• SMS \n• Facebook \n• mXit \n• BBM \n• whatsApp  \n \nAccept any examples of social media. \nNOTE: Do not accept phone call – not minimal cost \n \n(2) \n \n6.5 \n6.5.1 \nAny ONE social media website:  \n• Facebook \n• Twitter \n• YouTube \n• What’s Up \n \nAlso accept any other appropriate alternative \n \n(1) \n \n \n6.5.2 \nYes or No  \n \nNOTE:  \n• The mark for yes/no is only given with a valid motivation \n• Any ONE correct motivation  \n \nIf answered Yes: \n• Only if the marshal can confirm the validity of the information \n• It is available in the public domain.  \n \nIf answered No: \n• It was placed on the social network available for people to \nsee - someone's own opinion \n• Information may be incorrect due to cyber bullying \n \n(2) \n \n \n6.5.3 \nIdentity theft \n (1) \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            176.28887939453125,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            432.1214599609375,
+            35.22023010253906,
+            531.6019287109375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Any ONE reason why Wi-Fi not suitable",
+          "bbox": [
+            186.9600067138672,
+            198.3839874267578,
+            397.87213134765625,
+            214.25997924804688
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": " Wi-Fi has a short/limit range ",
+          "bbox": [
+            210.48001098632812,
+            213.04798889160156,
+            375.5760192871094,
+            229.01998901367188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Wi-Fi hotspots may not be available along the entire ",
+          "bbox": [
+            210.48001098632812,
+            227.5679473876953,
+            519.6961669921875,
+            243.53994750976562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " The mark for yes/no is only given with a valid motivation ",
+          "bbox": [
+            182.16001892089844,
+            594.5279541015625,
+            494.8559875488281,
+            610.5
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "see - someone's own opinion ",
+          "bbox": [
+            194.6400146484375,
+            721.8479614257812,
+            353.1360168457031,
+            737.8200073242188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "Information Technology/P2 \n18 \n DBE/Feb.–Mar. 2014 \n \nNSC – Memorandum \n \n \nCopyright reserved \n \nPlease turn over \n6.6 \n6.6.1 \nAny ONE advantage of the use of hyperlinks : \n• The web pages can be better organised  \n• Less information on each page \n \nAlso accept any other appropriate alternative \n \n(1) \n \n \n6.6.2 \nAny TWO features of well-designed website  \n• \nDivide the layout of the opening page into well-organised \nsections \n• \nUse well described headings to identify the sections on the \nopening page and the content of the website \n• \nUse colours and animation sparingly \n• \nNavigation is used correctly \n \nAlso accept any correct and relevant alternatives \n \n(2) \n \n \n6.6.3 \n A \nURL \nis \nthe \nunique \naddress \nof \na \nwebsite \ne.g. \nwww.wikipedia.org \n \nAlso accept any correct alternative examples of URL's. \n \n(2) \n \n6.7 \n6.7.1 \nBiometrics \n (1) \n \n \n6.7.2 \nAny TWO other examples of  biometrics : \n• Retina scanner \n• Voice recognition \n• Facial recognition \n \nAlso accept any other appropriate alternative \n \n(2) \n \n6.8 \n6.8.1 \nPeer-to-peer \n (1) \n \n \n6.8.2 \nAny TWO advantages of client-server model : \n• More sophisticated security \n• Better sharing of resources \n• Better performance \n• More computers can be connected to the network \n \nAlso accept any other appropriate alternative \n \n(2) \n \n6.9 \n6.9.1 \nPacket switching: \n• Messages are divided into smaller packages and sent over \nthe network \n• The packages are sent along the most efficient route \n• The packets are reassembled at the destination address to \nrecreate the original message \n \n(3) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            176.28887939453125,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            432.1214599609375,
+            35.22023010253906,
+            531.6019287109375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Any TWO features of well-designed website ",
+          "bbox": [
+            158.63999938964844,
+            165.3839874267578,
+            394.8960266113281,
+            181.25997924804688
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "Divide the layout of the opening page into well-organised ",
+          "bbox": [
+            181.55999755859375,
+            180.04798889160156,
+            519.6959838867188,
+            196.01998901367188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Peer-to-peer",
+          "bbox": [
+            158.63999938964844,
+            502.2479553222656,
+            226.1160125732422,
+            518.219970703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Any TWO advantages of client-server model",
+          "bbox": [
+            158.63999938964844,
+            529.823974609375,
+            394.2239990234375,
+            545.7000122070312
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "text": "Information Technology/P2 \n19 \n DBE/Feb.–Mar. 2014 \n \nNSC – Memorandum \n \n \nCopyright reserved \n \n \n6.9.2 \n(a) \nProtocol is a set of rules that define the way that data will be \ntransferred between two devices.  \n  \n(2) \n \n \n \n(b) \nTCP/IP \n (1) \n \n \n6.9.3 \nStar/Bus  \n (1) \n \n \n6.9.4 \nIEEE  \n (1) \n \nTOTAL SECTION E:  49 \n \n \nGRAND TOTAL:  180 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            54.0,
+            35.22023010253906,
+            176.28887939453125,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            432.1214599609375,
+            35.22023010253906,
+            531.6019287109375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "TCP/IP",
+          "bbox": [
+            186.9600067138672,
+            124.60799407958984,
+            225.6840362548828,
+            140.57998657226562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Star/Bus ",
+          "bbox": [
+            158.63999938964844,
+            152.2079620361328,
+            208.05601501464844,
+            168.17996215820312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

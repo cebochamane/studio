@@ -1,0 +1,825 @@
+{
+  "file": "information-technology\\grade-12\\2022\\2022_P2_MEMO_Eng.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": " \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nMARKS:  180 \n \n \n \n \n \n \n \n \nThis memorandum consists of 13 pages. \n \n \n \n \nCopyright reserved \n \nPlease turn over \nINFORMATION TECHNOLOGY P2 \n \nNOVEMBER 2009 \n \nMEMORANDUM\nNATIONAL \nSENIOR CERTIFICATE\nGRADE 12 \n",
+      "math_regions": []
+    },
+    {
+      "page": 3,
+      "text": "Information Technology/P2 \n2 \nDoE/November 2009 \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nSECTION A:  MULTIPLE-CHOICE QUESTIONS  \n  \n \nQUESTION 1  \n  \n \n1.1 \nB \n3G card/adapter \n(1) \n \n1.2 \nA \nGUI \n(1) \n \n1.3 \nD \nExternal hard drive \n(1) \n \n1.4 \nC \nBluetooth \n(1) \n \n1.5 \nA \nMore RAM \n(1) \n \n1.6 \nC \nPipelining \n(1) \n \n1.7 \nA \nEthernet \n(1) \n \n1.8 \nD \nFSB \n(1) \n \n1.9 \nC \ncan be connected/disconnected even when the computer is on \n(1) \n \n1.10 \nA \nneeds to be updated regularly in order to ensure protection from \nnewly created viruses \n \n(1) \n \nTOTAL SECTION A:\n 10 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.2161865234375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3955078125,
+            36.17158508300781,
+            538.5474853515625,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "SECTION A:  MULTIPLE-CHOICE QUESTIONS",
+          "bbox": [
+            53.880001068115234,
+            86.87968444824219,
+            314.6135559082031,
+            100.27168273925781
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "3G card/adapter ",
+          "bbox": [
+            158.4600067138672,
+            142.0196990966797,
+            248.56797790527344,
+            155.4116973876953
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "can be connected/disconnected even when the computer is on ",
+          "bbox": [
+            158.4600067138672,
+            353.63970947265625,
+            494.071044921875,
+            367.0317077636719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Information Technology/P2 \n3 \nDoE/November 2009 \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nSECTION B:  HARDWARE AND SOFTWARE  \n  \n \nQUESTION 2:  HARDWARE AND SOFTWARE \n  \n \n2.1 \n2.1.1 \nIntel9 & AMD9 \n(2) \n \n \n2.1.2 \nThat Computer A (Quad Core) has 4 CPUs9 on the chip and \nComputer B (Dual Core) has only 2 CPUs9 on the chip. \n \n(2) \n \n \n \n(a) \n \n \n \n(b) \n \n(c) \nThe CPU creates its own extra ‘ticks’ for every tick of the \nmotherboard / system clock. 9 Accept any clear explanation of \na clock multiplication process. \n \nClock multiplication9 \n \nE.g. Motherboard 100 MHz x 249 = CPU 2.4 GHz9 \n \n \n(1) \n \n(1) \n \n(2) \n \n \n2.1.4 \nCache is fast memory9 used to temporarily 9 hold data / \ninstructions recently fetched from RAM9 (needed by the CPU) \nOR \nCache is a way of speeding up access to a slow medium9 by \nstoring parts of its contents temporarily9 in a faster medium. 9 \nOR \nAny description / definition in the candidate’s own words which \naccurately approximates either of these two definitions. \n \n \n \n \n \n \n \n(3) \n \n \n2.1.5 \nThe instruction set is the basic set of instructions that a CPU can \nrecognise 9and execute.9 \n \n(2) \n \n \n2.1.6 \nAny TWO99 of the following: \n \nMore logic (working) circuits (can do more work) \nMore cache – faster performance \nFaster speeds possible  \nNOT: \nReduces heat \nLess power needed \n \n \n \n \n \n \n \n(2) \n \n \n2.1.7 \nFetch9– instruction / data fetched from cache / RAM9 \nDecode 9– instruction decoded into opcode & data9 \nExecute 9– instruction is executed (when applicable) 9 \nData transfer9 – optional – data is transferred to register / RAM9 \n(Accept variations but allocate marks for the basic steps mentioned \nabove. The steps may be named differently.) \n \n \n \n \n \n(8) \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.2161865234375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3955078125,
+            36.17158508300781,
+            538.5474853515625,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "motherboard / system clock. ",
+          "bbox": [
+            183.0600128173828,
+            224.81968688964844,
+            336.6706848144531,
+            238.21168518066406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " = CPU 2.4 GHz",
+          "bbox": [
+            362.58001708984375,
+            293.8197021484375,
+            449.0064697265625,
+            307.2117004394531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " hold data / ",
+          "bbox": [
+            440.0448303222656,
+            321.4197082519531,
+            519.5747680664062,
+            334.81170654296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Any description / definition in the candidate’s own words which ",
+          "bbox": [
+            157.32000732421875,
+            404.2197265625,
+            519.5498657226562,
+            417.6117248535156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "– instruction / data fetched from cache / RAM",
+          "bbox": [
+            197.8846893310547,
+            611.2197265625,
+            438.09368896484375,
+            624.6116943359375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " – optional – data is transferred to register / RAM",
+          "bbox": [
+            236.09764099121094,
+            652.5596923828125,
+            494.9014587402344,
+            665.95166015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Information Technology/P2 \n4 \nDoE/November 2009 \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n2.2 \n2.2.1 \nSpeed. 9The speed of data transfer between CPU and RAM. 9 \n(2) \n \n \n2.2.2 \nDDR allows data to be transferred twice on a clock tick9 \n– when the voltage rises (when the tick starts) and when the \nvoltage drops9 (when the tick stops).  \n \nNB: If the learner explains Quad Pumping (i.e. 4 x transferral) then \nthis can be accepted as well. \n \n \n \n \n(2) \n \n2.3 \nComputer A9 – because it has the better graphics card9. \n(Also accept: It uses Windows, fever games available on Linux.) \n \n(2) \n \n2.4 \nComputer B uses all OSS software9 – free / no cost 9  \n(2) \n \n2.5 \n2.5.1 \n \n \n2.5.2 \n \n \n2.5.3 \nThe computer appears to run multiple programs9 at once. 9 \nNB: The ‘appears’ is not essential. \n \nMultithreading is when a single program9 is broken up into \nindependent parts9 that run at the same time9 \n \nA word processor does spell checking whilst you are typing. 9 \n \n(ANY appropriate explanation that explains 1) single program, 2) \nmultiple independent parts and any valid example.) \n \n(2) \n \n \n(3) \n \n \n \n \n(1) \n \n2.6 \n2.6.1 \n(a) \n \n(b) \n \n \n(c) \nVoIP = Voice over Internet Protocol9 \n \nIt allows the user to make voice and video calls over the \nInternet. 9 \n \nIt would save them money9 as they could communicate with \npeople in their home country at lower costs than normal phone \ncalls. 9 Allow for video/web conferencing. \n(1) \n \n \n(1) \n \n \n \n(2) \n \n \n2.6.2 \nMozilla Firefox9 \n(1) \n \n2.7 \n2.7.1 \nIt is possible that the drivers for certain devices might not be \nincluded in the database of drivers included as part of the operating \nsystem because the device might be very old or new 9 (Any \nacceptable explanation) \n \n \n \n(1) \n \n \n2.7.2 \nA driver translates9 the general-purpose OS instructions9 into \ncommands that the hardware understands9. \n(Any appropriate description along these lines can be accepted.) \n \n \n(3) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.2161865234375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3955078125,
+            36.17158508300781,
+            538.5474853515625,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " – free / no cost ",
+          "bbox": [
+            296.7002258300781,
+            252.4197235107422,
+            382.8409729003906,
+            265.8117370605469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "VoIP = Voice over Internet Protocol",
+          "bbox": [
+            183.47999572753906,
+            431.8197021484375,
+            371.3061828613281,
+            445.2117004394531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Allow for video/web conferencing. ",
+          "bbox": [
+            223.5552215576172,
+            528.419677734375,
+            408.9289855957031,
+            541.8116455078125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " the general-purpose OS instructions",
+          "bbox": [
+            271.3786315917969,
+            652.5596923828125,
+            480.59259033203125,
+            665.95166015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Information Technology/P2 \n5 \nDoE/November 2009 \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n2.8 \n2.8.1 \nVirtual memory is hard disk space9 that is reserved by the \noperating system9 to be used as additional memory. 9  \n \n(3) \n \n \n2.8.2 \nThrashing is when the computer has to spend so much time \nswapping content9 between RAM and virtual memory that it has \nlittle time for any other work. 9 \n \n \n(2) \n \n \n2.8.3 \nBuy more RAM! 9 \n(Also accept: Run fewer programs at the same time.)  \n \n(1) \n \n2.9 \nSpooling is when the print job is stored as a file on disk9 and sent to the \nprinter bit by bit when the printer is ready for it. 9 \n \n(2) \n \nTOTAL SECTION B:\n 54 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.2161865234375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3955078125,
+            36.17158508300781,
+            538.5474853515625,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Information Technology/P2 \n6 \nDoE/November 2009 \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nSECTION C:  APPLICATIONS AND IMPLICATIONS  \n  \n \nQUESTION 3:  e-COMMUNICATION \n  \n \n3.1 \nSpam is unwanted 9/ unasked-for e-mail9. \n(2) \n \n3.2 \nMust be a well-known author9 \nMake use of cross references to verify information9 \nValidate the source – who is publishing the information, who pays for the web \npage, what is the purpose of the web page9  \n(Accept other valid answers.) \n \n \n \n \n(3) \n \n3.3 \nA phishing e-mail looks like a notice from your bank or other institution that \ntells you that you have to update your details9. It has a link to a fake website \nwhere the thieves capture your data9 The purpose is to steal your banking \ndetails/personal information to be able to steal money from your bank account \n/steal your identity. 9 \n \n \n \n \n(3) \n \n3.4 \nSpeed: People can communicate faster and therefore the turnaround time for \nwork is short; decisions can be made quicker.9 \n \nConvenience: People can be connected to the Internet (and the rest of the \nworld) from almost anywhere – do not have to go to the post office or a \nspecific place9.  Increased efficiency. \n \n \n \n \n \n(2) \n[10] \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.2161865234375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3955078125,
+            36.17158508300781,
+            538.5474853515625,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "QUESTION 3:  e-COMMUNICATION ",
+          "bbox": [
+            53.880001068115234,
+            114.47972106933594,
+            255.96719360351562,
+            127.87171936035156
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "/ unasked-for e-mail",
+          "bbox": [
+            213.2362060546875,
+            142.0196990966797,
+            319.4025573730469,
+            155.4116973876953
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Must be a well-known author",
+          "bbox": [
+            100.67859649658203,
+            169.6196746826172,
+            253.41940307617188,
+            183.0116729736328
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "A phishing e-mail looks like a notice from your bank or other institution that ",
+          "bbox": [
+            101.81539916992188,
+            252.4197235107422,
+            519.576171875,
+            265.8117370605469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "details/personal information to be able to steal money from your bank account ",
+          "bbox": [
+            101.81539916992188,
+            293.8197021484375,
+            519.5518188476562,
+            307.2117004394531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/steal your identity. ",
+          "bbox": [
+            101.81539916992188,
+            307.61968994140625,
+            205.27108764648438,
+            321.0116882324219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Information Technology/P2 \n7 \nDoE/November 2009 \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nQUESTION 4:  SOCIAL AND ETHICAL ISSUES  \n  \n \n4.1 \nNo9, it is unethical because he will copy the software illegally which is \nbreaking the law / stealing / pirating.9  \nNB: Do not accept 'Yes' as an answer at all. \n \n \n(2) \n \n4.2 \nAny TWO99 of \n \nObesity through inactivity \nLack of fitness through inactivity \nRSI (e.g. carpal tunnel syndrome) \nEye strain which can lead to headaches, double vision, etc. \nPosture problems (backache, rounded shoulders, etc.) \n \n \n \n \n \n \n(2) \n \n4.3 \nAny TWO of \n \nBlogs – public diaries – write your opinion on matters of interest such as the \nresults of soccer games and the performance of players \nIRC – web page based on chat rooms – conversation style – interactive   \n \nFacebook – ________________ \n \nTwitter – \n________________ \n \nOther suitable examples. \n \nTWO examples:  one mark for name and one mark for explanation. \n \n \n \n \n \n \n \n(4) \n \n4.4 \nAny TWO99 of \n \n• Give free access to learners for school work \n• Offer computer literacy classes \n• Set up a website where community members can market and sell arts \nand crafts \n• Any other VALID creative use of computers that can benefit the \ncommunity. \n \n \n \n \n \n \n(2) \n[10] \n \nTOTAL SECTION C:\n 20 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.2161865234375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3955078125,
+            36.17158508300781,
+            538.5474853515625,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "breaking the law / stealing / pirating.",
+          "bbox": [
+            101.82211303710938,
+            128.21971130371094,
+            293.24383544921875,
+            141.61170959472656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Information Technology/P2 \n8 \nDoE/November 2009 \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nSECTION D:  PROGRAMMING AND SOFTWARE DEVELOPMENT  \n  \n \nQUESTION 5:  ALGORITHMS AND PLANNING \n  \n \n5.1 \n5.1.1 \nTo be valid: Test whether the year of birth is smaller or equal to the \ncurrent year. If the year of birth is equal to the current year, the \nmonth of birth must be less or equal to the current month. If the \nmonth is equal to the current month, then the day of birth must be \nless or equal to the current day9 \nIs the month value within the range of 1 to 12 (inclusive)9 \nIs the birthday less or equal to the maximum number of days of the \nparticular month9 \n \n \n \n \n \n \n \n(3) \n \n \n5.1.2 \n(a) \n \n \n \n(b) \n \n \n \n \n \nAny example using the date of birth where the tests listed in \nQUESTION 5.1.1 will not detect the error. \nExample: the year 76 is entered instead of 779 \n \nMake a printout of the entered data and ask the person to \ncheck the data on the printout before capturing the data \npermanently.9 \nThe program must display the captured data on the screen \nand allow the user to check the data again before submitting \nthe data to be saved permanently.9 \n \n \n(1) \n \n \n \n \n \n \n(2) \n \n5.2 \n5.2.1 \n \n \n \nStatement \nnumber \nDate \noneLine \nName \nTime \nTime <= \n12:00 \nTime <= \n18:00 \nLunch \nlist \nDinner \nlist \n2 \n12/10/2009 \n \n \n \n \n \n \n \n4 \n \nPeter#10:15 \n \n \n \n \n \n \n6 \n \n \nPeter \n \n \n \n \n \n7 \n \n \n \n10:15 \n \n \n \n \n8 \n \n \n \n \nYes \n \n \n \n9 \n \n \n \n \n \n \nPeter \nPeter \n10 \n \n \n \n \n \nYes \n \nPeter \n4 \n \nSam#14:40 \n \n \n \n \n \n \n6 \n \n \nSam \n \n \n \n \n \n7 \n \n \n \n14:40 \n \n \n \n \n8 \n \n \n \n \nNo \n \n \n \n10 \n \n \n \n \n \nYes \n \n \n11 \n \n \n \n \n \n \n \nSam \n4 \n \nJoe#08:00 \n \n \n \n \n \n \n6 \n \n \nJoe \n \n \n \n \n \n7 \n \n \n \n08:00 \n \n \n \n \n8 \n \n \n \n \nYes \n \n \n \n10 \n \n \n \n \n \nYes \nJoe \nJoe \n11 \n \n \n \n \n \n \n \nJoe \n \n \n \n9 \n9 \n9 \n9 \n9 \n9 \n \n \n \n(6) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.2161865234375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3955078125,
+            36.17158508300781,
+            538.5474853515625,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Time <= ",
+          "bbox": [
+            349.7673034667969,
+            429.95159912109375,
+            390.3963623046875,
+            441.1339416503906
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Time <= ",
+          "bbox": [
+            420.77960205078125,
+            429.95159912109375,
+            461.4127502441406,
+            441.1339416503906
+          ],
+          "font": "Arial-BoldMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "12/10/2009 ",
+          "bbox": [
+            120.23470306396484,
+            453.41162109375,
+            173.1202392578125,
+            464.59393310546875
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Information Technology/P2 \n9 \nDoE/November 2009 \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n \n5.2.2 \nStatement 11: 9 If the time is >= 12:00 and 9time is <=18:009 \n(3) \n \n \n \n5.2.3 \nLogical error: The results given by the program will be incorrect but \nthe program will run. 9 \n \nRuntime error: Problems such as the file not being available will \ncause the program to stop executing as soon as it comes across \nthe problem of trying to locate the file and displaying an error \nmessage.9 \n(No marks for mentioning any syntax errors such as no semicolon, \netc.) \n \n \n \n \n \n \n \n(2) \n \n5.3 \n5.3.1 \n(a) \n \n \n \n(b) \nInstantiates the object. 9 / sets up the object according to the \ninformation received. 9 \n(Or any correct description.) \n \nYes, 9 each class has a default constructor that will be \nexecuted \nif \nthe \nconstructor \nis \nnot \ndefined \nby \nthe \nprogrammer9. \nOR  \nNo, if there are arguments when the object is created, there \nhas to be a user-defined constructor with matching \nparameters. \n \n \n(2) \n \n \n \n \n \n(2) \n \n \n5.3.2 \n(a) \n \n(b) \n \n \n \n(c) \nNo9 \n \nIf the method is declared as private, it belongs only to the \nclass.  Other classes cannot call the method.  99  \n(Or any other correct explanation.) \n \nfNumDays9 ←days9 or other acceptable statement assigning \nnew information to the private field fNumDays \n(1) \n \n \n \n(2) \n \n \n(2) \n \n5.4 \n5.4.1 \nAny THREE999 \n \nUse well-known layouts – such as Windows. \nGroup functions and features e.g. put everything that relates to \neach other, such as file functions, together. \nUse hints and user-friendly captions – user must know where to \nfind required functions. \nAlways indicate what to do next. \nAlways supply a way to get back to previous options or back to the \nmain screen. \n \n(Or any other guideline that will improve navigation specifically.) \n \n(NOT aspects regarding readability, such as colour and font.) \n \n \n \n \n \n \n \n \n \n \n(3) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.2161865234375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.3955078125,
+            36.17158508300781,
+            538.5474853515625,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " If the time is >= 12:00 and ",
+          "bbox": [
+            245.9381866455078,
+            86.81968688964844,
+            391.3075866699219,
+            100.21168518066406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "time is <=18:00",
+          "bbox": [
+            400.7381896972656,
+            86.81968688964844,
+            482.80609130859375,
+            100.21168518066406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " / sets up the object according to the ",
+          "bbox": [
+            318.3600158691406,
+            250.1396942138672,
+            519.9189453125,
+            263.5317077636719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "has to be a user-defined constructor with matching ",
+          "bbox": [
+            183.47999572753906,
+            374.3396911621094,
+            519.8427734375,
+            387.731689453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Use well-known layouts – such as Windows. ",
+          "bbox": [
+            158.4600067138672,
+            567.479736328125,
+            397.1963195800781,
+            580.8717041015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Use hints and user-friendly captions – user must know where to ",
+          "bbox": [
+            158.4600067138672,
+            608.8796997070312,
+            519.5906372070312,
+            622.2716674804688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Information Technology/P2 \n10 \nDoE/November 2009 \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n \n5.4.2 \n(a) \nAny TWO 99 \n \nEasier to read and understand smaller sections  \nEasier to find and correct errors in smaller sections \nCan use module repeatedly – do not have to retype code \n(or other acceptable answers) \n \n \n \n \n(2) \n \n \n \n(b) \nAny TWO 99 \n \nUse a readable structure – indentation, blank lines \nUse descriptive variable names  \n(or other acceptable answers) \n \n \n \n(2) \n \n \n5.4.3 \nAny THREE999 \n \nExplain the error in understandable terms to the user  \nIndicate how to solve the problem \nGive an indication whether it has been a program error or an error \ndue to something the user did \nGive an indication of whether the error is due to a problem with the \nsoftware or hardware \n(or other acceptable answers) \n(3) \n \n5.5 \n5.5.1 \n(a) \n \n(b) \n \n(c) \nRoomBeds9 \n \nRoomSmoking9 \n \nCleanerAppointment9 \n(1) \n \n(1) \n \n(1) \n \n \n5.5.2 \n \n \n \n \n \n \n \n \n \n \n \n(a) \n \n(b) \n \n \n \n(c) \n \n(d) \n2 correct tables99 with correct fields in each table99  \n \nPrimary keys indicated: \nCleanerID in the tblCleaners table9 \nRoomID in the tblRooms table9  \n \nForeign key is CleanerID9 in the tblRooms table9   \n \nOne-to-many relationship correctly indicated9 (Many on the \ntblRooms side) \n(4) \n \n \n \n(2) \n \n(2) \n \n \n(1) \n \nTOTAL SECTION D:\n 48 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.2161865234375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.38543701171875,
+            36.17158508300781,
+            538.5374145507812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "One-to-many relationship correctly indicated",
+          "bbox": [
+            181.9199981689453,
+            707.7597045898438,
+            416.6590881347656,
+            721.1516723632812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Information Technology/P2 \n11 \nDoE/November 2009 \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \nSECTION E:  INTEGRATED SCENARIO  \n  \n \nQUESTION  6 \n  \n \n6.1 \n6.1.1 \n(a) \n \n(b) \n \n(c) \nADSL – Cables \n \n3G – Cellular techology  \n \niBurst – Radio technology \n(1) \n \n(1) \n \n(1) \n \n \n6.1.2 \n(a) \n \n(b) \n3G or iBurst9 \n \nADSL – faster cable option 9 \n(1) \n \n(1) \n \n \n6.1.3 \n(a) \n \n \n \n \n \n \n \n \n \n(b) \nAny THREE999 \n \nTCP – Ensures reliable data transfer \nIP – Establishes Internet communication \nFTP – Ensures easy transmission of large files \nSMTP – Responsible for the delivery of e-mail \nTelnet – Allows you to log on to a remote computer and then \nallows you to work on that computer as if you are physically \nsitting in front of it. \n \nThe message is divided into smaller parts, named packets9 \nPackets are sent to the destination via different available \nroutes. 9 \nPackets are re-assembled at the destination before the \nmessage is delivered. 9 \n \n \n \n \n \n \n \n \n(3) \n \n \n \n \n \n(3) \n \n \n6.1.4 \n(a) \n \n \n \n \n \n \n \n(b) \n \n(c) \n \n \n \nA router is used to connect LANs and WANs9 / connects \nmultiple computers or other routers together / Allows multiple \ncomputers to share a single high-speed Internet connection.  \nChooses the fastest, most effective route for data, reducing the \ntraffic on the network9. \nEnsures safe transmission of data 9 Many routers have a \nbuilt-in firewall. \n \nNo. 9 \n \nA firewall prevents unauthorised programs from accessing \nyour computer via the Internet9 and stops computers on the \nnetwork that your computer is part of, from accessing your \ncomputer. 9 \nLearners might talk about blocking ports as well. \n \n \n \n \n \n \n(3) \n \n(1) \n \n \n \n \n \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.2161865234375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.38543701171875,
+            36.17158508300781,
+            538.5374145507812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "SMTP – Responsible for the delivery of e-mail ",
+          "bbox": [
+            183.3000030517578,
+            349.01971435546875,
+            430.68585205078125,
+            362.4117126464844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Packets are re-assembled at the destination before the ",
+          "bbox": [
+            183.3000030517578,
+            459.4197082519531,
+            519.7274780273438,
+            472.81170654296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " / connects ",
+          "bbox": [
+            452.34002685546875,
+            500.8197021484375,
+            519.9025268554688,
+            514.211669921875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "multiple computers or other routers together / Allows multiple ",
+          "bbox": [
+            183.36001586914062,
+            514.6196899414062,
+            519.868408203125,
+            528.0116577148438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "computers to share a single high-speed Internet connection.  ",
+          "bbox": [
+            183.36001586914062,
+            528.419677734375,
+            508.9098815917969,
+            541.8116455078125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "built-in firewall. ",
+          "bbox": [
+            183.3600311279297,
+            583.6196899414062,
+            266.09405517578125,
+            597.0116577148438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Information Technology/P2 \n12 \nDoE/November 2009 \n \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n \n \n6.2 \n6.2.1 \nAny THREE999 \n \nSaving paper, communication costs such as phone calls, no \ntravelling to find Internet facilities or pay for their own Internet \nfacilities   \n(or any other sensible answer) \n \n \n \n \n \n(3) \n \n \n6.2.2 \nAny THREE999 \n \nNetwork administrator, PC technician, web authoring, network \nsecurity consultant \n \n \n \n(3) \n \n6.3 \n6.3.1 \nClient-server network has a more powerful PC that will act as the \nserver. 9 \nThe server is never used as a normal user-PC9. \nThe server supplies resources to the clients.9The clients do not \nsupply resources but only use the resources supplied by the \nserver.   \nThe server can be used to control the security (access) 9 and \nactivities that take place on the network. \n \n \n \n \n \n \n \n(4) \n \n \n6.3.2 \nNeeds to control access9 – many people will be using the \ncomputers. \nCan protect information / software better 9  \n(or any other good reason) \n \n \n \n(2) \n \n6.4 \n6.4.1 \n(a) \n \n \n(b) \nSpyware is software that monitors what is on your computer \nand what you do with it9 – e.g. what websites you visit.  \n \nYou stop it with anti-spyware / anti-virus software. 9 \n \n(1) \n \n(1) \n \n \n6.4.2 \n(a) \n \n \n \n \n(b) \nA Trojan horse can be a program that performs a useful \nfunction9 such as a screensaver or game or utility but also \nincludes hidden features9 such as stealing your data or \ncrashing your computer.  \n \nTo avoid them don't download or install software9 except from \nsources you trust9.  \n \n \n \n(2) \n \n \n(2) \n \n6.5 \n6.5.1 \nRAID9 \n(1) \n \n \n6.5.2 \nRAID 1 = Mirroring9. \n(1) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.2161865234375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.38543701171875,
+            36.17158508300781,
+            538.5374145507812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Client-server network has a more powerful PC that will act as the ",
+          "bbox": [
+            158.4423065185547,
+            252.4197235107422,
+            519.5448608398438,
+            265.8117370605469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "The server is never used as a normal user-PC",
+          "bbox": [
+            158.4600067138672,
+            280.01971435546875,
+            403.8481750488281,
+            293.4117126464844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Can protect information / software better ",
+          "bbox": [
+            158.4600067138672,
+            404.2197265625,
+            376.0225524902344,
+            417.6117248535156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "You stop it with anti-spyware / anti-virus software. ",
+          "bbox": [
+            183.5399932861328,
+            487.01971435546875,
+            450.3468017578125,
+            500.4117126464844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "RAID 1 = Mirroring",
+          "bbox": [
+            158.44630432128906,
+            652.5596923828125,
+            258.19268798828125,
+            665.95166015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Information Technology/P2 \n13 \nDoE/November 2009 \n \nNSC – Memorandum \nCopyright reserved \n \n \n6.6 \n6.6.1 \nThis is like an online diary9 where you can share your activities, \ninterests and meet people9 – and have them interact with you. \nUsed to keep in touch with friends9 and meet new people. \n(Be flexible when marking this answer – mentioning of online diary \nand one other aspect of use will be acceptable.) \n \n \n \n \n(3) \n \n \n6.6.2 \n(a) \n \n \n(b) \nIdentity theft is when someone steals / collects enough \ninformation9 to successfully pretend to be that other person9. \n \nANY example that shows that people are stealing information \nto pretend to be another person in an official capacity.  \nExample: Take out loans in your name. \n \n(2) \n \n \n \n(1) \n \n6.7 \n6.7.1 \nSecure Socket Layer9 \n(1) \n \n \n6.7.2 \nAny THREE999 of \n \nLonger than 8 characters \nMixed case \nUse punctuation \nUse numbers \nDon’t use ID / phone / car reg / DOB / family names / address \nUse different passwords in different places. \n(3) \n \n \n6.7.3 \nEncryption is scrambling data9 by following a set of rules9. \n(2) \n \nTOTAL SECTION E:\n 48 \n \nGRAND TOTAL:\n 180 \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.2161865234375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DoE/November 2009 ",
+          "bbox": [
+            442.38543701171875,
+            36.17158508300781,
+            538.5374145507812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Identity theft is when someone steals / collects enough ",
+          "bbox": [
+            183.36000061035156,
+            169.6196746826172,
+            519.8636474609375,
+            183.0116729736328
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Don’t use ID / phone / car reg / DOB / family names / address ",
+          "bbox": [
+            158.4600067138672,
+            376.6197204589844,
+            487.964599609375,
+            390.01171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

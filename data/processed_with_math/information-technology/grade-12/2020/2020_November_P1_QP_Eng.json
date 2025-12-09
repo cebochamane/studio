@@ -1,0 +1,789 @@
+{
+  "file": "information-technology\\grade-12\\2020\\2020_November_P1_QP_Eng.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Copyright reserved \nPlease turn over \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nMARKS:  150 \n \nTIME:  3 hours \n \n \n \n \n \n \n \nThis question paper consists of 18 pages. \n \n \n \n \n \nINFORMATION TECHNOLOGY P1 \n \nNOVEMBER 2017 \nNATIONAL \nSENIOR CERTIFICATE \nGRADE 12 \n",
+      "math_regions": []
+    },
+    {
+      "page": 3,
+      "text": "Information Technology/P1 \n2 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nINSTRUCTIONS AND INFORMATION \n \n \n \n1. \nThis question paper is divided into THREE sections. Candidates must answer \nALL the questions in ALL THREE sections. \n \n \n2. \nThe duration of this examination is three hours. Because of the nature of this \nexamination it is important to note that you will not be permitted to leave the \nexamination room before the end of the examination session. \n \n \n3. \nThis question paper is set with programming terms that are specific to Delphi \nprogramming language. \n \n \n4. \nMake sure that you answer the questions according to the specifications that \nare given in each question. Marks will be awarded according to the set \nrequirements. \n \n \n5. \nAnswer only what is asked in each question. For example, if the question does \nnot ask for data validation, then no marks will be awarded for data validation. \n \n \n6. \nYour programs must be coded in such a way that they will work with any data \nand not just the sample data supplied or any data extracts that appear in the \nquestion paper. \n \n \n7. \nRoutines, such as search, sort and selection, must be developed from first \nprinciples. You may NOT use the built-in features of Delphi for any of these \nroutines. \n \n \n8. \nAll data structures must be defined by you, the programmer, unless the data \nstructures are supplied.  \n \n \n9. \nYou must save your work regularly on the disk/CD/DVD/flash disk you have \nbeen given, or on the disk space allocated to you for this examination session. \n \n \n10. \nMake sure that your examination number appears as a comment in every \nprogram that you code, as well as on every event indicated. \n \n \n11. \nIf required, print the programming code of all the programs/classes that you \ncompleted. You will be given half an hour printing time after the examination \nsession. \n \n \n12. \nAt the end of this examination session you must hand in a disk/CD/DVD/ \nflash disk with all your work saved on it OR you must make sure that all your \nwork has been saved on the disk space allocated to you for this examination \nsession. Make sure that all files can be read. \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3638610839844,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "principles. You may NOT use the built-in features of Delphi for any of these ",
+          "bbox": [
+            94.68000030517578,
+            416.68798828125,
+            519.5760498046875,
+            432.65997314453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "You must save your work regularly on the disk/CD/DVD/flash disk you have ",
+          "bbox": [
+            94.68000030517578,
+            499.4880065917969,
+            519.5759887695312,
+            515.4600219726562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "If required, print the programming code of all the programs/classes that you ",
+          "bbox": [
+            94.68000030517578,
+            582.2879638671875,
+            519.5762329101562,
+            598.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "At the end of this examination session you must hand in a disk/CD/DVD/ ",
+          "bbox": [
+            94.68000030517578,
+            637.4879760742188,
+            519.5759887695312,
+            653.4600219726562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Information Technology/P1 \n3 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n13. \nThe files that you need to complete this question paper have been given to you \non the disk/CD/DVD/flash disk or on the disk space allocated to you. The files \nare provided in the form of password-protected executable files. \n \nNOTE:   \n \nCandidates must use the file DataENGNov2017.exe. \n \nDo the following: \n \n• \nDouble click on the password-protected executable file. \n• \nClick on the extract button. \n• \nEnter the following password: On$LiNe17 \n \nOnce extracted, the following list of files will be available in the folder  \nDataENGNov2017: \n \n \nSUPPLIED FILES \n \n \n \n \n \n \n \nQuestion 1:  \n \n \n \nPict1.png \nPict2.png \nPict3.png \nPict4.png \nPict5.png \nPict6.png \nPict7.png \nPict8.png \nPict9.png \nPict10.png \nQuestion1_P.dpr  \nQuestion1_P.res \nQuestion1_U.dfm \nQuestion1_U.pas \n \n \n \n \n \n \n \nQuestion 2: \n \n \n \nDCertificate_U.pas \nDigitalCertificates.txt \nQuestion2_P.dpr \nQuestion2_P.res \nQuestion2_U.dfm \nQuestion2_U.pas \n \n \n \n \n \n \n \nQuestion 3: \n \n \n \nQuestion3_P.dpr \nQuestion3_P.res \nQuestion3_U.dfm \nQuestion3_U.pas \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3638610839844,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "on the disk/CD/DVD/flash disk or on the disk space allocated to you. The files ",
+          "bbox": [
+            94.68000030517578,
+            99.4079818725586,
+            519.5762939453125,
+            115.3799819946289
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "are provided in the form of password-protected executable files. ",
+          "bbox": [
+            94.68000030517578,
+            113.20796966552734,
+            436.17596435546875,
+            129.17996215820312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Double click on the password-protected executable file. ",
+          "bbox": [
+            117.59999084472656,
+            224.44789123535156,
+            414.45599365234375,
+            240.41989135742188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Information Technology/P1 \n4 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nSECTION A \n \n \n \n \n \nQUESTION 1:  GENERAL PROGRAMMING SKILLS \n \n \n \nDo the following: \n \n \n \n \n \n• \nOpen the incomplete program in the Question 1 folder. \n• \nEnter your examination number as a comment in the first line of the \nQuestion1_U.pas file. \n• \nCompile and execute the program. The program currently has no functionality.  \n• \nThe program contains FIVE tab sheets with different unrelated questions. \n• \nFollow the instructions below to complete the code for EACH section of \nQUESTION 1, as described in QUESTION 1.1 to QUESTION 1.5. \n \n \n \n1.1 \nTab sheet [Question 1.1] \n \n \n \n \n \n \n \nWrite code in the OnCreate event handler of the form to do the following: \n \n• \nDisplay the sentence 'IT is FUN!' on the panel pnlQ1_1 provided. \n• \nSet the background colour of the panel to lime. \n• \nSet the font size of the text to 15. \n \n \n \n \n \n \n \nExample of output when the program is executed: \n \n \n \n \n \n \n \n \n(3) \n \n \n \n \n1.2 \nTab sheet [Question 1.2] \n \n \n \n \n \n \n \n1.2.1 \nButton [1.2.1 – Larger number] \n \nWrite code to do the following: \n \n• \nExtract number 1 and number 2 entered by the user from the \nedit boxes provided. \n• \nDetermine and display the larger number in the edit box \nedtQ1_2_1. \n• \nIf the entered numbers are the same, display the word 'Equal' in \nthe edit box edtQ1_2_1. \n \n \n \n \n \n \n \n \n \nExample of output for input values 4 and 9: \n \n \n \n \n \n \n \n \n \n \n \n(4) \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3638610839844,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Information Technology/P1 \n5 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n1.2.2 \nButton [1.2.2 – Swap words] \n \nWrite code to do the following: \n \n• \nExtract word 1 and word 2 entered by the user from the edit \nboxes provided.  \n• \nUse the variables provided to store these values. \n• \nSwap the contents of the two variables.  \n• \nDisplay the words in the edit boxes after swapping. \n \n \n \n \n \n \n \n \n \nExample of input: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nExample of output: \n \n \n \n \n \n \n \n(5) \n \n1.3 \nTab sheet [Question 1.3] \n \nBest Buy Bakery is a small business that bakes cakes for the community.  \n \nThe combo box cmbNumCakes is populated with numbers from 1 to 10, \nwhich are used to select the number of cakes to be ordered by the customer. \nThere are ten picture files in the folder to represent the number of cakes \nordered. \n \nAn image component, imgCakePic, is used to load a picture that shows the \nnumber of cakes to be ordered. Example: If the number of cakes selected is \nthree, the name of the picture file will be Pict3.png. \n \n \n \n \n1.3.1 \n[Combo box]  \n \nThe price of a cake is saved in a constant variable called PRICE, \nwhich contains the value 159.50. \n \nWrite code for the combo box to do the following: \n \n• \nExtract the number of cakes selected from the combo box. \n• \nDisplay the picture that represents the number of cakes \nselected. \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3638610839844,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Information Technology/P1 \n6 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n \n• \nUse the selected number of cakes and the value of the constant \nvariable (PRICE) to calculate the cost of the number of selected \ncakes. Display the cost using currency with TWO decimal \nplaces. \n \n \n \n \n \n \n \n \n \nExample of input and output if four cakes are selected: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nExample of output when the picture file Pict4.png is loaded: \n \n \n \n \n \n \n \n \n \n \n \n(5) \n \n \n \n \n \n \n1.3.2 \nButton [1.3.2 – Calculate the amount of sugar]  \n \nA single cake requires 375 grams of sugar.  \nSugar is packed in quantities of 1 kg only. \n \nWrite code to do the following: \n \n• \nCalculate the amount of sugar in grams that is required for the \nnumber of cakes selected. \n• \nDetermine the number of 1 kg packets of sugar that must be \npurchased. \n \nNOTE: 1 000 grams = 1 kilogram \n \n• \nDisplay the amount of sugar required in grams, as well as the \nnumber of 1 kg packets of sugar to be purchased. \n \n \n \n \n \n \n \n \n \nExample of output for four cakes selected: \n \n \n \n \n \n \n \n \n \n \n(5) \n \n \n \n \n \n1.4 \nTab sheet [Question 1.4] \n \n \n \n \n1.4.1 \nRadio group [Type of user] \n \n \n \n \n \n \n \n \n \nA password is required for the owner and the staff at the bakery to  \nuse the system. The panel pnlQ1_4, where the password must be \nentered, is not visible to the user. \n \n \n \n \n \nWrite code to display the panel (pnlQ1_4) if Owner or Staff is \nselected from the radio group and to hide the panel if Customer is \nselected.   \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3638610839844,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " 1 000 grams = 1 kilogram ",
+          "bbox": [
+            211.67999267578125,
+            486.5279846191406,
+            361.2959899902344,
+            502.4999694824219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Information Technology/P1 \n7 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n \nExample if Owner was selected from the radio group. The panel \npnlQ1_4 will be visible. \n \n \n \n \n \n \n \n \n \n \n \n(4) \n \n \n \n \n \n \n1.4.2 \nButton [1.4.2 – Validate password] \n \n \n \n \n \nWrite code to do the following: \n \n• \nExtract the password from the edit box. \n• \nDetermine whether the password is valid or not. A valid \npassword must satisfy the following criteria: \n \no \nIt must consist of at least six characters. \no \nThe first character must be a capital letter. \no \nThe password must contain two or more special \ncharacters. The special characters must be from the \nfollowing list: \n \n$, @, #, &  \n \nCharacters may be repeated. (See examples below.) \n \n• \nUse a dialog box to display a message indicating whether the \npassword is valid or not. \n• \nEnable button btnQ1_4_3 if a valid password was entered. \n• \nClear the Password edit box if the password is invalid. \n \nExamples of input and output of valid and invalid passwords:  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(11) \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3638610839844,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Information Technology/P1 \n8 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n1.4.3 \nButton [1.4.3 – Encrypt password] \n \n \n \n \n \n \n \n \n \nWrite code to do the following: \n \n• \nChange the first letter of the valid password to the next \nalphabetical letter, for example if the first letter is 'A', the letter \nmust become 'B'. If the first letter is 'B', the letter must become \n'C', and so on. If the first letter is 'Z', the letter must become 'A'. \n• \nDisplay the encrypted password in the password edit box. \n \n \n \n \n \nExample of output for the valid password PB#87$:  \n \n \n \n \n \n \n \n \n \n \n(5) \n \n1.5 \nTab sheet [Question 1.5] \n \n \n \n \n1.5.1 \nButton [1.5.1 – Perfect square] \n \n \n \n \n \nA perfect square is the result of an integer value multiplied by itself. \n \nWrite code to enter an integer value using an InputBox. Display a \nmessage in the output area redQ1_5_1, indicating whether the \nnumber entered is a perfect square or not. \n \n \n \n \n \n \n \n \n \nExamples of input and output: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(6) \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3638610839844,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "message in the output area ",
+          "bbox": [
+            151.44000244140625,
+            390.1679992675781,
+            315.93603515625,
+            406.1399841308594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Information Technology/P1 \n9 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n1.5.2 \nButton [1.5.2 – Sequence of numbers] \n \n \n \n \n \n \n \n \n \nUse the information given below and write code to display the \nfollowing sequence of numbers: \n \n \n \n \n \n \n \n \n \n \n• \nThe first term in the sequence is always 1. \n• \nEach subsequent term in the sequence is equal to the previous \nterm multiplied by 3. \n• \nA conditional loop must be used and the loop should stop \nexecuting as soon as the sum of the terms in the sequence \nexceeds the value of 1 000. \n \n(7) \n \n• \nEnsure that your examination number has been entered as a comment in the first \nline of the program file. \n• \nSave your program. \n• \nPrint the code if required. \n \n \n \n  \nTOTAL SECTION A:  55 \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3638610839844,
+            35.22023010253906,
+            538.5634765625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Information Technology/P1 \n10 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nSECTION B \n  \n \nQUESTION 2:  OBJECT-ORIENTATED PROGRAMMING \n  \n \nEasy-Secure is a digital certificate-issuing authority (CA). Online traders can apply for \na digital certificate. You need a program to test the validity of existing digital certificates \nand update information on these digital certificates on request. \n  \n \nDo the following: \n  \n \n  \n• \nOpen the incomplete program in the Question 2 folder. \n• \nOpen the incomplete object class DCertificate_U.pas. \n• \nEnter your examination number as a comment in the first line of both the \nQuestion2_U.pas file and the DCertificate_U.pas file. \n• \nCompile and execute the program. Currently the program has no functionality.  \n \nThe following user interface is displayed: \n  \n \n \n \n• \nComplete the code for this program, as specified in QUESTION 2.1 and \nQUESTION 2.2. \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3638916015625,
+            35.22023010253906,
+            538.5635375976562,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION 2:  OBJECT-ORIENTATED PROGRAMMING",
+          "bbox": [
+            53.880001068115234,
+            113.06396484375,
+            365.13616943359375,
+            129.79196166992188
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Easy-Secure is a digital certificate-issuing authority (CA). Online traders can apply for ",
+          "bbox": [
+            53.880001068115234,
+            142.2480010986328,
+            519.5759887695312,
+            158.22000122070312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Information Technology/P1 \n11 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n2.1 \nThe incomplete object class (TDigCertificate) contains the declaration of four \nattributes that describe the DCertificate object. \n \n \n \n \nThe attributes for the DCertificate object have been declared as follows: \n \nNAMES OF \nATTRIBUTES \nDESCRIPTION \nfCertHolder \nName of the certificate holder  \nfExpiryDate \nDate the certificate expires \nfSecurityCode \nSecurity code compiled using randomly selected \nhexadecimal values \nfIssueNr \nThe current issue number of the digital certificate \n \n \n \n \n \nThe following incomplete methods have been provided: \n \nresetExpiryDate, hasExpired and toString \n \nNOTE:  The system date is provided and saved in the string variable \nsSysDate in the format 'dd/mm/yyyy'. \n \n \n \n2.1 \nComplete the code in the object class, as described in QUESTION 2.1.1 to \nQUESTION 2.1.6 below. \n \n \n \n \n2.1.1 \nWrite code for a constructor method that will receive the name of the \ncertificate holder, the expiry date, the security code and the issue \nnumber as parameters. Assign the received parameter values to the \nrespective attributes.  \n \n \n \n \n(4) \n \n \n \n \n \n \n2.1.2 \nWrite code for a method called increaseIssueNr that will increase \nthe current issue number by 1. \n \n(2) \n \n \n \n \n \n \n2.1.3 \nWrite code to complete the method called resetExpiryDate that will \nuse the system date to reset the expiry date attribute of the digital \ncertificate object. The expiry date must be set to one year from the \ncurrent date (today's date) as it is valid for ONE year only. \n \n(4) \n \n \n \n \n \n \n2.1.4 \nWrite code to complete the method called hasExpired that will use \nthe system date to check whether the expiry date has been reached \nor not and return a Boolean value.  \n \n(5) \n \n \n \n \n \n \n2.1.5 \nWrite code for a method called generateSecurityCode to compile a \nnew security code to be assigned to the fSecurityCode attribute.  \nThe code must consist of 10 randomly selected characters from the \nrange 0–9 and A–F, grouped in pairs (two) and separated by colons. \n \nNOTE: \nThe final code will consist of 14 characters (10 randomly \nselected characters and 4 colons). \n \nExample of security code:  \n \n \n9A:D3:23:C6:FA \n \n(10) \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3638916015625,
+            35.22023010253906,
+            538.5635375976562,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " in the format 'dd/mm/yyyy'. ",
+          "bbox": [
+            207.1199951171875,
+            328.24798583984375,
+            355.7760009765625,
+            344.219970703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Information Technology/P1 \n12 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n \n \n \n \n2.1.6 \nWrite code to complete the given toString method that will return a \nstring with attributes in the following format: \n \nDigital certificate information: \n \nCertificate holder:   \n<Certificate holder> \n \nExpiry date:  \n \n<Expiry date> \n \nSecurity code:  \n \n<Security code> \n \nIssue number: \n   <Issue number> \n \n(3) \n \n2.2 \nAn incomplete unit Question2_U has been provided. It contains code for the \nobject class to be accessible and have an object variable objDigCert already \ndeclared. \n \n \n \n \nA text file called DigitalCertificates.txt contains a list of certificates that have \nbeen issued. The details of each certificate holder appears in the following \nformat:  \n \n <certificate \nholder>;<issue \nnumber>#<expiry \ndate># \n<security code> \n \nExample of the details of the first four certificate holders in the text file: \n \nGG Technologies;5#01/04/2016#9A:D3:23:C6:FA \nJP Scrap Yard;1#01/12/2016#C5:2D:0E:66:A2 \nBright Books;11#01/11/2017#18:7F:4B:CD:AA \nCreative Jobs;5#01/08/2018#E0:53:CB:C4:22 \n \n \n \n \n \n \n \nThe purpose of the program is to: \n \n• \nSearch for a certificate holder's information in the text file \n• \nCheck whether the digital certificate has expired  \n• \nAllow the digital certificate to be renewed if the expiry date has been \nreached \n \nFollow the instructions below to code the solution. \n \n \n \n \n2.2.1 \nButton [2.2.1 – Search certificate holder] \n \n \n \n \n \nThe user must enter the name of the certificate holder. The program \nmust locate the name of the certificate holder in the text file called \nDigitalCertificates.txt. \n \n \n \n \n \nWrite code to do the following: \n \n \n \n• \nCheck whether or not the DigitalCertificates.txt text file exists. \nIf the text file does NOT exist, display a suitable message and \nclose the program. \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3638916015625,
+            35.22023010253906,
+            538.5635375976562,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "GG Technologies;5#01/04/2016#9A:D3:23:C6:FA ",
+          "bbox": [
+            101.760009765625,
+            418.0679626464844,
+            418.5602111816406,
+            441.2399597167969
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "JP Scrap Yard;1#01/12/2016#C5:2D:0E:66:A2 ",
+          "bbox": [
+            101.760009765625,
+            431.6279602050781,
+            404.1601867675781,
+            454.7999572753906
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Bright Books;11#01/11/2017#18:7F:4B:CD:AA ",
+          "bbox": [
+            101.760009765625,
+            445.1879577636719,
+            404.1601867675781,
+            468.3599548339844
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Creative Jobs;5#01/08/2018#E0:53:CB:C4:22",
+          "bbox": [
+            101.76000213623047,
+            458.86798095703125,
+            396.96002197265625,
+            482.03997802734375
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Information Technology/P1 \n13 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n \n• \nIf the text file exists, search for the name of the certificate holder \nin the text file.   \n \n \n \no \nIf the certificate holder's name is located in the text file: \n \n- \nInstantiate the objDigCert object.  \n- \nSet the pnlQ2_Buttons to be visible. \n \no \nIf the certificate holder's name is NOT located in the text file: \n \n- \nDisplay the message: 'No digital certificate issued \npreviously'.  \n- \nSet the pnlQ2_Buttons to be invisible.  \n \n \n \n \n \n \n \n \n \n(19) \n \n  \n2.2.2 \nButton [2.2.2 – Display] \n \n \n \n \n \nInformation on the digital certificate object must be displayed in the \nredOutput area using the toString method. The output area must \nbe cleared before displaying the information. \n \n \n \n \n \n \nExample of output if Bright Books was entered as a certificate \nholder: \n \n \n \n \n \n \n \n(3) \n \n \n2.2.3 \nButton [2.2.3 – Test validity] \n \n \n \n \n \nThe digital certificate is not valid if the expiry date has been reached. \nUse the hasExpired method written in QUESTION 2.1.4 to \ndetermine whether the digital certificate has expired or not.  \n \n• \nDisplay a suitable message if the digital certificate has NOT \nexpired.  \n• \nIf the digital certificate has expired, use an InputBox to ask the \nuser whether the certificate must be renewed or not. If the \ncertificate must be renewed, use the objDigCert object's \nmethods to:  \n \no \nIncrease the issue number attribute by 1 \no \nGenerate a new security code  \no \nReset the expiry date to a new expiry date \n \n \n \n \n \n \nDisplay information of the digital certificate object in the redOutput \ncomponent using the toString method. \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3638916015625,
+            35.22023010253906,
+            538.5635375976562,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            195.60000610351562,
+            148.4879913330078,
+            202.89601135253906,
+            164.45999145507812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            195.59996032714844,
+            162.28797912597656,
+            202.89596557617188,
+            178.25997924804688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            195.60000610351562,
+            210.52796936035156,
+            202.89601135253906,
+            226.49996948242188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            195.60000610351562,
+            238.1280059814453,
+            202.89599609375,
+            254.10000610351562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " area using the ",
+          "bbox": [
+            209.39999389648438,
+            307.1280212402344,
+            296.9760437011719,
+            323.1000061035156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " method. The output area must ",
+          "bbox": [
+            344.5199890136719,
+            307.1280212402344,
+            519.5759887695312,
+            323.1000061035156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Information Technology/P1 \n14 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n \nExample of output if the digital certificate of GG Technologies has \nexpired and they opted NOT to renew their certificate:  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nExample of output if GG Technologies opted to renew their digital \ncertificate: \n \n \n \n \n \n \n \n \n \n \n \nNOTE:  The security code is randomly generated and therefore the \nvalues displayed by your program will differ from the \nvalues in the screenshots above. \n \n(8) \n \n• \nEnsure that your examination number has been entered as a comment in the first \nline of the object class and the form class. \n• \nSave your program. \n• \nPrint the code of both the object class and the form, if required. \n \n \nTOTAL SECTION B:  \n58 \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3638916015625,
+            35.22023010253906,
+            538.5635375976562,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Information Technology/P1 \n15 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nSECTION C \n \n \n \nQUESTION 3: PROBLEM-SOLVING PROGRAMMING \n \n \n \nSCENARIO \n \nThe online-shopping website of a company called MajorMax allows customers to buy \nitems online from various departments at their store. The manager of the company \nmust analyse their weekly sales figures. \n \nDo the following: \n \n \n \n \n \n• \nOpen the incomplete program in the Question 3 folder. \n• \nEnter your examination number as a comment in the first line of the \nQuestion3_U.pas file. \n• \nCompile and execute the program. Currently the program has no functionality. \n \n \n \nSupplied GUI: \n \n \n \nThe GUI below represents the interface of the program used by MajorMax to keep \ntrack of their weekly sales figures. \n \n \n \n \n \n \n \n \n \n• \nComplete the code for each question, as described in QUESTION 3.1 to \nQUESTION 3.3. \n  \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3638916015625,
+            35.22023010253906,
+            538.5635375976562,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION 3: PROBLEM-SOLVING PROGRAMMING ",
+          "bbox": [
+            53.880001068115234,
+            113.06396484375,
+            352.656005859375,
+            129.79196166992188
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "The online-shopping website of a company called MajorMax allows customers to buy ",
+          "bbox": [
+            53.880001068115234,
+            166.3679962158203,
+            519.5759887695312,
+            182.33999633789062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Information Technology/P1 \n16 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nNOTE: \n \n \n \n• \nGood programming techniques and modular design must be applied in the design \nand coding of your solution. \n \n \n• \nYou may NOT change the code provided. \n \n \n \n \n \nThe program contains code that declares two arrays, arrDepartments and arrSales. \n \n \n \n \n \nThe arrDepartments array contains the names of the various departments that sell \nproducts online. \n \nCode declaring the arrDepartments array: \n \n \n \n \n \narrDepartments: array[1..8] of String = ( \n'PCs & Notebooks', 'Tablets & eReaders', \n'Software','Printers, Toners and Ink', 'Cellphones',  \n'Games & Drones','Network Equipment', 'Accessories'); \n \n \n \n \n \nThe arrSales array is a two-dimensional array that contains the sales figures for the \nfirst six weeks of the year for each department. The rows in the array represent the \nvarious departments and the columns represent various weeks. \n \nCode declaring the arrSales array: \n \n \n \narrSales: array[1..8, 1..6] of Real = ( \n(935.89,965.99,4056.77,5023.89,3802.66,1146.98), \n(2667.78,2491.78,1989.65,2647.88,1601.56,1921.99), \n(6702.45,4271.56,3424.45,3924.55,3085.45,3359.77), \n(6662.34,6658.45,8075.43,2360.66,2635.44,7365.69), \n(16405.33,9741.37,13381.56,18969.76,8604.55,20207.56), \n(10515.29,7582.66,9856.56,7537.68,9115.67,8401.55), \n(7590.99,9212.65,9070.98,6439.99,7984.88,8767.45), \n(9220.65,8097.99,10067.44,9960.87,10109.56,6571.66)); \n  \n \n3.1 \nButton [3.1 – Sales information] \n \n \n \n \n \n \n \nDisplay the content of the arrSales array with suitable headings in the output \ncomponent provided. All monetary values must be displayed in currency \nformat with TWO decimal places. \n \n \n \n \n \n \n \nExample of output: \n \n \n \n \n \n \n \n \n \n \n(7) \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3638916015625,
+            35.22023010253906,
+            538.5635375976562,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "arrDepartments: array[1..8] of String = ( ",
+          "bbox": [
+            53.880001068115234,
+            263.1201477050781,
+            331.10400390625,
+            284.4383850097656
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": " array is a two-dimensional array that contains the sales figures for the ",
+          "bbox": [
+            126.83999633789062,
+            330.1679992675781,
+            519.5759887695312,
+            346.1399841308594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "arrSales: array[1..8, 1..6] of Real = ( ",
+          "bbox": [
+            53.880001068115234,
+            409.5201416015625,
+            317.90399169921875,
+            430.83837890625
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Information Technology/P1 \n17 \nDBE/November 2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n3.2 \nButton [3.2 – Display underperforming departments] \n \n \n \n \n \n \n \nA report of all underperforming departments per week is required.  \nA department is underperforming when their sales figure is lower than the \naverage sales for all the departments for that week. \n \n \n \n \n \n \n \nDisplay the report in the output component provided, with suitable headings.  \nAll monetary values must be displayed in currency format with TWO decimal \nplaces. \n \n \n \n \n \n \n \nExample of output for the first three weeks using the original data: \n \n \n \n \n \n \n \n \n(14) \n \n \n \n \n3.3 \nButton [3.3 – New week] \n \n \n \n \n \n \n \nCurrently the data in the arrSales array represents the sales figures for the \nfirst six weeks of the year. When sales figures for a new week, for example \nWeek 7, need to be analysed and therefore recorded in the array, the current \ndata for Week 1 in the array must be backed up in a text file. The name of the \ntext file is the number of the week of the sales figures that are archived. \nExample: If the sales figures for Week 1 are archived in the file, then the \nname of the text file will be 'Week 1.txt'. \n \n \n \n \n \n \n \nWhen the data for Week 1 has been archived, the data for Week 2 in the \narrSales array must be moved to the position of Week 1 in the array; the data \nfor Week 3 must be moved to Week 2, and so on.  \n \n \n \n \nFor test purposes the sales data for the new week must be randomly \ngenerated in the range R500–R5 000.  \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3638916015625,
+            35.22023010253906,
+            538.5635375976562,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "Information Technology/P1 \n18 \nDBE/November 2017 \n \nNSC \nCopyright reserved \n \n \n \nExample of output if data for a new week has been added to the array and the \ndata of for the first week has been archived: \n \n \n \n \n \n \n \n \n \n \n \n \nNOTE:  The labels used to display the weeks will be updated with code to \nreflect the number of the new week that was added. The data that \nyour program displays for the new week may differ from the values \nin the screenshot due to random values used. \n \n \n \n \n \n \n \nExample of the contents of the 'Week 1.txt' text file: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nExample of output if data for the next new week has been added to the array \nand the data for the second week has been archived: \n \n \n \n \n \n \n \nExample of the contents of the 'Week 2.txt' text file: \n \n \n \n \n \n \n \n \n(16) \n \n• \nEnsure that your examination number has been entered as a comment in the first \nline of the program file. \n• \nSave your program. \n• \nPrint the code if required. \n \n \n \nTOTAL SECTION C:  \n37 \n \nGRAND TOTAL:  \n150 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2017 ",
+          "bbox": [
+            441.3638916015625,
+            35.22023010253906,
+            538.5635375976562,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

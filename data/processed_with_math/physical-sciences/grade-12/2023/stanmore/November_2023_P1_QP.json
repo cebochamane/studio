@@ -1,0 +1,668 @@
+{
+  "file": "physical-sciences\\grade-12\\2023\\stanmore\\November_2023_P1_QP.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "IEB Copyright © 2023 \nPLEASE TURN OVER \n \nPlease paste the barcoded \nlabel here  \nTOTAL \nMARKS \n \n \n \n \nNATIONAL SENIOR CERTIFICATE EXAMINATION \nNOVEMBER 2023 \n \nPHYSICAL SCIENCES: PAPER I \n \nEXAMINATION NUMBER \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nTime: 3 hours \n \n200 marks \n \n \nPLEASE READ THE FOLLOWING INSTRUCTIONS CAREFULLY \n \n1. \nThis question paper consists of 30 pages and a Data Sheet of 2 pages (i–ii). Please \ncheck that your question paper is complete. \n \n2. \nRead the questions carefully. \n \n3. \nAnswer ALL the questions on the question paper. \n \n4. \nUse the data and formulae whenever necessary. \n \n5. \nShow your working in all calculations. \n \n6. \nUnits need not be included in the working of calculations, but appropriate units should \nbe shown in the answer. \n \n7. \nAnswers must be expressed in decimal format, not left as proper fractions. Express \nanswers to TWO decimal places, where appropriate.  \n \n8. \nIt is in your own interest to write legibly and to present your work neatly. \n \n9. \nTWO blank pages (pages 28–29) are included at the end of the paper. If you run out \nof space for a question, use these pages. Clearly indicate the question number of your \nanswer should you use this extra space. Spare graph paper is included on page 30. \n \n \nFOR OFFICE USE ONLY: MARKER TO ENTER MARKS \n \n \nQ1 \nQ2 \nQ3 \nQ4 \nQ5 \nQ6 \nQ7 \nQ8 \nQ9 \nQ10 Total \nMark \n \n \n \n \n \n \n \n \n \n \n \nMarker Initial \n \n \n \n \n \n \n \n \n \n \n \nModerated Mark \n \n \n \n \n \n \n \n \n \n \n \nModerator Initial \n \n \n \n \n \n \n \n \n \n \n \nQuestion Total \n20 \n17 \n21 \n19 \n19 \n21 \n20 \n27 \n18 \n18 \n200 \nRe-mark \n \n \n \n \n \n \n \n \n \n \n \nInitial \n \n \n \n \n \n \n \n \n \n \n \nCode \n \n \n \n \n \n \n \n \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "Re-mark ",
+          "bbox": [
+            85.46399688720703,
+            746.728759765625,
+            132.56912231445312,
+            759.0383911132812
+          ],
+          "font": "Arial-BoldMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "text": "NATIONAL SENIOR CERTIFICATE: PHYSICAL SCIENCES: PAPER I \nPage 2 of 30 \nIEB Copyright © 2023 \nQUESTION 1 \nMULTIPLE CHOICE \n \nAnswer these questions on the multiple-choice answer grid below. Make a cross (X) \nin the box corresponding to the letter that you consider to be correct. \n \nA \nB \nC \nD \nHere the option B has been marked as an example. \n \n1.1 \nA \nB \nC \nD \n1.2 \nA \nB \nC \nD \n1.3 \nA \nB \nC \nD \n1.4 \nA \nB \nC \nD \n1.5 \nA \nB \nC \nD \n1.6 \nA \nB \nC \nD \n1.7 \nA \nB \nC \nD \n1.8 \nA \nB \nC \nD \n1.9 \nA \nB \nC \nD \n1.10 \nA \nB \nC \nD \n \n \n1.1 \nThe unit for power is the watt. This may also be written as follows: \n \n \nA \nkg∙m∙s–3 \n \nB \nkg∙m∙s–2 \n \nC \nkg∙m2∙s–3 \n \nD \nkg∙m2∙s–2 \n \n \n1.2 \nA ball is dropped from a height h and hits the ground with a speed v. The speed of \nthe ball at the moment when it reaches half its initial height is: \n \nA \nv \nB \n2\nv  \nC \n2\nv  \nD \n4\nv  \n \n \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "Answer these questions on the multiple-choice answer grid below. Make a cross (X) ",
+          "bbox": [
+            57.84000015258789,
+            92.11997985839844,
+            540.4840087890625,
+            105.4999771118164
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "kg∙m∙s",
+          "bbox": [
+            129.86000061035156,
+            516.8499755859375,
+            165.25999450683594,
+            530.22998046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "kg∙m∙s",
+          "bbox": [
+            129.86000061035156,
+            538.8099975585938,
+            165.25999450683594,
+            552.1900024414062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "kg∙m",
+          "bbox": [
+            129.86000061035156,
+            560.77001953125,
+            155.93600463867188,
+            574.1500244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "∙s",
+          "bbox": [
+            161.05999755859375,
+            560.77001953125,
+            170.4199981689453,
+            574.1500244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "kg∙m",
+          "bbox": [
+            129.86000061035156,
+            582.760009765625,
+            155.93600463867188,
+            596.1400146484375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "∙s",
+          "bbox": [
+            161.05999755859375,
+            582.760009765625,
+            170.4199981689453,
+            596.1400146484375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "NATIONAL SENIOR CERTIFICATE: PHYSICAL SCIENCES: PAPER I \nPage 3 of 30 \nIEB Copyright © 2023 \nPLEASE TURN OVER \n1.3 \nA heavy ball of mass 6m is travelling along a straight horizontal surface at a speed v. \nIt collides with a stationary light ball of mass m. The surface on which they collide is \nfrictionless. The heavy ball continues at half its original speed after the collision. The \nspeed of the light ball after the collision will be equal to: \n \nA \n2v \nB \n4v \nC \n3v \nD \n6v \n \n \n1.4 \nA person weighs 750 N. This person stands on a scale placed on the floor of a lift. \nThe lift travels up and down in a tall building. \n \nWhich row in the table below describes the motion of the lift at the moment when the \nscale reads 700 N? \n \n \nDirection of movement \nType of motion \nA \nUpwards \nSlowing down \nB \nUpwards \nConstant speed \nC \nDownwards \nConstant speed \nD \nDownwards \nSlowing down \n \n \n1.5 \nThe diagram below shows a trolley held at rest at the top of a frictionless slope. \n \n \n \n \n \n \n \n \n \n \nWhat information is required to calculate the speed reached by the trolley at point X \nafter it has been released? \n \nA \nthe mass of the trolley \nB \nthe difference in height (h1 – h2) \nC \nthe length of the slope (distance travelled by the trolley) \nD \nall of the above \n \n \n1.6 \nAn athlete runs up a flight of stairs at a constant velocity v, gaining a certain vertical \nheight from start to finish. The mass, m, of the athlete can be treated as a point mass. \nIt took time t to complete the climb. \n \nThe average power output of the athlete is: \n \nA \nmgv \nB \nmgv\nt\n \nC \n1\n2\n2\nmv\nt\n \nD \n1\n2\n2\nmv  \nh1 \nh2 \nX \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": []
+    },
+    {
+      "page": 4,
+      "text": "NATIONAL SENIOR CERTIFICATE: PHYSICAL SCIENCES: PAPER I \nPage 4 of 30 \nIEB Copyright © 2023 \nWashing line \nClothes peg bag \n1.7 \nA bag of clothes pegs with a mass of m hangs on a washing line. This causes the \nline to sag so that the washing line is at an angle θ with the horizontal.  \n \n \n \n \n \n \n \n \n \n \nThe tension in the washing line can be expressed as: \n \nA \n2\nsin\nmg\nθ  \nB \n2sin\nmg\nθ  \nC  \nsin\n2\nmg\nθ  \nD  \n2\nsin\nmg\nθ  \n \n \n1.8 \nA battery with an emf ε is connected across a resistor R, as shown. An ammeter is \nconnected in series with the resistor and a voltmeter is connected across the battery. \n \nAs the temperature of the battery increases, the internal resistance, r, increases. \nWhat will happen to the reading on the ammeter and the reading on the voltmeter as \nthe internal resistance increases? \n \n \n \n \nReading on ammeter \nReading on voltmeter \nA \nIncrease \nIncrease \nB \nIncrease \nDecrease \nC \nDecrease \nIncrease \nD \nDecrease \nDecrease \nθ \nθ \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "line to sag so that the washing line is at an angle ",
+          "bbox": [
+            93.86399841308594,
+            78.31999206542969,
+            355.3940124511719,
+            91.69998931884766
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "sin",
+          "bbox": [
+            133.24093627929688,
+            269.6409912109375,
+            148.48165893554688,
+            282.47296142578125
+          ],
+          "font": "ArialMT",
+          "size": 11.678616523742676
+        },
+        {
+          "text": "sin",
+          "bbox": [
+            148.64834594726562,
+            327.29815673828125,
+            163.50311279296875,
+            340.1300964355469
+          ],
+          "font": "ArialMT",
+          "size": 11.547768592834473
+        },
+        {
+          "text": "sin",
+          "bbox": [
+            155.16441345214844,
+            365.0224304199219,
+            170.58409118652344,
+            377.34600830078125
+          ],
+          "font": "ArialMT",
+          "size": 11.520890235900879
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "NATIONAL SENIOR CERTIFICATE: PHYSICAL SCIENCES: PAPER I \nPage 5 of 30 \nIEB Copyright © 2023 \nPLEASE TURN OVER \n1.9 \nA magnet is dropped through a vertical coil. What will the output on the voltmeter \nconnected to the coil look like? \n \n \n \n \n1.10 High-energy light is shone onto a copper plate. Electrons are emitted from the plate. \nWhich combination will be true when the wavelength of the light is decreased? \n \n \nThe kinetic energy of the \nemitted electrons \nThe number of emitted \nelectrons \nA \nDecreases \nDecreases \nB \nIncreases \nDecreases \nC \nDecreases \nStays the same \nD \nIncreases \nStays the same \n[20] \n \n \n \n \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "1.10 High-energy light is shone onto a copper plate. Electrons are emitted from the plate. ",
+          "bbox": [
+            57.84000015258789,
+            405.0099792480469,
+            540.4960327148438,
+            418.38995361328125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "NATIONAL SENIOR CERTIFICATE: PHYSICAL SCIENCES: PAPER I \nPage 6 of 30 \nIEB Copyright © 2023 \nQUESTION 2 \nKINEMATICS \n \nA ball is initially thrown vertically upwards at 2,8 m∙s-1 from a distance of 0,9 m above the \nground. It bounces on the ground. The motion of the ball is represented on the velocity–\ntime graph below. Ignore the effects of air resistance. The graph is not drawn to scale. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n2.1 \nWhy are the bold lines on the graph parallel to one another? \n(2) \n \n \n \n \n \n \n \n \n2.2 \nOn the axes provided, sketch a position–time graph for the entire motion of the ball \nrepresented on the velocity–time graph. No values are necessary.  \n(3) \n \n \n \n \n \n \nt1 \nv1 \nground \nt (s) \nposition \n(m) \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "∙",
+          "bbox": [
+            328.8699951171875,
+            93.7519760131836,
+            331.833984375,
+            105.76397705078125
+          ],
+          "font": "CambriaMath",
+          "size": 12.0
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            337.8699951171875,
+            91.86375427246094,
+            344.9802551269531,
+            100.82835388183594
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "Why are the bold lines on the graph parallel to one another? ",
+          "bbox": [
+            93.86399841308594,
+            395.989990234375,
+            416.08599853515625,
+            409.3699645996094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "NATIONAL SENIOR CERTIFICATE: PHYSICAL SCIENCES: PAPER I \nPage 7 of 30 \nIEB Copyright © 2023 \nPLEASE TURN OVER \n2.3 \nOn the graph you sketched in Question 2.2, label t1 that is shown on the  \nvelocity–time graph. \n \n \n \n(2) \n \n \n \n \n \n2.4 \nCalculate t1.  \n(3) \n \n \n \n \n \n \n \n \n \n \n \n2.5 \nCalculate the velocity v1 with which the ball hits the ground on its first bounce. \n(4) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n2.6 \nCalculate the time from when the ball is thrown to when it first hits the ground. \n(3) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n[17] \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": []
+    },
+    {
+      "page": 8,
+      "text": "NATIONAL SENIOR CERTIFICATE: PHYSICAL SCIENCES: PAPER I \nPage 8 of 30 \nIEB Copyright © 2023 \nQUESTION 3 \nKINEMATICS \n \nA group of students investigate the motion of a trolley. The trolley starts from rest and is \naccelerated in a straight line along a frictionless horizontal surface. The students measure \nthe change in position (Δx) of the trolley during various time intervals (t). \n \n3.1 \nState the independent variable for this investigation. \n(2) \n \n \n \n \nThe change in position of the trolley measured during each time interval is shown in the \ntable below: \n \nt (s) \nt2 (s2) \nΔx (m) \n0,5 \n0,3 \n0,2 \n1,0 \n1,0 \n0,4 \n1,7 \nmissing value \n1,2 \n2,0 \n4,0 \n1,6 \n2,6 \n6,8 \n2,8 \n3,0 \n9,0 \n3,6 \n \n \n3.2 \nIn the block below, write down the value for t2 that is missing from the table. Round \noff your answer to one decimal place. \n(2) \n \n \n \n \n \n3.3 \nPlot a graph of change in position Δx (on y-axis) vs time squared t2 (on x-axis) on the \ngraph paper provided on the next page. \n(7) \n \n \n3.4 \nCalculate the gradient of the graph that you have plotted. Include units in your \nanswer. \n \n(5) \n \n \n \n \n \n \n \n \n3.5 \nUse an equation of motion and the gradient that you calculated in Question 3.4 to \ndetermine the acceleration of the trolley. \n(3) \n \n \n \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "-axis) vs time squared ",
+          "bbox": [
+            316.010009765625,
+            502.3299560546875,
+            435.5260009765625,
+            515.7099609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-axis) on the ",
+          "bbox": [
+            472.17999267578125,
+            502.3299560546875,
+            540.531982421875,
+            515.7099609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "NATIONAL SENIOR CERTIFICATE: PHYSICAL SCIENCES: PAPER I \nPage 9 of 30 \nIEB Copyright © 2023 \nPLEASE TURN OVER \nGraph paper for Question 3.3. \n \n(Spare graph paper is printed on page 30, should you need it.) \n \n \n \n \n \n \n \n \n \n \n \n \n3.6 \nUse your graph to determine how long it will take the trolley to travel a distance of  \n3 m. \n(2) \n \n \n \n \n \n \n \n \n \n[21] \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": []
+    },
+    {
+      "page": 10,
+      "text": "NATIONAL SENIOR CERTIFICATE: PHYSICAL SCIENCES: PAPER I \nPage 10 of 30 \nIEB Copyright © 2023 \nQUESTION 4 \nFORCES \n \nA bus is accelerating uniformly forward along a level road. A book lying on the floor \nexperiences negligible friction while the bus accelerates. \n \nAn identical book lying in the middle of a flat seat in the bus experiences a significant \nfrictional force and remains at rest on the seat as the bus accelerates. \n \n4.1 \nDefine frictional force. \n(2) \n \n \n \n \n \n \n \n4.2 \nIs there a resultant (net) force acting on the book that is on the floor as the bus \naccelerates? Explain your answer. \n(2) \n \n \n \n \n \n \n4.3 \nDraw a labelled free-body diagram showing the forces that act on the book resting \non the seat as the bus accelerates forward. Forward is to the right on your page. \n \n  \n \n \n(3) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n4.4 \nDescribe the motion of the book on the floor as observed by a passenger on the bus \nwhile the bus is accelerating forward. \n(2) \n \n \n \n \n \n \n \n \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "Draw a labelled free-body diagram showing the forces that act on the book resting ",
+          "bbox": [
+            93.86399841308594,
+            395.6300048828125,
+            540.5439453125,
+            409.0099792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "NATIONAL SENIOR CERTIFICATE: PHYSICAL SCIENCES: PAPER I \nPage 11 of 30 \nIEB Copyright © 2023 \nPLEASE TURN OVER \nThe mass of each book is 0,1 kg. The coefficient of static friction between the book and the \nseat is 0,4. \n \n4.5 \nCalculate the magnitude of the frictional force that must be overcome for the book to \nslide. \n \n(4) \n \n \n \n \n \n \n \n \n \n \n4.6 \nCalculate the magnitude of the minimum forward acceleration of the bus that would \ncause the book on the seat to slide. \n(3) \n \n \n \n \n \n \n \n \n \n \n4.7 \nThe bus accelerates with an acceleration greater than the value that you calculated \nin Question 4.6. \n \nWill the book on the seat slide towards the FRONT of the bus or towards the BACK \nof the bus? Briefly explain your answer. \n(3) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n[19] \n \n \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": []
+    },
+    {
+      "page": 12,
+      "text": "NATIONAL SENIOR CERTIFICATE: PHYSICAL SCIENCES: PAPER I \nPage 12 of 30 \nIEB Copyright © 2023 \nQUESTION 5 \nNEWTON \n \nTwo blocks, A (mass 1 kg) and B (mass 5 kg), are pulled along a horizontal surface by  \nRope 1. They are connected by Rope 2. While they are moving, Block A experiences a \nfrictional force of 3,9 N and Block B experiences a frictional force of 19,6 N. \n \n \n \n \n \n \n \n \n \nAfter Rope 1 has pulled the system for 0,5 seconds, Rope 2 snaps. \n \nThe velocity of Block A is represented against time on the graph below, which is not drawn \nto scale.  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n5.1 \nDefine acceleration. \n(2) \n \n \n \n \n \n \n5.2 \nUse the velocity–time graph to calculate the magnitude of the acceleration of the \nsystem while the force of Rope 1 is being applied, before Rope 2 snaps. \n(3) \n \n \n \n \n \n \n \n \nA \nB \nRope 1 \nRope 2 \n1 kg \n5 kg \nvelocity (m·s-1) \n3\n1,2\n0\n 0,5      0,553                 time (s)  \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "-1",
+          "bbox": [
+            165.02000427246094,
+            340.53375244140625,
+            172.1302490234375,
+            349.49835205078125
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "NATIONAL SENIOR CERTIFICATE: PHYSICAL SCIENCES: PAPER I \nPage 13 of 30 \nIEB Copyright © 2023 \nPLEASE TURN OVER \n5.3 \nState Newton's second law. \n(2) \n \n \n \n \n \n \n \n \n5.4 \nDraw a labelled free-body diagram showing the horizontal forces acting on Block B \nin the first 0,5 seconds described. The relative sizes of the forces must be clear. \n \n \n \n \n(3) \n \n \n \n \n \n \n \n \n \n \n \n5.5 \nCalculate the tension in Rope 2 before it snapped. \n(4) \n \n \n \n \n \n \n \n \n \n \n \n5.6 \nDetermine the magnitude of the force that Rope 1 was exerting during the first  \n0,5 seconds of motion. \n \n \n \n \n \n \n(3) \n \n \n \n \n \n \n \n \n \n \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "Draw a labelled free-body diagram showing the ",
+          "bbox": [
+            93.26399993896484,
+            188.71995544433594,
+            347.3059997558594,
+            202.09996032714844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "NATIONAL SENIOR CERTIFICATE: PHYSICAL SCIENCES: PAPER I \nPage 14 of 30 \nIEB Copyright © 2023 \n5.7 \nThe velocity of Block A (from the graph on page 12) is shown as a dashed line on \nthe set of axes below. On this set of axes, draw the graph to represent the velocity \nof Block B over the same time period. No velocity values are needed. \n(2) \n \n \n \n \n \n \n \n[19] \n \n \n0,553  \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": []
+    },
+    {
+      "page": 15,
+      "text": "NATIONAL SENIOR CERTIFICATE: PHYSICAL SCIENCES: PAPER I \nPage 15 of 30 \nIEB Copyright © 2023 \nPLEASE TURN OVER \nQUESTION 6 \nMOMENTUM, WORK, ENERGY & POWER \n \nA ball is kicked along the ground towards a wall. It hits the wall travelling at 4,5 m∙s–1 \nhorizontally. The ball bounces off the wall with a horizontal velocity of 2 m∙s-1 away from the \nwall. The ball is in contact with the wall for 0,26 seconds. \n \nThe ball has a mass of 0,8 kg. \n \n6.1 \nDefine impulse. \n(2) \n \n \n \n \n \n \n6.2 \nCalculate the change in momentum of the ball as it bounces off the wall and state \nthe direction of this change in momentum. \n(4) \n \n \n \n \n \n \n \n \n \n \n6.3 \nCalculate the magnitude of the average net force experienced by the ball as it \nbounces off the wall. \n(3) \n \n \n \n \n \n \n \n \n \n6.4 \nIf the time of contact between the ball and the wall was reduced, would the magnitude \nof the force that the ball experiences be GREATER THAN, THE SAME AS or LESS \nTHAN the magnitude of the force that you have just determined? Write only the \nappropriate phrase.  \n(2) \n \n \n \n \n \n \n \n \n \n \n  \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "∙",
+          "bbox": [
+            519.0999755859375,
+            93.7519760131836,
+            522.06396484375,
+            105.76397705078125
+          ],
+          "font": "CambriaMath",
+          "size": 12.0
+        },
+        {
+          "text": "∙",
+          "bbox": [
+            443.4700012207031,
+            107.79195404052734,
+            446.4339904785156,
+            119.803955078125
+          ],
+          "font": "CambriaMath",
+          "size": 12.0
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            452.4700012207031,
+            105.90379333496094,
+            459.5802307128906,
+            114.86839294433594
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "NATIONAL SENIOR CERTIFICATE: PHYSICAL SCIENCES: PAPER I \nPage 16 of 30 \nIEB Copyright © 2023 \nThe ball is kicked again, but this time hits a glass door instead of the wall. \n \nThe ball hits the glass with a horizontal velocity of 5 m∙s-1 and breaks the glass. \n \nAfter breaking the glass, the ball rolls a distance of 0,9 m before coming to rest. The ball \nexperiences a frictional force with a magnitude of 5,5 N as it rolls. \n \n \n6.5 \nState the work–energy theorem. \n(2) \n \n \n \n \n \n \n \n6.6 \nCalculate the magnitude of the velocity of the ball just after the glass broke. \n(4) \n \n \n \n \n \n \n \n \n \n \n \n \n6.7 \nHow much energy was transferred from the ball when it broke the glass? The time \nand displacement during the glass-breaking can be ignored. \n(4) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n  \n \n \n \n \n \n \n[21] \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "∙",
+          "bbox": [
+            343.989990234375,
+            93.7519760131836,
+            346.9539794921875,
+            105.76397705078125
+          ],
+          "font": "CambriaMath",
+          "size": 12.0
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            352.989990234375,
+            91.86375427246094,
+            360.1002502441406,
+            100.82835388183594
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "work–energy theorem",
+          "bbox": [
+            145.33999633789062,
+            175.1599578857422,
+            261.3319396972656,
+            188.51596069335938
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "and displacement during the glass-breaking can be ignored. ",
+          "bbox": [
+            93.86399841308594,
+            478.80999755859375,
+            415.3659973144531,
+            492.1659851074219
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "NATIONAL SENIOR CERTIFICATE: PHYSICAL SCIENCES: PAPER I \nPage 17 of 30 \nIEB Copyright © 2023 \nPLEASE TURN OVER \nQUESTION 7 \nFIELDS  \n \n7.1 \nThe planet Mars has a mass of 6,4 × 1023 kg and a radius of 3 390 km. Mars has a \nsmall moon, Deimos, which orbits at a distance of 20,1 × 106 m above the surface of \nMars. The mass of Deimos is 1,48 × 1015 kg. \n \n \n7.1.1 \nCalculate the magnitude of the force that Mars exerts on Deimos. \n(5) \n \n \n \n \n \n \n \n \n \n \n \n 7.1.2 \nThree statements are given about the force that Mars exerts on Deimos: \n \nA \nMars exerts a greater force on Deimos than Deimos exerts on Mars. \nB \nMars exerts a smaller force on Deimos than Deimos exerts on Mars. \nC \nMars exerts the same magnitude of force on Deimos as Deimos \nexerts on Mars. \n \nIndicate whether A, B or C is the correct statement and give a reason for \nyour answer. \n(2) \n \n \n \n \n \n \n \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": " kg and a radius of 3 390 km. Mars has a ",
+          "bbox": [
+            317.0899963378906,
+            87.43998718261719,
+            540.41796875,
+            100.81998443603516
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "NATIONAL SENIOR CERTIFICATE: PHYSICAL SCIENCES: PAPER I \nPage 18 of 30 \nIEB Copyright © 2023 \n7.2 \nA charged ball with a mass of 3 g is suspended by a light, non-conducting string in a \nuniform, horizontal electric field of 420 N∙C-1. The ball is carrying a charge of  \n+6 μC. The diagram is not drawn to scale. \n \n \n \n \n \n \n \n \n \n \n \n \n \n7.2.1 \nDefine the electric field at a point. \n(2) \n \n \n \n \n \n \n \n7.2.2 \nDetermine the magnitude of the force experienced by the charged \nball in the uniform horizontal electric field. \n(3) \n \n \n \n \n \n \n \n \n \n \n7.2.3 \nDefine weight. \n(2) \n \n \n \n \n \n \n7.2.4 \nCalculate the angle θ between the light string and the vertical. \n(4) \n \n \n \n \n \n \n \n \n \n \nθ \nE = 420 N·C-1 \n+6 μC; \nmass = 3 g \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "A charged ball with a mass of 3 g is suspended by a light, non-conducting string in a ",
+          "bbox": [
+            93.86399841308594,
+            64.49998474121094,
+            540.5439453125,
+            77.8799819946289
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "∙",
+          "bbox": [
+            326.4700012207031,
+            79.95198822021484,
+            329.4339904785156,
+            91.9639892578125
+          ],
+          "font": "CambriaMath",
+          "size": 12.0
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            339.42999267578125,
+            78.06376647949219,
+            346.5402526855469,
+            87.02836608886719
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "+6 μC. ",
+          "bbox": [
+            93.86399841308594,
+            92.35997009277344,
+            133.1959991455078,
+            105.7399673461914
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Calculate the angle ",
+          "bbox": [
+            135.86000061035156,
+            658.239990234375,
+            241.92794799804688,
+            671.6199951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "E = 420 N·C",
+          "bbox": [
+            342.30999755859375,
+            172.2799530029297,
+            408.6940002441406,
+            185.6599578857422
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            408.6700134277344,
+            171.90379333496094,
+            415.7802429199219,
+            180.86839294433594
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "+6 μC; ",
+          "bbox": [
+            140.3000030517578,
+            226.75999450683594,
+            179.5159912109375,
+            240.13999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "mass = 3 g ",
+          "bbox": [
+            140.3000030517578,
+            240.58995056152344,
+            202.70599365234375,
+            253.96995544433594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "NATIONAL SENIOR CERTIFICATE: PHYSICAL SCIENCES: PAPER I \nPage 19 of 30 \nIEB Copyright © 2023 \nPLEASE TURN OVER \nThe same ball is now given a new charge of –12 μC and reaches a new equilibrium. \n \n7.2.5 \nBriefly describe the changes in the angle between the light string and the \nvertical. \n \n \n \n \n(2) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n[20] \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "Briefly describe the changes in the angle between the light string and the ",
+          "bbox": [
+            135.86000061035156,
+            92.11997985839844,
+            540.2420654296875,
+            105.4999771118164
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "text": "NATIONAL SENIOR CERTIFICATE: PHYSICAL SCIENCES: PAPER I \nPage 20 of 30 \nIEB Copyright © 2023 \nQUESTION 8 \nELECTRIC CIRCUITS \n \nThe circuit below is a simplified diagram of the set-up of the headlamps and starter motor \nin a car. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nThe headlamps are identical. Each headlamp has a constant resistance of 12 Ω and is rated \nat 55 W. The starter motor has a resistance of 0,05 Ω. \n \nThe battery has an unknown emf and a significant internal resistance r. \n \n \n8.1 \nDefine emf.  \n(2) \n \n \n \n \n \n \n \n \nSwitch S1 is kept open while switch S2 is closed.  \n \nThe reading on ammeter A2 is 10 A. \n \n8.2 \nCalculate the reading on the voltmeter when switch S1 is open and switch S2 is \nclosed. \n \n(3) \n \n \n \n \n \n \n \n \n \n \nA1 \nA2\nV \nM \nS1\nS2 \nHead- \nlamp 2 \n55 W \n12 Ω \n55 W \n12 Ω \nHead-\nlamp 1\nStarter \nmotor \n0,05 Ω \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "The circuit below is a simplified diagram of the set-up of the headlamps and starter motor ",
+          "bbox": [
+            57.84000015258789,
+            89.83995056152344,
+            540.406005859375,
+            103.2199478149414
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Head- ",
+          "bbox": [
+            185.66000366210938,
+            167.23997497558594,
+            221.66600036621094,
+            180.61997985839844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Head- ",
+          "bbox": [
+            82.2239990234375,
+            164.23997497558594,
+            118.19599914550781,
+            177.61997985839844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "text": "NATIONAL SENIOR CERTIFICATE: PHYSICAL SCIENCES: PAPER I \nPage 21 of 30 \nIEB Copyright © 2023 \nPLEASE TURN OVER \nSwitch S1 is now closed and switch S2 is opened.  \n \n8.3 \nCalculate the current through each headlamp when switch S1 is closed and switch \nS2 is open. \n \n(3) \n \n \n \n \n \n \n \n \n \n \n8.4 \nDetermine the reading on ammeter A1. \n(2) \n \n \n \n \n \n \n \n \n8.5 \nDetermine the effective resistance of the headlamps connected in parallel. \n(2) \n \n \n \n \n \n \n \n \n8.6 \nWrite an expression for the emf of the battery in terms of the current through ammeter \nA1, the resistance of the external circuit and the internal resistance when switch S1 \nis closed and S2 is open. \n(2) \n \n \n \n \n \n \n \nSwitch S1 is now opened and switch S2 is closed.  \n \n8.7 \nWrite an expression for the emf of the battery in terms of the current through ammeter \nA2, the resistance of the external circuit and the internal resistance when switch S1 \nis open and S2 is closed. \n(2) \n \n \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "Determine the effective resistance of the headlamps connected in parallel. ",
+          "bbox": [
+            93.86399841308594,
+            381.9499816894531,
+            490.9960021972656,
+            395.3299560546875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "text": "NATIONAL SENIOR CERTIFICATE: PHYSICAL SCIENCES: PAPER I \nPage 22 of 30 \nIEB Copyright © 2023 \n8.8 \nUse your expressions from Question 8.6 and Question 8.7 to determine both the emf \nand the internal resistance of the battery shown. \n(4) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nThe headlamps are on (switch S1 is closed).   \n \nThe starter motor is then switched on (switch S2 is closed). \n \n \n8.9 \nWhen both switches are closed, would the brightness of the headlamps INCREASE, \nSTAY THE SAME or DECREASE compared to when only switch S1 is closed? Briefly \nexplain your answer. \n(5) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n8.10 The headlamps are connected in parallel. Why is it important that they are connected \nin parallel, rather than in series? \n(2) \n \n \n \n \n \n \n \n \n \n \n \n[27] \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "8.10 The headlamps are connected in parallel. Why is it important that they are connected ",
+          "bbox": [
+            57.84000015258789,
+            657.8800048828125,
+            540.4960327148438,
+            671.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "in parallel, rather than in series? ",
+          "bbox": [
+            93.86399841308594,
+            671.6799926757812,
+            267.9859924316406,
+            685.0599975585938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "text": "NATIONAL SENIOR CERTIFICATE: PHYSICAL SCIENCES: PAPER I \nPage 23 of 30 \nIEB Copyright © 2023 \nPLEASE TURN OVER \nQUESTION 9 \nELECTRODYNAMICS \n \n9.1 \nThe headlamp of a bicycle is powered by the spinning wheel of the bicycle. The \nwheel turns a magnet inside a coil as it spins. A simplified diagram of the AC \ngenerator that powers the headlamp is shown below: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n9.1.1 \nState the energy change that happens in a generator. \n(2) \n \n \n \n \n \n \n \n9.1.2 \nThis is an AC generator. Name the component that could be connected \ninside box X to convert this to a DC generator. \n(2) \n \n \n \n \n \n \n \n \n9.1.3 \nState Faraday's law of electromagnetic induction. \n(2) \n \n \n \n \n \n \n \n \n \nBicycle wheel \nCoil \nElectrical output to headlamp \nN \nS \nX \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": []
+    },
+    {
+      "page": 24,
+      "text": "NATIONAL SENIOR CERTIFICATE: PHYSICAL SCIENCES: PAPER I \nPage 24 of 30 \nIEB Copyright © 2023 \n9.1.4 \nExplain how the spinning magnet generates a current. \n(3) \n \n \n \n \n \n \n \n \n \n \n \n9.1.5 \nOn the axes given, sketch the graph of voltage vs time to show the output of \nthis generator. Show two full rotations of the magnet. Label this graph 9.1.5. \n \n \n \n \n(2) \n \n \n \n \n9.1.6 \nOn the same set of axes (above), draw the graph of voltage vs time for the \noutput of the generator when the wheel turns at half the speed. Label this \ngraph 9.1.6. \n(2) \n \n \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": []
+    },
+    {
+      "page": 25,
+      "text": "NATIONAL SENIOR CERTIFICATE: PHYSICAL SCIENCES: PAPER I \nPage 25 of 30 \nIEB Copyright © 2023 \nPLEASE TURN OVER \nThe headlamp is connected to this generator with a number of diodes, as shown \nbelow: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n9.1.7 \nOn the axes given, sketch the graph of the reading on the ammeter vs time \nwhen the wheel is spinning to show the current through the headlamp as the \nwheel spins. \n(2) \n \n \n \n \n \n9.2 \nA transformer has 11 000 turns on the primary coil and 4 000 turns on the secondary \ncoil. If the output of the transformer is 240 V, what was the input voltage? \n(3) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n [18] \n \n \n \n \nA \nElectrical input from AC generator \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": []
+    },
+    {
+      "page": 26,
+      "text": "NATIONAL SENIOR CERTIFICATE: PHYSICAL SCIENCES: PAPER I \nPage 26 of 30 \nIEB Copyright © 2023 \nQUESTION 10  \nPHOTONS AND ELECTRONS  \n \nThe work functions of certain metals are given in the table below: \n \nMetal \nWork function (eV) \nAluminium \n4,3 \nCalcium \n2,9 \nCopper \n4,7 \nSodium \n2,3 \n \nLight with a frequency of 9 x 1014 Hz is shone on a sample of these metals in turn. \n \n10.1 Define work function. \n(2) \n \n \n \n \n \n \n \n \n \n \n10.2 Determine the energy of a photon of light with a frequency of 9 × 1014 Hz. \n(3) \n \n \n \n \n \n \n \n \n \n \n10.3 Hence, showing any necessary calculations, justify which metal(s) will emit electrons \nwhen light of this frequency is shone on them.  \n(5) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": []
+    },
+    {
+      "page": 27,
+      "text": "NATIONAL SENIOR CERTIFICATE: PHYSICAL SCIENCES: PAPER I \nPage 27 of 30 \nIEB Copyright © 2023 \nPLEASE TURN OVER \n10.4 The intensity of the incident light is halved. Explain which metals will emit electrons \nnow. \n(3) \n \n \n \n \n \n \n \n \n \n \n \nLight with a wavelength of 420 nm is shone on a sample of sodium metal. \n \n10.5 Determine the maximum velocity of the electrons that this light ejects. \n(5) \n  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n [18] \n \n \nTotal: 200 marks \n \n \n \n \n \n \n \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": []
+    },
+    {
+      "page": 28,
+      "text": "NATIONAL SENIOR CERTIFICATE: PHYSICAL SCIENCES: PAPER I \nPage 28 of 30 \nIEB Copyright © 2023 \nADDITIONAL SPACE (ALL QUESTIONS) \n \nREMEMBER TO CLEARLY INDICATE AT THE QUESTION THAT YOU USED THE \nADDITIONAL SPACE TO ENSURE THAT ALL ANSWERS ARE MARKED. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": []
+    },
+    {
+      "page": 29,
+      "text": "NATIONAL SENIOR CERTIFICATE: PHYSICAL SCIENCES: PAPER I \nPage 29 of 30 \nIEB Copyright © 2023 \nPLEASE TURN OVER \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": []
+    },
+    {
+      "page": 30,
+      "text": "NATIONAL SENIOR CERTIFICATE: PHYSICAL SCIENCES: PAPER I \nPage 30 of 30 \nIEB Copyright © 2023 \nQUESTION 3.3 \nSPARE GRAPH PAPER \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": []
+    }
+  ],
+  "diagrams": []
+}

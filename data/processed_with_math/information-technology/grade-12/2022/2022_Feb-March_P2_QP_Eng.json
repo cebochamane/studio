@@ -1,0 +1,1105 @@
+{
+  "file": "information-technology\\grade-12\\2022\\2022_Feb-March_P2_QP_Eng.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Copyright reserved \n \n      Please turn over \n \n \n \n \nMARKS:  180 \n \nTIME:  3 hours \n \n \n \n \n \n \n \nThis question paper consists of 21 pages. \n \n \nINFORMATION TECHNOLOGY P2 \n \nFEBRUARY/MARCH 2014 \nNATIONAL \nSENIOR CERTIFICATE \nGRADE 12 \n",
+      "math_regions": [
+        {
+          "text": "FEBRUARY/MARCH 2014 ",
+          "bbox": [
+            208.07363891601562,
+            445.7830505371094,
+            380.6954345703125,
+            465.3548278808594
+          ],
+          "font": "Arial-BoldMT",
+          "size": 14.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Information Technology/P2 \n2   \nDBE/Feb.–Mar. 2014 \n \nNSC \nCopyright reserved \n \n      Please turn over \n \n \nINSTRUCTIONS AND INFORMATION \n  \n \n1. \nThis question paper consists of FIVE sections subdivided as follows: \n   \nSECTION A:  Multiple-choice questions \n(10) \nSECTION B:  Hardware and software \n(50) \nSECTION C:  Applications and implications \n(24) \nSECTION D:  Programming and software development \n(47) \nSECTION E:  Integrated scenario \n(49) \n  \n \n2. \nAnswer ALL the questions. \n  \n \n3. \nRead ALL the questions carefully.   \n  \n \n4. \nThe mark allocation, in general, gives an indication of the number of \nfacts/reasons required.  \n  \n \n5. \nNumber the answers correctly according to the numbering system used in this \nquestion paper. \n  \n \n6. \nWrite neatly and legibly. \n  \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "SECTION A:  Multiple-choice questions ",
+          "bbox": [
+            101.76000213623047,
+            140.8079376220703,
+            314.49603271484375,
+            156.77993774414062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "facts/reasons required.  ",
+          "bbox": [
+            103.44000244140625,
+            292.4880065917969,
+            232.17599487304688,
+            308.4599914550781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Information Technology/P2 \n3   \nDBE/Feb.–Mar. 2014 \nNSC \nCopyright reserved  \nPlease turn over \n \n \nSECTION A:  MULTIPLE-CHOICE QUESTIONS  \n  \n \nQUESTION 1  \n  \n \nVarious options are given as possible answers to the following questions. Choose the \nanswer and write only the letter (A–D) next to the question number (1.1–1.10) in the \nANSWER BOOK. \n  \n \n1.1 \nA malicious program that resides on your computer and propagates via \nnetwork and Internet connections is known as … \n  \n \n \nA \nadware. \n  \n \nB \na spider. \n  \n \nC \na worm. \n  \n \nD \na key logger. \n (1) \n \n1.2 \nWhich of the following refers to a type of file system? \n  \n \n \nA \nNTFS \n  \n \nB \nSMTP \n  \n \nC \nTCP/IP \n  \n \nD \nIRC \n (1) \n \n1.3 \nIn the following pseudocode of an IF-statement the incrementing of a counter \nis dependant on the value of B: \n  \n \n \n  \n \nIF (B < 4) AND (B > 12)  \n  \nincrease counter by 5 \nElse \ndisplay message  \n \n \n  \n \nThe value of the counter will never be incremented because … \n  \n \n \nA \nthe value of B is smaller than 4 and smaller than 12, for example 3. \n  \n \nB \na negative value has been assigned to B. \n  \n \nC \nthe value of B is greater than 12. \n  \n \nD \nboth conditions will never be true at the same time. \n (1) \n \n1.4 \nWhich of the following is the domain part of the e-mail address \nuser1@mybusiness.co.za? \n  \n \n \nA \nco.za  \n  \n \nB \nuser1 \n  \n \nC \nmybusiness \n  \n \nD \nuser1@mybusiness.co.za \n (1) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "SECTION A:  MULTIPLE-CHOICE QUESTIONS",
+          "bbox": [
+            53.880001068115234,
+            85.4639892578125,
+            314.60406494140625,
+            102.1919937133789
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "TCP/IP ",
+          "bbox": [
+            137.27999877929688,
+            361.48797607421875,
+            179.25599670410156,
+            377.4599609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "In the following pseudocode of an IF-statement the incrementing of a counter ",
+          "bbox": [
+            101.76000213623047,
+            402.88800048828125,
+            519.5761108398438,
+            418.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Which of the following is the domain part of the e-mail address ",
+          "bbox": [
+            101.76000213623047,
+            612.0479736328125,
+            519.5760498046875,
+            628.02001953125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Information Technology/P2 \n4   \nDBE/Feb.–Mar. 2014 \nNSC \nCopyright reserved  \nPlease turn over \n \n \n1.5 \nThe difference between a firewall and a proxy server is that … \n  \n \n \nA \na proxy server blocks unwanted traffic and a firewall manages Internet \nbrowsing. \n  \n \nB \na firewall blocks unwanted traffic and a proxy server manages Internet \nbrowsing. \n  \n \nC \na firewall manages incoming traffic and a proxy server manages \noutgoing traffic. \n  \n \nD \na firewall manages outgoing traffic and a proxy server manages \nincoming traffic. \n  \n(1) \n \n1.6 \nWhich loop structure would be best suited to find the information of a \ncustomer in the database of a big company with more than 100 000 records? \n  \n \n \nA \nSingle loop \n  \n \nB \nUnconditional loop \n  \n \nC \nConditional loop \n  \n \nD \nInfinite loop \n (1) \n \n1.7 \nIdentity theft is the … \n  \n \n \nA \nfraudulent action of stealing a user's green ID book while he/she is \nonline. \n  \n \nB \nuse of driver software to automatically allow access to private \ninformation on a network. \n  \n \nC \ncopying of the username and password of a user on an online \nshopping site. \n  \n \nD \nfraudulent action of collecting sufficient personal information about an \nindividual in order to assume his/her identity. \n \n(1) \n \n1.8 \nWhich of the following can be classified as system software? \n  \n \n \nA \nNotepad \n  \n \nB \nAdobe Reader 8 \n  \n \nC \nStructured Query Language (SQL) \n  \n \nD \nScandisk \n (1) \n \n1.9 \nA virtual machine is … \n  \n \n \nA \na new prototype for a computer. \n  \n \nB \na theoretical computer such as the Turing machine. \n  \n \nC \nsoftware emulating a computer. \n  \n \nD \na computer running multiple operating systems. \n (1) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "fraudulent action of stealing a user's green ID book while he/she is ",
+          "bbox": [
+            137.27999877929688,
+            382.24798583984375,
+            519.576171875,
+            398.219970703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "individual in order to assume his/her identity. ",
+          "bbox": [
+            137.27999877929688,
+            478.8479919433594,
+            377.3760070800781,
+            494.8199768066406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Information Technology/P2 \n5   \nDBE/Feb.–Mar. 2014 \nNSC \nCopyright reserved  \nPlease turn over \n \n \n1.10 \nWhich of the tasks numbered (i), (ii) and (iii) is/are the responsibility of a \nnetwork administrator? \n  \n \n \n(i) \nInstall network cables. \n \n \n \n(ii) \nSet up user profiles for the network. \n \n \n \n(iii) \nAnalyse the network to ensure effective data transfer. \n \n \n \n \nA \nOnly (i) \n  \n \nB \nOnly (ii) \n  \n \nC \n(i) and (ii) \n  \n \nD \n(ii) and (iii) \n (1) \n \nTOTAL SECTION A:  10 \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Which of the tasks numbered (i), (ii) and (iii) is/are the responsibility of a ",
+          "bbox": [
+            101.76000213623047,
+            85.60799407958984,
+            519.5759887695312,
+            101.57999420166016
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Information Technology/P2 \n6   \nDBE/Feb.–Mar. 2014 \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \nSCENARIO \n \nSchools will take part in a variety of athletics meetings arranged to take place in some of \nthe major cities around the country as part of a national competition.  \n \nSECTION B:  HARDWARE AND SOFTWARE  \n  \n \nQUESTION 2 \n  \n \nThe organisers in each major city need to set up computer systems to be able to \nmanage and process the vast amount of data that will be obtained from the registration \nof the athletes as well as the results for each event. Volunteers from the local \ncommunities and schools offered their assistance. \n \n \n \n2.1 \nThe following diagram, representing some of the components on a \nmotherboard, was given to one of the volunteers who wanted to know more \nabout how a computer operates:  \n  \n \n \n  \n \n \nCertain concepts indicated in the diagram need to be explained to the \nvolunteer by answering the following questions:  \n  \n \n \n2.1.1 \nThe volunteer observes that the CPU contains registers. Briefly \nexplain the function of registers. \n \n(2) \n \n \n2.1.2 \nExplain why instructions loaded in cache memory are processed \nfaster by the CPU than instructions stored in RAM. \n \n(2) \n \n \n2.1.3 \nThe basic process of how a CPU operates consists of four stages, \nnamely fetch, decode, execute and store. Briefly describe what \ntakes place during the DECODE stage. \n  \n \n(2) \n \nCPU \n• CU \n• Cache \n• Registers \n• ALU \n• FPU \n \nSouth bridge \n \nRAM \n \nBIOS \n \nNorth bridge \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Information Technology/P2 \n7   \nDBE/Feb.–Mar. 2014 \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \n2.1.4 \nWhat is the physical connection between the CPU and the north \nbridge called? \n \n(1) \n \n \n \n2.1.5 \nDifferent slots, such as AGP and PCI Express, are found on a \nmotherboard. \n  \n \n \n \n(a) \nWhat is the purpose of the AGP slot?  \n (1) \n \n \n \n(b) \nTo which bridge (north or south) is an AGP slot connected? \n (1) \n \n \n \n(c) \nSomeone told the volunteer that the PCI Express slots are \non-board and not hot-pluggable. \n  \n \n \n \n \n \n  \n \n \n \n(i) \nWhat does on-board mean? \n (1) \n \n \n \n \n \n  \n \n \n \n(ii) \nWhat does it mean when a device is NOT  \nhot-pluggable? \n \n(1) \n \n \n2.1.6 \nAll computer systems contain RAM and ROM.  \n  \n \n \n \n(a) \nState TWO major differences between RAM and ROM. \n (2) \n \n \n \n(b) \nExplain the purpose of ROM.  \n (1) \n \n2.2 \nLarge quantities of data related to all the athletes need to be saved on hard \ndrives (HDD). \n  \n \n \n2.2.1 \nWhich ONE disk controller, EIDE or SATA, will you recommend for \nconnecting high-performance hard drives? \n \n(1) \n \n \n2.2.2 \nExplain TWO aspects that influence the access time of an HDD. \n (2) \n \n \n2.2.3 \nDisk caching will improve performance in terms of the storage and \nretrieval of data. Explain what disk caching is. \n \n(2) \n \n \n2.2.4 \nThrashing may occur when data is captured and processed.  \n  \n \n \n \n(a) \nExplain what thrashing is. \n (2) \n \n \n \n(b) \nWhat can be done to prevent thrashing from occurring? \n (1) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "on-board and not hot-pluggable. ",
+          "bbox": [
+            186.83999633789062,
+            250.00794982910156,
+            361.0559997558594,
+            265.9799499511719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "on-board",
+          "bbox": [
+            283.0799865722656,
+            279.86395263671875,
+            331.1520080566406,
+            295.7399597167969
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "hot-pluggable? ",
+          "bbox": [
+            222.36000061035156,
+            323.5679931640625,
+            305.135986328125,
+            339.53997802734375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "connecting high-performance hard drives? ",
+          "bbox": [
+            158.52000427246094,
+            500.6880187988281,
+            386.6159973144531,
+            516.6600341796875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Information Technology/P2 \n8   \nDBE/Feb.–Mar. 2014 \nNSC \nCopyright reserved  \nPlease turn over \n \n \n2.3 \nOne of the organisers is an enthusiastic supporter of open-source software \n(OSS). \n  \n \n \n2.3.1 \nTabulate the difference between open-source software and \nfreeware in terms of any THREE of the following aspects: \n \n• What is included in the package \n• Means of distribution \n• Support \n• Availability of upgrades \n \n(3) \n \n \n2.3.2 \nExplain the difference between the licensing of freeware and \nshareware. \n \n(2) \n \n2.4 \nA cellphone company offered to supply smartphones to the organisers at the \ndifferent centres.  \n  \n \n \n2.4.1 \nName ONE operating system developed exclusively for use on \nsmartphones. \n \n(1) \n \n \n2.4.2 \nDescribe THREE responsibilities of the operating system of a \ncomputer system regarding the management of memory. \n \n(3) \n \n \n2.4.3 \nSome of the organisers complained that some websites show less \ncontent when displayed on the smartphones, compared to \ndisplaying them on regular PCs.  \n \nGive a possible reason for the seemingly missing content. \n \n(2) \n \n2.5 \nData stored about the athletes must be protected against loss or damage. \nAlthough backups will be made regularly, data can still be lost due to \nunexpected power failures. \n  \n \n \n2.5.1 \nSuggest how the loss of data due to unexpected power failures can \nbe prevented.   \n  \n(2) \n \n \n2.5.2 \nGive TWO reasons, other than power failures, for the loss of or \ndamage to data. For each reason, suggest a measure that can be \nadopted to prevent the loss or damage of data. \n \n(4) \n \n \n2.5.3 \nGive TWO reasons why the local hard drive of a PC will not be \nsuitable for backup purposes. \n \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "One of the organisers is an enthusiastic supporter of open-source software ",
+          "bbox": [
+            101.76000213623047,
+            86.68795013427734,
+            519.5760498046875,
+            102.65995025634766
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "open-source software",
+          "bbox": [
+            362.8800048828125,
+            129.2639923095703,
+            485.7120056152344,
+            145.13998413085938
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Information Technology/P2 \n9   \nDBE/Feb.–Mar. 2014 \nNSC \nCopyright reserved  \nPlease turn over \n \n \n2.6 \nThe centres in each city that will host athletic events have a set of computers \nconnected in a LAN, using a switch. \n  \n \n \n2.6.1 \nFrom the organisers' perspective, list THREE advantages of having \na local network at each of the centres. \n \n(3) \n \n \n2.6.2 \nWhat type of topology is most likely to be used with these \nnetworks? \n  \n(1) \n \n \n2.6.3 \nIn the context of computing, explain the difference between a \nrouter and a switch. \n \n(2) \n \n2.7 \nThe organisers created a help desk to support the volunteers at the different \ncentres. The following conversation took place between one of the volunteers \nand the help desk:  \n  \n \n \nHelp desk:  What antivirus program is installed on your computer? \n  \n \nVolunteer: \nFirefox.  \n  \n \nHelp desk: \nThat is not an antivirus program. \n  \n \nVolunteer: \nOh, sorry ... Internet Explorer. \n  \n \n \n2.7.1 \nNeither Firefox nor Internet Explorer is an antivirus software \napplication. Identify the category of software that both of these \napplications belong to. \n \n(1) \n \n \n2.7.2 \nApart from protecting a computer against viruses, state TWO other \nforms or useful protection that antivirus software normally offers. \n \n(2) \n \nTOTAL SECTION B:  50 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Information Technology/P2 \n10   \nDBE/Feb.–Mar. 2014 \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \nSECTION C:  APPLICATIONS AND IMPLICATIONS  \n  \n \nQUESTION 3:  e-COMMUNICATION \n  \n \nThe organisers requested that an online website portal be developed where athletes \ncan view their results and maintain their personal details. \n  \n \n3.1 \nThe website uses cookies. \n  \n \n \n3.1.1 \nWhat is a cookie? \n (2) \n \n \n3.1.2 \nExplain how and why cookies can be misused.  \n (2) \n \n3.2 \nOne of the organiser's computers is sending spam e-mails to all the athletes \nwithout his permission. \n  \n \n \n3.2.1 \nExplain what a spam e-mail is. \n (1) \n \n \n3.2.2 \nWhat can be done to stop a computer from sending spam? \n (1) \n \n \n3.2.3 \nSuggest TWO ways in which the receipt of spam can be limited. \n (2) \n \n3.3 \nThe organisers want to ensure that athletes' details are kept secure when \nthey sign into their profiles on the website. This can be done by using \nencryption. \n  \n \n \n3.3.1 \nDefine encryption. \n (2) \n \n \n3.3.2 \nA digital certificate is needed in order to use SSL as an encryption \nprotocol. \n \n \n \n \n \n(a) \nWhat type of encryption does SSL use? \n (1) \n \n \n \n(b) \nDefine the concept digital certificate. \n (2) \n \n \n \n(c) \nName ONE company that issues digital certificates. \n (1) \n[14] \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION 3:  e-COMMUNICATION ",
+          "bbox": [
+            53.880001068115234,
+            115.343994140625,
+            255.93600463867188,
+            132.07199096679688
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "One of the organiser's computers is sending spam e-mails to all the athletes ",
+          "bbox": [
+            101.76000213623047,
+            270.2879943847656,
+            519.5759887695312,
+            286.2599792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "spam e-mail",
+          "bbox": [
+            240.0,
+            311.6639404296875,
+            305.1839904785156,
+            327.5399475097656
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Information Technology/P2 \n11   \nDBE/Feb.–Mar. 2014 \nNSC \nCopyright reserved  \nPlease turn over \n \n \nQUESTION 4:  SOCIAL AND ETHICAL ISSUES  \n  \n \nAn entrepreneur decided to use this opportunity to sell marketing material to promote \nthe different athletics meetings.   \n  \n \n4.1 \nThe entrepreneur designed and manufactured T-shirts and sweaters which he \nadvertised on his website. \n \n \n \n4.1.1 \nWhat is the term used for conducting transactions, such as buying \nand selling products, on the Internet? \n \n(1) \n \n \n4.1.2 \nName TWO advantages of advertising and selling these products \non the Internet instead of from a shop. \n \n(2) \n \n \n4.1.3 \nDoS attacks could have a negative influence on his business. \nExplain what a DoS attack is and why it could influence his \nbusiness negatively. \n \n(2) \n \n4.2 \nThe entrepreneur uses Google to find young athletes in South Africa to help \npromote his products. He obtains the following results:  \n  \n \n \n \n4.2.1 \nWhy will the search phrase used in this example produce different \nresults when used in another search engine?  \n \n(1) \n \n \n4.2.2 \nRecommend a way that will improve the search results for the \ninformation he requires. \n \n(1) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "The entrepreneur designed and manufactured T-shirts and sweaters which he ",
+          "bbox": [
+            101.76000213623047,
+            157.6079864501953,
+            519.5759887695312,
+            173.57998657226562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Information Technology/P2 \n12   \nDBE/Feb.–Mar. 2014 \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \n4.3 \nThe entrepreneur would like to make his business as environmentally friendly \nas possible.   \n  \n \n \n4.3.1 \nIn computing terms, describe TWO ways in which he can achieve \nmaking his business as environmentally friendly as possible. \n \n(2) \n \n \n4.3.2 \nHe recently bought the latest computer equipment for his business. \nWhat would you recommend the entrepreneur does with his \noutdated computer equipment? \n \n(1) \n \n \n \n [10] \n \nTOTAL SECTION C:  24 \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Information Technology/P2 \n13   \nDBE/Feb.–Mar. 2014 \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \nSECTION D:  PROGRAMMING AND SOFTWARE DEVELOPMENT  \n  \n \nQUESTION 5:  ALGORITHMS AND PLANNING \n  \n \nThe data on athletes is managed using custom software designed for the athletics \nmeetings and is stored in a database. A separate GUI is developed for user access. \n  \n \n5.1 \nThe tblAthletes table below is currently used to store athletes' details and \nevent results. \n \n \n \n \n \nField Name \nData Type Description \nAthleteNumber \nNumber \nUnique number assigned to each athlete  \nAthleteName \nText \nName of athlete \nDateOfBirth \nText \nAthlete's date of birth \nClub \nText \nThe club the athlete is a member of \nPhoneNumber \nNumber \nAthlete's phone number \nEvent \nText \nEvent the athlete entered for  \nResult \nText \nNumerical result for the event \n  \n \n \n5.1.1 \nWhich field in this table is the most suitable primary key? \n (1) \n \n \n5.1.2 \nIdentify TWO fields in the table with poorly chosen data types and \nrecommend more appropriate data types. Write down only the \nname of the field and the suggested data type. \n \n(2) \n \n \n5.1.3 \nHow will they ensure that the date of birth will always be entered in \nthe format DD/MM/YYYY? \n \n(1) \n \n \n5.1.4 \nWhat measure can be taken to ensure that the field containing the \nathlete's name will never be left blank? \n \n(1) \n \n \n5.1.5 \nAthletes may take part in a maximum of six events.  \n  \n \n \n \n(a) Explain why the current design of the database table is not \nsuitable to capture the events in which the athletes would like \nto participate and the results. \n \n(2) \n \n \n \n(b) Describe the best way in which the design of the database can \nbe changed so as to be able to capture all possible \nevents/results for an athlete participating in more than one \nevent. \n \n(3) \n \n5.2 \nUser and technical documentation was provided with the software that is used \nto manage athlete information.  \n \n \n \n \n5.2.1 \nDescribe TWO features of good user documentation, apart from \npage layout and the format of the text. \n \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "the format DD/MM/YYYY? ",
+          "bbox": [
+            158.52000427246094,
+            445.7279968261719,
+            301.89599609375,
+            461.6999816894531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "events/results for an athlete participating in more than one ",
+          "bbox": [
+            183.0,
+            625.1279296875,
+            519.816162109375,
+            641.0999755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Information Technology/P2 \n14   \nDBE/Feb.–Mar. 2014 \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \n5.2.2 \nThe technical documentation should include a printout of the \nprogramming code. \n \n \n \n \n \n(a) Give TWO reasons why comments should be included in \nprogramming code.  \n \n(2) \n \n \n \n(b) Name TWO other topics, apart from the programming code, \nthat should be included in the technical documentation. \n \n(2) \n \n5.3 \nThe programmers used defensive programming techniques and error \nhandling in their programming code. \n \n \n \n \n5.3.1 \nWhat is defensive programming? \n (1) \n \n \n5.3.2 \nDuring a test of the software that was developed, the program \nstopped working with the following error message:  \n \n       'execution halted – an overflow error occurred' \n  \n \n \n \n(a) \nExplain why overflow errors normally occur. \n (1) \n \n \n \n(b) \nSuggest TWO ways in which programming code can be used \nto prevent a runtime error such as this one from occurring. \n \n(2) \n \n5.4 \nThe interface below is used to capture information of athletes. Study the \ndiagram and answer the questions that follow. \n  \n \n \n  \n \n \n5.4.1 \nThe interface contains context-sensitive help. What is context-\nsensitive help? \n \n(1) \n \nEnter information \nName: \nDOB: \nAddress: \nGender: \nSubmit details \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "The interface contains context-sensitive help. What is ",
+          "bbox": [
+            158.52000427246094,
+            698.3279418945312,
+            469.53607177734375,
+            714.2999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "context-",
+          "bbox": [
+            473.5199890136719,
+            698.4239501953125,
+            516.39599609375,
+            714.2999877929688
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Information Technology/P2 \n15   \nDBE/Feb.–Mar. 2014 \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \n5.4.2 \nCritically comment on TWO aspects of the user-friendliness of the \nuser interface in the diagram on the previous page, excluding the \nuse of context-sensitive help. \n \n(2) \n \n \n5.4.3 \nDescribe TWO ways, excluding the use of context-sensitive help, in \nwhich the user interface can be improved to ensure that valid data \nwill be entered. \n \n(2) \n \n5.5 \nAn algorithm needs to be developed as part of the management software that \nthe programmers are busy developing. \n \n \n \n \n5.5.1 \nExplain why it is important to develop an algorithm before a \nprogram is coded. \n \n(2) \n \n \n5.5.2 \nThe following algorithm has been designed to find and display the \nresults of a specific athlete but it contains a few logical errors: \n \n \n \n \n \nLine \n \n  \n1 \nInput the name of the athlete \n2 \nfound  false \n3 \nassign the index of first element in the array to the counter \n4 \nRepeat while not found \n5 \n \nIf input name equals the name in the array at the \nposition indicated by the counter \n6 \n \n \nfound  true \n7 \n \n \nIncrease counter by one \n8 \n \nfound  false \n9 \nEnd repeat loop \n10 \nIf found  \n11 \n \nDisplay name and result \n \n \n \nUse the test data that follows and the names 'John' and 'Dave' as \ninput data to test the algorithm.  \n \nUse line numbers to identify and explain the logical errors \nencountered. \n  \n \n \n \n  \n \n \nTest data: \n  \n \n \n \nPeter \nSam \nJohn \nWayne \nGarry \n \n(6) \n \n \n \n \n \n \n11.3 \n10.9 \n12.4 \n11.7 \n10.5 \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Critically comment on TWO aspects of the user-friendliness of the ",
+          "bbox": [
+            158.52000427246094,
+            85.60799407958984,
+            519.5760498046875,
+            101.57999420166016
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "use of context-sensitive help. ",
+          "bbox": [
+            158.52000427246094,
+            113.20796966552734,
+            316.5360107421875,
+            129.17996215820312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Describe TWO ways, excluding the use of context-sensitive help, in ",
+          "bbox": [
+            158.52000427246094,
+            140.80799865722656,
+            519.5759887695312,
+            156.77999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Information Technology/P2 \n16   \nDBE/Feb.–Mar. 2014 \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \n5.5.3 \nAfter the software has been developed with no logical errors, users \ncomplain that names they enter cannot be found, although the \nnames appear in the array.  \n \n \n \n \n \n(a) What could be the reason why a name in the array cannot be \nlocated? \n \n(1) \n \n \n \n(b) Briefly explain why defensive programming will not be able to \nprevent this problem from occurring. \n \n(1) \n \n5.6 \nThe programmer who created the application software used object-orientated \nprogramming (OOP) principles. Study the class diagram below and answer \nthe questions that follow. \n \n \n \n \nATHLETE  \n \n  -  Name \n  -  Address \n  -  DateOfBirth \n  +  Gender \n  +  Club \nAttributes \n  +  Constructor() \n  +  Constructor(Name, Address, DateOfBirth) \n  -  getName():string \n  -  getAddress():string \n  +  setAddress(Address) \n  +  IsValidDateOfBirth(DateOfBirth):boolean \n  +  toString():string \nMethods \n \n \n \n \n \n5.6.1 \nIdentify a suitable data structure that can be used to store a \ncollection of athlete objects. \n \n(1) \n \n \n5.6.2 \nExplain why the class shown in the diagram violates the principle of \ndata encapsulation.  \n \n(1) \n \n \n5.6.3 \nAddress is a parameter in the constructor of the class. Why is it \nnecessary to also have a setAddress(Address) method?  \n \n(1) \n \n \n5.6.4 \nTwo constructors are included in the class diagram. This is known \nas overloading. \n \n \n \n \n \n(a) Explain why it is advisable to have these two constructors from \nthe point of view of application development. \n \n(2) \n \n \n \n(b) Can methods, other than constructors, also be overloaded? \n (1) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "The programmer who created the application software used object-orientated ",
+          "bbox": [
+            101.76000213623047,
+            228.16798400878906,
+            519.5759887695312,
+            244.13998413085938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "  -  Name ",
+          "bbox": [
+            119.76000213623047,
+            297.5879821777344,
+            191.75999450683594,
+            320.7599792480469
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "  -  Address ",
+          "bbox": [
+            119.76000213623047,
+            311.2679748535156,
+            213.35997009277344,
+            334.4399719238281
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "  -  DateOfBirth ",
+          "bbox": [
+            119.76000213623047,
+            324.8279724121094,
+            242.1599578857422,
+            347.9999694824219
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "  +  Gender ",
+          "bbox": [
+            119.76000213623047,
+            338.3879699707031,
+            206.15997314453125,
+            361.5599670410156
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "  +  Club ",
+          "bbox": [
+            119.76000213623047,
+            352.0679626464844,
+            191.75999450683594,
+            375.2399597167969
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "  +  Constructor() ",
+          "bbox": [
+            119.76000213623047,
+            367.0679626464844,
+            256.55999755859375,
+            390.2399597167969
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "  +  Constructor(Name, Address, DateOfBirth) ",
+          "bbox": [
+            119.76000213623047,
+            380.7479553222656,
+            443.7602844238281,
+            403.9199523925781
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "  -  getName():string ",
+          "bbox": [
+            119.76000213623047,
+            394.3079528808594,
+            278.1600036621094,
+            417.4799499511719
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "  -  getAddress():string ",
+          "bbox": [
+            119.76000213623047,
+            407.8679504394531,
+            299.7600402832031,
+            431.0399475097656
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "  +  setAddress(Address) ",
+          "bbox": [
+            119.76000213623047,
+            421.5479431152344,
+            299.7600402832031,
+            444.7199401855469
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "  +  IsValidDateOfBirth(DateOfBirth):boolean ",
+          "bbox": [
+            119.76000213623047,
+            435.1079406738281,
+            443.7602844238281,
+            458.2799377441406
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "  +  toString():string ",
+          "bbox": [
+            119.76000213623047,
+            448.66796875,
+            285.3600158691406,
+            471.8399658203125
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Information Technology/P2 \n17   \nDBE/Feb.–Mar. 2014 \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \n5.6.5 \nThe following method call was made: \n \n      IsValidDateOfBirth(day,month,year) \n \nExplain why an error message will be displayed when this method \ncall is executed. \n \n(2) \n \n5.7 \nThe following data structures can be used to store and manipulate data in a \nprogram: \n \n• A two-dimensional array \n• An array of type string \n• A string \n• An array of objects \n \nIn each of the following cases, decide which ONE of the above will be the \nbest to use: \n \n \n \n \n5.7.1 \nA list of names of the 15 cities where some of the athletics \nmeetings will take place \n \n(1) \n \n \n5.7.2 \nAll the details of each of the 15 organisers of the athletics \nmeetings, including their names and contact details \n \n(1) \n \n \n5.7.3 \nThe title of an athletics meeting \n (1) \n \n \n5.7.4 \nBooking of seats at one of the athletics meetings \n (1) \n \nTOTAL SECTION D:  47 \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " A two-dimensional array ",
+          "bbox": [
+            108.95999908447266,
+            223.9679718017578,
+            249.69601440429688,
+            239.93997192382812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "Information Technology/P2 \n18   \nDBE/Feb.–Mar. 2014 \nNSC \nCopyright reserved  \nPlease turn over \n \n \nSECTION E:  INTEGRATED SCENARIO \n  \n \nQUESTION 6 \n  \n \nSix client computers and one server computer to be networked were installed at the \nhead office. An administrative office has been set up in each city where athletics \nmeetings will take place to collate and send results to the head office. \n \n \n \n6.1 \nThe organisers have been offered either an ADSL or a 3G Internet connection \nto connect the various administrative offices to the head office in order to \ncreate a VPN.  \n  \n \n \n6.1.1 \nExpand the acronym 3G.  \n (1) \n \n \n6.1.2 \nState TWO possible problems that could occur when using a 3G \nconnection. \n  \n(2) \n \n \n6.1.3 \nADSL is an asymmetric service. Briefly explain what asymmetric \nservice means. \n  \n(1) \n \n \n6.1.4 \nExplain what a VPN is. \n (2) \n \n6.2 \nThe organisers looked at the performance of one the computers in the newly \ninstalled network using the Windows Task Manager.  \n  \n \n \n \n  \n3% \n679 MB \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "text": "Information Technology/P2 \n19   \nDBE/Feb.–Mar. 2014 \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \n6.2.1 \nThere is a reference to 'system cache' in the diagram on the \nprevious page. What is the size of the cache memory of this \ncomputer in MB? \n \n(1) \n \n \n6.2.2 \nThe organisers are concerned about the high number of threads. \nExplain what a thread is in computing terms. \n \n(2) \n \n \n6.2.3 \nA computer system can use several different processing \ntechniques. Explain the following processing techniques: \n  \n \n \n \n(a) \nMultitasking \n (3) \n \n \n \n(b) \nMultiprocessing \n (2) \n \n \n6.2.4 \nWhy is it possible for this computer to do multiprocessing? \n (1) \n \n \n6.2.5 \nThe screenshot of the task manager was taken during normal \noperation of the computer. Why does this computer not necessarily \nneed a faster CPU? \n \n(1) \n \n6.3 \nNot all the athletes can afford a personal trainer. The organisers decided on \nusing an expert system using artificial intelligence that can be of help to train \nthese young athletes. \n  \n \n \n6.3.1 \nExplain the term artificial intelligence. \n (1) \n \n \n6.3.2 \nWhat does an expert system consist of? \n (2) \n \n6.4 \nEach athlete competing in the half-marathon event will receive an RFID tag. \n  \n \n \n6.4.1 \nBriefly explain how an RFID tag functions. \n (2) \n \n \n6.4.2 \nState TWO advantages of using RFID tags from the event \nmanager's perspective. \n \n(2) \n \n \n6.4.3 \nMarshals on duty at strategic points along the road agreed to use \ntheir smartphones as a means of communicating with fellow \nmarshals along the road during the event.  \n  \n \n \n \n(a) \nExplain why Wi-Fi will NOT be a suitable connection type.  \n (1) \n \n \n \n(b) \nSuggest TWO ways in which the marshals can communicate \nusing their smartphones with minimal or no additional costs. \n \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Each athlete competing in the half-marathon event will receive an RFID tag. ",
+          "bbox": [
+            101.76000213623047,
+            471.88800048828125,
+            506.8559875488281,
+            487.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Explain why Wi-Fi will NOT be a suitable connection type.  ",
+          "bbox": [
+            186.83999633789062,
+            623.68798828125,
+            499.656005859375,
+            639.6600341796875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "text": "Information Technology/P2 \n20   \nDBE/Feb.–Mar. 2014 \nNSC \nCopyright reserved  \nPlease turn over \n \n \n6.5 \nOne of the organisers stumbled upon information on a social media website \nindicating that a specific athlete used a banned substance. \n  \n \n \n6.5.1 \nGive an example of a social media website that could have been \nused to publish this information about the athlete. \n \n(1) \n \n \n6.5.2 \nIs the organiser allowed to act upon this information? Motivate your \nanswer. \n \n(2) \n \n \n6.5.3 \nIt was established that the profile does not belong to the athlete \nimplicated. What kind of computer crime was committed against \nthe athlete in this case? \n \n \n(1) \n \n6.6 \nThe organisers are hosting a website with information about the different \nathletics meetings. It has been suggested that the website should contain \nhyperlinks. \n  \n \n \n6.6.1 \nExplain the advantage of using hyperlinks. \n (1) \n \n \n6.6.2 \nName TWO other features of a well-designed website.  \n (2) \n \n \n6.6.3 \nWebsites are normally accessed using a web browser and a URL. \nExplain what a URL is and give an example of a URL as part of \nyour answer. \n \n(2) \n \n6.7 \nFingerprint readers are used to let authorised organisers enter the \nadministration office.  \n  \n \n \n6.7.1 \nWhat is technology such as a fingerprint reader called? \n (1) \n \n \n6.7.2 \nName TWO other examples of this type of technology that could \nalso be used. \n \n(2) \n \n6.8 \nThe network at the head office uses the client-server model. \n  \n \n \n6.8.1 \nName ONE other type of network model. \n (1) \n \n \n6.8.2 \nState TWO advantages of the client-server model. \n (2) \n \n6.9 \nThe Ethernet network communication standard is used at the head office. \n  \n \n \n6.9.1 \nEthernet uses packet-switching. Briefly explain the concept of \npacket-switching. \n \n(3) \n \n \n6.9.2 \nEthernet uses a protocol to transmit and receive data. \n  \n \n \n \n(a) \nWhat is a protocol? \n (2) \n \n \n \n(b) \nName the protocol used by Ethernet. \n (1) \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Name TWO other features of a well-designed website.  ",
+          "bbox": [
+            158.52000427246094,
+            347.68798828125,
+            453.33599853515625,
+            363.65997314453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "The network at the head office uses the client-server model. ",
+          "bbox": [
+            101.76000213623047,
+            540.887939453125,
+            423.33599853515625,
+            556.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "State TWO advantages of the client-server model. ",
+          "bbox": [
+            158.52000427246094,
+            596.0879516601562,
+            428.0159912109375,
+            612.0599975585938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Ethernet uses packet-switching. Briefly explain the concept of ",
+          "bbox": [
+            158.52000427246094,
+            651.2879638671875,
+            519.5760498046875,
+            667.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "packet-switching",
+          "bbox": [
+            158.52000427246094,
+            665.06396484375,
+            247.27198791503906,
+            680.9400024414062
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "text": "Information Technology/P2 \n21   \nDBE/Feb.–Mar. 2014 \n \nNSC \nCopyright reserved \n \n \n \n6.9.3 \nWhich topology is used where Ethernet is implemented? \n (1) \n \n \n6.9.4 \nWhat is the name of the organisation that evaluates and approves \nnetwork standards? \n  \n(1) \n \nTOTAL SECTION E:   49 \nGRAND TOTAL:  180 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            434.77032470703125,
+            35.22023010253906,
+            531.4918823242188,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

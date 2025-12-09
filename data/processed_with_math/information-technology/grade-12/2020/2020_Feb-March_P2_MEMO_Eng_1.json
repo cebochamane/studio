@@ -1,0 +1,1106 @@
+{
+  "file": "information-technology\\grade-12\\2020\\2020_Feb-March_P2_MEMO_Eng_1.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Copyright reserved \n \nPlease turn over \n \n                  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nMARKS:  150 \n \n \n \n \n \n \n \n \nThis memorandum consists of 12 pages. \n \n \n \n \nINFORMATION TECHNOLOGY P2 \n \nFEBRUARY/MARCH 2015 \n \nMEMORANDUM \nNATIONAL \nSENIOR CERTIFICATE \nGRADE 12 \n",
+      "math_regions": [
+        {
+          "text": "FEBRUARY/MARCH 2015 ",
+          "bbox": [
+            214.43362426757812,
+            438.46307373046875,
+            387.055419921875,
+            458.03485107421875
+          ],
+          "font": "Arial-BoldMT",
+          "size": 14.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Information Technology/P2 \n \n \n \n \n \n \n        DBE/Feb.–Mar. 2015 \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n2 \n \n \nSECTION A:  MULTIPLE-CHOICE QUESTIONS \n \nQUESTION 1 \n  \n \n1.1 \n C  \n (1) \n \n1.2 \n C  \n (1) \n \n1.3 \n B  \n (1) \n \n1.4 \n A \n (1) \n \n1.5 \n D  \n (1) \n \n1.6 \n B  \n (1) \n \n1.7 \n B   \n (1) \n \n1.8 \n D  \n (1) \n \n1.9 \n C  \n (1) \n \n1.10 \n A  \n (1) \n \nTOTAL SECTION A:  10 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "        DBE/Feb.–Mar. 2015 ",
+          "bbox": [
+            413.8543701171875,
+            35.22023010253906,
+            532.7767333984375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "SECTION A:  MULTIPLE-CHOICE QUESTIONS ",
+          "bbox": [
+            53.880001068115234,
+            85.4639892578125,
+            317.97601318359375,
+            102.1919937133789
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Information Technology/P2 \n \n \n \n \n \n \n        DBE/Feb.–Mar. 2015 \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n3 \n \n \nSECTION B:  SYSTEM TECHNOLOGIES  \n  \n \nQUESTION 2  \n  \n \n2.1.1 \nAn operating system is (system) software  which manages / controls all the \nactivities that take place in a computer.  \n \n(2) \n \n2.1.2 \nAndroid   \n (1) \n  \n2.1.3 \nAny ONE of:  \n• If the upgrade process is disrupted, the device might no longer function.  \n• The upgrade software may contain bugs. \n \n(1) \n \n2.1.4 \n• The operating system splits / shares the CPU time between the active \nprograms.  \n• It appears as if the computer is running multiple programs at once.  \n \n(2) \n \n2.2 \nAny TWO of:  \n• Physical size is smaller than HDD \n• It is more robust than HDD \n• It uses less power than HDD \n• It is faster than HDD \n \n(2) \n \n2.3.1 \nThrashing  \n (1) \n \n2.3.2 \nIt makes use of space on secondary memory / storage / hard drive using it \nas primary memory / RAM. \nVirtual memory (one mark only) \n \n(2) \n \n2.3.3 \nIt might be difficult to obtain RAM chips / DIMMs that are compatible with the \nolder motherboards. \n \n(1) \n \n2.4.1 \nEach core can process separate programs  at the same time.  \nOR \nEach core acts like a separate CPU making it possible to execute multiple \ntasks simultaneously. \n \n(2) \n \n2.4.2 \n3Tb HDD   Hard disk size could be reduced \n (1) \n \n2.4.3 \n(a) The clock pulses determines the rate at which activities take place  \nwithin the CPU, data transmission / processing only takes place at each pulse \n of the system clock.  \n \n(2) \n \n2.4.3 \n(b)  The speed of the system clock  will be multiplied by a specific value  in \norder to obtain the required clock speed for the specific CPU. \nClock multiplication – one mark only \n \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "        DBE/Feb.–Mar. 2015 ",
+          "bbox": [
+            413.8543701171875,
+            35.22023010253906,
+            532.7767333984375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " which manages / controls all the ",
+          "bbox": [
+            338.0400085449219,
+            140.80799865722656,
+            519.5759887695312,
+            156.77999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " The operating system splits / shares the CPU time between the active ",
+          "bbox": [
+            107.27999877929688,
+            267.4079895019531,
+            519.5761108398438,
+            283.3799743652344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "It makes use of space on secondary memory / storage / hard drive",
+          "bbox": [
+            101.76000213623047,
+            436.9679870605469,
+            463.87213134765625,
+            452.9399719238281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "as primary memory / RAM.",
+          "bbox": [
+            101.76000213623047,
+            450.7679748535156,
+            244.4160614013672,
+            466.7399597167969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "It might be difficult to obtain RAM chips / DIMMs that are compatible with the ",
+          "bbox": [
+            101.76000213623047,
+            492.1679992675781,
+            519.576171875,
+            508.1399841308594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "within the CPU, data transmission / processing only takes place at each pulse ",
+          "bbox": [
+            102.0,
+            643.9679565429688,
+            519.5759887695312,
+            659.9400024414062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Information Technology/P2 \n \n \n \n \n \n \n        DBE/Feb.–Mar. 2015 \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n4 \n \n \n2.4.4 \n(a)  It connects the different components on the motherboard.  \nOR \nThe internal buses transfer data and instructions between components.  \n \n(1) \n \n2.4.4 \n(b) Point-to-point connections are dedicated connections which cannot be \ninterrupted/shared  and therefore speeds up the operation of the CPU \nwhereas buses are shared between components / carries data between \nmultiple components.  \n \n(2) \n \n2.5.1 \nIt can be used in access control to prevent unauthorised access to laptop  \nOR a similar description e.g. -  used for biometric access control \n \n(2) \n \n2.5.2 \nAny ONE of:  \n• Retinal scanner \n• Face recognition scanner \n• Voice recognition  \n \n(1) \n \nTOTAL SECTION B:  25 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "        DBE/Feb.–Mar. 2015 ",
+          "bbox": [
+            413.8543701171875,
+            35.22023010253906,
+            532.7767333984375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "(b) Point-to-point connections are dedicated connections which cannot be ",
+          "bbox": [
+            101.76000213623047,
+            140.80799865722656,
+            519.576171875,
+            156.77999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "interrupted/shared ",
+          "bbox": [
+            101.76000213623047,
+            154.6079864501953,
+            202.65603637695312,
+            170.57998657226562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "whereas buses are shared between components / carries data between ",
+          "bbox": [
+            101.75997924804688,
+            168.40797424316406,
+            519.5761108398438,
+            184.37997436523438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "a similar description e.g. -  used for biometric access control ",
+          "bbox": [
+            123.12000274658203,
+            223.6079864501953,
+            445.2959899902344,
+            239.57998657226562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Information Technology/P2 \n \n \n \n \n \n \n        DBE/Feb.–Mar. 2015 \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n5 \n \n \nSECTION C:  COMMUNICATION AND NETWORK TECHNOLOGIES \n  \n \nQUESTION 3 \n  \n \n3.1.1 \nCorrect layout   \nDiagram include: \nSwitch/Hub  \nComputers   \n            \n                computer \n \n(3) \n \n3.1.2 \nAny TWO of:  \n• \nEasy to troubleshoot \n• \nEasy to replace individual computers \n• \nIf one device stops working, network is not disrupted \n• \nEasy to install/set up/maintain \n \n(2) \n \n3.1.3 \nBus   or Ring \n (1) \n \n3.2.1 \nmobility    \nOR cost saving / easier to set up \n \n(1) \n \n3.2.2 \nAny TWO of:  \n• WiFi range is limited. \n• Buildings / obstructions might require a distributed layout \n• Multiple computers sharing one access point will drastically decrease \nspeed \n• An access point can only support a limited number of connections. \n \n(2) \n \n3.2.3 \nBecause the signal is broadcasted, it is easy to intercept the data  and \ntherefore the data, and password, can be accessed.  \n \n(1) \n \n3.3.1 \nIs the process whereby a close replica of a web site (or e-mail) is created  in \norder to create a hoax/false webpage that represents another valid site.   \nOR \nCreating a hoax/false webpage that closely represents another valid site. \n \n(2) \n \n3.3.2 \nAny TWO of the following concepts  \n• Use anti-virus and anti-spyware software \n• Regularly update software / anti-virus \n• Don’t open e-mails or attachments from suspicious sources \n• Scan external devices before you use them \n• Don’t install pirated software / untrustworthy software \n• Activate the firewall \n• Don’t visit / download from suspicious  websites \n• Read and obey security warnings on websites / software \n \n(2) \nswitch \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "        DBE/Feb.–Mar. 2015 ",
+          "bbox": [
+            413.8543701171875,
+            35.22023010253906,
+            532.7767333984375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Switch/Hub ",
+          "bbox": [
+            101.75999450683594,
+            168.40797424316406,
+            165.8159942626953,
+            184.37997436523438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Easy to install/set up/maintain ",
+          "bbox": [
+            123.12000274658203,
+            294.0480041503906,
+            285.21600341796875,
+            310.0199890136719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " cost saving / easier to set up ",
+          "bbox": [
+            119.76000213623047,
+            362.927978515625,
+            278.6159973144531,
+            378.89996337890625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Buildings / obstructions might require a distributed layout ",
+          "bbox": [
+            107.27999114990234,
+            419.8080139160156,
+            423.93597412109375,
+            435.7799987792969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Is the process whereby a close replica of a web site (or e-mail) is created ",
+          "bbox": [
+            101.76000213623047,
+            531.7679443359375,
+            494.0159912109375,
+            547.739990234375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "order to create a hoax/false webpage that represents another valid site. ",
+          "bbox": [
+            101.76000213623047,
+            545.5679931640625,
+            484.0559997558594,
+            561.5400390625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Creating a hoax/false webpage that closely represents another valid site. ",
+          "bbox": [
+            101.76000213623047,
+            573.16796875,
+            491.3760070800781,
+            589.1400146484375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Use anti-virus and anti-spyware software ",
+          "bbox": [
+            107.27999877929688,
+            615.407958984375,
+            339.81597900390625,
+            631.3800048828125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Regularly update software / anti-virus ",
+          "bbox": [
+            107.27997589111328,
+            630.0479736328125,
+            321.2159729003906,
+            646.02001953125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Don’t open e-mails or attachments from suspicious sources ",
+          "bbox": [
+            107.27997589111328,
+            644.68798828125,
+            437.9759521484375,
+            660.6600341796875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Don’t install pirated software / untrustworthy software ",
+          "bbox": [
+            107.27994537353516,
+            673.8479614257812,
+            404.6161193847656,
+            689.8200073242188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Don’t visit / download from suspicious  websites ",
+          "bbox": [
+            107.27996063232422,
+            703.1279296875,
+            376.65594482421875,
+            719.0999755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Read and obey security warnings on websites / software ",
+          "bbox": [
+            107.27999877929688,
+            717.64794921875,
+            422.6159973144531,
+            733.6199951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Information Technology/P2 \n \n \n \n \n \n \n        DBE/Feb.–Mar. 2015 \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n6 \n \n \n3.4.1 \n• Technology used in the website is not compatible/available on the mobile \ndevice, e.g. Flash player.  \n• The website has not been designed for a smaller screen size/has been \ndesigned for larger computer screens.  \n \n(2) \n \n3.4.2 \nBluetooth is used by devices like keyboards and WiFi is used for wireless \nnetworks two separate technologies.  \nOR \nThe mobile device offers two wireless technologies – ONE mark only \n \n(2) \n \n3.5.1 \nVoIP  \n (1) \n \n3.5.2 \nAny TWO of:  \n• Data is expensive. \n• Bandwidth of connections is often very low \n• Internet connections are not reliable/ not available everywhere. \n• Not all schools will have the necessary hardware. \n \n(2) \n \n3.5.3 \nCross platform means that software is designed to run on different operating \nsystems.  \n \n(1) \n \n3.6.1 \nThe manager needs to be connected to the Internet.  After that the manager \nconnects to the resource centre’s server  with access being controlled with a \nusername and password.  \n \n(3) \n \n3.6.2 \nThe desktop of the remote computer appears as a separate application on his \ncomputer which allows him to work with the computer as if seated in front of \nthe computer itself.  \n \n(2) \n \nTOTAL SECTION C:   27 \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "        DBE/Feb.–Mar. 2015 ",
+          "bbox": [
+            413.8543701171875,
+            35.22023010253906,
+            532.7767333984375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " Technology used in the website is not compatible/available on the mobile ",
+          "bbox": [
+            107.27999877929688,
+            86.44795989990234,
+            519.5763549804688,
+            102.41996002197266
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " The website has not been designed for a smaller screen size/has been ",
+          "bbox": [
+            107.27999877929688,
+            114.7679672241211,
+            519.5759887695312,
+            130.73995971679688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Internet connections are not reliable/ not available everywhere. ",
+          "bbox": [
+            107.27999114990234,
+            296.5680236816406,
+            456.69598388671875,
+            312.5400085449219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Information Technology/P2 \n \n \n \n \n \n \n        DBE/Feb.–Mar. 2015 \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n7 \n \n \nSECTION D:  DATA AND INFORMATION MANAGEMENT \n  \n \nQUESTION 4 \n \n  \n4.1 \nA desktop database is usually used for single user applications and is \ninstalled on personal computers.  \nA server database is installed on the server and is accessed by the user using  \na network connection and shared by users.  \n \n(2) \n \n4.2.1 \n(a) \n1 (DevicesTb)  to many (BorrowedTb)  \n \n(b) \nDeviceID in DevicesTb and DeviceID in BorrowedTb  \n \n(c) \nBorrowedTb has DeviceID as the foreign key  and DevicesTb has \nDeviceID as primary key  \n \n(1) \n \n(2) \n \n \n(2) \n \n4.2.2 \n(a) \nSELECT Make, Type, Value FROM DevicesTb WHERE Type = 'T' \nORDER BY Value DESC \n• Correct fields and table: Make, Type, Value from DevicesTb  \n• Condition: Type = 'T'  \n• Sorting: ORDER BY  Value DESC  \n \n(4) \n \n \n(b) \nDELETE FROM DevicesTb WHERE Type = 'P' \n• Correct Table: DevicesTb  \n• Correct field: Type  \n• Correct condition: 'P'  \n \n(3) \n \n \n(c) \nUPDATE DevicesTb SET Value= Value- Value*10% \n• Correct instruction and table:- UPDATE DevicesTb \n• Correct field to change:= Value  \n• Correct calculation:- Value-Value*10%  OR Value-Value*0.01 \n  \n \n \n(3) \n \n \n(d) \nSELECT \nMemberID, \nType, \nDateBorrowed \nFROM \nDevicesTb, \nBorrowedTb WHERE DevicesTb.DeviceID = BorrowedTb.DeviceID  \nAND DateReturned IS NULL \n• Correct fields: MemberID, Type, DateBorrowed  \n• Correct Tables: DevicesTb, BorrowedTb  \n• Connection: DevicesTb.DeviceID = BorrowedTb.DeviceID  \n• Correct field in condition: DateReturned  \n• Correct condition: IS NULL  \n \n(5) \n \n4.3.1 \n• Fine – currency  \n• DateOfBirth – date  \n \n(2) \n \n4.3.2 \nAny TWO of the following:  \nMay borrow only two books/no space to borrow more than two books \nRepeating fields \nFields are dependent on a field other than the primary key \nTwo different entities (members/books) included in one table \n \n(2) \n \nTOTAL SECTION D:  26 \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "        DBE/Feb.–Mar. 2015 ",
+          "bbox": [
+            413.8543701171875,
+            35.22023010253906,
+            532.7767333984375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "SELECT Make, Type, Value FROM DevicesTb WHERE Type = 'T' ",
+          "bbox": [
+            131.27999877929688,
+            290.2079772949219,
+            519.8159790039062,
+            306.1799621582031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Condition: Type = 'T' ",
+          "bbox": [
+            136.7999725341797,
+            333.2879943847656,
+            262.29595947265625,
+            349.2599792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "DELETE FROM DevicesTb WHERE Type = 'P' ",
+          "bbox": [
+            135.72000122070312,
+            373.12799072265625,
+            388.7760009765625,
+            389.0999755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "UPDATE DevicesTb SET Value= Value- Value*10% ",
+          "bbox": [
+            135.72000122070312,
+            442.24798583984375,
+            416.2560119628906,
+            458.219970703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Correct instruction and table:- UPDATE DevicesTb",
+          "bbox": [
+            141.24000549316406,
+            456.88800048828125,
+            423.1921081542969,
+            472.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Correct field to change:= Value ",
+          "bbox": [
+            141.23997497558594,
+            471.52801513671875,
+            322.2960510253906,
+            487.5
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Correct calculation:- Value-Value*10% ",
+          "bbox": [
+            141.24000549316406,
+            486.1679992675781,
+            361.2960205078125,
+            502.1399841308594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " OR Value-Value*0.01 ",
+          "bbox": [
+            370.67999267578125,
+            486.1679992675781,
+            491.97601318359375,
+            502.1399841308594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "BorrowedTb WHERE DevicesTb.DeviceID = BorrowedTb.DeviceID  ",
+          "bbox": [
+            135.72000122070312,
+            525.16796875,
+            523.0559692382812,
+            541.1400146484375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Connection: DevicesTb.DeviceID = BorrowedTb.DeviceID ",
+          "bbox": [
+            141.24000549316406,
+            582.8880004882812,
+            464.1360778808594,
+            598.8600463867188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "May borrow only two books/no space to borrow more than two books ",
+          "bbox": [
+            101.76000213623047,
+            691.8479614257812,
+            470.4960021972656,
+            707.8200073242188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Two different entities (members/books) included in one table",
+          "bbox": [
+            101.76000213623047,
+            733.2479248046875,
+            422.712158203125,
+            749.219970703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Information Technology/P2 \n \n \n \n \n \n \n        DBE/Feb.–Mar. 2015 \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n8 \n \n \nSECTION E:  SOLUTION DEVELOPMENT \n  \n \nQUESTION 5 \n  \n \n5.1.1 \n(a) \nAge:  the user has to select from list of options thus preventing invalid \ninput.  \nOR prevents typing errors / all possible values displayed / saves time \n \n(b) \nGender:  only one of the given options may be selected.  \nOR prevents both options from being selected / prevents typing errors \n  \n \n(1) \n \n \n(1) \n \n5.1.2 \nAny ONE of:  \n• Any character can be saved in a string variable \n• Text box is type string and the surname variable will be of the same type \n• No type casting needed when using the value \n \n(1) \n \n5.1.3 \nAn incorrect day may be selected for a specific month  29 February used in \na non-leap year OR 30 February/31 April, etc.  \n \n(2) \n \n5.1.4 \nAny TWO of:  \n• Display what caused the error / Give a specific error message \n• Indicate how error can be corrected \n• The user could be given the option to continue or cancel the current \noperation. \n  \n \n \n \n(2) \n \n5.2.1 \nIt is used to create/instantiate  an object. \n (1) \n \n5.2.2 \nThe attributes are private  /attributes cannot be accessed directly \n (1) \n \n5.2.3 \n(a)  Auxiliary  \n (1) \n \n5.2.3 \n(b)  if (age >=10 AND address Not Null)   OR  \n                       (age > 16 AND membership validated)    return true \nelse  \n    return false  \n \n(4) \n \n5.3.1 \n(a)  Read days  \n (1) \n \n5.3.1 \n(b)  (days > 0)   AND  (days < 100)  \nNOTE: AND operator must be used. \nAccept if Java or Delphi code is used. \n \n(2) \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "        DBE/Feb.–Mar. 2015 ",
+          "bbox": [
+            413.8543701171875,
+            35.22023010253906,
+            532.7767333984375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " prevents typing errors / all possible values displayed / saves time ",
+          "bbox": [
+            155.75999450683594,
+            168.40797424316406,
+            507.3362121582031,
+            184.37997436523438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " prevents both options from being selected / prevents typing errors ",
+          "bbox": [
+            155.75999450683594,
+            209.80799865722656,
+            511.2959899902344,
+            225.77999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "a non-leap year OR ",
+          "bbox": [
+            101.76000213623047,
+            322.6080017089844,
+            209.8560028076172,
+            338.5799865722656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " February/31 April, etc. ",
+          "bbox": [
+            223.1999969482422,
+            322.6080017089844,
+            347.9759826660156,
+            338.5799865722656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Display what caused the error / Give a specific error message ",
+          "bbox": [
+            107.27999877929688,
+            364.8479919433594,
+            450.6961364746094,
+            380.8199768066406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "It is used to create/instantiate ",
+          "bbox": [
+            101.76000213623047,
+            435.4079895019531,
+            261.3360290527344,
+            451.3799743652344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " /attributes cannot be accessed directly ",
+          "bbox": [
+            248.0399932861328,
+            463.00799560546875,
+            458.8559875488281,
+            478.97998046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "(b)  if (age >=10 AND address Not Null) ",
+          "bbox": [
+            101.76000213623047,
+            518.3279418945312,
+            315.21600341796875,
+            534.2999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Information Technology/P2 \n \n \n \n \n \n \n        DBE/Feb.–Mar. 2015 \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n9 \n \n5.3.2  \n(a) \n \n \n \n \n \n \n \n \n \nCount  incrementing from 1 to 6  \nCount < 6 True for 1 to 5  \nCount < 6 False for 6  \nCount \nCount < 10 \n1 \nTrue \n2 \nTrue \n3 \nTrue \n4 \nTrue \n5 \nTrue \n6 \nFalse \n \n(3) \n \n5.3.2 \n(b)  Count <= 6  \n (1) \n \n5.3.2 \n(c)  Counter will be 1 larger than the real count ( count  will become 7)  \nOR  Average will be calculated incorrectly  \n \n(1) \n \n5.3.2 \n(d)  Line 1: Count = 0  \n (1) \n \n5.4 \nMarks given for: \n• Taking first index as highest or making highest = 0 \n• Looping through days to compare \n• Testing array value against highest or against value at highest index \n• then Changing highest or highest index  \n \nPossible algorithm solution \nTake first index as highest \nLoop 2 to 5 (4 times)  \n    Test array value against high index array value \n        Change index to new high value \nDisplay from Weekdays array the day in highIndex position \n \nNOTE: Loop and If dependency must be clearly indicated/indented. \n \nPossible pseudocode solution \n \n \n \n \nhighIndex   1 \nindex  1 \nrepeat until index = 5  \n       index  index + 1             \n       If NumBooks[index] > NumBooks[highIndex]   \n            highIndex   index \n  end repeat   \nDisplay from Weekdays array the day in highIndex \nposition \n \n \n(4) \n \nTOTAL SECTION E:  27 \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "        DBE/Feb.–Mar. 2015 ",
+          "bbox": [
+            413.8543701171875,
+            35.22023010253906,
+            532.7767333984375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "(b)  Count <= 6 ",
+          "bbox": [
+            101.76000213623047,
+            265.0079650878906,
+            185.8560028076172,
+            280.9799499511719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "(d)  Line 1: Count = 0 ",
+          "bbox": [
+            101.76000213623047,
+            335.927978515625,
+            218.2560272216797,
+            351.89996337890625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " making highest = 0",
+          "bbox": [
+            282.6000061035156,
+            379.9679870605469,
+            386.9521179199219,
+            395.9399719238281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Loop and If dependency must be clearly indicated/indented.",
+          "bbox": [
+            142.56007385253906,
+            548.0639038085938,
+            459.3360595703125,
+            563.93994140625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "repeat until index = 5  ",
+          "bbox": [
+            143.16000366210938,
+            632.3279418945312,
+            261.57598876953125,
+            648.2999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " index + 1             ",
+          "bbox": [
+            210.36000061035156,
+            646.6079711914062,
+            305.97601318359375,
+            662.5800170898438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Information Technology/P2 \n \n \n \n \n \n \n        DBE/Feb.–Mar. 2015 \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n10\n \n \nSECTION F:  INTEGRATED SCENARIO \n  \n \nQUESTION 6 \n  \n \n6.1.1 \nAny TWO of:  \n• Save paper \n• Save ink/cartridges \n• Easier to distribute/can send via e-mail or drop box \n• Cheaper to send to many people \n• Easier to store/backup/save \n \n(2) \n \n6.1.2 \nIndicates that the computer is energy efficient without sacrificing \nperformance. \nOR   Device has been designed in order to use less electricity. \n \n(1) \n \n6.1.3 \nAny TWO of:  \n• Recycle \n• Use for spare parts \n• Make use of companies that dispose of e-waste \n \n(2) \n \n6.2.1 \n4G is provided by cellular service providers as an extension of mobile voice \nservice, while WiMAX is a service dedicated for Internet connection only \n \n(2) \n \n6.2.2 \nCellular data/Internet connection is in general more expensive.  \n (1) \n \n6.2.3 \nBoth use radio wave / microwave transmission  \n (1) \n \n6.3.1 \nAny ONE of:  \n• Theft of data \n• Theft of hardware \n• Accidental damage / deleting while working with data \n \n(1) \n \n6.3.2 \nAny TWO examples with explanations: \nRAID – uses multiple disks to be able to prevent/repair data loss \nBackup – provides an extra copy of data to be used after data loss \nAnti-malware software -  protects against malicious programs that may \ndamage data \nFirewall – prevents unauthorized access to local network to prevent access \nto, and theft of, data \nTraining of personnel – teaching people how to identify risks like phishing and \nspoofing \n \n(4) \n \n6.4.1 \nIt is a small text file that is stored on your computer when you visit a website \nthat records your use and preferences for the specific site.  \n \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "        DBE/Feb.–Mar. 2015 ",
+          "bbox": [
+            413.8543701171875,
+            35.22023010253906,
+            532.7767333984375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " Save ink/cartridges ",
+          "bbox": [
+            107.27999114990234,
+            169.9679718017578,
+            225.0959930419922,
+            185.93997192382812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Easier to distribute/can send via e-mail or drop box ",
+          "bbox": [
+            107.27999114990234,
+            184.6079864501953,
+            393.21600341796875,
+            200.57998657226562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Easier to store/backup/save ",
+          "bbox": [
+            107.27999877929688,
+            213.76795959472656,
+            271.1759948730469,
+            229.73995971679688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Make use of companies that dispose of e-waste ",
+          "bbox": [
+            107.27999877929688,
+            340.48797607421875,
+            376.5360107421875,
+            356.4599609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Cellular data/Internet connection is in general more expensive. ",
+          "bbox": [
+            101.76000213623047,
+            409.36798095703125,
+            437.37603759765625,
+            425.3399658203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Both use radio wave / microwave transmission ",
+          "bbox": [
+            101.76000213623047,
+            436.9679870605469,
+            351.93609619140625,
+            452.9399719238281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Accidental damage / deleting while working with data ",
+          "bbox": [
+            107.27999877929688,
+            508.4879455566406,
+            404.0159912109375,
+            524.4599609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " – uses multiple disks to be able to prevent/repair data loss",
+          "bbox": [
+            139.9199981689453,
+            549.7679443359375,
+            452.1600646972656,
+            565.739990234375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Anti-malware software -  protects against malicious programs that may ",
+          "bbox": [
+            101.76000213623047,
+            577.367919921875,
+            519.5761108398438,
+            593.3399658203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Information Technology/P2 \n \n \n \n \n \n \n        DBE/Feb.–Mar. 2015 \nNSC – Memorandum \nCopyright reserved \n \nPlease turn over \n11\n \n \n6.4.2 \nAny TWO of:  \n• Cookies are not stored. \n• Personal details not accessible. \n• No record of browser history/browser history not saved \n• Makes tracking of browsing patterns more difficult \n \n(2) \n \n6.5.1 \nA wiki is a collaborative  reference resource where any user can make \ncontributions.  \n \n(2) \n \n6.5.2 \nAny TWO of:  \n• \nThe administrator can moderate content before it is published  \n• \nPublished content can be cross checked with other sources on web \n• \nRequest knowledgeable people to assist in moderating content \n• \nRemove content that is not accurate  \n• \nProvide for professional peer comment on content placed on site \n \n(2) \n \n6.6.1 \nFile is split into sections  and shared via a number of peers  instead of a \nserver.   \n \n(2) \n \n6.6.2 \nAny ONE of:  \n• You Tube \n• Streaming \n• The cloud/DropBox/GoogleDrive/SkyDrive \n \n \n(1) \n \n6.7.1 \nThe (a) key is a formula that is used to encrypt / change the information  so \nthat it cannot be read, the (a) key is used to decrypt it again after transmission \n and make it readable again. \n \n(2) \n \n6.7.2 \n(a)  Any ONE of:  \n• Online storage space  \n• Storage in the cloud \n \n(1) \n \n6.7.2 \n(b)  Any TWO of:  \n• Access on any device with Internet access \n• No need for large storage capacity in devices \n• Files can be accessed anywhere where Internet is available \n• Easy to maintain / update material  \n \n(2) \n \n \n6.8.1 \nGlobalisation describes the increasing trend and ease with which people, \ngoods, services and information  travel around the world with the use of \ntechnology.  \n  \n \n(2) \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "        DBE/Feb.–Mar. 2015 ",
+          "bbox": [
+            413.8543701171875,
+            35.22023010253906,
+            532.7767333984375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " No record of browser history/browser history not saved ",
+          "bbox": [
+            107.2800064086914,
+            129.4080352783203,
+            413.9761657714844,
+            145.38003540039062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " The cloud/DropBox/GoogleDrive/SkyDrive ",
+          "bbox": [
+            107.5199966430664,
+            398.9280090332031,
+            347.37615966796875,
+            414.8999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "The (a) key is a formula that is used to encrypt / change the information ",
+          "bbox": [
+            102.0,
+            426.4079895019531,
+            490.1759948730469,
+            442.3799743652344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Easy to maintain / update material  ",
+          "bbox": [
+            107.5199966430664,
+            596.927978515625,
+            308.135986328125,
+            612.9000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Information Technology/P2 \n \n \n \n \n \n \n        DBE/Feb.–Mar. 2015 \nNSC – Memorandum \nCopyright reserved \n \n \n12\n \n \n6.8.2 \nAny THREE of:  \n• Can obtain information much faster \n• Access to information is not restricted to certain place, people, time/No \nborders \n• Processing large amounts of data: Collection of data for elections/voting \nprocess \n• Safety: Electronic money \n• Convenience: Online banking/ATMs \n• Employment: provides opportunities for skilled workers \n• Tele medicine/developments in equipment \n• Telecommuting \n  \n \n \n \n \n \n \n \n \n \n(3) \n \nTOTAL SECTION F: \nGRAND TOTAL: \n 35 \n150 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "        DBE/Feb.–Mar. 2015 ",
+          "bbox": [
+            413.8543701171875,
+            35.22023010253906,
+            532.7767333984375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " Access to information is not restricted to certain place, people, time/No ",
+          "bbox": [
+            107.27999877929688,
+            114.7679672241211,
+            519.576171875,
+            130.73995971679688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Processing large amounts of data: Collection of data for elections/voting ",
+          "bbox": [
+            107.27999877929688,
+            143.2079620361328,
+            519.5762939453125,
+            159.17996215820312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Convenience: Online banking/ATMs ",
+          "bbox": [
+            107.2800064086914,
+            186.28797912597656,
+            314.61602783203125,
+            202.25997924804688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Tele medicine/developments in equipment ",
+          "bbox": [
+            107.28003692626953,
+            215.44801330566406,
+            347.9760437011719,
+            231.42001342773438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

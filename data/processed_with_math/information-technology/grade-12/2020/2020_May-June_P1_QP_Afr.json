@@ -1,0 +1,1512 @@
+{
+  "file": "information-technology\\grade-12\\2020\\2020_May-June_P1_QP_Afr.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Kopiereg voorbehou \nBlaai om asseblief \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nSENIORSERTIFIKAAT-EKSAMEN \n \n \n \n \n \n \n \nINLIGTINGSTEGNOLOGIE V1 \n \n2017 \n \n \n \nPUNTE:  150 \n \nTYD:  3 uur \n \n \n \n \n \n \n \n \n \nHierdie vraestel bestaan uit 21 bladsye. \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "SENIORSERTIFIKAAT-EKSAMEN ",
+          "bbox": [
+            166.44000244140625,
+            269.1127014160156,
+            423.23638916015625,
+            291.3609313964844
+          ],
+          "font": "Arial-BoldMT",
+          "size": 15.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Inligtingstegnologie/V1 \n2 \nDBE/2017 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \nINSTRUKSIES EN INLIGTING \n \n \n \n1. \nHierdie vraestel is in DRIE afdelings ingedeel. Kandidate moet AL DRIE \nafdelings beantwoord. \n \n \n2. \nDie duur van hierdie eksamen is drie uur. As gevolg van die aard van hierdie \neksamen is dit belangrik om daarop te let dat jy nie toegelaat sal word om die \neksamenlokaal voor die einde van die eksamensessie te verlaat nie. \n \n \n3. \nHierdie \nvraestel \nis \nopgestel \nmet \nprogrammeringsterme \nwat \nnie \nprogrammeringstaal-spesifiek is nie (Delphi/Java (deur die Netbeans IDE te \ngebruik)). \n \n \n4. \nMaak seker dat jy die vrae beantwoord volgens die spesifikasies wat in elke \nvraag gegee word. Punte sal volgens die voorgeskrewe vereistes toegeken \nword.  \n \n \n5. \nBeantwoord slegs wat in elke vraag gevra word. Byvoorbeeld, indien die vraag \nnie datavalidering vra nie, sal geen punte vir datavalidering toegeken word nie. \n \n \n6. \nJou programme moet op só 'n manier gekodeer word dat dit met enige data sal \nwerk en nie net met die voorbeelddata wat voorsien is of enige data-uittreksels \nwat in die vraestel verskyn nie. \n \n \n7. \nRoetines, soos soek, sorteer en seleksie, moet vanuit eerste beginsels \nontwikkel word. Jy mag NIE die ingeboude funksies van 'n programmeringstaal \nvir enige van hierdie roetines gebruik NIE. \n \n \n8. \nAlle datastrukture moet deur jou, die programmeerder, verklaar word, tensy die \ndatastrukture voorsien word. \n \n \n9. \nJy moet jou werk gereeld stoor op die disket/CD/DVD/geheuestokkie wat aan \njou gegee is, of op die skyfspasie wat vir hierdie eksamensessie aan jou \ntoegeken is.  \n \n  \n10. \nMaak seker dat jou eksamennommer as kommentaar verskyn in elke program \nwat jy kodeer, asook op elke gebeurtenis wat aangedui word. \n \n  \n11. \nIndien dit vereis word, druk die programmeringskode van al die programme/ \nklasse wat jy voltooi het. Jy sal ná die eksamensessie 'n halfuur tyd vir \ndrukwerk gegee word. \n \n \n12. \nAan die einde van hierdie eksamensessie moet jy 'n disket/CD/DVD/ \ngeheuestokkie inlewer met al jou werk daarop gestoor OF jy moet seker maak \ndat al jou werk op die skyfspasie gestoor is wat vir hierdie eksamensessie aan \njou toegeken is. Maak seker dat al die lêers gelees kan word. \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            157.32455444335938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.1161804199219,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "programmeringstaal-spesifiek is nie (Delphi/Java (deur die Netbeans IDE te ",
+          "bbox": [
+            94.68000030517578,
+            223.6079864501953,
+            519.576171875,
+            239.57998657226562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "werk en nie net met die voorbeelddata wat voorsien is of enige data-uittreksels ",
+          "bbox": [
+            94.68000030517578,
+            375.2879943847656,
+            519.5759887695312,
+            391.2599792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Jy moet jou werk gereeld stoor op die disket/CD/DVD/geheuestokkie wat aan ",
+          "bbox": [
+            94.68000030517578,
+            513.2879638671875,
+            519.5762329101562,
+            529.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Indien dit vereis word, druk die programmeringskode van al die programme/ ",
+          "bbox": [
+            94.68000030517578,
+            609.887939453125,
+            519.5761108398438,
+            625.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Aan die einde van hierdie eksamensessie moet jy 'n disket/CD/DVD/ ",
+          "bbox": [
+            94.68000030517578,
+            665.0879516601562,
+            519.5761108398438,
+            681.0599975585938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Inligtingstegnologie/V1 \n3 \nDBE/2017 \n \nNSS \nKopiereg is voorbehou \nBlaai om asseblief \n \n \n13. \nDie lêers wat jy benodig om hierdie vraestel te voltooi, is aan jou gegee op die \ndisket/CD/DVD/geheuestokkie of op die skyfspasie wat aan jou toegeken is. \nDie lêers word in die vorm van wagwoordbeskermde, uitvoerbare lêers \nverskaf. \n \nLET WEL: \n \n• Delphi-kandidate moet die lêer DelphiDataAFRJunie2017.exe gebruik. \n• Java-kandidate moet die lêer JavaDataAFRJunie2017.exe gebruik. \n \nDoen die volgende: \n \n• Dubbelklik op die wagwoordbeskermde uitvoerbare lêer. \n• Klik op die 'Extract'-knoppie. \n• Sleutel die volgende wagwoord in: AiR%$Port \n \nNadat dit onttrek ('extracted') is, sal die volgende lys met lêers in die lêergids \nDelphiDataAFRJunie2017/JavaDataAFRJunie2017 beskikbaar wees: \n  \n \nDELPHI-LÊERS \nJAVA(NETBEANS)-LÊERS \n  \n \nVraag1: \nVraag1: \n  \n \nGoud.jpg \nNieLidNie.jpg \nPlatinum.jpg \nSilwer.jpg \nVraag1_P.dpr \nVraag1_P.dprj \nVraag1_P.res \nVraag1_U.dfm \nVraag1_U.pas \nGoud.jpg \nNieLidNie.jpg \nPlatinum.jpg \nSilwer.jpg \nVraag1.form \nVraag1.java \n \n  \n \n \n \n  \n \nVraag2: \nVraag2: \n  \n \nDataV2.txt \nVlug_U.pas \nVraag2_P.dpr \nVraag2_P.dprj \nVraag2_P.res \nVraag2_U.dfm \nVraag2_U.pas \nDataV2.txt \nVlug.java \nVraag2.form \nVraag2.java \n \n  \n \n \n \n  \n \nVraag3: \nVraag3: \n  \n \nVraag3_P.dpr  \nVraag3_P.dprj \nVraag3_P.res \nVraag3_U.dfm \nVraag3_U.pas \nVraag3.form  \nVraag3.java  \nVulSkikkings.java \n \n  \n \n \n \n  \n \n \n \n  \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            157.32455444335938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.1161804199219,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "disket/CD/DVD/geheuestokkie of op die skyfspasie wat aan jou toegeken is. ",
+          "bbox": [
+            101.76000213623047,
+            99.4079818725586,
+            519.576171875,
+            115.3799819946289
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Delphi-kandidate moet die lêer ",
+          "bbox": [
+            107.27999114990234,
+            183.04798889160156,
+            283.77606201171875,
+            199.01998901367188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Java-kandidate moet die lêer ",
+          "bbox": [
+            107.27994537353516,
+            197.56800842285156,
+            275.135986328125,
+            213.54000854492188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Klik op die 'Extract'-knoppie. ",
+          "bbox": [
+            108.9599380493164,
+            268.2480163574219,
+            270.9359436035156,
+            284.2200012207031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "DelphiDataAFRJunie2017/JavaDataAFRJunie2017 ",
+          "bbox": [
+            101.76000213623047,
+            324.02398681640625,
+            389.3760070800781,
+            340.7519836425781
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "DELPHI-LÊERS ",
+          "bbox": [
+            101.76000213623047,
+            349.9439697265625,
+            193.05599975585938,
+            366.6719665527344
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "JAVA(NETBEANS)-LÊERS ",
+          "bbox": [
+            314.4000244140625,
+            349.9439697265625,
+            467.73602294921875,
+            366.6719665527344
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Inligtingstegnologie/V1 \n4 \nDBE/2017 \n \nNSS \nKopiereg is voorbehou \nBlaai om asseblief \n \n \nSCENARIO \n \n'n Aantal verskillende sagtewareprogramme word by 'n lughawe gebruik om die \npersoneel te help om besonderhede van vlugte en passasiers te bevestig en te \nvalideer.  \n  \n \nAFDELING A \n  \n \nVRAAG 1: ALGEMENE PROGRAMMERINGSVAARDIGHEDE \n  \n \n'n Sagtewareprogram word deur die lugredery gebruik om die aanvanklike registrasie- \ninligting van 'n passasier vas te lê. Hierdie inligting word gebruik om die passasier se \nprofiel op te dateer en om die lugredery te help met die spyseniering vir die passasiers \naan boord. \n  \n \nINSTRUKSIES: \n  \n \nDELPHI-PROGRAMMEERDERS \nJAVA-PROGRAMMEERDERS \n• Maak die onvolledige projeklêer met \ndie naam Vraag1_P.dpr in die \nVraag1-lêergids oop. \n• Maak die onvolledige klas met die naam \nVraag1.java in die lêergids \nSource Packages (src), \nVraag1Package in die Vraag1-lêergids \noop. \n \n \n• Sleutel jou eksamennommer as \nkommentaar in die eerste reël van \ndie hoofvormeenheid met die naam \nVraag1_U.pas in. \n• Sleutel jou eksamennommer as \nkommentaar in die eerste rëel van die \nklas met die naam Vraag1.java in. \n \nDoen die volgende: \n  \n \n• Kompileer en voer die program uit. Die grafiese gebruikerskoppelvlak (GGK/'GUI') \nvertoon vyf afdelings met die naam Vraag 1_1 tot Vraag 1_5. Die program het tans \ngeen funksionaliteit nie.  \n \n• Voltooi die kode vir die program, soos beskryf in VRAAG 1.1 tot VRAAG 1.5 op die \nvolgende bladsy. \n \n \n  \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            157.32455444335938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.1161804199219,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "'n Sagtewareprogram word deur die lugredery gebruik om die aanvanklike registrasie- ",
+          "bbox": [
+            53.880001068115234,
+            225.76795959472656,
+            519.5759887695312,
+            241.73995971679688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "DELPHI-PROGRAMMEERDERS ",
+          "bbox": [
+            71.63999938964844,
+            328.22393798828125,
+            253.656005859375,
+            344.9519348144531
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "JAVA-PROGRAMMEERDERS ",
+          "bbox": [
+            314.2799987792969,
+            328.22393798828125,
+            484.2959899902344,
+            344.9519348144531
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêergids oop.",
+          "bbox": [
+            112.08000946044922,
+            375.0479736328125,
+            184.77601623535156,
+            391.01995849609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêergids ",
+          "bbox": [
+            461.1600036621094,
+            388.84796142578125,
+            510.4560241699219,
+            404.8199462890625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Kompileer en voer die program uit. Die grafiese gebruikerskoppelvlak (GGK/'GUI') ",
+          "bbox": [
+            59.400001525878906,
+            529.968017578125,
+            519.5759887695312,
+            545.9400634765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Inligtingstegnologie/V1 \n5 \nDBE/2017 \n \nNSS \nKopiereg is voorbehou \nBlaai om asseblief \n \n \nVoorbeeld van grafiese gebruikerskoppelvlak (GGK/'GUI'): \n \n \n \n \n1.1 \nVir die doel van hierdie vraag kan jy aanneem dat alle passasiers op \ninternasionale vlugte reis. Passasiers op internasionale vlugte moet 'n geldige \npaspoort hê en passasiers jonger as 16 jaar moet van 'n volwassene vergesel \nword.  \n \n  \n \nSkryf kode om die passasier se ouderdom uit die teksblokkie ('text box') wat \nverskaf is, te verkry, te toets of die korrekte kontroleblokkies ('check boxes') \nafgemerk is en 'n geskikte boodskap te vertoon wat aandui of daar bevestig is \ndat die passasier mag instap ('board'), of nie. \n \n \n \n \n  \n \nVoorbeeld van afvoer indien die passasier 23 jaar oud is en 'n geldige \npaspoort het: \n \n \n \n \n  \n \n \n \n \n \n \n  \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            157.32455444335938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.1161804199219,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Voorbeeld van grafiese gebruikerskoppelvlak (GGK/'GUI'): ",
+          "bbox": [
+            53.880001068115234,
+            85.60799407958984,
+            367.2959899902344,
+            101.57999420166016
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Inligtingstegnologie/V1 \n6 \nDBE/2017 \n \nNSS \nKopiereg is voorbehou \nBlaai om asseblief \n \n \n \nVoorbeeld van afvoer indien die passasier 14 jaar oud is en 'n geldige \npaspoort het, maar nie van 'n volwassene vergesel word nie: \n \n \n \n \n \n \n \n \n \n \n \n \n  \n \nVoorbeeld van afvoer indien die passasier 14 jaar oud is, 'n geldige paspoort \nhet en van 'n volwassene vergesel word: \n \n \n \n \n  \n \n \n \n(7) \n \n1.2 \n'n Lysblokkie ('list box') met die name van verskillende lugrederye en die \nmaksimum bagasiegewig wat per passasier toegelaat word, is voorsien.  \nDie formaat van die teks in die lysblokkie is soos volg: \n \n \n \n \n \n<naam van lugredery>#<maksimum gewig>kg \n \n \n \n'n Bedrag van R50,00 per kilogram moet betaal word indien die passasier se \nbagasiegewig die maksimum gewig wat die lugredery spesifiseer, oorskry. \nDie bedrag wat per kilogram betaal moet word, is as 'n konstante verklaar in \ndie kode wat verskaf is. \n \n \n \nSkryf kode om die volgende te doen: \n \n \n \n \n \n• Verkry die passasier se bagasiegewig uit die teksblokkie ('text box') en die \nmaksimum bagasiegewig wat vir die lugredery wat in die lysblokkie ('list \nbox') gekies is, toegelaat word. \n \n• Gebruik die inligting wat verkry is om die oortollige gewig, indien enige, te \nbereken.   \n \n• Gebruik die konstante veranderlike en die oortollige gewig wat bereken is \nom die koste van die oortollige gewig van die passasier se bagasie te \nbepaal. \n \n• Vertoon die oortollige gewig en die koste van die oortollige gewig. Die \nkoste moet tot 'n geldeenheid met TWEE desimale plekke geformateer \nword.  \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            157.32455444335938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.1161804199219,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Inligtingstegnologie/V1 \n7 \nDBE/2017 \n \nNSS \nKopiereg is voorbehou \nBlaai om asseblief \n \n \n \n \n \nVoorbeeld van afvoer indien die passasier se bagasie 35,89 kg (35.89kg) \nweeg en UKAL-lugredery in die lysblokkie ('list box') geselekteer is: \n \n \n \n \n \n \n \n \n \n \n \nVoorbeeld van afvoer indien die passasier se bagasie 12,5 kg (12.5kg) weeg \nen KAA-lugredery in die lysblokkie ('list box') geselekteer is:  \n \n \n \n \n(10) \n \n1.3 \nDie vlugspysenieringsmaatskappy berei passasiers se etes vooraf om etes  \nvir die getal passasiers op die vlug te verskaf. Die ete-opsies is vegetaries  \nen nie-vegetaries. Die standaardbeleid van die spysenieringsmaatskappy  \nis om een derde vegetariese etes en twee derdes nie-vegetariese etes te \nberei. Indien die getal passasiers nie presies in drie dele verdeel kan word \nnie, moet die oorblywende getal voorbereide etes, nadat dit deur drie gedeel \nis, nie-vegetaries wees.  \n \n \n \n \n \n \n \nSkryf kode om die volgende te doen: \n \n \n \n \n• Verkry die getal passasiers uit die teksblokkie ('text box') wat verskaf is. \n \n \n \n \n \n \n \n• Bepaal en vertoon die getal vegetariese etes en die getal nie-vegetariese \netes wat vir die passasiers berei moet word. \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            157.32455444335938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.1161804199219,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "weeg en UKAL-lugredery in die lysblokkie ('list box') geselekteer is: ",
+          "bbox": [
+            102.23999786376953,
+            100.12801361083984,
+            461.0159912109375,
+            116.10001373291016
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "en KAA-lugredery in die lysblokkie ('list box') geselekteer is:  ",
+          "bbox": [
+            102.23999786376953,
+            305.4479675292969,
+            425.135986328125,
+            321.4199523925781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "vir die getal passasiers op die vlug te verskaf. Die ete-opsies is vegetaries  ",
+          "bbox": [
+            102.23999786376953,
+            506.2079772949219,
+            523.0559692382812,
+            522.1799926757812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "en nie-vegetaries. Die standaardbeleid van die spysenieringsmaatskappy  ",
+          "bbox": [
+            102.23999786376953,
+            520.0079345703125,
+            523.176025390625,
+            535.97998046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "is om een derde vegetariese etes en twee derdes nie-vegetariese etes te ",
+          "bbox": [
+            102.23999786376953,
+            533.8079833984375,
+            519.8160400390625,
+            549.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "is, nie-vegetaries wees.  ",
+          "bbox": [
+            102.23999786376953,
+            575.2079467773438,
+            234.33599853515625,
+            591.1799926757812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Bepaal en vertoon die getal vegetariese etes en die getal nie-vegetariese ",
+          "bbox": [
+            107.75999450683594,
+            659.68798828125,
+            519.8160400390625,
+            675.6600341796875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Inligtingstegnologie/V1 \n8 \nDBE/2017 \n \nNSS \nKopiereg is voorbehou \nBlaai om asseblief \n \n \n \nVoorbeeld van afvoer indien daar 180 passasiers is: \n \n \n \n \n \n \n \n \n \n \n \n \nVoorbeeld van afvoer indien daar 242 passasiers is: \n \n \n \n \n \n \n \n \n(5) \n \n1.4 \nDie instaptyd van vlugte is vyf-en-dertig minute voor die vertrektyd.  \nDie gebruiker moet die vertrektyd in die formaat <uur>h<minuut> insleutel. \n \nSkryf kode om die volgende te doen: \n \n• Verkry die vertrektyd uit die teksblokkie ('text box') wat verskaf is.  \n \n• Valideer die vertrektyd om seker te maak dat die volgende geld: \n \n \n \n \n \n \n \no Die formaat moet <uur>h<minuut> wees. \n \no Die uur-waarde moet minder as of gelyk aan 23 wees en moet uit twee \nsyfers bestaan. \n \no Die minuut-waarde moet minder as of gelyk aan 59 wees en moet uit \ntwee syfers bestaan. \n \n \n \n \n• Indien die vertrektyd ongeldig is, gebruik 'n dialoogblokkie ('dialog box') \nom 'n geskikte boodskap te vertoon en maak die teksblokkie ('text box') vir \nvertrektyd leeg. \n \n• Indien die vertrektyd geldig is, bereken en vertoon die instaptyd in die \nteksblokkie ('text box') wat voorsien is. \n \n \n \n \n \n \n \nVoorbeeld van afvoer indien die vertrektyd 14h40 is: \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            157.32455444335938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.1161804199219,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Die instaptyd van vlugte is vyf-en-dertig minute voor die vertrektyd.  ",
+          "bbox": [
+            102.23999786376953,
+            343.00799560546875,
+            523.176025390625,
+            358.97998046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Die uur-waarde moet minder as of gelyk aan 23 wees en moet uit twee ",
+          "bbox": [
+            126.83999633789062,
+            478.9679870605469,
+            519.8161010742188,
+            494.9399719238281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Die minuut-waarde moet minder as of gelyk aan 59 wees en moet uit ",
+          "bbox": [
+            126.83999633789062,
+            515.8079833984375,
+            519.8159790039062,
+            531.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Inligtingstegnologie/V1 \n9 \nDBE/2017 \n \nNSS \nKopiereg is voorbehou \nBlaai om asseblief \n \n \n \nVoorbeeld van afvoer indien die vertrektyd 17h15 is: \n \n \n \n \n \n \n \n \n \n \n \n \nVoorbeeld van afvoer indien die vertrektyd ongeldig is of in die verkeerde \nformaat ingesleutel is, byvoorbeeld 15:67: \n \n \n \n \n \n \n \n \n \n(17) \n \n1.5 \n'n Passasier wat 'n vlugkaart ('flyer card') het, kan punte verdien, afhangend \nvan die afstand wat gereis is en of die passasier 'n silwer-, goue of platinum-\nkaart het. Die lys voordele vir elke tipe vlugkaart word as aparte prentlêers \n('image files') gestoor. Die name van die prentlêers is Silwer.jpg, Goud.jpg, \nPlatinum.jpg en NieLidNie.jpg. Die verstekprentlêer, NieLidNie.jpg, word in \ndie prentkomponent ('image component') wat verskaf is, vertoon. \n \n \n \n \n \n \n \nSkryf kode om die volgende te doen: \n \n \n \n \n• Verkry die afstand wat gereis is, uit die teksblokkie ('text box') wat  \nverskaf is. \n \n \n \n \n \n \n \n• Selekteer die tipe vlugkaart uit die radioknoppies ('radio buttons') wat \nverskaf is. \n \n \n \n \n \n \n \n• Vertoon \ndie \nooreenstemmende \nprentlêer \nvir \ndie \nvlugkaart \nwat  \ngeselekteer is. \n \n \n \n \n• Bereken die punte wat verdien is, soos volg: \n \no Alle passasiers met kaarte sal een punt verdien vir elke 1,6 kilometer \ngereis. \n \no Passasiers met goue kaarte sal addisionele bonuspunte verdien, wat \nas 15% van die afstand wat gereis is, bereken word. \n \no Passasiers met platinumkaarte sal addisionele bonuspunte verdien, \nwat as 20% van die afstand wat gereis is, bereken word. \n \no Die totale punte moet tot die naaste heelgetal na onder afgerond word. \n \n \n \n \n \n \n \n• Die paneel met die naam pnlPunte moet vertoon word indien 'n kaart \ngeselekteer is. Die totale punte wat verdien is, moet in hierdie paneel \nvertoon word. \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            157.32455444335938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.1161804199219,
+            35.17991638183594,
+            531.48193359375,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "van die afstand wat gereis is en of die passasier 'n silwer-, goue of platinum-",
+          "bbox": [
+            102.12000274658203,
+            349.4880065917969,
+            516.39599609375,
+            365.4599914550781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Inligtingstegnologie/V1 \n10 \nDBE/2017 \n \nNSS \nKopiereg is voorbehou \nBlaai om asseblief \n \n \n \nVoorbeeld van afvoer indien die afstand 1 233 kilometer is en die passasier 'n \nsilwervlugkaart het: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nVoorbeeld van afvoer indien die afstand 1 560 kilometer is en die passasier 'n \ngoue vlugkaart het:  \n \n \n \n \n \n \n \n \n \n(11) \n \n• Sleutel jou eksamennommer as kommentaar in die eerste reël van die programlêer \nin. \n• Stoor jou program. \n• Maak 'n drukstuk van die kode indien dit vereis word. \n \n \n \nTOTAAL AFDELING A:  50 \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            157.32455444335938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.106201171875,
+            35.17991638183594,
+            531.471923828125,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Inligtingstegnologie/V1 \n11 \nDBE/2017 \n \nNSS \nKopiereg is voorbehou \nBlaai om asseblief \n \n \nAFDELING B \n  \n \nVRAAG 2: OBJEK-GEÖRIENTEERDE PROGRAMMERING \n  \n \nLugrederye stoor besonderhede van vlugte en passasiers om personeel te help om \ninligting onmiddellik te verifieer. \n  \n \nDoen die volgende: \n  \n \nDELPHI-PROGRAMMEERDERS \nJAVA-PROGRAMMEERDERS \n• Maak die onvolledige projeklêer met \ndie naam Vraag2_P.dpr en die klas \nmet die naam Vlug_U.pas oop. \n• Maak die onvolledige klasse met die \nname Vraag2.java en Vlug.java in die \nlêergids Source Packages (src), \nVraag2Package oop. \n \n• Sleutel jou eksamennommer as \nkommentaar in die eerste reël van \nbeide die lêers Vraag2_U.pas en \nVlug_U.pas in. \n• Sleutel jou eksamennommer as \nkommentaar in die eerste reël van \nbeide die klasse Vraag2.java en \nVlug.java in. \n \n• Voltooi die kode vir hierdie program soos in VRAAG 2.1 en VRAAG 2.2 hieronder \ngespesifiseer word. \n  \n \n2.1 \n'n Gedeeltelik voltooide objekklas met die naam TVlug/Vlug is verskaf.  \nDit bevat die attribute van 'n vlug en die kode vir een metode.   \n \n \n \n \nVoltooi die kode in die gegewe vlugklas met die naam TVlug/Vlug, soos \nbeskryf in VRAAG 2.1.1 tot VRAAG 2.1.6 wat volg. \n  \n \n \nDie tabel hieronder bevat beskrywings van die attribute van 'n vlugobjek. \n  \n \nNAME VAN ATTRIBUTE \nBESKRYWING \nDELPHI \nJAVA \nfVlugNommer \nvlugNommer  \nVlugnommer \nfStad \nstad \nNaam van die stad as bestemming \nfDatum \ndatum \nDatum van die vlug in die formaat \nJJJJ/MM/DD \nfGetalPassasiers \ngetalPassasiers \nGetal passasiers wat op die vlug \nbespreek is \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            157.32455444335938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.106201171875,
+            35.17991638183594,
+            531.471923828125,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "VRAAG 2: OBJEK-GEÖRIENTEERDE PROGRAMMERING",
+          "bbox": [
+            53.880001068115234,
+            113.06396484375,
+            377.856201171875,
+            129.79196166992188
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "DELPHI-PROGRAMMEERDERS ",
+          "bbox": [
+            77.4000015258789,
+            218.783935546875,
+            259.416015625,
+            235.51193237304688
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "JAVA-PROGRAMMEERDERS ",
+          "bbox": [
+            319.9200134277344,
+            218.783935546875,
+            489.9360046386719,
+            235.51193237304688
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "TVlug/Vlug",
+          "bbox": [
+            387.8399963378906,
+            422.1839904785156,
+            450.4920349121094,
+            438.9119873046875
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "TVlug/Vlug",
+          "bbox": [
+            418.79998779296875,
+            463.583984375,
+            481.4520568847656,
+            480.3119812011719
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "JJJJ/MM/DD ",
+          "bbox": [
+            335.6400146484375,
+            608.2079467773438,
+            407.0159912109375,
+            624.1799926757812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Inligtingstegnologie/V1 \n12 \nDBE/2017 \n \nNSS \nKopiereg is voorbehou \nBlaai om asseblief \n \n \n \n2.1.1 \nSkryf kode vir 'n konstruktor om die volgende te doen: \n \n• Ontvang die vlugnommer, stad van bestemming en datum van \ndie vlug as parameters. \n \n• Ken die betrokke parameterwaardes aan die onderskeie attribute \ntoe.  \n \n• Roep \ndie \ngegewe \nsetGetalPassasiers-metode \nom \ndie \nfGetalPassasiers/getalPassasiers-attribuut op 0 te stel. \n \n(5) \n \n \n2.1.2 \nSkryf toegangsmetodes ('accessor methods') vir die fVlugNommer/ \nvlugNommer- en fGetalPassasiers/getalPassasiers-attribuut.  \n \n(4) \n \n \n2.1.3 \nSkryf 'n metode met die naam vermeerderPassasiers om die \nattribuut vir die getal passasiers met 1 te vermeerder. \n \n(2) \n \n \n \n2.1.4 \nSkryf 'n metode met die naam berekenPersBespreek wat die \nmaksimum getal passasiers vir die vlug as 'n parameter sal ontvang \nen die persentasie sitplekke wat bespreek is, sal bereken en \nterugstuur.  \n \nGebruik die formule:  \n \n \npassasiers bespreek / maksimum passasiers * 100 \n \n(4) \n \n \n2.1.5 \nSkryf 'n toString-metode om die besonderhede van 'n vlug in die \nvolgende formaat te vertoon:  \n \n \n \n \n \n \n \n \n \nVlugnommer: <vlugnommer>  \nBestemming: <stad> \nVertrekdatum: <datum> \nGetal passasiers bespreek: <getal passasiers bespreek> \n \n \n \n \n \nVoorbeeld van afvoer: \n \n \n \n \n \n \n \n(5) \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            157.32455444335938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.106201171875,
+            35.17991638183594,
+            531.471923828125,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-metode ",
+          "bbox": [
+            410.2799987792969,
+            198.40797424316406,
+            457.656005859375,
+            214.37997436523438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "fGetalPassasiers/getalPassasiers",
+          "bbox": [
+            169.44000244140625,
+            212.06396484375,
+            360.31201171875,
+            228.79196166992188
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-attribuut op 0 te stel. ",
+          "bbox": [
+            360.3599853515625,
+            212.2079620361328,
+            476.3760070800781,
+            228.17996215820312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "fVlugNommer/ ",
+          "bbox": [
+            434.1600036621094,
+            239.66400146484375,
+            519.5759887695312,
+            256.3919982910156
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "- en ",
+          "bbox": [
+            224.75999450683594,
+            253.6079864501953,
+            248.8560028076172,
+            269.5799865722656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "fGetalPassasiers/getalPassasiers",
+          "bbox": [
+            248.8800048828125,
+            253.4639892578125,
+            439.63201904296875,
+            270.1919860839844
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-attribuut.  ",
+          "bbox": [
+            439.67999267578125,
+            253.6079864501953,
+            497.0159912109375,
+            269.5799865722656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "passasiers bespreek / maksimum passasiers * 100 ",
+          "bbox": [
+            186.83999633789062,
+            419.2079772949219,
+            460.4159851074219,
+            435.1799621582031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-metode om die besonderhede van 'n vlug in die ",
+          "bbox": [
+            244.55999755859375,
+            446.8079833984375,
+            519.5760498046875,
+            462.77996826171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Inligtingstegnologie/V1 \n13 \nDBE/2017 \n \nNSS \nKopiereg is voorbehou \nBlaai om asseblief \n \n \n2.2 \nGrafiese gebruikerskoppelvlak (GGK/'GUI'): \n \n \n \n \n \n \n \n \n \n \n \n \nData wat voorsien is: \n \n \n \n \n \n \n \n'n Tekslêer met die naam DataV2.txt is voorsien. Elke teksreël in die lêer \nbevat data van 'n passasier wat vir 'n vlug bespreek is, in die volgende \nformaat: \n \n \n \n \n \n \n \n<vlugnommer>-<passasier se nommer>vier spasies<passasier se naam> \n \n \n \n \nVoorbeeld van die eerste ses teksreëls wat in die tekslêer gestoor is: \n \n \n \n \nSA528-01    Gregory Thomas \nSA528-02    Henry Kensington \nMA230-01    Sebastian Johnson \nKU137-01    Henrietta Botha \nBA630-01    Samson Nduli \nBA630-02    Mary Nduli \n \n \n \n \n \n \n \nDie data in die eerste twee teksreëls kan soos volg geïnterpreteer word: \n \n \n \n \n \n \n \nReël 1: Op vlug SA528 is Gregory Thomas die naam van passasier \nnommer 1. \n \n \n \n \n \n \n \nReël 2: Op vlug SA528 is Henry Kensington die naam van passasier \nnommer 2. \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            157.32455444335938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.106201171875,
+            35.17991638183594,
+            531.471923828125,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Grafiese gebruikerskoppelvlak (GGK/'GUI'): ",
+          "bbox": [
+            101.76000213623047,
+            85.60799407958984,
+            337.0559997558594,
+            101.57999420166016
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "<vlugnommer>-<passasier se nommer>vier spasies<passasier se naam> ",
+          "bbox": [
+            101.76000213623047,
+            443.5862121582031,
+            517.7760009765625,
+            463.9775695800781
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 10.5600004196167
+        },
+        {
+          "text": "SA528-01    Gregory Thomas ",
+          "bbox": [
+            101.76000213623047,
+            499.1601867675781,
+            279.9839782714844,
+            520.4783935546875
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "SA528-02    Henry Kensington ",
+          "bbox": [
+            101.76000213623047,
+            511.6401672363281,
+            293.22662353515625,
+            532.9583740234375
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "MA230-01    Sebastian Johnson ",
+          "bbox": [
+            101.75999450683594,
+            524.1153564453125,
+            299.82855224609375,
+            545.43359375
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "KU137-01    Henrietta Botha ",
+          "bbox": [
+            101.75999450683594,
+            536.4801025390625,
+            286.62469482421875,
+            557.79833984375
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "BA630-01    Samson Nduli ",
+          "bbox": [
+            101.75999450683594,
+            548.955322265625,
+            266.81890869140625,
+            570.2735595703125
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "BA630-02    Mary Nduli",
+          "bbox": [
+            101.76000213623047,
+            561.4401245117188,
+            247.0126953125,
+            582.7583618164062
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Inligtingstegnologie/V1 \n14 \nDBE/2017 \n \nNSS \nKopiereg is voorbehou \nBlaai om asseblief \n \n \n \nDoen die volgende om die kode vir die knoppies in die hoofvormeenheid \n(Delphi)/GGK('GUI')-klas (Java) te voltooi, soos hieronder beskryf. \n \n \n \n \n \n \n \nLET WEL:  Die objek objVlug is in die program verklaar. \n \n \n \n \n2.2.1 \nKnoppie [Vraag 2.2.1] \n \n \n \n \n \n'n Kombinasieblokkie ('combo box') wat die besonderhede van die \nverskillende vlugte bevat, is gegee.  \n \nDie inhoud van die kombinasieblokkie ('combo box') is soos volg: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nDie formaat van elke teksreël in die kombinasieblokkie ('combo box')  \nis soos volg: \n \n \n \n \n \n \n \n \n \n<vlugnommer>#<stad van bestemming>#<datum van vlug> \n \n \n \n \n \n \n \n \n \nDie data in die eerste reël van die kombinasieblokkie ('combo box')  \nkan soos volg geïnterpreteer word: \n \n \n \n \n \n \n \n \n \nReël 1: Vlug SA528 na Johannesburg sal op 2017-07-22 vertrek. \n \n \n \n \n \n \n \n \n \nDie gebruiker moet 'n vlug uit die kombinasieblokkie ('combo box')  \nselekteer. \n \nSkryf kode om die volgende te doen: \n \n• Gebruik geselekteerde vlugbesonderhede om die objek objVlug \nte instansieer. \n \n• Aktiveer die knoppies vir VRAAG 2.2.2 en VRAAG 2.2.3. \n \n• Vertoon 'n boodskap wat aandui dat die vlugobjek geïnstansieer \nis. \n \n \n \n \n \n \n \n \n \nVoorbeeld van afvoer: \n \n \n \n \n \n \n \n \n \n \n \n(12) \n \n \n2.2.2 \nKnoppie [Vraag 2.2.2] \n \n \n \n \n \n \n \n \n \nSkryf kode om die volgende te doen: \n \n \n \n \n \n \n \n \n \n• Kontroleer of die DataV2.txt-tekslêer bestaan, of nie. \n \n \n \n \n \n \n \n \n \n• Indien die tekslêer NIE bestaan NIE, vertoon 'n gepaste \nboodskap en maak die program toe. \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            157.32455444335938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.106201171875,
+            35.17991638183594,
+            531.471923828125,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "(Delphi)/GGK('GUI')-klas (Java) te voltooi, soos hieronder beskryf. ",
+          "bbox": [
+            101.04000091552734,
+            90.1679916381836,
+            455.135986328125,
+            106.1399917602539
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "2017-07-22 ",
+          "bbox": [
+            399.6000061035156,
+            418.1039733886719,
+            464.3760070800781,
+            434.83197021484375
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-tekslêer bestaan, of nie. ",
+          "bbox": [
+            319.55999755859375,
+            732.2879638671875,
+            454.2959899902344,
+            748.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Inligtingstegnologie/V1 \n15 \nDBE/2017 \n \nNSS \nKopiereg is voorbehou \nBlaai om asseblief \n \n \n \n \n• Doen die volgende indien die tekslêer bestaan: \n \n \n \n \n \n \n \n \n \no Laat loop met 'n lus deur die lêer. \n \nLees 'n teksreël (passasier se besonderhede) in die lêer. \n \nIndien die passasier wat in die lêer gelees is, op die \ngeselekteerde vlug is: \n \n- Vertoon die teksreël soos wat dit in die tekslêer gelees is.  \n \n- Gebruik die vermeerderPassasiers-metode om die getal \npassasiers op te dateer. \n \n \n \n \n \no Gebruik die toString-metode om die opgedateerde inligting \nvan die vlug te vertoon. \n \n \n \n \n \nVoorbeeld van afvoer van vlug MA230 na Kaapstad: \n \n \n \n \n \n \n \n(15) \n \n \n2.2.3 \nKnoppie [Vraag 2.2.3] \n \n \n \n \n \nGebruik 'n dialoogblokkie ('dialog box') om die gebruiker te vra om \ndie maksimum getal passasiers vir die vlug in te sleutel. Gebruik die \nberekenPersBespreek-metode om die persentasie sitplekke wat vir \ndie vlug bespreek is, te bepaal. Vertoon 'n geskikte boodskap indien \ndie vlug vol bespreek is, byvoorbeeld:  \n \n \n \nIndien \ndie \nvlug \nNIE \nvol \nbespreek \nis \nNIE, \nvertoon \ndie \nbesprekingspersentasie tot EEN desimale plek en gebruik 'n \ndialoogblokkie ('dialog box') om die naam van 'n nuwe passasier in \nte sleutel. Die nuwe passasier se besonderhede moet in die tekslêer \ngestoor word en die getal passasiers wat bespreek is, moet \nopgedateer word. Die opgedateerde inligting moet in die afvoerarea \nvertoon word. \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            157.32455444335938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.106201171875,
+            35.17991638183594,
+            531.471923828125,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "- Vertoon die teksreël soos wat dit in die tekslêer gelees is.  ",
+          "bbox": [
+            188.63999938964844,
+            192.16798400878906,
+            514.2960205078125,
+            208.13998413085938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- Gebruik die ",
+          "bbox": [
+            188.63999938964844,
+            212.80799865722656,
+            269.3760070800781,
+            228.77999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-metode om die getal ",
+          "bbox": [
+            399.2400207519531,
+            212.80799865722656,
+            520.5360107421875,
+            228.77999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-metode om die opgedateerde inligting ",
+          "bbox": [
+            303.4800109863281,
+            251.92799377441406,
+            520.5360717773438,
+            267.8999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-metode om die persentasie sitplekke wat vir ",
+          "bbox": [
+            277.56005859375,
+            558.64794921875,
+            520.5362548828125,
+            574.6199951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Inligtingstegnologie/V1 \n16 \nDBE/2017 \n \nNSS \nKopiereg is voorbehou \nBlaai om asseblief \n \n \n \n \nDie formaat van al die reëls in die tekslêer DataV2.txt moet soos \nvolg wees: \n \n \n \n \n \n<vlugnommer>-<passasiernommer>4 spasies<passasier se naam>  \n \n \n \n \n \n \n \n \nLET WEL: Die eerste passasier op 'n vlug se nommer is 01, die \ntweede passasier se nommer is 02, ensovoorts. \n \n \n \n \n \n \n \n  \n \nVoorbeeld van toevoer van die gebruiker en afvoer indien \nvlug MA230 geselekteer is, die maksimum getal passasiers 50 is en \ndie vlug nie vol bespreek is nie. Graham Barkley word as 'n \npassasier by die vlug gevoeg: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(13) \n \n• Sleutel jou eksamennommer as kommentaar in die eerste reël van die klas en die \nvorm in. \n• Stoor jou program. \n• Druk die kode van beide die klas en die vorm, indien dit vereis word. \n \n \nTOTAAL AFDELING B:  \n60 \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            157.32455444335938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.106201171875,
+            35.17991638183594,
+            531.471923828125,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "<vlugnommer>-<passasiernommer>4 spasies<passasier se naam> ",
+          "bbox": [
+            151.44000244140625,
+            123.06620025634766,
+            523.416015625,
+            143.4575653076172
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 10.5600004196167
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Inligtingstegnologie/V1 \n17 \nDBE/2017 \n \nNSS \nKopiereg is voorbehou \nBlaai om asseblief \n \n \nAFDELING C \n  \n \nVRAAG 3: PROBLEEMOPLOSSINGSPROGRAMMERING \n  \n \nDie nuwe lugrederymaatskappy, Soaring Eagles, wil die intekenproses van hulle \npassasiers optimaliseer. Die getal toonbanke wat oopgemaak en deur hulle personeel \nbeman sal word, hang af van die getal kliënte wat in die ry staan. Indien 'n vlug \nvertraag word, sal die passasiers wat op die vertraagde vlug bespreek is, gevra word \nom in 'n ry by 'n aparte toonbank te staan. \n \nDoen die volgende: \n \nDELPHI-PROGRAMMEERDERS \nJAVA-PROGRAMMEERDERS \n• Maak die onvolledige projeklêer met \ndie naam Vraag3_P.dpr in die \nVraag3-lêergids oop.  \n \n• Maak die onvolledige klas met die \nnaam Vraag3.java in die lêergids \nSource Packages (src), \nVraag3Package in die Vraag3-\nlêergids oop. \n \n• Sleutel jou eksamennommer as \nkommentaar in die eerste reël van die \nhoofvormeenheid met die naam \nVraag3_U.pas in. \n• Voeg jou eksamennommer as \nkommentaar in die eerste reël van die \nklas met die naam Vraag3.java in. \n \nLees die volgende afdelings voordat jy die oplossing aanpak: \n \n \n \n \n \n• GGK ('GUI') en data wat voorsien is \n \n \n \n \n \n• Programvereistes \n \n \n \n \n \n• Puntetoekenning \n \n \n \nLET WEL: \n \n \n \n \n \n• Jy mag NIE die data wat voorsien is, per hand verander NIE. Kode moet bygevoeg \nword om die data wat voorsien is, volgens die vereistes te manipuleer. \n \n \n \n \n \n• Die gebruik van goeie programmeringstegnieke en modulêre ontwerp moet in die \nontwerp en kodering van jou oplossing toegepas word. \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            157.32455444335938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.106201171875,
+            35.17991638183594,
+            531.471923828125,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DELPHI-PROGRAMMEERDERS ",
+          "bbox": [
+            77.4000015258789,
+            258.50396728515625,
+            259.416015625,
+            275.2319641113281
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "JAVA-PROGRAMMEERDERS",
+          "bbox": [
+            319.9200134277344,
+            258.50396728515625,
+            486.564208984375,
+            275.2319641113281
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêergids oop.  ",
+          "bbox": [
+            112.07998657226562,
+            305.3279724121094,
+            191.2559814453125,
+            321.2999572753906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            472.5599670410156,
+            319.1279602050781,
+            476.55596923828125,
+            335.0999450683594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "Inligtingstegnologie/V1 \n18 \nDBE/2017 \n \nNSS \nKopiereg is voorbehou \nBlaai om asseblief \n \n \nGrafiese gebruikerskoppelvlak (GGK/'GUI') wat voorsien is: \n  \n \n \n \nDie GGK ('GUI') wat voorsien is, bevat komponente vir gebeurtenisse wat moet \nplaasvind.  \n \n \n \n \n \n \n \n \n \n \nGebruik die programvereistes in die vrae wat volg om op 'n geskikte komponent te besluit \nom in die afvoerarea met die opskrif Lugredery se toonbanke in die GGK ('GUI') te \nplaas. \n \n \n \n \n \nData wat voorsien is: \n  \n \n \n \n'n Eendimensionele skikking met die naam arrPassasiers is verklaar en sal die \nbesonderhede van passasiers wat hulle instapkaarte ('boarding passes') by die \nvertrektoonbanke by die lughawe moet afhaal, bevat. Kode wat voorsien is, sal die \narrPassasiers-skikking \nvul \nmet \n'n \nonbekende \naantal \nelemente \nwat \nuit \ndie \narrPosPassasiers-skikking verkry word wanneer die program uitgevoer word. Die aantal \nelemente wat aan die arrPassasiers-skikking toegeken word, sal in die reeks van 1 tot \n35 wees en sal willekeurig bepaal word. \n \nJy moet die arrPassasiers-skikking in jou kode gebruik. \n \nDie formaat van die data in die arrPassasiers-skikking is soos volg: \n \n(B – besigheidsklas of E – ekonomiese klas), die posisie van die passasier in die ry \n(begin by 01) en die vlugnommer, soos hieronder getoon:  \n \n \n \n<Passasier se klas><posisie van passasier in die ry>;<vlugnommer> \n \n \n \nVoorbeeld van inligting van passasiers in die arrPassasiers-skikking: \n \nE01;TDB2506 \nB02;TDB2506 \nE01;TDB1305 \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            157.32455444335938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.106201171875,
+            35.17991638183594,
+            531.471923828125,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Grafiese gebruikerskoppelvlak (GGK/'GUI') wat voorsien is: ",
+          "bbox": [
+            53.880001068115234,
+            80.78399658203125,
+            395.0159912109375,
+            97.51200103759766
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-skikking",
+          "bbox": [
+            132.72000122070312,
+            544.7279663085938,
+            179.35198974609375,
+            560.7000122070312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-skikking verkry word wanneer die program uitgevoer word. Die aantal ",
+          "bbox": [
+            154.80001831054688,
+            558.5279541015625,
+            533.4960327148438,
+            574.5
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-skikking toegeken word, sal in die reeks van 1 tot ",
+          "bbox": [
+            254.8800811767578,
+            572.3279418945312,
+            533.4959716796875,
+            588.300048828125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-skikking in jou kode gebruik. ",
+          "bbox": [
+            197.40000915527344,
+            609.16796875,
+            354.69598388671875,
+            625.1400146484375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-skikking is soos volg: ",
+          "bbox": [
+            298.800048828125,
+            632.0879516601562,
+            418.176025390625,
+            648.0599975585938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-skikking: ",
+          "bbox": [
+            372.84002685546875,
+            716.8079833984375,
+            426.0959777832031,
+            732.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "text": "Inligtingstegnologie/V1 \n19 \nDBE/2017 \n \nNSS \nKopiereg is voorbehou \nBlaai om asseblief \n \n \n'n Tweedimensionele skikking met die naam arrGrid met nege rye en vier kolomme is \nverklaar. In jou oplossing sal hierdie skikking nie noodwendig 36 elemente bevat nie \naangesien die getal passasiers wat in die arrPassasiers-skikking voorkom, die getal \nelemente wat in die arrGrid-skikking voorkom, sal bepaal. \n \n \n \nProgramvereistes: \n \n \n \n3.1 \nKnoppie [3.1 – Rye by vertrektoonbanke] \n \n \n \n \n \n \n \nDie program moet die passasiers wat vir hulle instapkaarte wag (wat in die \narrPassasiers-skikking voorkom), in rye by die vertrektoonbanke plaas.  \nDie getal passasiers wat in die arrPassasiers-skikking voorkom, bepaal die \ngetal vertrektoonbanke wat oop is deur die volgende kriteria te gebruik: \n \nGETAL OOP \nVERTREKTOONBANKE \nGETAL PASSASIERS WAT \nINSTAPKAARTE MOET KRY \n1 \nMinder as 10 \n2 \n10 tot 16 \n3 \n17 tot 24 \n4 \nMeer as 24 \n \n \n \n \n \nDoen die volgende: \n \n• Gebruik die arrGrid- tweedimensionele skikking om die vertrektoonbanke \nwat oop is en passasiers wat aan hierdie toonbanke toegeken is, voor te \nstel. Passasiers moet soos volg aan toonbanke toegeken word: \n \no Besigheidsklas-passasiers \nmoet \neerste \nin \ndie \nrye \nby \ndie \nvertrektoonbanke \ngeplaas \nword, \ngevolg \ndeur \nekonomieseklas-\npassasiers. \n \no Die passasiers moet so gelykop as moontlik onder die rye by die \nvertrektoonbanke verdeel word, soos in die voorbeelde van afvoer wat \nvolg, getoon word. \n \n• Vertoon geskikte opskrifte vir die vertrektoonbanke.  \n \n• Vertoon die klas en nommer van die passasiers. \n \n \n \n \nVoorbeeld van afvoer indien 16 passasiers wag om instapkaarte te kry: \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            157.32455444335938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.106201171875,
+            35.17991638183594,
+            531.471923828125,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-skikking voorkom, die getal ",
+          "bbox": [
+            364.20001220703125,
+            113.20796966552734,
+            519.3359985351562,
+            129.17996215820312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-skikking voorkom, sal bepaal. ",
+          "bbox": [
+            201.36000061035156,
+            127.0079574584961,
+            365.3760070800781,
+            142.97994995117188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-skikking voorkom), in rye by die vertrektoonbanke plaas.  ",
+          "bbox": [
+            165.72000122070312,
+            223.9679718017578,
+            523.7760009765625,
+            239.93997192382812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-skikking voorkom, bepaal die ",
+          "bbox": [
+            349.9200439453125,
+            238.2480010986328,
+            520.5360717773438,
+            254.22000122070312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- tweedimensionele skikking om die vertrektoonbanke ",
+          "bbox": [
+            219.47999572753906,
+            417.0480041503906,
+            520.416015625,
+            433.0199890136719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Besigheidsklas-passasiers ",
+          "bbox": [
+            115.31999969482422,
+            469.8479919433594,
+            272.135986328125,
+            485.8199768066406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "ekonomieseklas-",
+          "bbox": [
+            427.2000427246094,
+            483.6479797363281,
+            517.2359619140625,
+            499.6199645996094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "text": "Inligtingstegnologie/V1 \n20 \nDBE/2017 \n \nNSS \nKopiereg is voorbehou \nBlaai om asseblief \n \n \n \nVoorbeeld van afvoer indien 33 passasiers wag om instapkaarte te kry: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nLET WEL: \nDie afvoer word bepaal deur die getal elemente wat die \narrPassasiers-skikking bevat. \n \n \n \n \n \n \n3.2 \nKnoppie [3.2 – Passasiers op vertraagde vlug] \n \n \n \n \n \n \n \nIndien 'n vlug vertraag is, moet die passasiers wat op die vertraagde vlug \nbespreek is, uit die rye by die oop vertrektoonbanke verwyder word en in 'n ry \nby 'n aparte toonbank geplaas word. 'n Kombinasieblokkie ('combo box') met \nvlugnommers word verskaf om die vlugnommer van 'n vertraagde vlug te kies.  \n \n \n \n \n \n \n \nDie gebruiker moet die vertraagde vlug selekteer en op die VRAAG 3.2-\nknoppie klik.  \n \nDie program moet die volgende doen: \n \n• Verwyder die inligting van al die passasiers wat op die vertraagde vlug \nbespreek is, uit die rye by die vertrektoonbanke en vertoon hulle \nbesonderhede in die afvoerarea wat verskaf is. \n \n• Dateer die rye wat by die vertrektoonbanke vertoon word, op.  \nDie passasiers by die vertrektoonbanke moet steeds gelykop onder die \ntoonbanke verdeel wees; eers die besigheids- en dan die ekonomieseklas-\npassasiers.  \n \n \n \n \nVoorbeeld van afvoer indien vlug TDB2506 uit die kombinasieblokkie ('combo \nbox') as vertraagde vlug gekies is en die arrPassasiers-skikking 33 elemente \nbevat: \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            157.32455444335938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.106201171875,
+            35.17991638183594,
+            531.471923828125,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-skikking bevat. ",
+          "bbox": [
+            253.1999969482422,
+            264.4079895019531,
+            339.21600341796875,
+            280.3799743652344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Die gebruiker moet die vertraagde vlug selekteer en op die VRAAG 3.2-",
+          "bbox": [
+            101.76000213623047,
+            386.3280029296875,
+            517.35595703125,
+            402.29998779296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "toonbanke verdeel wees; eers die besigheids- en dan die ekonomieseklas-",
+          "bbox": [
+            119.760009765625,
+            533.3279418945312,
+            517.2359619140625,
+            549.2999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-skikking 33 elemente ",
+          "bbox": [
+            400.44012451171875,
+            586.2479248046875,
+            520.4160766601562,
+            602.219970703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "text": "Inligtingstegnologie/V1 \n21 \nDBE/2017 \n \nNSS \nKopiereg voorbehou \n \n \nPuntetoekenning: \n \n \n \n \n \nVEREISTES \nMAKSIMUM \nPUNTE \n \n \nVRAAG 3.1 \n \n \nBepaal getal oop toonbanke en getal passasiers per ry \n6 \n \n \nKen posisie volgens die klas van die passasier toe \n5 \n \n \nKopieer inligting uit die gegewe skikking na die regte datastruktuur \n8 \n \n \nVertoon passasiers in rye by korrekte getal toonbanke \n7 \n \n \nVRAAG 3.2 \n \n \nBepaal en vertoon passasiers op die vertraagde vlug  \n6 \n \n \nVerwyder passasiers op vertraagde vlug uit rye  \n6 \n \n \nDateer inligting in datastrukture en afvoer op \n2 \n \n \n \n• Sleutel jou eksamennommer as kommentaar in die eerste reël van die programlêer \nin. \n• Stoor jou program. \n• Maak 'n drukstuk van die kode indien dit vereis word. \n \n \n \n \nTOTAAL AFDELING C: \nGROOTTOTAAL: \n \n40 \n150 \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            157.32455444335938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.106201171875,
+            35.17991638183594,
+            531.471923828125,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

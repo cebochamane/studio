@@ -1,0 +1,1324 @@
+{
+  "file": "information-technology\\grade-12\\2020\\2020_May-June_P1_QP_Afr_1.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Kopiereg voorbehou  \nBlaai om asseblief \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nSENIORSERTIFIKAAT-EKSAMEN \n \n \n \n \n \n \n \nINLIGTINGSTEGNOLOGIE V1 \n \n2016 \n \n \n \nPUNTE:  150 \n \nTYD:  3 uur \n \n \n \n \n \n \n \n \n \nHierdie vraestel bestaan uit 19 bladsye. \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "SENIORSERTIFIKAAT-EKSAMEN ",
+          "bbox": [
+            166.44000244140625,
+            269.1127014160156,
+            423.23638916015625,
+            291.3609313964844
+          ],
+          "font": "Arial-BoldMT",
+          "size": 15.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Inligtingstegnologie/V1 \n2  \nDBE/2016 \n \nSSE \nKopiereg voorbehou \nBlaai om asseblief \n \n \nINSTRUKSIES EN INLIGTING \n \n \n \n1. \nHierdie vraestel is in DRIE afdelings ingedeel. Kandidate moet AL DRIE \nafdelings beantwoord. \n \n \n2. \nDie duur van hierdie eksamen is drie uur. As gevolg van die aard van hierdie \neksamen is dit belangrik om daarop te let dat jy nie toegelaat sal word om die \neksamenlokaal voor die einde van die eksamensessie te verlaat nie. \n \n \n3. \nHierdie \nvraestel \nis \nopgestel \nmet \nprogrammeringsterme \nwat \nnie \nprogrammeringstaal-spesifiek is nie (Delphi/Java (deur die Netbeans IDE te \ngebruik)). \n \n \n4. \nMaak seker dat jy die vrae beantwoord volgens die spesifikasies wat in elke \nvraag gegee word. Punte sal volgens die voorgeskrewe vereistes toegeken \nword.  \n \n \n5. \nBeantwoord slegs wat in elke vraag gevra word. Byvoorbeeld, indien die vraag \nnie datavalidering vra nie, sal geen punte vir datavalidering toegeken word nie. \n \n \n6. \nJou programme moet op só 'n manier gekodeer word dat dit met enige data sal \nwerk en nie net met die voorbeelddata wat voorsien is of enige data-uittreksels \nwat in die vraestel verskyn nie. \n \n \n7. \nRoetines, soos soek, sorteer en seleksie, moet vanuit eerste beginsels \nontwikkel word. Jy mag NIE die ingeboude funksies van 'n programmeringstaal \nvir enige van hierdie roetines gebruik NIE. \n \n \n8. \nDatastrukture wat nie voorsien is nie, moet deur jou, die programmeerder, \nverklaar word. \n \n \n9. \nJy moet jou werk gereeld stoor op die disket/CD/DVD/geheuestokkie wat aan \njou gegee is of op die skyfspasie wat vir hierdie eksamensessie aan jou \ntoegeken is.  \n \n  \n10. \nMaak seker dat jou eksamennommer as kommentaar verskyn in elke program \nwat jy kodeer, asook op elke gebeurtenis wat aangedui word. \n \n  \n11. \nIndien dit vereis word, druk die programmeringskode van al die programme/ \nklasse wat jy voltooi het. Jy sal ná die eksamensessie 'n halfuur tyd vir \ndrukwerk gegun word.  \n \n \n12. \nAan die einde van hierdie eksamensessie moet jy 'n disket/CD/DVD/ \ngeheuestokkie inlewer met al jou werk daarop gestoor OF jy moet seker maak \ndat al jou werk op die skyfspasie gestoor is wat vir hierdie eksamensessie aan \njou toegeken is. Maak seker dat al die lêers gelees kan word. \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            34.45988464355469,
+            157.32455444335938,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.106201171875,
+            34.45988464355469,
+            531.471923828125,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "programmeringstaal-spesifiek is nie (Delphi/Java (deur die Netbeans IDE te ",
+          "bbox": [
+            94.68000030517578,
+            222.88795471191406,
+            519.576171875,
+            238.85995483398438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "werk en nie net met die voorbeelddata wat voorsien is of enige data-uittreksels ",
+          "bbox": [
+            94.68000030517578,
+            374.68798828125,
+            519.5759887695312,
+            390.65997314453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Jy moet jou werk gereeld stoor op die disket/CD/DVD/geheuestokkie wat aan ",
+          "bbox": [
+            94.68000030517578,
+            512.5679931640625,
+            519.5762329101562,
+            528.5400390625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Indien dit vereis word, druk die programmeringskode van al die programme/ ",
+          "bbox": [
+            94.68000030517578,
+            609.16796875,
+            519.5761108398438,
+            625.1400146484375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Aan die einde van hierdie eksamensessie moet jy 'n disket/CD/DVD/ ",
+          "bbox": [
+            94.68000030517578,
+            664.3679809570312,
+            519.5761108398438,
+            680.3400268554688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Inligtingstegnologie/V1 \n3  \nDBE/2016 \n \nSSE \nKopiereg voorbehou \nBlaai om asseblief \n \n \n13. \nDie lêers wat jy benodig om hierdie vraestel te voltooi, is aan jou gegee op 'n \ndisket/CD/DVD/geheuestokkie of op die skyfspasie wat aan jou toegeken is. \nDie lêers word in die vorm van wagwoordbeskermde uitvoerbare lêers verskaf. \n \nLET WEL: \n \n• \nDelphi-kandidate moet die lêer DelphiDataAFRJunie2016.exe gebruik. \n• \nJava-kandidate moet die lêer JavaDataAFRJunie2016.exe gebruik. \n \nDoen die volgende: \n \n• \nDubbelklik op die wagwoordbeskermde uitvoerbare lêer. \n• \nKlik op die 'Extract'-knoppie. \n• \nSleutel die volgende wagwoord in: Hosp9@%$ \n \nNadat dit onttrek ('extracted') is, sal die volgende lys met lêers in die lêergids \nDelphiDataAFRJunie2016/JavaDataAFRJunie2016 beskikbaar wees: \n \n \nDELPHI-LÊERS \nJAVA (NETBEANS)-LÊERS \n  \n \n \n \n  \n \nVraag1: \nVraag1: \n  \n \nVraag1_P.dpr \nVraag1_P.res \nVraag1_U.dfm \nVraag1_U.pas \nVraag1.form \nVraag1.java \n \n  \n \n \n \n  \n \nVraag2: \nVraag2: \n  \n \nVoorskrifItem.pas \nVraag2_P.dpr \nVraag2_P.res \nVraag2_U.dfm \nVraag2_U.pas \nVoorskrifItem.java \nVraag2.form \nVraag2.java \n \n  \n \n \n \n  \n \nVraag3: \nVraag3: \n  \n \nVraag3_P.dpr  \nVraag3_P.res \nVraag3_U.dfm \nVraag3_U.pas \nDataV3.txt \nVraag3.form  \nVraag3.java \nDataV3.txt \n  \n \n \n \n  \n \n \n \n  \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            34.45988464355469,
+            157.32455444335938,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.106201171875,
+            34.45988464355469,
+            531.471923828125,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "disket/CD/DVD/geheuestokkie of op die skyfspasie wat aan jou toegeken is. ",
+          "bbox": [
+            94.68000030517578,
+            98.6880111694336,
+            519.576171875,
+            114.6600112915039
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Delphi-kandidate moet die lêer ",
+          "bbox": [
+            117.60000610351562,
+            168.52796936035156,
+            283.77606201171875,
+            184.49996948242188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Java-kandidate moet die lêer ",
+          "bbox": [
+            117.59998321533203,
+            183.04798889160156,
+            275.135986328125,
+            199.01998901367188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Klik op die 'Extract'-knoppie. ",
+          "bbox": [
+            117.5999526977539,
+            253.7279815673828,
+            270.93597412109375,
+            269.6999816894531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "DelphiDataAFRJunie2016/JavaDataAFRJunie2016 ",
+          "bbox": [
+            94.68000030517578,
+            309.50396728515625,
+            382.2961120605469,
+            326.2319641113281
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "DELPHI-LÊERS ",
+          "bbox": [
+            94.68000030517578,
+            337.1039733886719,
+            185.9759979248047,
+            353.83197021484375
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "JAVA (NETBEANS)-LÊERS ",
+          "bbox": [
+            314.3999938964844,
+            337.1039733886719,
+            471.09600830078125,
+            353.83197021484375
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Inligtingstegnologie/V1 \n4  \nDBE/2016 \n \nSSE \nKopiereg voorbehou \nBlaai om asseblief \n \n \nSCENARIO \n \nDie Goeie Gesondheid Mediese Sentrum verskaf hoogs opgeleide dokters en mediese \ndienste aan die publiek.  \n  \n \nAFDELING A \n  \n \nVRAAG 1:  ALGEMENE PROGRAMMERINGSVAARDIGHEDE \n  \n \n \n \nDie mediese sentrum het 'n aantal verskillende fasiliteite wat vir die gemeenskap \nbeskikbaar is. \n  \n \nDoen die volgende: \n \n  \n• \nKompileer en voer die program uit wat in die Vraag1-lêergids voorkom. Die \nkoppelvlak vertoon vier verskillende afdelings wat Vraag1_1 tot Vraag1_4 genoem \nword. Die program het tans geen funksionaliteit nie.  \n \n• \nVoltooi die kode vir elke afdeling van VRAAG 1, soos wat in VRAAG 1.1 tot \nVRAAG 1.4 op die volgende bladsy beskryf word. \n \nVoorbeeld van grafiese gebruikerskoppelvlak (GGK) ('GUI'): \n  \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            34.45988464355469,
+            157.32455444335938,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.106201171875,
+            34.45988464355469,
+            531.471923828125,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-lêergids voorkom. Die ",
+          "bbox": [
+            388.67999267578125,
+            269.9280090332031,
+            519.5760498046875,
+            285.8999938964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Inligtingstegnologie/V1 \n5  \nDBE/2016 \n \nSSE \nKopiereg voorbehou \nBlaai om asseblief \n \n \n1.1 \nSkryf kode om die fontgrootte van die teks op die byskrif lblVraag1_1 op \n14 pt te stel en vertoon die teks 'Goeie Gesondheid Mediese Sentrum' op \ndie byskrif wanneer die program uitgevoer word. \n \n \n \n \n(2) \n \n1.2 \nKnoppie [Vraag1_2] \n \nDie gemeenskap word aangemoedig om tot 'n mediese hulpskema by te \ndra. Die skema bied vier opsies: Opsie A tot Opsie D. Opsie A verskaf die \nminimum hoeveelheid voordele en is die goedkoopste opsie met 'n bedrag \nvan R1 000,00 per maand as bydrae vir die hooflid van 'n gesin. Hierdie \nbedrag neem met 20% toe vir elke opsie (Opsie B, Opsie C en Opsie D) wat \nvolg. \n  \nGesinslede van die hooflid word as afhanklikes by die rekening van die \nhooflid gevoeg. 'n Bedrag van 50% van die hooflid se paaiement sal vir elke \nafhanklike by sy/haar rekening gevoeg word.  \n \nDie gebruiker moet 'n opsie uit die lysblokkie ('list box') kies en die getal \nafhanklikes in die teksblokkie ('text box') insleutel. \n \n \n \n \nSkryf kode om die totale maandelikse paaiement wat die lid tot die mediese \nhulpskema moet bydra, te bereken. Vertoon die maandelikse paaiement in \n'n dialoogblokkie ('dialog box') met 'n geskikte boodskap. As geen opsie \ngekies is nie, vertoon 'n boodskap wat die gebruiker die instruksie gee om 'n \nopsie te kies.   \n \nVoorbeeld van afvoer as Opsie A gekies word en die getal afhanklikes  \neen is: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nVoorbeeld van afvoer as Opsie B gekies word en die getal afhanklikes drie \nis (op die volgende bladsy): \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            34.45988464355469,
+            157.32455444335938,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.106201171875,
+            34.45988464355469,
+            531.471923828125,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "afhanklike by sy/haar rekening gevoeg word.  ",
+          "bbox": [
+            102.1199951171875,
+            345.16796875,
+            346.29595947265625,
+            361.13995361328125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Inligtingstegnologie/V1 \n6  \nDBE/2016 \n \nSSE \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \n \n \n \n \n(10) \n \n1.3 \nKnoppie [Vraag1_3] \nDie pasiënt se rekening kan oor 'n periode van 12 maande betaal word.   \n \nDie eerste paaiement word as 15% van die rekeningsaldo bereken. Nadat \ndie eerste paaiement afgetrek is, moet die balans in gelyke paaiemente oor \ndie res van die maande afbetaal word.  \n \nDie gebruiker moet die rekening se balans in die teksblokkie insleutel. \n \nSkryf kode om die nommer van die paaiement, die bedrag wat maandeliks \nbetaal moet word en die afnemende balans te bereken en in netjies kolomme \nmet geskikte opskrifte te vertoon. Die bedrae moet as 'n geldeenheid met \ntwee desimale plekke geformatteer word. \n \n \n(10) \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            34.45988464355469,
+            157.32455444335938,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.106201171875,
+            34.45988464355469,
+            531.471923828125,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Inligtingstegnologie/V1 \n7  \nDBE/2016 \n \nSSE \nKopiereg voorbehou \nBlaai om asseblief \n \n \n1.4 \nDaar is elke dag drie dokters aan diens: Dokter 1, Dokter 2 en Dokter 3. Die \ntotale getal pasiënte moet gelykop tussen die drie dokters verdeel word. As \ndaar enige oorblywende pasiënte is, moet die eerste pasiënt aan die eerste \ndokter (Dokter 1) toegeken word en die tweede pasiënt aan die tweede \ndokter (Dokter 2).  \n \nDie algoritme hieronder is saamgestel om die getal pasiënte wat elke dokter \ndeur die dag sal spreek, te bereken en te vertoon. \n \nAlgoritme: \n \n1. getal  Sleutel die totale getal pasiënte in \n2. pasiënte_per_dokter  getal heelgetaldeling deur 3 \n3. dokter1  pasiënte_per_dokter \n4. dokter2  pasiënte_per_dokter \n5. dokter3  pasiënte_per_dokter \n6. res  getal modulus 3  \n7. as res = 1 dan \n   dokter1  dokter1 + 1 \nas res = 2 dan \n   dokter2  dokter2 + 1 \n8. vertoon dokter1, dokter2 en dokter3  \n \n \n \n \n1.4.1 \n(a) \nSkakel die instruksies wat in die algoritme hierbo verskaf is \nom na programmeringskode om die getal pasiënte per dokter \nte bereken en te vertoon. \n \n(b) \nDie verkeerde getal pasiënte word aan die dokters toegeken \nas gevolg van 'n logikafout in een van die IF-stellings in die \nalgoritme. Identifiseer die foutiewe IF-stelling en korrigeer dit \nin jou kode sodat die korrekte getal pasiënte aan elke dokter \ntoegeken word.  \n \nVoorbeeld van die korrekte afvoer vir 'n totaal van vyf pasiënte: \n \n \n \n(10) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nVoorbeeld van korrekte afvoer vir 'n totaal van tien pasiënte (op die \nvolgende bladsy): \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            34.45988464355469,
+            157.32455444335938,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.106201171875,
+            34.45988464355469,
+            531.471923828125,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "as res = 1 dan ",
+          "bbox": [
+            138.1199951171875,
+            319.18798828125,
+            246.1199493408203,
+            342.3599853515625
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": " dokter1 + 1 ",
+          "bbox": [
+            229.1999969482422,
+            333.4679870605469,
+            322.68011474609375,
+            356.6399841308594
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "as res = 2 dan ",
+          "bbox": [
+            138.1199951171875,
+            347.1479797363281,
+            246.1199493408203,
+            370.3199768066406
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": " dokter2 + 1 ",
+          "bbox": [
+            229.1999969482422,
+            361.427978515625,
+            322.68011474609375,
+            384.5999755859375
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "as gevolg van 'n logikafout in een van die IF-stellings in die ",
+          "bbox": [
+            179.51998901367188,
+            475.1279602050781,
+            515.3759765625,
+            491.0999450683594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "algoritme. Identifiseer die foutiewe IF-stelling en korrigeer dit ",
+          "bbox": [
+            179.51998901367188,
+            488.9279479980469,
+            515.3759765625,
+            504.8999328613281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Inligtingstegnologie/V1 \n8  \nDBE/2016 \n \nSSE \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \n \n \n \n(3) \n \n \n1.4.2 \nDie dokters wat aan diens is, moet wag totdat al die pasiënte op die \nlys aandag geniet het voordat hulle as 'n span kan uitteken. Hulle \nmoet die getal ure en minute wat hulle gewerk het, verskaf deur die \ngetal ure en minute wat die eerste dokter gewerk het, te gebruik. \nHulle mag slegs op die uur uitteken. Byvoorbeeld, as hulle vir 3 uur \nen 30 minute gewerk het en 08:00 begin werk het, sal hulle almal om \n12:00 uitteken. \n \nVoeg kode by die VRAAG1_4-knoppie om die volgende te doen: \n \nVerkry die duur van een konsultasie in minute. Die verstek ('default')-\ntyd is 15 minute, maar die gebruiker kan enige ander waarde \ninsleutel. Verkry die tyd van die dag wanneer konsultasie begin. \nBereken en vertoon die tyd wat die dokters gewerk het en die tyd van \ndie dag wanneer hulle sal uitteken. \n \n \n \n \n \nVoorbeeld van afvoer as die totale getal pasiënte vyf is, die duur van \n'n konsultasie 15 minute is en konsultasie om 08:00 begin:  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            34.45988464355469,
+            157.32455444335938,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.106201171875,
+            34.45988464355469,
+            531.471923828125,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Voeg kode by die VRAAG1_4-knoppie om die volgende te doen: ",
+          "bbox": [
+            144.36000061035156,
+            353.447998046875,
+            489.93597412109375,
+            369.41998291015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Verkry die duur van een konsultasie in minute. Die verstek ('default')-",
+          "bbox": [
+            144.36000061035156,
+            376.36798095703125,
+            512.0759887695312,
+            392.3399658203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Inligtingstegnologie/V1 \n9  \nDBE/2016 \n \nSSE \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \n \nVoorbeeld van afvoer as die totale getal pasiënte tien is, die duur van \n'n konsultasie 20 minute is en konsultasie om 13:00 begin: \n  \n \n \n \n \n \n \n(10) \n \n• Sleutel jou eksamennommer as kommentaar in die eerste reël van die  \nprogramlêer in. \n• Stoor jou program. \n• Maak 'n drukstuk van die kode indien dit vereis word. \n \n \n \nTOTAAL AFDELING A:  45 \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            34.45988464355469,
+            157.32455444335938,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.106201171875,
+            34.45988464355469,
+            531.471923828125,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Inligtingstegnologie/V1 \n10  \nDBE/2016 \n \nSSE \nKopiereg voorbehou \nBlaai om asseblief \n \n \nAFDELING B \n  \n \nVRAAG 2:  OBJEK-GEORIËNTEERDE PROGRAMMERING \n  \n \nDie Goeie Gesondheid Apteek stel aptekers in staat om die voorskrif wat die pasiënt \nvir pille ontvang het, elektronies in te sleutel. Die etikette vir die pilhouers en 'n pasiënt \nse rekening sal dan geskep moet word. Die totale koste van al die voorskrifte wat \nvereis word, moet dan bereken word.  \n  \n \nDoen die volgende: \n \n  \nDELPHI-PROGRAMMEERDERS \nJAVA-PROGRAMMEERDERS \n• \nMaak die onvoltooide program wat in \ndie Vraag2-lêergids gevind word, oop. \n• \nMaak die onvoltooide program wat in \ndie Vraag2-lêergids gevind word, oop. \n \n• \nMaak die onvoltooide objekklas  \nVoorskrifItem.pas oop. \n \n• \nSleutel jou eksamennommer as \nkommentaar in die eerste reël van \nbeide die lêers Vraag2_U.pas en \nVoorskrifItem.pas in. \n• \nMaak die onvoltooide objekklas  \nVoorskrifItem.java oop. \n \n• \nSleutel jou eksamennommer as \nkommentaar in die eerste reël van \nbeide die klasse Vraag2.java en \nVoorskrifItem.java in. \n \n• \nKompileer en voer die program uit. Die program het tans geen funksionaliteit nie. \n \nVoorbeeld van die koppelvlak: \n \n  \n \n \nLET WEL: \nDie pnlGeneries-paneel is gestel om nie sigbaar te wees as die program \n \nuitgevoer word nie. \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            34.45988464355469,
+            157.32455444335938,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.11614990234375,
+            34.45988464355469,
+            531.4818725585938,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "VRAAG 2:  OBJEK-GEORIËNTEERDE PROGRAMMERING",
+          "bbox": [
+            53.880001068115234,
+            106.583984375,
+            381.2162170410156,
+            123.3119888305664
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "DELPHI-PROGRAMMEERDERS",
+          "bbox": [
+            77.4000015258789,
+            228.38397216796875,
+            256.1639709472656,
+            245.11196899414062
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "JAVA-PROGRAMMEERDERS",
+          "bbox": [
+            319.9200134277344,
+            228.38397216796875,
+            486.5641784667969,
+            245.11196899414062
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêergids gevind word, oop. ",
+          "bbox": [
+            133.3200225830078,
+            258.4079895019531,
+            280.5360107421875,
+            274.3799743652344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêergids gevind word, oop. ",
+          "bbox": [
+            369.8400573730469,
+            258.4079895019531,
+            517.0560302734375,
+            274.3799743652344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-paneel is gestel om nie sigbaar te wees as die program ",
+          "bbox": [
+            215.63999938964844,
+            753.7679443359375,
+            516.456298828125,
+            769.739990234375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Inligtingstegnologie/V1 \n11  \nDBE/2016 \n \nSSE \nKopiereg voorbehou \nBlaai om asseblief \n \n \n• \nVoltooi die kode vir hierdie program soos gespesifiseer in VRAAG 2.1 en \nVRAAG 2.2 hieronder. \n  \n \n2.1 \nDie gegewe onvolledige objekklas (TVoorskrifItem/VoorskrifItem) bevat die \nverklaring van vier attribute wat die VoorskrifItem-objek beskryf. \n \n \n \n \nDie gegewe attribute vir die VoorskrifItem-objek is soos volg: \n \n \n \nNAME VAN ATTRIBUTE \nBESKRYWING \nDelphi \nJava \nfKode \nkode \n'n Unieke ses-karakter-kode wat aan elke \nvoorgeskrewe pil toegeken is \nfDosis \ndosis \n'n String wat uit vier karakters bestaan \nom aan te dui hoeveel pille geneem moet \nword (Sien die verduideliking in die nota \nhieronder.) \nfDae \ndae \nDie voorgeskrewe getal dae wat die pille \ngeneem moet word \nfPrys \nprys \nDie prys van 'n enkele pil \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nVoltooi \ndie \nkode \nin \ndie \ngegewe \nVoorskrifItem-klas \n(TVoorskrifItem/PVoorskrifItem) soos wat in VRAAG 2.1.1 tot VRAAG 2.1.6 \nhieronder beskryf word. \n \n \n \n \n \n \n \n \nLET WEL: \nDie dosis-attribuut bestaan uit vier karakters in die formaat \nXX#X, waar die # gebruik word as 'n simbool om inligting te skei. \n \n \n \n \n \nVoorbeeld 1: D1#B \nVoorbeeld 2: H2#8 \n \nEerste \nkarakter \nVerduideliking \nD \nPille moet een keer per dag geneem word. \n \nTweede karakter: Getal pille wat op 'n slag \ngeneem moet word \n \nVierde karakter: \nB: Na ontbyt  \n \n \nS: Na aandete \n \nVoorbeeld:  \nD1#B beteken: Neem een pil daagliks na ontbyt. \nH \nPille moet uurliks geneem word. \n \nTweede karakter: Getal pille wat op 'n slag \ngeneem moet word \n \nVierde karakter: \nVerwys na die uurlikse periode \nwat 'n pil geneem moet word.  \nDie uurlikse periode kan 2, 3, \n4, 6 of 8 wees. \n \nVoorbeeld:  \nH2#8 beteken: Neem twee pille elke 8 uur. \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            34.45988464355469,
+            157.32455444335938,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.11614990234375,
+            34.45988464355469,
+            531.4818725585938,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "TVoorskrifItem/VoorskrifItem",
+          "bbox": [
+            293.2799987792969,
+            124.583984375,
+            458.62799072265625,
+            141.31198120117188
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-objek beskryf. ",
+          "bbox": [
+            367.9200134277344,
+            138.52796936035156,
+            449.2560119628906,
+            154.49996948242188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-objek is soos volg: ",
+          "bbox": [
+            327.9599914550781,
+            163.8479766845703,
+            433.2959899902344,
+            179.81997680664062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "'n Unieke ses-karakter-kode wat aan elke ",
+          "bbox": [
+            286.0799865722656,
+            219.16798400878906,
+            509.256103515625,
+            235.13998413085938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-klas ",
+          "bbox": [
+            490.9200134277344,
+            368.5679931640625,
+            519.5759887695312,
+            384.53997802734375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "TVoorskrifItem/PVoorskrifItem",
+          "bbox": [
+            105.72000122070312,
+            382.2239685058594,
+            279.2279968261719,
+            398.95196533203125
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Die dosis-attribuut bestaan uit vier karakters in die formaat ",
+          "bbox": [
+            172.67999267578125,
+            419.0879821777344,
+            519.5760498046875,
+            435.0599670410156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Inligtingstegnologie/V1 \n12  \nDBE/2016 \n \nSSE \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \n2.1.1 \nSkryf kode vir 'n konstruktor-metode om die pil se kode, dosiskode, \ngetal dae en die prys per pil as parameterwaardes te ontvang. Ken \nhierdie waardes aan die relevante attribute toe. \n \n(4) \n \n \n \n  \n \n2.1.2 \nSkryf 'n metode met die naam berekenPillePerDag wat die \ndosiskode sal gebruik om die getal pille wat per dag voorgeskryf \nword, te bepaal en terug te stuur. 'n Dag word as 'n periode van \n24 uur beskou.  \n \nVoorbeeld 1:  As die dosiskode D1#S is, beteken dit dat een pil \ndaagliks na aandete geneem moet word. \n                     \nVoorbeeld 2:  As die dosiskode H2#4 is, beteken dit dat twee pille \nelke vier uur geneem moet word, wat 'n totaal van \n12 pille per dag uitmaak.                    \n \n(8) \n \n \n \n  \n \n2.1.3 \nSkryf 'n metode met die naam stelsaamGereeldheidBoodskap wat \ndie dosiskode sal gebruik om 'n boodskap saam te stel en terug te \nstuur wat aandui wanneer die pille geneem moet word.  \n \nVoorbeeld 1:  As die dosiskode D1#S is, is die boodskap wat \nteruggestuur moet word:   \n \nNeem 1 pil(le) daagliks na aandete.   \n \nVoorbeeld 2:  As die dosiskode H4#8 is, is die boodskap wat \nteruggestuur moet word:   \n \nNeem 4 pil(le) elke 8 uur. \n \n(8) \n \n \n \n  \n \n2.1.4 \nSkryf 'n metode met die naam berekenTotaalPille om die totale \ngetal pille vir hierdie voorskrifitem te bereken en terug te stuur. \n \n(3) \n \n \n \n  \n \n2.1.5 \nSkryf toegangs('accessor')-metodes vir die attribute van die pil se \nkode en prys. \n \n(2) \n \n \n \n  \n \n2.1.6 \nSkryf 'n stelsaamEtiket-metode om die nodige inligting terug te \nstuur wat op die etiket van die pilhouer gedruk moet word, in die \nformaat hieronder getoon. \n \nPil se kode: <kode> \n \n<Gereeldheid van gebruik boodskap> vir <getal dae> \ndae \n \n(<Totale getal pille ingesluit> pille)  \n \n \n \n \n \nVoorbeeld van afvoer as die pil se kode HPCMCN, die dosiskode \nH2#8 en die getal dae vier is: \n \n \n \n \n \nPil se kode: HPCMCN \n \nDrink 2 pil(le) elke 8 uur vir 4 dae. \n \n \n(24 pille) \n \n(5) \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            34.45988464355469,
+            157.32455444335938,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.11614990234375,
+            34.45988464355469,
+            531.4818725585938,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-metode om die pil se kode, dosiskode, ",
+          "bbox": [
+            307.20001220703125,
+            80.20796966552734,
+            519.5759887695312,
+            96.17996978759766
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-metodes vir die attribute van die pil se ",
+          "bbox": [
+            302.5199890136719,
+            499.9679870605469,
+            519.5759887695312,
+            515.9400024414062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-metode om die nodige inligting terug te ",
+          "bbox": [
+            285.239990234375,
+            540.16796875,
+            519.5759887695312,
+            556.1400146484375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Inligtingstegnologie/V1 \n13  \nDBE/2016 \n \nSSE \nKopiereg voorbehou \nBlaai om asseblief \n \n \n2.2 \nTwee \nparallelle \nskikkings \nword \nin \ndie \nonvoltooide \nklas \nVraag2_U.pas/Vraag2.java gegee.   \n \nDie skikking met die naam arrKodes bevat die kodes van al die beskikbare \npille. Die skikking met die naam arrPryse bevat die pryse per enkele pil vir \nelke ooreenstemmende kode. \n \n \n \n \nVoorbeeld van data in die skikkings wat verskaf is: \n \n \n \n \n \n \n \nDie eerste vier kodes in die arrKodes-skikking: \n \n \n \n \nCBLTAD, HPCMCN, TRVKMG, BGJKPT \n \n \n \n \n \n \n \nDie eerste vier pryse in die arrPryse-skikking: \n \n \n \n \n17.89, 14.60, 23.50, 22.75  \n \n \n \n \nDie data vir die eerste pil kan soos volg geïnterpreteer word: \n  \n• Die kode van die pil is CBLTAD. \n• Die prys van 'n enkele pil is 17.89. \n \n \n \n \nDoen die volgende om die kode te voltooi vir elke knoppie in die \nhoofvormeenheid (Delphi)/GGK-klas (Java):  \n \n \n \n \n \n \n \nLET WEL: \nDie objek objVoorskrifItem is in die program verklaar. \n \n \n \n \n2.2.1 \nKode vir die kombinasielys ('combo box') \n  \n \n \n \nDie gebruiker moet die kode van die pil uit die relevante \nkombinasielys selekteer. As die kode wat geselekteer is, met die \nletter 'G' eindig, beteken dit dat daar 'n generiese ekwivalent vir die \npil beskikbaar is. Die pnlGeneries-paneel wat die gebruiker toelaat \nom die generiese ekwivalent van die pil te kies, moet vertoon word.   \n \n \n \n \n \n \n'n Generiese pil word gedefinieer as 'n pil wat gebruik word om \ndieselfde siekte te behandel as die oorspronklike pil, maar wat \ngewoonlik teen 'n laer prys verkoop word.  \n \nIn hierdie program is die koste van die generiese ekwivalent 40% \nlaer as die koste van die oorspronklike pil. Die arrPryse-skikking \nbevat die pryse van die oorspronklike pille. \n \nDie pnlGeneries-paneel moet nie sigbaar wees as daar geen \ngeneriese ekwivalent vir die pil beskikbaar is nie. \n \nWENK: Die indekse van die kodes in die arrKodes-skikking is \ndieselfde as dié van die kodes in die kombinasielys.  \n \n \n \n(9) \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            34.45988464355469,
+            157.32455444335938,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.11614990234375,
+            34.45988464355469,
+            531.4818725585938,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/",
+          "bbox": [
+            181.20001220703125,
+            96.4079818725586,
+            184.5360107421875,
+            112.3799819946289
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "arrKodes-",
+          "bbox": [
+            249.83999633789062,
+            200.90399169921875,
+            306.6360168457031,
+            217.63198852539062
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-skikking: ",
+          "bbox": [
+            295.9200134277344,
+            250.4879913330078,
+            349.2959899902344,
+            266.4599914550781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "hoofvormeenheid (Delphi)/GGK-klas (Java):  ",
+          "bbox": [
+            101.76000213623047,
+            379.7279968261719,
+            341.8559875488281,
+            395.6999816894531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-paneel wat die gebruiker toelaat ",
+          "bbox": [
+            338.2800598144531,
+            500.4479675292969,
+            519.576171875,
+            516.4199829101562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-skikking ",
+          "bbox": [
+            469.67999267578125,
+            667.8479614257812,
+            519.5759887695312,
+            683.8200073242188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-paneel moet nie sigbaar wees as daar geen ",
+          "bbox": [
+            246.95999145507812,
+            706.9679565429688,
+            519.5761108398438,
+            722.9400024414062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-skikking is ",
+          "bbox": [
+            454.4399719238281,
+            746.0879516601562,
+            519.5760498046875,
+            762.0599975585938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Inligtingstegnologie/V1 \n14  \nDBE/2016 \n \nSSE \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \n2.2.2 \nKnoppie [2.2.2 – Instansieer Voorskrifitem] \n  \n \n \n \nGebruik die inligting wat deur die gebruiker verskaf is en instansieer \n'n nuwe VoorskrifItem-objek. Die pil se kode, dosiskode, getal dae \nen die prys per pil moet as argumente gebruik word om die objek te \ninstansieer. \n \nAs \ndie \npnlGeneries-paneel \nverskyn \nen \ndie \ngeneriese \nkontroleblokkie ('check box') word geselekteer, moet die pil se prys \nmet 40% verlaag word voordat die objek geïnstansieer word. \n \nVertoon 'n boodskap in 'n dialoogblokkie wat aandui dat die objek \nsuksesvol geïnstansieer is.  \n \n \n \n \n \n  \n \n \n \n \n(8) \n \n \n2.2.3 \nKnoppie [2.2.3 – Vertoon] \n  \n \n \n \n  \n \n \nGebruik die ontwerpEtiket-metode om die etiket se inligting in die \nafvoerarea op die VoorskrifItem-paneel te vertoon. \n \nVertoon ook die pil se kode en die koste van hierdie voorskrifitem in \ndie Voorskrifrekening-paneel se afvoerarea. Die koste moet na 'n \ngeldeenheid met twee desimale plekke geformateer wees. \n \n  \n \n \nLET WEL: Die totale koste van al die voorskrifitems moet  \nbereken \nword \nsodat \ndit \nvertoon \nword \nas \ndie  \n2.2.4 – Totaal van alle Voorskrifitems-knoppie geklik \nword. \n  \n \n \n \nVoorbeeld \nvan \nafvoer \nvir \ndie \nvoorskrifitem \nen \nrekening-\nbesonderhede as die pil se kode HPCMCN, die dosiskode D2#B en \ndie getal dae wat ingesleutel is, 3 is: \n  \n \n \n \n  \n \n \n \n  \n \n \n \n \n \n \n \n(8) \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            34.45988464355469,
+            157.32455444335938,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.11614990234375,
+            34.45988464355469,
+            531.4818725585938,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-objek. Die pil se kode, dosiskode, getal dae ",
+          "bbox": [
+            275.03997802734375,
+            126.2879867553711,
+            519.5760498046875,
+            142.25997924804688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-paneel ",
+          "bbox": [
+            284.8800048828125,
+            181.4879913330078,
+            328.2960205078125,
+            197.45999145507812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-metode om die etiket se inligting in die ",
+          "bbox": [
+            298.55999755859375,
+            380.0879821777344,
+            519.5761108398438,
+            396.0599670410156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-paneel te vertoon. ",
+          "bbox": [
+            325.67999267578125,
+            393.88800048828125,
+            428.85595703125,
+            409.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-paneel se afvoerarea. Die koste moet na 'n ",
+          "bbox": [
+            274.79998779296875,
+            435.2879638671875,
+            519.5759887695312,
+            451.25994873046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-knoppie geklik ",
+          "bbox": [
+            434.8800048828125,
+            504.2879943847656,
+            519.5760498046875,
+            520.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "rekening-",
+          "bbox": [
+            466.32000732421875,
+            545.68798828125,
+            516.1559448242188,
+            561.6600341796875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Inligtingstegnologie/V1 \n15  \nDBE/2016 \n \nSSE \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \n2.2.4 \nKnoppie [2.2.4 – Totaal van al die Voorskrifitems] \n  \n \n \n \n  \n \n \nVertoon die totale bedrag wat vir hierdie spesifieke voorskrif \nverskuldig is, geformatteer na 'n geldeenheid met twee desimale \nplekke. \n \n  \n \n \nVoorbeeld van afvoer vir die Voorskrifrekening-afvoerarea nadat al \ndie voorskrifitems ingesleutel is: \n \n  \n \n \n \n \n(2) \n \n \n2.2.5 \nKnoppie [2.2.5 – Maak alles skoon] \n  \n \n \n \n  \n \n \nMaak die afvoerarea vir die voorskrifitem en die voorskrifrekening \nskoon. Maak ook al die toevoerkomponente skoon en stel die \nrelevante veranderlikes op 0. \n  \n \n(3) \n \n• \nSleutel jou eksamennommer as kommentaar in die eerste reël van die klas en die \nvorm in. \n• \nStoor jou program. \n• Druk die kode van beide die klas en die vorm indien dit vereis word. \n \n \nTOTAAL AFDELING B:  \n60 \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            34.45988464355469,
+            157.32455444335938,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.11614990234375,
+            34.45988464355469,
+            531.4818725585938,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-afvoerarea nadat al ",
+          "bbox": [
+            408.3599853515625,
+            167.68800354003906,
+            519.5759887695312,
+            183.66000366210938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Inligtingstegnologie/V1 \n16  \nDBE/2016 \n \nSSE \nKopiereg voorbehou \nBlaai om asseblief \n \n \nAFDELING C \n  \n \nVRAAG 3:  PROBLEEMOPLOSSINGPROGRAMMERING \n  \n \nSCENARIO \n \nDaar is drie afdelings in die vroulike pasiënte se vleuel by die Goeie Gesondheid \nMediese Sentrum. Afdeling 1 is vir noodgeval-pasiënte, Afdeling 2 vir kinders en \nAfdeling 3 vir volwasse pasiënte. Elke afdeling het vyf sale en elke saal het tien \nbeddens. \n \nDoen die volgende: \n  \n \n \n \n• \nKompileer en voer die program in die Vraag3-lêergids uit. Die program het tans \ngeen funksionaliteit nie. \n \n  \n• \nVoltooi die kode vir elke vraag soos wat in VRAAG 3.1 en VRAAG 3.2 hieronder \nbeskryf is. \n  \n \nGGK ('GUI') wat voorsien is: \n \n \n \nDie GGK ('GUI') wat voorsien is, bevat komponente vir gebeurtenisse wat moet \nplaasvind.  \n \n'n Voorbeeld van die GGK ('GUI') word hieronder gegee. \n \n \n \n \n \n \nGebruik die programvereistes in die vrae wat volg om op 'n geskikte afvoerkomponent \nte besluit wat in die afvoerarea op die GGK wat Saal-statistiek genoem is, geplaas \nmoet word. \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            34.45988464355469,
+            157.32455444335938,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.11614990234375,
+            34.45988464355469,
+            531.4818725585938,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Mediese Sentrum. Afdeling 1 is vir noodgeval-pasiënte, Afdeling 2 vir kinders en ",
+          "bbox": [
+            53.880001068115234,
+            174.88795471191406,
+            519.5759887695312,
+            190.85995483398438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêergids uit. Die program het tans ",
+          "bbox": [
+            327.239990234375,
+            257.6880187988281,
+            519.576171875,
+            273.6600036621094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Saal-statistiek",
+          "bbox": [
+            323.6401672363281,
+            743.06396484375,
+            404.4719543457031,
+            759.7919921875
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Inligtingstegnologie/V1 \n17  \nDBE/2016 \n \nSSE \nKopiereg voorbehou \nBlaai om asseblief \n \n \nData wat verskaf is: \n \n \n \nLET WEL: \n \n \n \n \n \n• \nJy mag nie data wat verskaf is, met die hand verander nie. Kode moet geskryf \nword om die data wat verskaf is, volgens die vereistes te manipuleer. \n \n \n \n \n \n• \nDie gebruik van goeie programmeringstegnieke en modulêre ontwerp moet in die \nontwerp en kodering van jou oplossing toegepas word. \n \n \n \nJy word voorsien van 'n tweedimensionele skikking met die naam arrSaalStats wat die \ngetal beddens bevat wat tans in elk van die vyf sale deur pasiënte beset word. \n \n \n \nDie waardes wat in die arrSaalStats-skikking voorkom, is die volgende:  \n \nLET WEL:  Die byskrifte is nie deel van die inhoud van die skikking nie. \n \n \n \n \n \nSaal 1 \nSaal 2 \nSaal 3 \nSaal 4 \nSaal 5 \n \n \n \nNoodgeval \n10 \n9 \n10 \n8 \n9 \n \nKinders \n9 \n10 \n10 \n9 \n10 \n \nVolwassenes \n9 \n3 \n8 \n2 \n1 \n \n3.1 \nKnoppie [3.1 – Vertoon Saal-statistiek] \n \n \n \n \n \n \n \nDie program moet die verskillende afdelings, saalnommers en die getal \npasiënte in elke saal vertoon. Die inligting moet netjies in kolomme met \ngeskikte opskrifte en byskrifte vertoon word. \n \n \n \n \n \n \n \nVoorbeeld van afvoer: \n \n \n \n \n \n \n \n \n \n(8) \n \n \n \n \n3.2 \nKnoppie [3.2 – Plaas Nuwe Pasiënte] \n \n \n \n \n \n \n \n'n Tekslêer met die naam DataV3.txt bevat inligting oor nuwe pasiënte wat \nopgeneem moet word. Elke teksreël in die lêer bevat die volle naam en die \ngeboortedatum (JJJJ-MM-DD) van die pasiënt, geskei deur 'n hutskarakter.  \nAs die pasiënt in die noodgeval-saal opgeneem moet word, is 'n kommapunt, \ngevolg deur die karakter 'N' in die teksreël, bygevoeg. \n \n \n \n \nVoorbeeld van die eerste drie teksreëls in die lêer: \n \nDebra Jenkins#2005-10-12 \nGeraldine Mathews#1992-01-09 \nNosipho Mbele#2010-09-23;N \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            34.45988464355469,
+            157.32455444335938,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.11614990234375,
+            34.45988464355469,
+            531.4818725585938,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-skikking voorkom, is die volgende:  ",
+          "bbox": [
+            248.16000366210938,
+            260.0879821777344,
+            440.8559875488281,
+            276.0599670410156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Knoppie [3.1 – Vertoon Saal-statistiek]",
+          "bbox": [
+            94.68000030517578,
+            390.14398193359375,
+            313.59600830078125,
+            406.8719787597656
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "geboortedatum (JJJJ-MM-DD) van die pasiënt, geskei deur 'n hutskarakter.  ",
+          "bbox": [
+            94.67999267578125,
+            650.68798828125,
+            523.656005859375,
+            666.6600341796875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "As die pasiënt in die noodgeval-saal opgeneem moet word, is 'n kommapunt, ",
+          "bbox": [
+            94.68000030517578,
+            664.4879760742188,
+            520.416015625,
+            680.4600219726562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Debra Jenkins#2005-10-12 ",
+          "bbox": [
+            94.68000030517578,
+            731.2079467773438,
+            242.73599243164062,
+            747.1799926757812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Geraldine Mathews#1992-01-09 ",
+          "bbox": [
+            94.67999267578125,
+            745.0079345703125,
+            269.4960021972656,
+            760.97998046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Nosipho Mbele#2010-09-23;N ",
+          "bbox": [
+            94.68000030517578,
+            758.8079833984375,
+            258.09600830078125,
+            774.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "Inligtingstegnologie/V1 \n18  \nDBE/2016 \n \nSSE \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \nSkryf kode om die volgende te doen: \n \n \n \n \n \n \n \nToets of die tekslêer DataV3.txt bestaan. \n \n \n \n \n \n \n \nAs die tekslêer nie bestaan nie, vertoon 'n geskikte boodskap en maak die \nprogram toe. \n \n \n \n \n \n \n \nAs die tekslêer bestaan, doen die volgende vir elke nuwe pasiënt: \n \n \n \n \n \n \n \n• \nBepaal die afdeling: Noodgeval, Kinders of Volwassenes. 'n Pasiënt word \nas 'n kind beskou as hy/sy jonger as agttien jaar oud is. \n \n \n \n \n• \nVind 'n saal met 'n beskikbare bed in die afdeling. Die soekproses moet by \nSaal 1 begin. As daar geen beskikbare beddens in Saal 1 is nie, moet \nSaal 2 nagegaan word, en so aan. Elke saal het 'n minimum van tien \nbeddens. \n \n \n \n \n• \nStel 'n plasingskode saam wat die afdeling en die nommer van die saal \nwaar die pasiënt geplaas sal word, bevat.  \n \nVoorbeeld: \nV3 beteken dat die pasiënt in die afdeling vir volwassenes in saal 3 geplaas \nsal word. \n \nAs al die sale in die spesifieke afdeling vol is, moet die plasingskode vir die \npasiënt die woord 'Waglys' wees. \n \nAs 'n noodgeval-pasiënt op 'n waglys geplaas word, moet die kleur van die \n'Noodgeval'-paneel na rooi verander word. \n \n  \n \n \n• \nVertoon die naam, ouderdom en plasingskode in die afvoerarea vir nuwe \npasiënte. \n \n \n \n \n• \nAs 'n pasiënt in 'n saal geplaas word, moet die waardes in die \narrSaalStats-skikking ooreenkomstig opgedateer word. \n \n \n \n \nVertoon die opgedateerde arrSaalStats-skikking nadat al die pasiënte in die \ntekslêer verwerk is. \n \n \n \n \n \n \n \nVoorbeeld van afvoerarea vir Nuwe Pasiënte (op die laaste bladsy): \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            34.45988464355469,
+            157.32455444335938,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.11614990234375,
+            34.45988464355469,
+            531.4818725585938,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "as 'n kind beskou as hy/sy jonger as agttien jaar oud is. ",
+          "bbox": [
+            116.03997802734375,
+            223.6079864501953,
+            413.13592529296875,
+            239.57998657226562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "As 'n noodgeval-pasiënt op 'n waglys geplaas word, moet die kleur van die ",
+          "bbox": [
+            116.03994750976562,
+            459.8879089355469,
+            520.416015625,
+            475.8598937988281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "'Noodgeval'-paneel na rooi verander word. ",
+          "bbox": [
+            116.03994750976562,
+            473.6878967285156,
+            344.85595703125,
+            489.6598815917969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-skikking ooreenkomstig opgedateer word. ",
+          "bbox": [
+            186.24000549316406,
+            558.0479736328125,
+            414.9360046386719,
+            574.02001953125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-skikking nadat al die pasiënte in die ",
+          "bbox": [
+            312.8399963378906,
+            585.64794921875,
+            520.4161376953125,
+            601.6199951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "text": "Inligtingstegnologie/V1 \n19  \nDBE/2016 \n \nSSE \nKopiereg voorbehou \n \n \n \n \n \n \n \nVoorbeeld van afvoerarea vir Saal-statistiek nadat nuwe pasiënte se \nbesonderhede verwerk is: \n \n \n \n \n \n \n \n \n \n \n \nPUNTETOEKENNING VIR VRAAG 3.2 \n \nLees en verkry inligting uit die tekslêer.  \n10 \n \nBepaal die afdeling waarin die pasiënt opgeneem gaan word. \n8 \n \nBepaal die saal wat in die spesifieke afdeling beskikbaar is. \n7 \n \nStel die plasingskode of die woord 'Waglys' saam. \n6 \n \nDateer die arrSaalStats-skikking op. \n2 \n \nVertoon die naam, ouderdom en plasingskode of woord van die nuwe \npasiënt. \n3 \n \nVertoon opgedateerde arrSaalStats-skikking. \n1 \n \nTOTAAL \n37 \n \n• \nSleutel jou eksamennommer as kommentaar in die eerste reël van die programlêer \nin. \n• \nStoor jou program. \n• \nMaak 'n drukstuk van die kode indien dit vereis word. \n \n \n \n \nTOTAAL AFDELING C: \nGROOTTOTAAL: \n \n45 \n150 \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            34.45988464355469,
+            157.32455444335938,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2016 ",
+          "bbox": [
+            483.11614990234375,
+            34.45988464355469,
+            531.4818725585938,
+            47.636962890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Saal-statistiek",
+          "bbox": [
+            279.1199951171875,
+            308.4239501953125,
+            360.0719909667969,
+            325.1519470214844
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-skikking op. ",
+          "bbox": [
+            223.44000244140625,
+            514.8479614257812,
+            293.3760070800781,
+            530.8200073242188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-skikking. ",
+          "bbox": [
+            287.6400146484375,
+            556.7279663085938,
+            340.89599609375,
+            572.7000122070312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

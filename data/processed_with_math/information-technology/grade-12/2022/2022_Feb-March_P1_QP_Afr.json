@@ -1,0 +1,1874 @@
+{
+  "file": "information-technology\\grade-12\\2022\\2022_Feb-March_P1_QP_Afr.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Kopiereg voorbehou \n \nBlaai om asseblief \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nPUNTE:  120 \n \nTYD:  3 uur \n \n \n \n \n \n \n \nHierdie vraestel bestaan uit 15 bladsye en 3 bylaes wat  \naltesaam uit 4 bladsye bestaan. \n \n \nINLIGTINGSTEGNOLOGIE V1 \n \nFEBRUARIE/MAART 2014 \nNASIONALE \nSENIOR SERTIFIKAAT \nGRAAD 12 \n",
+      "math_regions": [
+        {
+          "text": "FEBRUARIE/MAART 2014 ",
+          "bbox": [
+            211.67999267578125,
+            440.1472473144531,
+            386.8231201171875,
+            459.7190246582031
+          ],
+          "font": "Arial-BoldMT",
+          "size": 14.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Inligtingstegnologie/V1 \n2 \n   DBE/Feb.–Mrt. 2014 \n \nNSS \nKopiereg voorbehou \n \nBlaai om asseblief \n \n \nINSTRUKSIES EN INLIGTING \n  \n \n1. \nDie duur van hierdie eksamen is drie uur. As gevolg van die aard van hierdie \neksamen is dit belangrik om kennis te neem dat jy nie toegelaat sal word om \ndie eksamenlokaal voor die einde van die eksamensessie te verlaat nie. \n  \n \n2. \nGeen \nonderskeid \nis \nin \nhierdie \nvraestel \ngetref \ntussen \ndie \ntwee \nprogrammeringstale met betrekking tot die formulering van die vrae oor \nprogrammering nie. Waar nodig, word spesifieke instruksies vir onderskeidelik \nDelphi- en Java-kandidate gegee. \n  \n \n3. \nJy het die lys lêers hieronder nodig om die vrae te beantwoord. Die \ntoesighouer/onderwyser sal vir jou sê waar om dit te vind. \n  \n \n \n \n  \n \nVraag1_Delphi:  \nVraag1_Java: \n  \n \ntblRespondente.txt \ntblStudente.txt  \nVraag1DB.mdb  \nVraag1P.dpr \nVraag1P.res \nVraag1U.dfm \nVraag1U.pas \ntblRespondente.txt \ntblStudente.txt \nToetsVraag1.java  \nVraag1.java \nVraag1DB.mdb  \n \n  \n \n \n \n  \n \nVraag2_Delphi:  \nVraag2_Java: \n  \n \nDataV2.txt \nuStudent.pas  \nVraag2P.dpr  \nVraag2P.res \nVraag2U.dfm \nVraag2U.pas \nDataV2.txt \nStudent.java \nToetsVraag2.java  \n \n  \n \n \n \n  \n \nVraag3_Delphi: \nVraag3_Java: \n  \n \nDataV3_Delphi.txt \nDataV3_Java.txt \nKeuselysV3_Java.txt \n  \n \n \n  \n \nIndien jy die lêers hierbo op 'n eksterne medium (DVD, CD, stiffie of \nflitsaandrywer ('flash drive')) ontvang het, skryf jou eksamennommer op die \netiket. \n  \n \n4. \nTik jou eksamennommer as 'n kommentaar in die eerste reël van elke \nprogramlêer wat jou programmeringskode bevat. \n  \n \n5. \nJou program moet altyd gekodeer word om die vraag op so 'n manier te \nbeantwoord dat dit met verskillende stelle toevoerdata uitgevoer kan word. \n  \n \n6. \nLees AL die vrae aandagtig deur. Moenie meer doen as wat die vrae vereis \nnie. \n  \n \n7. \nLees die hele vraag voordat jy enige subvrae beantwoord. \n  \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            41.82020568847656,
+            157.32455444335938,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "   DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            422.3900146484375,
+            41.82020568847656,
+            524.6393432617188,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Delphi- en Java-kandidate gegee. ",
+          "bbox": [
+            101.76000213623047,
+            216.28797912597656,
+            284.6159973144531,
+            232.25997924804688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "toesighouer/onderwyser sal vir jou sê waar om dit te vind. ",
+          "bbox": [
+            101.76000213623047,
+            257.6879577636719,
+            410.4960021972656,
+            273.6599426269531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Inligtingstegnologie/V1 \n3 \n   DBE/Feb.–Mrt. 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n8. \nStoor jou werk met gereelde tussenposes as 'n voorsorgmaatreël teen \nkragonderbrekings. \n  \n \n9. \nGedurende die eksamen mag jy die handleidings gebruik wat oorspronklik \nsaam met die apparatuur en programmatuur verskaf is. Jy mag ook die \nHELP-funksies van die programmatuur gebruik. Java-kandidate mag die Java  \nAPI-lêers gebruik. Jy mag NIE enige ander hulpbronmateriaal gebruik NIE.  \n  \n \n10. \nAan die einde van hierdie eksamensessie moet jy die eksterne medium met al \njou werk daarop gestoor, inlewer OF jy moet seker maak dat al jou werk op \ndie netwerk gestoor is, soos deur die toesighouer/onderwyser aan jou \nverduidelik is.  \n  \n \n11. \nMaak seker dat alle lêers wat op die eksterne medium of netwerk gestoor is, \ngelees kan word. \n  \n \n12. \nIndien dit vereis word, maak drukstukke van die programmeringskode van al \ndie vrae wat jy gedoen het. \n  \n \n13. \nAlle drukwerk van die vrae wat jy gedoen het, sal binne een uur nadat hierdie \neksamen afgehandel is, plaasvind. \n  \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            41.82020568847656,
+            157.32455444335938,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "   DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            422.3900146484375,
+            41.82020568847656,
+            524.62939453125,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "HELP-funksies van die programmatuur gebruik. Java-kandidate mag die Java  ",
+          "bbox": [
+            101.76000213623047,
+            161.0879669189453,
+            522.9359741210938,
+            177.05996704101562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "API-lêers gebruik. Jy mag NIE enige ander hulpbronmateriaal gebruik NIE.  ",
+          "bbox": [
+            101.76000213623047,
+            174.88795471191406,
+            504.57598876953125,
+            190.85995483398438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "die netwerk gestoor is, soos deur die toesighouer/onderwyser aan jou ",
+          "bbox": [
+            101.76000213623047,
+            230.0879669189453,
+            519.5760498046875,
+            246.05996704101562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Inligtingstegnologie/V1 \n4 \n   DBE/Feb.–Mrt. 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \nSCENARIO \n \nBaie navorsing word internasionaal oor die gebruik van tegnologie gedoen. TechnoSA \nis 'n maatskappy wat besig is met marknavorsing oor Suid-Afrikaanse burgers se \ngebruik van tegnologie.  \n  \n \nVRAAG 1:  PROGRAMMERING EN DATABASIS \n  \n \nTechnoSA gebruik studente as veldwerkers wat lede van die publiek versoek om 'n \nvraelys te voltooi. \n  \n \n'n Microsoft Office Access-databasis met die naam Vraag1DB.mdb, twee tekslêers \ngenaamd tblRespondente.txt en tblStudente.txt en 'n onvoltooide program word \nverskaf in die lêergids met die naam Vraag1_XXXX, waar XXXX verwys na die \nprogrammeringstaal wat jy bestudeer het. \n \nDie ontwerp van die tabelle in die Vraag1DB-databasis en voorbeelddata vir elke tabel \nkan in BYLAAG A gevind word. \n  \n \n  \nLET WEL: \nSommige van die data wat in die tblRespondente-tabel ingesleutel is, is \nfoutief. Deel van jou opdrag sal wees om hierdie foute te korrigeer. \n  \n \nDoen die volgende: \n \n• \nMaak 'n rugsteunkopie van die Vraag1DB-databasis VOORDAT jy begin om die \nvrae te beantwoord. Jy sal 'n kopie van die oorspronklike databasis nodig hê om \njou program deeglik te kan toets. \n  \n• \nHernoem die gegewe lêergids vir VRAAG 1 deur die naam van die \nprogrammeringstaal wat jy bestudeer het, met jou eksamennommer te vervang. \n \n• \nMaak die gegewe onvoltooide program vir VRAAG 1 oop. \n \n• \nVoeg jou eksamennommer as 'n kommentaar in die eerste reël van die \nprogramlêer by. \n \n• \nKompileer en voer die program uit. Die koppelvlak vertoon agt keuselysopsies: \nOpsie A tot Opsie G, en 'n Verlaat-opsie. \n \nLET WEL: \n \no \nAs gevolg van die onvoltooide SQL-stellings, sal 'n foutboodskap vertoon word \nindien enige van Opsie A tot Opsie G gekies word. \n \no \nIndien jy enige probleme ondervind om die databasis te gebruik of om met die \ndatabasis te koppel, verwys na BYLAAG B (Delphi)/BYLAAG C (Java) vir \nfoutopsporingswenke. \no \nIndien jy steeds databasisprobleme ondervind, moet jy nogtans die SQL-kode \ndoen en dit inlewer om nagesien te word. Punte sal slegs toegeken word vir \ndie programmeringskode wat die SQL-stellings bevat. \n  \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            41.82020568847656,
+            157.32455444335938,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "   DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            422.3900146484375,
+            41.82020568847656,
+            524.62939453125,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "is 'n maatskappy wat besig is met marknavorsing oor Suid-Afrikaanse burgers se ",
+          "bbox": [
+            53.8800048828125,
+            133.8479766845703,
+            519.575927734375,
+            149.81997680664062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "'n Microsoft Office Access-databasis met die naam ",
+          "bbox": [
+            53.880001068115234,
+            248.6879425048828,
+            340.1759948730469,
+            264.6599426269531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-databasis en voorbeelddata vir elke tabel ",
+          "bbox": [
+            293.0400390625,
+            315.4079895019531,
+            519.5759887695312,
+            331.3799743652344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-tabel ingesleutel is, is ",
+          "bbox": [
+            398.1600036621094,
+            356.8079833984375,
+            519.6961669921875,
+            372.77996826171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-databasis VOORDAT jy begin om die ",
+          "bbox": [
+            306.3599853515625,
+            424.36798095703125,
+            519.5759887695312,
+            440.3399658203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Opsie A tot Opsie G, en 'n Verlaat-opsie. ",
+          "bbox": [
+            75.23999786376953,
+            606.887939453125,
+            295.0559997558594,
+            622.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "As gevolg van die onvoltooide SQL-stellings, sal 'n foutboodskap vertoon word ",
+          "bbox": [
+            96.47999572753906,
+            654.0479736328125,
+            519.5759887695312,
+            670.02001953125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "BYLAAG B (Delphi)/BYLAAG C (Java) ",
+          "bbox": [
+            274.800048828125,
+            704.5440063476562,
+            501.4559631347656,
+            721.2720336914062
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Indien jy steeds databasisprobleme ondervind, moet jy nogtans die SQL-kode ",
+          "bbox": [
+            95.87999725341797,
+            746.0879516601562,
+            519.5759887695312,
+            762.0599975585938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "die programmeringskode wat die SQL-stellings bevat.",
+          "bbox": [
+            95.87999725341797,
+            773.5440063476562,
+            402.5760192871094,
+            790.2720336914062
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Inligtingstegnologie/V1 \n5 \n   DBE/Feb.–Mrt. 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n• \nVoltooi die kode vir elke keuselysopsie deur 'n toepaslike SQL-stelling te formuleer \nom die resultate van die onderskeie navrae ('queries') te vertoon, soos in  \nVRAAG 1.1 tot 1.7 hieronder beskryf word. \n \nLET WEL: \nDie kode van sommige toevoerstellings en die kode om die  \nSQL-stellings uit te voer en die resultate van die navrae te vertoon, is \nreeds as deel van die gegewe kode geskryf. \n  \n \n1.1 \nKeuselysopsie A \n  \n \n \nVertoon \nal \ndie \nbesonderhede \nvan \ndie \nrespondente \nwat \nin \ndie \ntblRespondente-tabel gestoor is, in dalende volgorde en volgens die \nVraelysID-veld gesorteer.  \n  \n \n \nVoorbeeld van die afvoer van die eerste ses rekords: \n \nLET WEL:  Die formaat en volgorde van die datums in die DatumIngegee-\nveld mag van die voorbeeld hieronder verskil. \n  \n \nVraelysID \nDatumIngegee \nStad \nGetalMobieleToestelle \nInternetKontrak \nKonneksieTipe \nStudentID \n30 \n2013/08/05 \nPretoria \n1 \nTrue \nADSL \n8 \n29 \n2013/08/05 \nPort Elizabeth \n2 \nTrue \nADSL \n6 \n28 \n2013/08/07 \nDurban \n1 \nTrue \nADSL \n5 \n27 \n2013/08/05 \nKaapstad \n1 \nFalse \nWiMAX \n8 \n26 \n2013/08/03 \nJohannesburg \n3 \nTrue \n3G \n5 \n25 \n2013/08/08 \nOos-Londen \n0 \nFalse \n \n6 \n: \n \n \n \n \n \n \n \n \n \n (3) \n \n1.2 \nKeuselysopsie B \n  \n \n \nVertoon die VraelysID, DatumIngegee en StudentID van al die vraelyste wat \nna 7 Augustus 2013 ingelewer is.  \n  \n \n \n  \n \nVoorbeeld van afvoer van die eerste ses rekords: \n \nLET WEL:  Die formaat en volgorde van die datums in die DatumIngegee-\nveld mag van die voorbeeld hieronder verskil. \n  \n \n \nVraelysID \nDatumIngegee \nStudentID \n1 \n2013/08/11 \n7 \n3 \n2013/08/09 \n4 \n4 \n2013/08/09 \n5 \n5 \n2013/08/10 \n9 \n6 \n2013/08/10 \n6 \n12 \n2013/08/09 \n5 \n: \n \n \n \n \n(3) \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            41.82020568847656,
+            157.32455444335938,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "   DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            422.3900146484375,
+            41.82020568847656,
+            524.62939453125,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Voltooi die kode vir elke keuselysopsie deur 'n toepaslike SQL-stelling te formuleer ",
+          "bbox": [
+            75.23999786376953,
+            92.9280014038086,
+            519.5761108398438,
+            108.9000015258789
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "SQL-stellings uit te voer en die resultate van die navrae te vertoon, is ",
+          "bbox": [
+            146.0399932861328,
+            161.80799865722656,
+            519.5759887695312,
+            177.77999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-tabel gestoor is, in dalende volgorde en volgens die ",
+          "bbox": [
+            192.48001098632812,
+            244.6079864501953,
+            519.5760498046875,
+            260.5799865722656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-veld gesorteer.  ",
+          "bbox": [
+            156.36000061035156,
+            258.4079895019531,
+            246.45599365234375,
+            274.3799743652344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            512.4000244140625,
+            313.6080017089844,
+            516.39599609375,
+            329.5799865722656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "2013/08/05 ",
+          "bbox": [
+            113.76000213623047,
+            367.7459716796875,
+            161.26199340820312,
+            379.7249755859375
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/05 ",
+          "bbox": [
+            113.76000213623047,
+            378.66595458984375,
+            161.26199340820312,
+            390.64495849609375
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/07 ",
+          "bbox": [
+            113.76000213623047,
+            389.46600341796875,
+            161.26199340820312,
+            401.4449768066406
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/05 ",
+          "bbox": [
+            113.76000213623047,
+            400.2659912109375,
+            161.26199340820312,
+            412.2449645996094
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/03 ",
+          "bbox": [
+            113.76000213623047,
+            411.18597412109375,
+            161.26199340820312,
+            423.16497802734375
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/08 ",
+          "bbox": [
+            113.76000213623047,
+            421.9859619140625,
+            161.26199340820312,
+            433.9649658203125
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "Oos-Londen ",
+          "bbox": [
+            188.16000366210938,
+            421.9859619140625,
+            240.2220001220703,
+            433.9649658203125
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            512.4000244140625,
+            567.0479736328125,
+            516.39599609375,
+            583.02001953125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "2013/08/11 ",
+          "bbox": [
+            263.2799987792969,
+            622.5001831054688,
+            316.0888977050781,
+            635.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "2013/08/09 ",
+          "bbox": [
+            263.2799987792969,
+            634.740234375,
+            316.0888977050781,
+            647.9970092773438
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "2013/08/09 ",
+          "bbox": [
+            263.2799987792969,
+            646.980224609375,
+            316.0888977050781,
+            660.2369995117188
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "2013/08/10 ",
+          "bbox": [
+            263.2799987792969,
+            659.22021484375,
+            316.0888977050781,
+            672.4769897460938
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "2013/08/10 ",
+          "bbox": [
+            263.2799987792969,
+            671.460205078125,
+            316.0888977050781,
+            684.7169799804688
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "2013/08/09 ",
+          "bbox": [
+            263.2799987792969,
+            683.7001953125,
+            316.0888977050781,
+            696.9569702148438
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Inligtingstegnologie/V1 \n6 \n   DBE/Feb.–Mrt. 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n1.3 \nKeuselysopsie C \n  \n \n \nLaat die gebruiker toe om 'n stad se naam of 'n gedeelte van die stad se \nnaam in te sleutel. Vertoon die Stad-, GetalMobieleToestelle- en \nKonneksieTipe-velde van respondente uit die stad wat ingesleutel is wat 'n \nInternetkontrak het en twee of meer mobiele toestelle besit. \n  \n \n \n  \n \nVoorbeeld van die afvoer indien die gebruiker die woord 'stad' insleutel:  \n  \n \n \nStad \nGetalMobieleToestelle \nKonneksieTipe \nKaapstad \n4 \nWiMAX \nKaapstad \n3 \nWiMAX \n \n \n(7) \n \n1.4 \nKeuselysopsie D \n  \n \n \nVertoon 'n lys van die stede en die gemiddelde getal mobiele toestelle wat die \nrespondente van elke stad besit in 'n berekende veld met die naam \nGemMobielePerStad. Vertoon die waardes in die berekende veld met TWEE \ndesimale plekke. \n  \n \n \nVoorbeeld van die afvoer: \n  \n \n \nStad \nGemMobielePerStad  \nBloemfontein    1.00     \nDurban    \n1.00      \nGeorge   \n1.50      \nJohannesburg  1.80      \nKaapstad     \n2.40    \nOos-Londen \n0.75        \nPort Elizabeth   2.00        \nPretoria   \n2.33     \n \n(5) \n  \n1.5 \nKeuselysopsie E \n  \n \n \nVertoon die naam, van en die huidige studiejaar van elke student en die totale \ngetal vraelyste wat hy/sy ingelewer het. Gebruik GetalVraelyste as die \nopskrif van die berekende veld. \n \n \n \n \nVoorbeeld van die afvoer: \n  \n \n \nNaam \nVan \nJaarVanStudie \nGetalVraelyste \nDylan \nMullan \n3 \n4 \nGert \nSmit \n1 \n3 \nJohn \nDecan \n1 \n5 \nKabelo \nMkosi \n1 \n6 \nMark \nSmith \n2 \n1 \nMichelle \nBotha \n4 \n2 \nPrincess \nKweto \n3 \n1 \nSean \nMcCullan \n2 \n3 \nSipho \nModikaze \n3 \n1 \nThandi \nMpofu \n2 \n4 \n \n \n(6) \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            41.82020568847656,
+            157.32455444335938,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "   DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            422.3900146484375,
+            41.82020568847656,
+            524.62939453125,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-, ",
+          "bbox": [
+            342.1199951171875,
+            133.4879913330078,
+            352.6559753417969,
+            149.45999145507812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- en ",
+          "bbox": [
+            487.5600891113281,
+            133.4879913330078,
+            519.5759887695312,
+            149.45999145507812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-velde van respondente uit die stad wat ingesleutel is wat 'n ",
+          "bbox": [
+            187.19998168945312,
+            147.28797912597656,
+            519.575927734375,
+            163.25997924804688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Oos-Londen ",
+          "bbox": [
+            223.1999969482422,
+            468.78021240234375,
+            281.04888916015625,
+            482.0369873046875
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "getal vraelyste wat hy/sy ingelewer het. Gebruik ",
+          "bbox": [
+            101.76000213623047,
+            561.16796875,
+            384.8160400390625,
+            577.1400146484375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Inligtingstegnologie/V1 \n7 \n   DBE/Feb.–Mrt. 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n1.6 \nKeuselysopsie F \n  \n \n \nVermeerder die getal mobiele toestelle vir al die vraelyste wat deur Kabelo \nMkosi ingelewer is met een. Sodra die rekord(s) suksesvol opgedateer is, sal \n'n boodskap wat sê dat die rekord(s) suksesvol verwerk is, vertoon word. Die \nkode vir hierdie boodskap is gegee. \n \n \n \n \n  \n \nLET WEL: \nGebruik Opsie A om die opdatering van die rekords vir Kabelo te \nverifieer. \n \n(5) \n \n1.7 \nKeuselysopsie G \n  \n \n \nVerwyder rekords uit die tblRespondente-tabel wat nie 'n Internetkontrak het \nnie, maar waarvoor daar wel 'n tipe konneksie gespesifiseer is. Sodra die \nrekord(s) suksesvol verwyder is, sal 'n boodskap wat sê dat die rekord(s) \nsuksesvol verwerk is, vertoon word. Die kode vir hierdie boodskap word \ngegee. \n \n \n \n \n  \n \nLET WEL: \nGebruik Opsie A om die verwydering van die rekords te verifieer.  (6) \n \n• Sleutel jou eksamennommer in as 'n kommentaar in die eerste reël van die lêer wat \ndie SQL-stellings bevat. \n• Stoor jou program. \n• Maak 'n drukstuk van die kode indien dit vereis word. \n \n[35] \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            41.82020568847656,
+            157.32455444335938,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "   DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            422.3900146484375,
+            41.82020568847656,
+            524.62939453125,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-tabel wat nie 'n Internetkontrak het ",
+          "bbox": [
+            327.0,
+            257.6879577636719,
+            519.5759887695312,
+            273.6599426269531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "die SQL-stellings bevat. ",
+          "bbox": [
+            71.88003540039062,
+            384.16796875,
+            202.05604553222656,
+            400.13995361328125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Inligtingstegnologie/V1 \n8 \n   DBE/Feb.–Mrt. 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \nVRAAG 2:  OBJEK-GEORIËNTEERDE PROGRAMMERING \n  \n \nTechnoSA moet opgedateerde inligting hou van die studente wat as veldwerkers \noptree en hul produktiwiteit monitor. \n  \n \nDie lêers wat vir hierdie vraag benodig word, kan in die lêergids met die naam \nVraag2_XXXX gevind word, waar XXXX verwys na die programmeringstaal wat jy \nbestudeer het.  \n \nJy is voorsien van 'n tekslêer met die naam DataV2.txt en 'n onvolledige program wat \nbestaan uit: \n  \n \nDelphi \nJava \n  \n \n \n  \n• 'n Klaseenheid ('class unit') met die \nnaam uStudent wat die attribute van \n'n student beskryf en 'n paar metodes \nbevat \n• 'n Objekklas ('object class') met die \nnaam Student wat die attribute van 'n \nstudent beskryf en 'n paar metodes \nbevat \n  \n \n \n  \n• 'n Hoofvormeenheid ('main form unit') \nmet die naam Vraag2U \n• 'n Toetsklas ('test class') met die naam \nToetsVraag2 \n  \n \nDie gegewe uStudent-/Student-klas bevat die verklaring en kodering van: \n \n  \n• Vier attribute wat 'n student beskryf \n• Vier haal ('accessor')-metodes \n• Twee wysigings ('mutator')-metodes \n  \n \nDie vier attribute wat 'n student beskryf, is: \n  \n \nBeskrywing \nVeranderlike name wat gebruik is \nDelphi \nJava \nNaam van student \nfNaam \nnaam \nGeslag van student \nfGeslag \ngeslag  \nGetal vraelyste ingesamel \nfVraelyste \nvraelyste \nUre wat aan die opname spandeer is \nfUre \nure \n \nDie tekslêer bevat die data van 'n onbekende getal studente wat met die jongste \nopname gehelp het. Die besonderhede van elke student met betrekking tot die \nopname strek oor VIER teksreëls in die lêer in die volgende formaat: \n  \n \n<Naam van student> \n<Geslag van student> \n<Getal voltooide vraelyste ingesamel> \n<Getal ure wat aan die verspreiding en insameling van vraelyste spandeer is> \n  \n \n'n Voorbeeld van die data vir die eerste drie studente in die DataV2.txt-tekslêer word \nop die volgende bladsy gegee. \n  \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            41.82020568847656,
+            157.32455444335938,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "   DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            422.3900146484375,
+            41.82020568847656,
+            524.62939453125,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "VRAAG 2:  OBJEK-GEORIËNTEERDE PROGRAMMERING ",
+          "bbox": [
+            53.880001068115234,
+            91.9439697265625,
+            384.57598876953125,
+            108.6719741821289
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-/",
+          "bbox": [
+            172.55999755859375,
+            404.8079833984375,
+            179.9759979248047,
+            420.77996826171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-klas bevat die verklaring en kodering van: ",
+          "bbox": [
+            224.63999938964844,
+            404.8079833984375,
+            452.7359924316406,
+            420.77996826171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Vier haal ('accessor')-metodes ",
+          "bbox": [
+            62.760005950927734,
+            447.7679748535156,
+            239.9760284423828,
+            463.7399597167969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Twee wysigings ('mutator')-metodes ",
+          "bbox": [
+            62.7599983215332,
+            462.4079895019531,
+            269.8559875488281,
+            478.3799743652344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-tekslêer word ",
+          "bbox": [
+            440.1600036621094,
+            748.8479614257812,
+            519.5759887695312,
+            764.8200073242188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Inligtingstegnologie/V1 \n9 \n   DBE/Feb.–Mrt. 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \nEliana \nV \n30 \n4.25 \nFairly \nM \n25 \n2.1 \nNeil \nM \n14 \n1.38 \n: \n  \n \nDoen die volgende: \n  \n \n• \nHernoem die gegewe lêergids vir VRAAG 2 deur die naam van die \nprogrammeringstaal wat jy bestudeer het, met jou eksamennommer te vervang. \n  \n \nDelphi \nJava \n  \n \n \n \n \n• Maak \ndie \ngegewe \nonvoltooide \nprogramlêer Vraag2P.dpr oop. \n• Maak \ndie \ngegewe \nonvoltooide \ntoetsklas ToetsVraag2.java oop. \n  \n \n \n \n \n• Maak die onvoltooide uStudent.pas- \nklaseenheid oop. \n• Maak \ndie \nonvoltooide \nobjekklas \nStudent.java oop. \n  \n \n \n \n \n• Voeg jou eksamennommer as 'n \nkommentaar in die eerste reël van \nbeide die uStudent.pas-klaseenheid \nen die Vraag2U.pas-hoofvormeenheid \nin. \n• Voeg jou eksamennommer as 'n \nkommentaar in die eerste reël van \nbeide die Student.java-objekklas en \ndie ToetsVraag2.java-toetsklas in. \n  \n \n• \nKompileer en voer die program uit. Die koppelvlak vertoon vier keuselysopsies: \nOpsie A tot Opsie C en 'n Verlaat-opsie. \n  \n \n2.1 \nDoen die volgende om die kode in die klaseenheid ('class unit') \n(Delphi)/objekklas ('object class') (Java) te voltooi: \n  \n \n \n2.1.1 \nSkryf \nkode \nvir \n'n \nkonstruktor \n('constructor') \nwat \nparameterwaardes gebruik om die volgende attribute van 'n \nstudent te inisialiseer: \n \n• \nNaam  \n• \nGeslag  \n• \nGetal vraelyste ingesamel \n• \nUre wat aan die opname spandeer is \n \n(3) \n \n \n2.1.2 \nSkryf kode vir 'n metode met die naam berekenGem om die \ngemiddelde getal vraelyste wat 'n student per uur versprei en \ningesamel het, te bereken. Die metode stuur 'n desimale waarde \nterug.  \n \n(2) \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            41.82020568847656,
+            157.32455444335938,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "   DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            422.3900146484375,
+            41.82020568847656,
+            524.62939453125,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            275.8800048828125,
+            402.6479797363281,
+            283.0559997558594,
+            418.6199645996094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-klaseenheid ",
+          "bbox": [
+            211.67999267578125,
+            470.0879821777344,
+            283.0560302734375,
+            486.0599670410156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-hoofvormeenheid ",
+          "bbox": [
+            183.1200408935547,
+            483.8879699707031,
+            283.0559997558594,
+            499.8599548339844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-objekklas en ",
+          "bbox": [
+            440.8800048828125,
+            470.0879821777344,
+            519.5760498046875,
+            486.0599670410156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-toetsklas in. ",
+          "bbox": [
+            426.3599853515625,
+            483.88800048828125,
+            497.13592529296875,
+            499.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Opsie A tot Opsie C en 'n Verlaat-opsie. ",
+          "bbox": [
+            75.23999786376953,
+            539.0879516601562,
+            290.97601318359375,
+            555.0599975585938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "(Delphi)/objekklas ('object class') (Java) te voltooi: ",
+          "bbox": [
+            101.76000213623047,
+            578.2079467773438,
+            370.4159851074219,
+            594.1799926757812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Inligtingstegnologie/V1 \n10 \n   DBE/Feb.–Mrt. 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n2.1.3 \nSkryf kode vir 'n toString-metode wat 'n string wat byskrifte en \ninligting oor 'n student-objek insluit, in die volgende formaat sal \nsaamstel en terugstuur: \n \n \n \n \n \n \n \n \n \nStudent: <Naam> (<Geslag>) \nIngesamelde vraelyste:<Getal vraelyste ingesamel> \nTotale getal ure: <Ure wat aan die opname spandeer is> \n<Oop reël> \n \n \n \n \n \n \n \n \n \nVoorbeeld van die afvoer van die eerste twee student-objekte deur \ndie toString-metode te gebruik om die data te vertoon: \n \n \n \n \n \nStudent: Eliana (V) \nIngesamelde vraelyste: 30 \nTotale getal ure: 4.25 \n \nStudent: Fairly (M) \nIngesamelde vraelyste: 25 \nTotale getal ure: 2.1 \n \n: \n \n(4) \n \n2.2 \nDoen die volgende om die kode in die hoofvormeenheid ('main form unit') \n(Delphi)/toetsklas ('test class') (Java) te voltooi: \n  \n \n \nLET WEL: \n'n Skikking wat in staat is om 20 student-objekte te stoor en 'n \ntellerveranderlike om tred te hou met die getal objekte in  \ndie skikking is as deel van die gegewe kode verklaar. \n \n \n \n \n2.2.1 \nSkryf kode om reëls teks uit die tekslêer te lees, die data vir elke \nstudent-objek te onttrek, die objek te skep en dit aan die skikking \ntoe te ken. \n \n \n \n \n \nLET WEL: \nDie objekte moet aan die skikking toegeken word \nvoordat die keuselysopsies vertoon word. \n  \n(14) \n \n \n2.2.2 \nSkryf kode om Keuselysopsie A te voltooi om die volgende te \ndoen: \n  \n \n \n \n \n \n \n \nVertoon 'n lys van al die inligting van al die studente deur die \ntoString-metode te gebruik. \n  \n \n \n \n \n \n \n \nVoorbeeld van die afvoer van die data vir die eerste twee studente: \n  \n \n \n \nLys van studente \n \nStudent: Eliana (V) \nIngesamelde vraelyste: 30 \nTotale getal ure: 4.25 \n \nStudent: Fairly (M) \nIngesamelde vraelyste: 25 \nTotale getal ure: 2.1 \n \n: \n \n(3) \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            41.82020568847656,
+            157.32455444335938,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "   DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            422.3900451660156,
+            41.82020568847656,
+            524.62939453125,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-metode wat 'n string wat byskrifte en ",
+          "bbox": [
+            304.79998779296875,
+            78.2879867553711,
+            519.5759887695312,
+            94.2599868774414
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "inligting oor 'n student-objek insluit, in die volgende formaat sal ",
+          "bbox": [
+            161.27999877929688,
+            92.08797454833984,
+            519.5760498046875,
+            108.05997467041016
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Voorbeeld van die afvoer van die eerste twee student-objekte deur ",
+          "bbox": [
+            161.27999877929688,
+            196.2480010986328,
+            519.5759887695312,
+            212.22000122070312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-metode te gebruik om die data te vertoon: ",
+          "bbox": [
+            226.67999267578125,
+            210.04798889160156,
+            456.09600830078125,
+            226.01998901367188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "(Delphi)/toetsklas ('test class') (Java) te voltooi: ",
+          "bbox": [
+            101.76000213623047,
+            374.3279724121094,
+            355.1759948730469,
+            390.2999572753906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "'n Skikking wat in staat is om 20 student-objekte te stoor en 'n ",
+          "bbox": [
+            173.27999877929688,
+            399.6479797363281,
+            519.5759887695312,
+            415.6199645996094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "student-objek te onttrek, die objek te skep en dit aan die skikking ",
+          "bbox": [
+            158.52000427246094,
+            466.24798583984375,
+            519.5759887695312,
+            482.219970703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-metode te gebruik. ",
+          "bbox": [
+            204.47999572753906,
+            597.407958984375,
+            311.2560119628906,
+            613.3800048828125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Inligtingstegnologie/V1 \n11 \n   DBE/Feb.–Mrt. 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \n2.2.3 \nSkryf kode om Keuselysopsie B te voltooi om die volgende te \ndoen: \n \n \n \n \n \n \n \n \n \nTechnoSA wil die naam van die mees produktiewe manlike student \nen die naam van die mees produktiewe vroulike student hê. Hulle \nproduktiwiteit word gemeet deur die gemiddelde getal vraelyste wat \nhulle in 'n uur versprei en ingesamel het. \n \nGebruik die berekenGem-metode om die twee studente (manlik en \nvroulik) te bepaal wat die hoogste gemiddelde getal vraelyste \nversprei en ingesamel het. Vertoon die gemiddelde waardes, \nafgerond tot TWEE desimale plekke.  \n \n \n \n \n \nVoorbeeld van die afvoer: \n \n \n \n \n \nStudente met die hoogste gemiddelde waardes: \n \nManlik: Luca met 'n gemiddeld van 28.46 \n \nVroulik: Elsa met 'n gemiddeld van 17.86 \n \n(11) \n \n \n2.2.4 \nSkryf kode om Keuselysopsie C te voltooi om die volgende te \ndoen: \n \n \n \n \n \n \n \n \n \nElke week word daar van die studente vereis om die volgende data \nte verskaf: \n \n• \nDie getal voltooide vraelyste wat hulle ingesamel het \n• \nDie getal ure wat hulle gedurende die week aan die opname \nspandeer het  \n \nDie nuwe data moet bygevoeg word by die data wat voorheen vir \nelke student aangeteken is. \n \n \n \n \n \nLaat die gebruiker toe om die volgende data vanaf die sleutelbord \nin te sleutel: \n \n• \nDie naam van die student \n• \nDie getal voltooide vraelyste wat die student gedurende die \nweek ingesamel het \n• \nDie getal ure wat die student gedurende die week aan die \nopname spandeer het \n \n \n \n \n \nLET WEL: Jy hoef nie die data te valideer wat deur die gebruiker \ningesleutel is nie. \n \n \n \n \n \nGebruik 'n voorwaardelike lus om die student-objek met inligting \nwat deur die gebruiker ingesleutel is, in die skikking op te spoor. \nIndien die student-objek opgespoor word, moet jy die student se \ndata in die skikking opdateer. Indien die student se data nie in die \nskikking opgespoor word nie, vertoon 'n gepaste boodskap. \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            41.82020568847656,
+            157.32455444335938,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "   DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            422.3900451660156,
+            41.82020568847656,
+            524.62939453125,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-metode om die twee studente (manlik en ",
+          "bbox": [
+            296.0400085449219,
+            193.2480010986328,
+            519.5760498046875,
+            209.22000122070312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Gebruik 'n voorwaardelike lus om die student-objek met inligting ",
+          "bbox": [
+            158.52000427246094,
+            694.9679565429688,
+            519.5759887695312,
+            710.9400024414062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Indien die student-objek opgespoor word, moet jy die student se ",
+          "bbox": [
+            158.51998901367188,
+            722.5679931640625,
+            519.5759887695312,
+            738.5400390625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Inligtingstegnologie/V1 \n12 \n   DBE/Feb.–Mrt. 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \n \nToets jou program met die volgende stelle toetsdata: \n  \n \n \n \nInligting vir toetsdatastel 1: \n \nNaam: Eliana \nGetal voltooide vraelyste wat ingesamel is: 17 \nGetal ure: 1.5 \n \n \n \n \n \n \nWENK:  Gebruik Keuselysopsie A om die data van al die \nstudente te vertoon om te sien of die student se data met \ndie relevante inligting opgedateer is. \n \n \n \n \n \nVoorbeeld van die afvoer: \n \n \n \n \n \n: \n \nStudent: Eliana (V) \nIngesamelde vraelyste: 47 \nTotale getal ure: 5.75 \n \n: \n \n \n \n \n \n \nInligting vir toetsdatastel 2: \n \nNaam: Frank \nGetal voltooide vraelyste wat ingesamel is: 32 \nGetal ure: 3.6 \n \n \n \n \n \n \nVoorbeeld van die afvoer: \n  \n \n \n \nDie student is nie op die lys nie. \n (12) \n \n• Maak seker dat jou eksamennommer as 'n kommentaar in die eerste reël van die \nklaseenheid ('class unit') (Delphi)/objekklas ('object class') (Java) asook die \nhoofvormeenheid ('main form unit') (Delphi)/toetsklas ('test class') (Java) ingesleutel \nis.  \n• Stoor al die lêers. \n• Maak 'n drukstuk van die kode indien dit vereis word. Druk die klaseenheid ('class \nunit') (Delphi)/objekklas ('object class') (Java) en die hoofvormeenheid ('main form \nunit') (Delphi)/toetsklas ('test class') (Java). \n \n[49] \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            41.82020568847656,
+            157.32455444335938,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "   DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            422.3900451660156,
+            41.82020568847656,
+            524.62939453125,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "klaseenheid ('class unit') (Delphi)/objekklas ('object class') (Java) asook die ",
+          "bbox": [
+            71.87999725341797,
+            544.8479614257812,
+            519.5759887695312,
+            560.8200073242188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "hoofvormeenheid ('main form unit') (Delphi)/toetsklas ('test class') (Java) ingesleutel ",
+          "bbox": [
+            71.87997436523438,
+            558.64794921875,
+            519.5759887695312,
+            574.6199951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "unit') (Delphi)/objekklas ('object class') (Java) en die hoofvormeenheid ('main form ",
+          "bbox": [
+            71.87999725341797,
+            615.5279541015625,
+            519.576171875,
+            631.5
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "unit') (Delphi)/toetsklas ('test class') (Java). ",
+          "bbox": [
+            71.87999725341797,
+            629.3279418945312,
+            302.8559875488281,
+            645.2999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Inligtingstegnologie/V1 \n13 \n   DBE/Feb.–Mrt. 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \nVRAAG 3:  PROBLEEMOPLOSSINGSPROGRAMMERING  \n  \n \nAs deel van die opname is 'n groep respondente versoek om die naam van hulle \ngunstelingrekenaarspeletjie en die toestel wat hulle gebruik om die speletjie mee te \nspeel, te verskaf. \n \nDie inligting wat deur elke respondent verskaf is, is as 'n string in die volgende formaat \nvasgelê:  \n \n<naam van speletjie>#<toestel wat gebruik word om speletjie mee \nte speel> \n \nDie toestel wat gebruik word om die speletjie mee te speel, kan 'n PS3-konsole, 'n \nXbox of 'n PR ('PC') wees. \n \nVoorbeelde van die stringe teks wat vasgelê is:  \n \n• Civilisation#PS3: Die Civilisation-speletjie word op 'n PS3-konsole gespeel. \n• Command & Conquer#PR: Die Command & Conquer-speletjie word op 'n PR \n('PC') gespeel. \n  \n \nDie lêergids Vraag3_XXXX bevat 'n tekslêer met die naam DataV3_XXXX.txt, waar \nXXXX verwys na die programmeringstaal wat jy bestudeer het.  \n  \n \nDie gegewe tekslêer (DataV3_Delphi.txt vir Delphi of DataV3_Java.txt vir Java) bevat \nkode vir die verklaring en inisialisering van 'n skikking met die naam arrData. Die \nskikking bevat 35 elemente van tipe string wat die data wat ingesleutel is, voorstel.   \n  \n \nInhoud van die arrData-skikking:  \n \nCivilisation#PS3; Command & Conquer#PR; Solitaire#Xbox; Chess#PR; Tetris#PR; \nChess#PR; Command & Conquer#PR; Civilisation#PR; SimCity#PR; Tetris#PR; \nSimCity#PR; Civilisation#PS3; Tetris#PS3; Command & Conquer#PS3; SimCity#PR; \nSolitaire#PR; Sims#Xbox; SimCity#Xbox; Command & Conquer#PR; Chess#PS3; \nTetris#Xbox; Civilisation#Xbox; SimCity#PS3; Solitaire#PR; Sims#Xbox; Command \n& Conquer#PS3; Command & Conquer#PS3; Civilisation#PS3; Civilisation#PS3; \nCommand & Conquer#Xbox; SimCity#PS3; Solitaire#PS3; Civilisation#Xbox; \nCommand & Conquer#PR; SimCity#PR \n  \n \nDoen die volgende: \n  \n \n  \n• \nHernoem die gegewe lêergids vir VRAAG 3 deur die naam van die \nprogrammeringstaal wat jy bestudeer het, met jou eksamennommer te vervang. \n  \n \n  \n• \nSkep 'n nuwe program/projek/toepassing in die hernoemde lêergids vir  \nVRAAG 3. \n \n \n• \nSleutel jou eksamennommer in as 'n kommentaarstelling in die eerste reël van die \nprogramlêer(s) wat jy geskep het en wat jou kode sal bevat. \n \n \n  \n• \nStoor die programlêer(s) deur die vraagnommer as deel van die lêernaam in die \nhernoemde lêergids vir VRAAG 3 te gebruik. \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            41.82020568847656,
+            157.32455444335938,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "   DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            422.3900451660156,
+            41.82020568847656,
+            524.62939453125,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Die toestel wat gebruik word om die speletjie mee te speel, kan 'n PS3-konsole, 'n ",
+          "bbox": [
+            53.880001068115234,
+            238.00794982910156,
+            519.5759887695312,
+            253.97994995117188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-speletjie word op 'n PS3-konsole gespeel. ",
+          "bbox": [
+            247.4399871826172,
+            307.7279357910156,
+            477.2159423828125,
+            323.6999206542969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-speletjie word op 'n PR ",
+          "bbox": [
+            377.760009765625,
+            322.36798095703125,
+            519.5759887695312,
+            338.3399658203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-skikking:  ",
+          "bbox": [
+            178.0800018310547,
+            461.927978515625,
+            234.6959991455078,
+            477.89996337890625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Skep 'n nuwe program/projek/toepassing in die hernoemde lêergids vir  ",
+          "bbox": [
+            75.24000549316406,
+            664.6079711914062,
+            522.9359741210938,
+            680.5800170898438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Inligtingstegnologie/V1 \n14 \n   DBE/Feb.–Mrt. 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n• \nOntwikkel 'n koppelvlak soos volg: \n  \n \nDelphi  \nJava  \n  \n \n \n  \n• Gebruik 'n MainMenu-komponent en \nontwikkel 'n koppelvlak met twee \nkeuselysopsies: Opsie A en 'n Verlaat- \nopsie. \n• Kopieer die gegewe kode om 'n \nkeuselys uit die MenuV3.txt-tekslêer \nte vertoon. Die koppelvlak moet twee \nkeuselysopsies vertoon: Opsie A en 'n \nVerlaat-opsie. \n  \n \n \n \n \n• Voeg 'n RichEdit-komponent met die \nnaam redV3 op die vorm om inligting \nte \nvertoon. \nVerander \ndie \nAlign-\neienskap van die RichEdit-komponent \nna alClient. \n \n  \n \n \n \n \n• Kopieer die teks vir die verklaring en \ninisialisering van die arrData-skikking \nwat in die tekslêer verskaf is, na jou \nprogram. \n• Kopieer die teks vir die verklaring en \ninisialisering van die arrData-skikking \nwat in die tekslêer verskaf is, na jou \nprogram. \n  \n \n \n  \n• Gebruik die volgende kode om die \nVerlaat-keuselysopsie te voltooi: \n \nApplication.Terminate; \n• Gebruik die volgende kode om die \nVerlaat-keuselysopsie te voltooi: \n \nSystem.exit(0); \n  \n \nSkryf kode om Keuselysopsie A te voltooi om die volgende te doen: \n  \n \n3.1 \nVertoon 'n genommerde lys van die verskillende rekenaarspeletjies wat  \ndeur die respondente gespeel word, gebaseer op die inhoud van die  \narrData-skikking. \n \nLET WEL: \n \n• Die data in die gegewe skikking, arrData, moet gebruik word om die lys \nvan speletjies wat vertoon moet word, saam te stel. As die inhoud van die \narrData-skikking verander (byvoorbeeld, as 'n ander speletjie bygevoeg \nword), moet die lys van speletjies wat vertoon word, dienooreenkomstig \nverander.  \n \n• Die aantal verskillende rekenaarspeletjies in die arrData-skikking is \nonbekend. \n \n• Geen rekenaarspeletjie mag meer as een keer op die lys verskyn wanneer \ndit vertoon word nie. \n \n(18) \n \n3.2 \nLaat die gebruiker toe om 'n speletjie uit die genommerde lys (wat in  \nVRAAG 3.1 geskep is) te kies deur die nommer van die speletjie in te sleutel. \nDie program moet nie voortgaan voordat 'n geldige nommer uit die lys  \ningesleutel is nie. \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            41.82020568847656,
+            157.32455444335938,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "   DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            422.3900451660156,
+            41.82020568847656,
+            524.62939453125,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-komponent en ",
+          "bbox": [
+            195.00003051757812,
+            149.4479522705078,
+            283.0560607910156,
+            165.41995239257812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "keuselysopsies: Opsie A en 'n Verlaat- ",
+          "bbox": [
+            71.87997436523438,
+            177.16798400878906,
+            283.05596923828125,
+            193.13998413085938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-tekslêer ",
+          "bbox": [
+            470.27996826171875,
+            163.36793518066406,
+            519.5759887695312,
+            179.33993530273438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Verlaat-opsie. ",
+          "bbox": [
+            308.3999938964844,
+            204.76795959472656,
+            385.7760009765625,
+            220.73995971679688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-komponent met die ",
+          "bbox": [
+            167.04000854492188,
+            233.0879669189453,
+            283.0560607910156,
+            249.05996704101562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            275.7600402832031,
+            260.6879577636719,
+            279.75604248046875,
+            276.6599426269531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-komponent ",
+          "bbox": [
+            216.48004150390625,
+            274.4879455566406,
+            283.05609130859375,
+            290.4599304199219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-skikking ",
+          "bbox": [
+            233.16000366210938,
+            330.5279846191406,
+            283.0560302734375,
+            346.4999694824219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-skikking ",
+          "bbox": [
+            469.67999267578125,
+            330.5279846191406,
+            519.5759887695312,
+            346.4999694824219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Verlaat-keuselysopsie te voltooi: ",
+          "bbox": [
+            71.87999725341797,
+            400.36798095703125,
+            247.29598999023438,
+            416.3399658203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Verlaat-keuselysopsie te voltooi: ",
+          "bbox": [
+            308.3999938964844,
+            400.36798095703125,
+            483.81597900390625,
+            416.3399658203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-skikking. ",
+          "bbox": [
+            143.8800048828125,
+            509.8080139160156,
+            197.13601684570312,
+            525.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-skikking verander (byvoorbeeld, as 'n ander speletjie bygevoeg ",
+          "bbox": [
+            159.719970703125,
+            588.7679443359375,
+            519.5761108398438,
+            604.739990234375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-skikking is ",
+          "bbox": [
+            451.9200439453125,
+            642.5279541015625,
+            519.5760498046875,
+            658.5
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Inligtingstegnologie/V1 \n15 \n   DBE/Feb.–Mrt. 2014 \n \nNSS \nKopiereg voorbehou \n \n \n \nGebruik die data in die arrData-skikking om die volgende inligting vir die \nspeletjie wat gekies is, te bereken: \n \n• Die totale getal kere wat die speletjie deur respondente as hulle \ngunstelingspeletjie genoem is \n• Die persentasie gebruik van elke toestel (PS3, Xbox en PR ('PC')) om die  \nspeletjie te speel, afgerond tot EEN desimale plek \n \n \n \n \nVertoon die naam van die speletjie wat gekies is en die inligting wat bereken \nis in die volgende formaat: \n \n \n \n \n<naam van speletjie wat gekies is> is <getal keer genoem> keer genoem. \n \nPersentasie gebruik van toestelle: \n<toestel 1><tab><toestel 2><tab><toestel 3> \n<persentasie gebruik van toestel 1><tab><persentasie gebruik van toestel 2> \n<tab><persentasie gebruik van toestel 3> \n \n \n \n \nVoorbeeld 1:  'n Voorbeeld van die afvoer indien die speletjie Civilisation uit \ndie lys gekies is: \n \n \n \n \nCivilisation is 7 keer genoem. \n \nPersentasie gebruik van toestelle: \nPS3 \nXbox \nPR \n57.1% \n28.6% \n14.3% \n \n \n \n \nVoorbeeld 2:  'n Voorbeeld van die afvoer indien die speletjie Chess uit die \nlys gekies is: \n \n \n \n \nChess is 3 keer genoem. \n \nPersentasie gebruik van toestelle: \nPS3 \nXbox \nPR \n33.3% \n0.0% \n66.7% \n \n(18) \n \n• \nMaak seker dat jou eksamennommer as 'n kommentaar in die eerste reёl van \nenige program lêer wat jou kode bevat, ingesleutel is. \n• \nStoor jou program. \n• \n'n Drukstuk van die kode sal vereis word. \n \n[36] \n \nTOTAAL:  120 \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            41.82020568847656,
+            157.32455444335938,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "   DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            422.3900451660156,
+            41.82020568847656,
+            524.6393432617188,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-skikking om die volgende inligting vir die ",
+          "bbox": [
+            281.760009765625,
+            92.08797454833984,
+            519.5759887695312,
+            108.05997467041016
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Inligtingstegnologie/V1 \n \n   DBE/Feb.–Mrt. 2014 \n \nNSS \nKopiereg voorbehou \n \n \nBYLAE A:  DATABASISSTRUKTUUR EN VOORBEELDDATA \n(Bladsy 1 van 2) \n \nHierdie bylae vertoon die datastruktuur en voorbeelddata vir die tabelle wat in die \nVraag1DB-databasis in VRAAG 1 gebruik word. \n \nTabel: tblRespondente \n \nHierdie tabel bevat data oor 'n opname wat oor die gebruik van tegnologie in Suid-Afrika \ngedoen is. \n \nTabelstruktuur:  \n \n \nField Name \nType \nSize \nDescription \nVraelysID \nNumber \nLong Integer \n'n Unieke kode wat aan elke voltooide vraelys \ntoegeken word \nDatumIngegee \nDate/Time \nDate \nDatum waarop die student die vraelys ingelewer het \n(JJJJ/MM/DD) \nStad \nText \n20 \nStad waar die respondent woon \nGetalMobieleToestelle \nNumber \nByte \nDie getal mobiele toestelle wat die respondent besit \nInternetKontrak \nYes/No \n \nOf die respondent 'n Internetkontrak het, of nie \nKonneksieTipe \nText \n10 \nDie tipe Internetkonneksie wat die respondent \ngebruik \nStudentID \nNumber \nLong Integer \nDie ID-kode van die student wat die vraelys \ningelewer het \n \nVoorbeelddata: \n \nVraelysID \nDatumIngegee \nStad \nGetalMobieleToestelle \nInternetKontrak \nKonneksieTipe \nStudentID \n1 \n2013/08/11 \nJohannesburg \n1 \n \n3G \n7 \n2 \n2013/08/01 \nDurban \n0 \n \n \n4 \n3 \n2013/08/09 \nOos-Londen \n1 \n \nSkakellyn \n4 \n4 \n2013/08/09 \nDurban \n3 \n \n3G \n5 \n5 \n2013/08/10 \nBloemfontein \n1 \n \nADSL \n9 \n6 \n2013/08/10 \nJohannesburg \n1 \n \nSkakellyn \n6 \n7 \n2013/08/02 \nOos-Londen \n1 \n \n3G \n6 \n8 \n2013/08/07 \nKaapstad \n4 \n \nWiMAX \n8 \n9 \n2013/08/04 \nPort Elizabeth \n2 \n \nADSL \n9 \n10 \n2013/08/03 \nJohannesburg \n3 \n \nADSL \n2 \n11 \n2013/08/05 \nBloemfontein \n1 \n \nWiMAX \n8 \n12 \n2013/08/09 \nGeorge \n2 \n \nWiMAX \n5 \n: \n \n \n \n \n \n \n \nLET WEL: \nSommige van die data wat in die tblRespondente-tabel ingesleutel is, is \nfoutief. Deel van jou opdrag sal wees om hierdie foute te korrigeer. \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            41.82020568847656,
+            157.32455444335938,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "   DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            422.3900451660156,
+            41.82020568847656,
+            524.6393432617188,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-databasis in ",
+          "bbox": [
+            111.35997009277344,
+            133.48793029785156,
+            182.61598205566406,
+            149.45993041992188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Hierdie tabel bevat data oor 'n opname wat oor die gebruik van tegnologie in Suid-Afrika ",
+          "bbox": [
+            53.880001068115234,
+            188.6879425048828,
+            534.93603515625,
+            204.65994262695312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Date/Time ",
+          "bbox": [
+            170.27999877929688,
+            294.90020751953125,
+            219.12887573242188,
+            308.156982421875
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "(JJJJ/MM/DD) ",
+          "bbox": [
+            295.0799865722656,
+            306.42022705078125,
+            361.2088928222656,
+            319.677001953125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Yes/No ",
+          "bbox": [
+            170.27999877929688,
+            342.42022705078125,
+            205.80886840820312,
+            355.6769714355469
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Die ID-kode van die student wat die vraelys ",
+          "bbox": [
+            295.0799865722656,
+            377.94024658203125,
+            528.2488403320312,
+            391.1969909667969
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "2013/08/11 ",
+          "bbox": [
+            110.5199966430664,
+            456.30596923828125,
+            158.02200317382812,
+            468.28497314453125
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/01 ",
+          "bbox": [
+            110.5199966430664,
+            467.10595703125,
+            158.02200317382812,
+            479.0849609375
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/09 ",
+          "bbox": [
+            110.5199966430664,
+            477.906005859375,
+            158.02200317382812,
+            489.8849792480469
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "Oos-Londen ",
+          "bbox": [
+            166.32000732421875,
+            477.906005859375,
+            218.3820037841797,
+            489.8849792480469
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/09 ",
+          "bbox": [
+            110.5199966430664,
+            488.82598876953125,
+            158.02200317382812,
+            500.8049621582031
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/10 ",
+          "bbox": [
+            110.5199966430664,
+            499.6259765625,
+            158.02200317382812,
+            511.60498046875
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/10 ",
+          "bbox": [
+            110.5199966430664,
+            510.54595947265625,
+            158.02200317382812,
+            522.5249633789062
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/02 ",
+          "bbox": [
+            110.5199966430664,
+            521.345947265625,
+            158.02200317382812,
+            533.324951171875
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "Oos-Londen ",
+          "bbox": [
+            166.32000732421875,
+            521.345947265625,
+            218.3820037841797,
+            533.324951171875
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/07 ",
+          "bbox": [
+            110.5199966430664,
+            532.2659301757812,
+            158.02200317382812,
+            544.2449340820312
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/04 ",
+          "bbox": [
+            110.5199966430664,
+            543.0659790039062,
+            158.02200317382812,
+            555.0449829101562
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/03 ",
+          "bbox": [
+            110.5199966430664,
+            553.865966796875,
+            158.02200317382812,
+            565.844970703125
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/05 ",
+          "bbox": [
+            110.5199966430664,
+            564.7859497070312,
+            158.02200317382812,
+            576.7649536132812
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/09 ",
+          "bbox": [
+            110.5199966430664,
+            575.5859985351562,
+            158.02200317382812,
+            587.5650024414062
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "-tabel ingesleutel is, is ",
+          "bbox": [
+            407.8800048828125,
+            609.7679443359375,
+            534.8160400390625,
+            625.739990234375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Inligtingstegnologie/V1 \n \n   DBE/Feb.–Mrt. 2014 \n \nNSS \nKopiereg voorbehou \n \n \nBYLAE A (vervolg) \n(Bladsy 2 van 2) \n \nTabel: tblStudente \n \nHierdie tabel bevat data oor die studente wat die opname gedoen het. \n \nTabelstruktuur:  \n \n \nField Name \nType \nSize \nDescription \nStudentID \nNumber \nLong Integer \n'n Nommer om elke student uniek te identifiseer \nNaam \nText \n20 \nDie student se noemnaam \nVan \nText \n30 \nDie student se van \nJaarVanStudie \nNumber \nByte \nDie student se huidige studiejaar \n \nVoorbeelddata:  \n \nStudentID \nNaam \nVan \nJaarVanStudie \n1 Sipho \nModikaze \n3 \n2 Mark \nSmith \n2 \n3 Gert \nSmit \n1 \n4 Thandi \nMpofu \n2 \n5 John \nDecan \n1 \n6 Dylan \nMullan \n3 \n7 Michelle \nBotha \n4 \n8 Kabelo \nMkosi \n1 \n9 Sean \nMcCullan \n2 \n10 Princess \nKweto \n3 \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            41.82020568847656,
+            157.32455444335938,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "   DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            429.2325439453125,
+            41.82020568847656,
+            531.4818725585938,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "Inligtingstegnologie/V1 \n \n   DBE/Feb.–Mrt. 2014 \n \nNSS \nKopiereg voorbehou \n \n \nBYLAE B:  DELPHI – FOUTOPSPORING VIR DATABASISPROBLEME \n  \n \nB.1 \nIndien jy nie die gegewe databasis kan gebruik nie: \n \n  \n \n• \nSkep jou eie databasis met die naam Vraag1DB wat twee tabelle met die \nname tblRespondente en tblStudente insluit, in dieselfde lêergids as \njou program vir VRAAG 1. \n• \nTrek \n('Import') \ndie \ntwee \ntekslêers \n(tblRespondente.txt \nen \ntblStudente.txt) in om as data vir die twee vereiste tabelle \n(tblRespondente en tblStudente) te gebruik. \n• \nDie eerste reël in die tekslêers bevat die veldname wat gebruik moet \nword. \n  \n \n \n  \nB.2 \nIndien jou program nie met die databasis kan koppel nie, maak seker dat die \ndatabasislêer Vraag1DB in dieselfde lêergids as jou program vir  \nVRAAG 1 is. As dit nie die geval is nie, kopieer die databasislêer na dieselfde \nlêergids as jou program. \n  \n \n \n  \nB.3 \nIndien jou program met die databasis kan koppel, maar geen data word \nvertoon nie: \n \n  \n \n• \nKlik op die 'ADOQuery'-komponent met die naam qryVR1. \n• \nKlik op die ellipsknoppie (drie kolletjies) regs van die 'ConnectionString'-\neienskap in die 'Object Inspector'. \n• \nKlik op die 'Build'-knoppie, wat jou na die 'Data Link Properties'-\ndialoogvenster lei. \n• \nKlik op die 'Provider tab' om die 'Provider tab sheet' oop te maak en kies \n'Microsoft Jet 4.0 OLE DB Provider'. Klik op die 'Next'-knoppie. \n• \nDie 'Connection tab sheet' sal vertoon word. Die eerste opsie op die \n'Connection tab sheet' bevat 'n ellipsknoppie (drie kolletjies) wat jou \ntoelaat om deur te blaai en die Vraag1DB-lêer te soek. Jy sal hierdie lêer \nin die Vraag1-lêergids ('folder') kry. Sodra jy dit gekry het, kies die \nVraag1DB-lêer en klik dan op die 'Open'-knoppie.  \n• \nVerwyder die gebruikersnaam ('username') 'Admin'. \n• \nKlik op die 'Test Connection'-knoppie. \n• \nKlik 'OK' op elk van die oop dialoogvensters. \n  \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            41.82020568847656,
+            157.32455444335938,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "   DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            429.2325439453125,
+            41.82020568847656,
+            531.4818725585938,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Klik op die 'ADOQuery'-komponent met die naam ",
+          "bbox": [
+            124.68000030517578,
+            385.12799072265625,
+            389.4960632324219,
+            401.0999755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Klik op die ellipsknoppie (drie kolletjies) regs van die 'ConnectionString'-",
+          "bbox": [
+            124.68000030517578,
+            399.7679748535156,
+            516.2760009765625,
+            415.7399597167969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Klik op die 'Build'-knoppie, wat jou na die 'Data Link Properties'-",
+          "bbox": [
+            124.6800537109375,
+            428.0879821777344,
+            516.1560668945312,
+            444.0599670410156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "'Microsoft Jet 4.0 OLE DB Provider'. Klik op die 'Next'-knoppie. ",
+          "bbox": [
+            124.68011474609375,
+            470.3279724121094,
+            460.0561218261719,
+            486.2999572753906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêer te soek. Jy sal hierdie lêer ",
+          "bbox": [
+            348.7200012207031,
+            512.447998046875,
+            519.576171875,
+            528.4200439453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêergids ('folder') kry. Sodra jy dit gekry het, kies die ",
+          "bbox": [
+            204.3600311279297,
+            526.2479248046875,
+            519.5763549804688,
+            542.219970703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêer en klik dan op die 'Open'-knoppie.  ",
+          "bbox": [
+            182.16000366210938,
+            540.0479736328125,
+            396.09600830078125,
+            556.02001953125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Klik op die 'Test Connection'-knoppie",
+          "bbox": [
+            124.67994689941406,
+            569.2079467773438,
+            321.5519714355469,
+            585.1799926757812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "text": "Inligtingstegnologie/V1 \n \n   DBE/Feb.–Mrt. 2014 \n \nNSS \nKopiereg voorbehou \n \n \nBYLAE C:  JAVA – FOUTOPSPORING VIR DATABASISPROBLEME \n  \n \nC.1 \nIndien jy nie die gegewe databasis kan gebruik nie: \n \n  \n \n• \nSkep jou eie databasis met die naam Vraag1DB wat twee tabelle met die \nname tblRespondente en tblStudente insluit, in dieselfde lêergids as \njou program vir VRAAG 1.  \n• \nTrek \n('Import') \ndie \ntwee \ntekslêers \n(tblRespondente.txt \nen \ntblStudente.txt) in om as data vir die twee vereiste tabelle \n(tblRespondente en tblStudente) te gebruik. \n• \nDie eerste reël in die tekslêers bevat die veldname wat gebruik moet \nword. \n  \n \n \n  \nC.2 \nIndien jou program nie met die databasis kan koppel nie, maak seker dat die \ndatabasislêer Vraag1DB in dieselfde lêergids as jou program vir  \nVRAAG 1 is. As dit nie die geval is nie, kopieer die databasislêer na dieselfde \nlêergids as jou program. \n  \n \n \n  \nC.3 \nIndien jy nie met die gegewe programlêers met die databasis kan koppel nie, \ngebruik die volgende bronkode om databasiskonnektiwiteit te verseker: \n  \n \ntry \n  { \n     Class.forName (\"sun.jdbc.odbc.JdbcOdbcDriver\"); \n     String filename = \"Vraag1DB.mdb\"; \n     String database = \"jdbc:odbc:Driver={Microsoft Access Driver (*.mdb)};DBQ=\"; \n            database += filename.trim () + \";DriverID=22;READONLY=true}\";  \n     Connection conn = DriverManager.getConnection (database, \"\", \"\"); \n  } \n  catch (Exception e) \n  { \n     System.out.println (\"Nie in staat om met die databasis te koppel nie\"); \n  } \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            53.880001068115234,
+            41.82020568847656,
+            157.32455444335938,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "   DBE/Feb.–Mrt. 2014 ",
+          "bbox": [
+            429.2325439453125,
+            41.82020568847656,
+            531.4818725585938,
+            55.07696533203125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "     String filename = \"Vraag1DB.mdb\"; ",
+          "bbox": [
+            53.8800048828125,
+            416.9676818847656,
+            287.7010498046875,
+            436.200439453125
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "     String database = \"jdbc:odbc:Driver={Microsoft Access Driver (*.mdb)};DBQ=\"; ",
+          "bbox": [
+            53.8800048828125,
+            428.2523498535156,
+            545.5252075195312,
+            447.485107421875
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "            database += filename.trim () + \";DriverID=22;READONLY=true}\";  ",
+          "bbox": [
+            53.8800048828125,
+            439.5370178222656,
+            503.8529052734375,
+            458.769775390625
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "     Connection conn = DriverManager.getConnection (database, \"\", \"\"); ",
+          "bbox": [
+            53.8800048828125,
+            450.94122314453125,
+            479.5701904296875,
+            470.1739807128906
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 9.960000038146973
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

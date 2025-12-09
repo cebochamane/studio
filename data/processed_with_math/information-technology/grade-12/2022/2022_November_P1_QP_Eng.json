@@ -1,0 +1,1275 @@
+{
+  "file": "information-technology\\grade-12\\2022\\2022_November_P1_QP_Eng.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Copyright reserved  \nPlease turn over \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nMARKS:  150 \n \nTIME:  3 hours \n \n   \n \n \n \n \n \n \nThis question paper consists of 22 pages. \n \n \n \n \n \nINFORMATION TECHNOLOGY P1 \n \nNOVEMBER 2014 \nNATIONAL \nSENIOR CERTIFICATE \nGRADE 12 \n",
+      "math_regions": []
+    },
+    {
+      "page": 3,
+      "text": "Information Technology/P1 \n2 \nDBE/November 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \nINSTRUCTIONS AND INFORMATION \n \n \n \n1. \nThis paper is divided into THREE sections. Candidates must answer ALL THREE \nsections. \n \n \n2. \nThe duration of this examination is three hours. Because of the nature of this \nexamination it is important to note that you will not be permitted to leave the \nexamination room before the end of the examination session. \n \n \n3. \nThis paper is set in programming terms that are not specific to any particular \nprogramming language (Delphi/Java (using the Netbeans IDE)). \n \n \n4. \nMake sure that you answer the questions according to the specifications that are given \nin each question. Marks will be awarded according to the set requirements only. \n \n \n5. \nAnswer only what is asked in each question. For example, if the question does not ask \nfor data validation, then no marks will be awarded for data validation. \n \n \n6. \nYour programs must be coded in such a way that they will work with any data and not \njust the sample data supplied or any data extracts that appear in the question paper. \n \n \n7. \nRoutines such as search, sort and selection must be developed from first principles.  \nYou may not use the built-in features of a programming language for any of these \nroutines. \n \n \n8. \nAll data structures must be defined by you, the programmer. You may not use \ncomponents provided within the interface to store and later retrieve data. \n \n \n9. \nYou must save your work regularly on the disk you have been given, or the disk space \nallocated to you for this examination session. \n \n \n10. \nMake sure that your examination number appears as a comment in every program that \nyou code as well as on every event indicated. \n \n \n11. \nIf required, print the programming code of all the programs/classes that you completed. \nYou will be given half an hour printing time after the examination session. \n \n \n12. \nAt the end of this examination session you must hand in a disk/CD/DVD/flash disc with \nall your work saved on it OR you must make sure that all your work has been saved on \nthe disk space allocated to you for this examination session. Ensure that all files can be \nread. \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            176.28887939453125,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            427.32073974609375,
+            34.50019836425781,
+            524.5303344726562,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "programming language (Delphi/Java (using the Netbeans IDE)). ",
+          "bbox": [
+            87.72000122070312,
+            222.88795471191406,
+            429.9360046386719,
+            238.85995483398438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "You may not use the built-in features of a programming language for any of these ",
+          "bbox": [
+            87.72000122070312,
+            388.4880065917969,
+            555.9359741210938,
+            404.4599914550781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "If required, print the programming code of all the programs/classes that you completed. ",
+          "bbox": [
+            87.72000122070312,
+            553.9679565429688,
+            555.9359741210938,
+            569.9400024414062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "At the end of this examination session you must hand in a disk/CD/DVD/flash disc with ",
+          "bbox": [
+            87.72000122070312,
+            595.3679809570312,
+            555.9360961914062,
+            611.3400268554688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Information Technology/P1 \n3 \nDBE/November 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n13. \nThe files you need to complete this question paper have been given to you on a \ndisk/CD/DVD/flash disk or the disk space allocated to you in the form of a \npassword-protected executable file: \n \n• Delphi learners must use the file DelphiDataENG.exe \n• Java learners must use the file JavaDataENG.exe  \n \nDo the following: \n \n• Double click on the file \n• Click on the extract button  \n• Enter the following password:   Transport@(!$ \n \nList of files provided in the folder DelphiDataENG/JavaDataENG (once \nextracted): \n \n \nDelphi files \nJava (Netbeans) files \n  \n \n \n \n  \n \nQuestion1: \nQuestion1: \n  \n \nQuestion1_P.dpr \nQuestion1_P.res \nQuestion1_U.dfm \nQuestion1_U.pas \nQuestion1.form \nQuestion1.java \n \n  \n \n \n \n  \n \nQuestion2: \nQuestion2: \n  \n \nDelivery_U.pas \nDeliveryInfo.txt  \nQuestion2_P.dpr \nQuestion2_P.res \nQuestion2_U.dfm \nQuestion2_U.pas \nDelivery.java \nDeliveryInfo.txt \nQuestion2.form \nQuestion2.java \n \n  \n \n \n \n  \n \nQuestion3: \nQuestion3: \n  \n \nQuestion3_P.dpr  \nQuestion3_P.res \nQuestion3_U.dfm \nQuestion3_U.pas \nQuestion3.form  \nQuestion3.java \n  \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            176.28887939453125,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            427.32073974609375,
+            34.50019836425781,
+            524.5303344726562,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "disk/CD/DVD/flash disk or the disk space allocated to you in the form of a ",
+          "bbox": [
+            87.72000122070312,
+            98.6880111694336,
+            519.6961669921875,
+            114.6600112915039
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "password-protected executable file: ",
+          "bbox": [
+            87.72000122070312,
+            112.48799896240234,
+            279.9360046386719,
+            128.45999145507812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "List of files provided in the folder DelphiDataENG/JavaDataENG (once ",
+          "bbox": [
+            87.72000122070312,
+            268.10400390625,
+            519.6959838867188,
+            284.8320007324219
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Information Technology/P1 \n4 \nDBE/November 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \nSCENARIO: \n \nSuperTrans Courier Services is a national transport company with branches \nthroughout South Africa. You are requested to assist with some of the software \napplications the company intends to implement shortly. \n  \n \nSECTION A \n  \n \nQUESTION 1: GENERAL PROGRAMMING SKILLS \n  \n \nINSTRUCTIONS: \n \n  \nDelphi programmers \nJava programmers \n• \nThe project Question1 is provided in \nthe DelphiDataENG folder.  \n• The project Question1 is provided in \nthe JavaDataENG folder.  \n \n \n• \nOpen the incomplete project file \nQuestion1_P.dpr in the Question1 \nfolder. \n• \nOpen the incomplete class called \nQuestion1.java contained in the \nfolders Source Packages (src), \nQuestion1Package. \n \n \n• \nAdd your examination number as a \ncomment in the first line of the main \nform unit (Question1_U) file. \n• \nAdd your examination number as a \ncomment in the first line of the class \n(Question1). \n \n \n \nDo the following: \n \n  \n• \nCompile and execute the program. The interface displays five different sections \nlabelled Question 1.1 to Question 1.5. The program currently has no functionality. \nAn example of the interface is given below: \n \n  \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            176.28887939453125,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            427.32073974609375,
+            34.50019836425781,
+            524.5303344726562,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Information Technology/P1 \n5 \nDBE/November 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n• \nComplete the code for each section of QUESTION 1 as described in  \nQUESTIONS 1.1 to QUESTION 1.5 below. \n  \n \n1.1 \nButton – [Confirm Delivery] \n  \n \n \n \n \n \nObtain the following data from the relevant components: \n \n• \nPlace of departure from the Place of Departure combo box \n• \nDestination from the Destination combo box  \n• \nNumber of kilometres from the Kilometres text box \n \nCreate a line of text as output that indicates the place of departure, the \ndestination and the number of kilometres as shown in the example below. \nPlace the constructed line of text in the label component provided. \n \n \n \n \n \n \n \nExample of possible input: \n  \n \n \n \n \n \n  \n \n \nRequired output: \n \n  \n \n \n \n(5) \n \n1.2 \nButton – [Delivery cost] \n  \n \n \n \n \n \nThe following components are provided:  \n \n• A list box that indicates the weight categories of deliveries in terms of \ncodes (A1–A4) in the following format: \n \n<code><space><(range in kg)> \n \n \n \n \n  \n \n \n \n \n \n  \n \nThe following tariffs per weight category apply: \n  \n \n \n  \n \nCategory \nTariff per kilometre \nA1 \nA2 \nA3 \nA4 \nR0,60 \nR1,00 \nR1,25 \nR1,65 \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            176.28887939453125,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            427.32073974609375,
+            34.50019836425781,
+            524.5303344726562,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Information Technology/P1 \n6 \nDBE/November 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \n• A check box that indicates whether speed post must be used. A standard \namount of R100,00 is charged for speed post. \n \n \n \n \n  \n \nWhen the user clicks on the Delivery cost button the number of kilometres \nentered in QUESTION 1.1, the selected weight category and whether speed \npost is required or not must be used to calculate the delivery cost. \n \n \n \n \n  \n \nExample of the output if the number of kilometres is 635, the weight of the \nitem to be delivered is in the A2 category and speed post is required: \n \n \n \n \n  \n \n \n \n(10) \n \n \n  \n1.3 \nButton – [Delivery box number] \n  \n \n \n  \n \nItems to be delivered need to be placed in specific delivery boxes. The correct \ndelivery box for each individual item must be determined using the criteria \nbelow: \n \n• There are five delivery boxes numbered from 1 to 5. \n• All speed post items will be placed in delivery box 4.  \n• All the other delivery items will be randomly placed in the remaining \ndelivery boxes (1, 2, 3 or 5). \n \nDisplay the number of the delivery box into which the item must be placed.  \n \n \n \n \nExample of output if speed post was requested in QUESTION 1.2 (on the \nnext page): \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            176.28887939453125,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            427.32073974609375,
+            34.50019836425781,
+            524.5303344726562,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Information Technology/P1 \n7 \nDBE/November 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \n \n \nExample of output when speed delivery is NOT required in QUESTION 1.2: \n \n \n \n \n \nNOTE: Due to the nature of the random function the value for the delivery \nbox displayed in the screenshot above may differ from the value \ndisplayed by your program. \n \n(9) \n \n1.4 \n Button – [Validate bar code] \n  \n \n \n  \n \nA Universal Product Code (UPC) bar code is printed on items to be delivered. \nThe picture on the next page shows an example of a UPC bar code:  \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            176.28887939453125,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            427.32073974609375,
+            34.50019836425781,
+            524.5303344726562,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Information Technology/P1 \n8 \nDBE/November 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \n \n \n \n \nThe bar code number consists of twelve digits. For example, the bar code \nnumber shown in the picture above is 639382000393. The last digit of a UPC \nis called a check digit. The check digit is used by a scanner to determine \nwhether a bar code is valid or not. \n \nUse the algorithm below to write code for the Validate bar code button. The \ncode needs to verify the check digit and display a message to indicate \nwhether the bar code is valid or not. \n \n \n \n \nAlgorithm: \n \n \n \n \n1. \nbarCode  text box value \n \n \n \n2. \nsumOddPositions  0 \n \n \n \n3. \nsumEvenPositions  0 \n \n \n \n4. \nloop from first digit to second last digit of barCode \n \n \n \n5. \n  if the logical position of the digit in the bar code is even \n \nsumEvenPositions sumEvenPositions + digit at position \n  else \n \nsumOddPositions sumOddPositions + digit at position \n \n \n \n6. \nsum  sumOddPositions * 3 + sumEvenPositions \n \n \n \n7. \ncheckDigit  10 – (sum modulus 10) \n \n \n \n8. \nif checkDigit = last digit of barCode \ndisplay the check digit and a suitable message indicating that \nthe bar code is valid \nelse \ndisplay a suitable message indicating that the bar code is invalid \n \n \n \n \nExample:  \n \n \n \n \nIf the bar code is 639382000393 then: \n \nsumOddPositions  = 6+9+8+0+0+9 = 32 \nsumEvenPositions = 3+3+2+0+3 = 11 \n \n \n \n \n \n \n \nExample of a possible output for a valid bar code: \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            176.28887939453125,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            427.32073974609375,
+            34.50019836425781,
+            524.5303344726562,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " sumEvenPositions + digit at position ",
+          "bbox": [
+            283.32000732421875,
+            425.927978515625,
+            482.3759765625,
+            441.89996337890625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " sumOddPositions + digit at position ",
+          "bbox": [
+            278.6400146484375,
+            453.5279846191406,
+            473.0159912109375,
+            469.4999694824219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " sumOddPositions * 3 + sumEvenPositions ",
+          "bbox": [
+            175.1999969482422,
+            467.3280029296875,
+            406.2959899902344,
+            483.29998779296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "if checkDigit = last digit of barCode ",
+          "bbox": [
+            137.39999389648438,
+            494.927978515625,
+            325.89599609375,
+            510.89996337890625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "sumOddPositions  = 6+9+8+0+0+9 = 32 ",
+          "bbox": [
+            137.39999389648438,
+            627.5279541015625,
+            353.85595703125,
+            643.5
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "sumEvenPositions = 3+3+2+0+3 = 11 ",
+          "bbox": [
+            137.39999389648438,
+            641.3279418945312,
+            341.4960021972656,
+            657.2999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Information Technology/P1 \n9 \nDBE/November 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \nExample of a possible output for an invalid bar code: \n \n \n \n \n \n \n \n \n(14) \n \n \n1.5 \nButton – [View and save deliveries] \n \n \n \n \nAll deliveries for December 2014 are stored in the given array called \narrDecDeliveries. The format of each entry in the array is as follows: \n \n<date><space><place of departure><space>to<space><destination> \n \nExample: \n \n2014-12-01 Durban to Cape Town \n \n \n \n \nThe user has to select a city from the provided combo box. All the deliveries \nthat were made during December 2014 to or from the selected city must be \ndisplayed in the provided output area and also written to a text file. \n \nWrite code to do the following: \n \n \n \n \n  \n \n• Create a text file where the name of the file is made up of the text \n'December2014' combined with the name of the city that was selected. \n \n \n \n \n  \n \nExample: \n \nIf \nDurban \nwas \nselected, \nthe \nname \nof \nthe \ntext \nfile \nmust \nbe December2014Durban.txt. \n \n \n \n \n  \n \n• Use the data stored in the arrDecDeliveries array and display the \ndeliveries to and from the selected city in the output area provided. Use the \nname of the city as a heading. \n \n \n \n \n• Store the deliveries to and from the selected city in the text file that was \ncreated – one delivery per line. \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            176.28887939453125,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            427.32073974609375,
+            34.50019836425781,
+            524.5303344726562,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "2014-12-01 Durban to Cape Town ",
+          "bbox": [
+            102.0,
+            352.7279968261719,
+            287.3760070800781,
+            368.6999816894531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "displayed in the provided output area and also written to a text file. ",
+          "bbox": [
+            102.0,
+            407.927978515625,
+            457.5360107421875,
+            423.89996337890625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "deliveries to and from the selected city in the output area provided. Use the ",
+          "bbox": [
+            117.83999633789062,
+            588.887939453125,
+            519.8160400390625,
+            604.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Information Technology/P1 \n10 \nDBE/November 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \nExample of the contents of the output area if the city of Durban is selected: \n  \n \n \n \n  \n \n \n \n \n \n \nExample of the contents of the December2014Durban.txt text file: \n \n \n \n \n \n  \n \n \n(12) \n \n \n• Enter your examination number as a comment in the first line of the program file. \n• Save your program. \n• A printout of the code may be required. \n \n \n \nTOTAL SECTION A:  50 \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            176.28887939453125,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            427.32073974609375,
+            34.50019836425781,
+            524.5303344726562,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Example of the contents of the output area if the city of Durban is selected: ",
+          "bbox": [
+            117.83999633789062,
+            84.8879623413086,
+            517.416015625,
+            100.8599624633789
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Information Technology/P1 \n11 \nDBE/November 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \nSECTION B \n  \n \nQUESTION 2: OBJECT-ORIENTATED PROGRAMMING \n  \n \nSuperTrans Courier Services owns five trucks. The trucks are classified as light, \nmedium or heavy-duty trucks. The trucks are used on four different routes (RN1 to \nRN4) to deliver cargo.  \n  \n \nINSTRUCTIONS: \n \n  \nDelphi programmers \nJava programmers \nThe project Question2 is provided in the \nDelphiDataENG folder which contains: \n \no \nA main form unit called \nQuestion2_U.pas \no \nAn incomplete unit file called \nDelivery_U.pas \no \nA text file (DeliveryInfo.txt) that \ncontains information on deliveries \n \nThe project Question2 is provided to \nyou in the JavaDataENG folder which \ncontains: \n \no A GUI class file called \nQuestion2.java \no An incomplete object class file called \nDelivery.java \no A text file (DeliveryInfo.txt) that \ncontains information on deliveries \n \n• \nOpen the incomplete project file called \nQuestion2_P.dpr in the Question2 \nfolder. \n• \nOpen the incomplete classes called \nQuestion2.java and Delivery.java \nin the folders Source Packages \n(src), Question2Package. \n \n• \nView (Ctrl + F12) the unit file \nDelivery_U.pas and add your \nexamination number as a comment in \nthe first line of both files \nQuestion2_U.pas and Delivery_U.pas. \n• \nAdd your examination number as a \ncomment in the first line of both \nclasses Question2.java and \nDelivery.java. \n \n \nDo the following: \n  \n \n  \n• \nCompile and execute the program. The program currently has no functionality. An \nexample of the interface is shown on the next page: \n  \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            176.28887939453125,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            427.32073974609375,
+            34.50019836425781,
+            524.5303344726562,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION 2: OBJECT-ORIENTATED PROGRAMMING",
+          "bbox": [
+            54.0,
+            112.343994140625,
+            361.8961486816406,
+            129.07199096679688
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "medium or heavy-duty trucks. The trucks are used on four different routes (RN1 to ",
+          "bbox": [
+            54.0,
+            155.3279571533203,
+            519.6961669921875,
+            171.29995727539062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "View (Ctrl + F12) the unit file ",
+          "bbox": [
+            75.36000061035156,
+            466.9679870605469,
+            230.4960174560547,
+            482.9399719238281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Information Technology/P1 \n12 \nDBE/November 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \n \n• \nComplete the code for this program as specified in QUESTION 2.1 and \nQUESTION 2.2 below. \n  \n \n2.1 \nThe given incomplete object class (TDelivery/Delivery) contains the following \ncode: \n \n• \nThe declaration of five attributes which describes a delivery object \n• \nThe declaration of a two-dimensional array to be used to determine toll \n \nfees \n• \nA toString method \n  \n \n \nThe attributes of a delivery object are the following: \n \n  \nNames of attributes \n \nDelphi \nJava \nDescription \nfDeliveryNum deliveryNum Number assigned to a specific delivery, for \nexample 1, 2, et cetera \nfTruckNum \ntruckNum \nTruck number, for example Tr1, Tr2, Tr3, \nTr4 or Tr5 \nfFuelUsed \nfuelUsed \nFuel used during the delivery  \nfOdoStart \nodoStart \nOdometer reading at the start of the delivery  \nfOdoEnd \nodoEnd \nOdometer reading on completion of the \ndelivery  \n \n  \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            176.28887939453125,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            427.32073974609375,
+            34.50019836425781,
+            524.5303344726562,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "TDelivery/Delivery",
+          "bbox": [
+            289.44000244140625,
+            365.6639709472656,
+            393.5518798828125,
+            382.3919677734375
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "The declaration of a two-dimensional array to be used to determine toll ",
+          "bbox": [
+            130.32000732421875,
+            422.6880187988281,
+            519.8162841796875,
+            438.6600036621094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Information Technology/P1 \n13 \nDBE/November 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \nComplete the code in the given delivery class (TDelivery/Delivery) as \ndescribed in QUESTION 2.1.1 to QUESTION 2.1.4 below: \n  \n \n \n2.1.1 \nWrite code for a constructor method to receive the delivery  \nnumber, truck number, odometer reading at the start of the delivery \nand odometer reading on completion of the delivery as parameter \nvalues. Assign these values to the relevant attributes of the object \nclass.  \n \n(3) \n \n \n2.1.2 \nWrite a mutator method and an accessor method for the \nfFuelUsed/fuelUsed attribute. \n \n(4) \n \n \n \n  \n \n2.1.3 \nWrite a method called calculateDistance to calculate and return \nthe distance travelled based on the start and end odometer \nreadings for the delivery.  \n \n(3) \n \n \n2.1.4 \nDifferent toll fees must be paid on different toll routes. The routes \nused are RN1, RN2, RN3 and RN4. Toll fees on these routes are \ndependent on the type of truck used. The company's trucks are \nclassified as follows: \n \n• Light-duty trucks: Tr1, Tr2 \n• Medium-duty truck: Tr3 \n• Heavy-duty trucks:  Tr4, Tr5  \n \n \n \n \n \nA two-dimensional array called tollFees contains the toll fees for \nthe different routes for different types of trucks and is supplied as \npart of the given code. The contents of the array can be \nrepresented as follows: \n \n \n \n \n \n  \n \n \n \nLight-duty \ntruck \nMedium-duty \ntruck \nHeavy-duty \ntruck \nRN1 \nR105,50 \nR135,00 \nR210,00 \nRN2 \nR35,00 \nR54,00 \nR82,00 \nRN3 \nR85,00 \nR129,00 \nR205,00 \nRN4 \nR112,00 \nR170,00 \nR219,00 \n \n \n \n \n \n \n  \n \n \nRows:  \nRepresents the routes RN1 to RN4 \nColumns:  \nRepresents the types of trucks \n \n \n \n \n \nWrite a method called determineTollFees to determine and return \nthe toll fees to be paid for the delivery. The method must receive \nthe route (RN1, RN2, RN3 or RN4) as a parameter. Use the  \ntwo-dimensional array called tollFees to look up the toll fee for the \nroute and type of truck that was used for the delivery.  \n \nNOTE:  It is compulsory to use the given two-dimensional array in \nyour solution to look up the toll fee. \n \n(10) \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            176.28887939453125,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            427.32073974609375,
+            34.50019836425781,
+            524.5303344726562,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "TDelivery/Delivery",
+          "bbox": [
+            388.0799865722656,
+            84.74395751953125,
+            492.3118896484375,
+            101.47196197509766
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "fFuelUsed/fuelUsed",
+          "bbox": [
+            155.39999389648438,
+            222.74395751953125,
+            267.49200439453125,
+            239.47195434570312
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": " Light-duty trucks: Tr1, Tr2 ",
+          "bbox": [
+            162.0,
+            375.52801513671875,
+            315.21600341796875,
+            391.5
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Medium-duty truck: Tr3 ",
+          "bbox": [
+            162.00001525878906,
+            390.0480041503906,
+            301.176025390625,
+            406.0199890136719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Heavy-duty trucks:  Tr4, Tr5  ",
+          "bbox": [
+            162.0,
+            404.68798828125,
+            329.8559875488281,
+            420.65997314453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "A two-dimensional array called",
+          "bbox": [
+            155.39999389648438,
+            432.2879943847656,
+            325.0320129394531,
+            448.2599792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Light-duty ",
+          "bbox": [
+            214.8000030517578,
+            501.2879943847656,
+            270.8160095214844,
+            517.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Medium-duty ",
+          "bbox": [
+            295.79998779296875,
+            501.2879943847656,
+            368.49603271484375,
+            517.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Heavy-duty ",
+          "bbox": [
+            389.3999938964844,
+            501.2879943847656,
+            453.3360290527344,
+            517.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "two-dimensional array called ",
+          "bbox": [
+            157.44000244140625,
+            688.1279296875,
+            314.135986328125,
+            704.0999755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "  It is compulsory to use the given two-dimensional array in ",
+          "bbox": [
+            197.760009765625,
+            729.5279541015625,
+            519.6961059570312,
+            745.5
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Information Technology/P1 \n14 \nDBE/November 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n2.2 \nA text file named DeliveryInfo.txt contains an unknown number of lines of \ninformation on previously completed deliveries. Each line of information \ncontains data on a single delivery in the following format:   \n  \n \n \n \n \n \n<delivery number>#<truck number>#<odometer reading on completion \nof the delivery> \n  \n \n \nExample of some of the data in the text file named DeliveryInfo.txt: \n  \n \n \n1#Tr1#121110 \n2#Tr2#8010 \n3#Tr3#15021 \n4#Tr4#700 \n5#Tr1#121453 \n6#Tr3#15653 \n: \n \n \nThe data of the first delivery can be interpreted as follows: \n \n• Delivery 1 identifies the delivery. \n• Truck Tr1 was used to make the delivery.  \n• The reading on the odometer on completion of the delivery was 121110. \n \n \nDo the following to complete the code for each button in the main form unit \n(Delphi)/GUI class (Java) as described below: \n \n \n2.2.1 \nButton – [Get data from file] \n  \n \n \n \n• Select the specific truck to be used from the provided Truck \nnumber combo box. \n \n• Use the given text file DeliveryInfo.txt to determine the \nfollowing: \n \no \nNew delivery number \n  \nThe delivery number for the new delivery will follow on the \nnumber of the last delivery stored in the text file. If the \ninformation of 20 deliveries are stored in the text file, the \nnumber of the new delivery will be 21. \n \no \nStart odometer reading \n  \nThe odometer reading for the last delivery that was made \nby the selected truck must be used as the start odometer \nreading for the new delivery. \n \n \nExample: \n \n \nIf truck Tr4 is selected and the odometer reading that was \ncaptured in the text file on completion of the last delivery \nfor Tr4 is 1648, then the value of 1648 must be used as \nthe odometer reading at the start of the new delivery. \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            176.28887939453125,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            427.32073974609375,
+            34.50019836425781,
+            524.5303344726562,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "(Delphi)/GUI class (Java) as described below: ",
+          "bbox": [
+            104.4000015258789,
+            408.4079895019531,
+            351.21600341796875,
+            424.3799743652344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Information Technology/P1 \n15 \nDBE/November 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \n \n• Display the new delivery number and start odometer reading \nin the text boxes provided. \n  \n• Display a suitable message in a dialog box and terminate the \nprogram if the text file cannot be accessed. \n \n \n \n \n \nExample of the content of the relevant text boxes when truck Tr4 is \nselected: \n \n \n \n \n \n \n \n \n \n \n \nNOTE: If you are unable to read the required information from the \ngiven text file, type in the number and the start odometer \nreading for the delivery into the text boxes to continue \nwith the rest of the program. \n \n(14) \n \n \n2.2.2 \nButton – [New delivery] \n  \n \n \n \nTo instantiate a new Delivery object, the user needs to first enter \nthe end odometer reading for the delivery in the textbox provided. \n \nNOTE: The end odometer reading entered by the user must be \ngreater than the previous odometer reading of the truck, \nbecause it is the start odometer reading for this delivery.  \nNo validation is necessary. \n \nNOTE: The Delivery object variable has already been declared \nglobally as part of the given code.  \n  \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            176.28887939453125,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            427.32073974609375,
+            34.50019836425781,
+            524.5303344726562,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Information Technology/P1 \n16 \nDBE/November 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \n \nWrite code for the New delivery button to do the following: \n  \n \n \n \n• \nUse the new delivery number, the truck number, the odometer \nreading at the start and the odometer reading at the end of the \ndelivery to instantiate the Delivery object.  \n \n• \nDisplay a message indicating that the object has been \ninstantiated successfully. \n \n \n  \n \n \n \n• \nObtain the distance travelled by calling the calculateDistance \nmethod and calculate the estimated litres of fuel used for the \ndelivery. Use the following information: \n \nOne litre of fuel is used for every five kilometres travelled. \n \nUse the method you have written in QUESTION 2.1 to set the \nfFuelUsed/fuelUsed attribute to this calculated value. \n \n \n \n \n \nNOTE: The following buttons must be enabled: \n \n• Check fuel used \n• Calculate toll fees \n \n(10) \n \n \n2.2.3 \nButton – [Display delivery] \n \nDisplay the object in the output area provided using the toString \nmethod. \n \n \n \n \n \nExample of the output for truck Tr4 with an end odometer reading \nof 2000: \n  \n \n \n \n \n \n(2) \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            176.28887939453125,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            427.32073974609375,
+            34.50019836425781,
+            524.5303344726562,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/",
+          "bbox": [
+            239.63999938964844,
+            354.88800048828125,
+            242.9759979248047,
+            370.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Display the object in the output area provided using the ",
+          "bbox": [
+            158.63999938964844,
+            480.6479797363281,
+            468.9360656738281,
+            496.6199645996094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Information Technology/P1 \n17 \nDBE/November 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \n2.2.4 \nButton – [Check fuel used] \n  \n \n \n \nThe driver of the truck is required to refill the fuel tank at the end of \neach delivery. Due to the nature of the routes, the amount of fuel \nused to refill the tank may sometimes differ from the fuel calculated \nfor the delivery. \n \nWrite code to do the following: \n \n• Enter the amount of fuel used to refill the tank in the text box \nprovided.  \n \nHINT: The value of 75 can be used to test the code. \n \n \n \n \n \n• \nObtain the calculated amount of fuel used from the relevant \nattribute in the object class. \n \n \n \n \n \n  \n \n \n• Calculate the difference between the fuel used to refill the tank \nand the calculated fuel used as stored in the attribute of the \nDelivery object. \n \n \n \n \n \n  \n \n \no \nIf \nthe \ndifference \nis \nless \nthan \n10%, \nthe \nfFuelUsed/fuelUsed attribute must be updated by setting \nits value to the new value as entered in the text box.   \n  \nAn appropriate message must be displayed in the text \nbox provided, indicating whether the value of the \nfFuelUsed/fuelUsed attribute has been updated or not. \n \n \n \n \n \nExample of the output if the delivery was done by truck \nTr4 and the actual fuel used is 75,0: \n  \n \n \n \n \n  \n \n \n \no \nIf the difference is greater than or equal to 10%, an error \nmessage should be displayed and the value of the \nfFuelUsed/fuelUsed attribute must not be updated. \n  \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            176.28887939453125,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            427.32073974609375,
+            34.50019836425781,
+            524.5303344726562,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/",
+          "bbox": [
+            268.08001708984375,
+            390.88800048828125,
+            271.416015625,
+            406.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            268.0799865722656,
+            459.88800048828125,
+            271.4159851074219,
+            475.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            268.0799865722656,
+            655.7279663085938,
+            271.4159851074219,
+            671.7000122070312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "Information Technology/P1 \n18 \nDBE/November 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \n \nExample of the output if the delivery was done by truck \nTr4 and the actual fuel used is 85,0: \n  \n \n \n \n \n \n(9) \n \n \n2.2.5 \nButton – [Calculate toll fees] \n  \n \n \n \nTo determine the toll fees for the route used for the new delivery, \nthe route number (for example RN3) must be entered in the text \nbox provided. This route number must be sent as a parameter to \nthe determineTollFees method. \n \nThe toll fees must be displayed in the label component provided. \nThe amount must be displayed as currency (rand) to TWO decimal \nplaces.   \n \nExample of the output if the delivery was done by truck Tr4 on \nroute RN3: \n \n \n \n \n \n \n \n(5) \n \n• Ensure that your examination number is entered as a comment in the first line of the \nclass as well as the form.   \n• Save all the files. \n• Print code you created for both the classes, if printouts are required. \n \n \nTOTAL SECTION B:  60 \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            176.28887939453125,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            427.32073974609375,
+            34.50019836425781,
+            524.5303344726562,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "text": "Information Technology/P1 \n19 \nDBE/November 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \nSECTION C \n  \n \nQUESTION 3: PROBLEM-SOLVING  \n  \n \nSuperTrans Courier Services provides a daily speed service from Cape Town to \nJohannesburg. The storage space in the truck used for the deliveries is divided into \ntwo shelves for fragile and non-fragile items respectively. The maximum capacity of the \nshelf reserved for fragile items is 20 items while a maximum of 30 items can be placed \non the shelf reserved for non-fragile items. The loading zone at the company controls \nthe clearing of a load, loading of items into the truck and checking the status of the \ntruck load at any given time.  \n  \n \nAn incomplete program has been provided to manage the loading of trucks. \n  \n \nINSTRUCTIONS: \n \n  \nDelphi programmers \nJava programmers \n• \nThe project Question3 is provided in \nthe DelphiDataENG folder.  \n \n• The project Question3 is provided in \nthe JavaDataENG folder.  \n \n• \nOpen the incomplete project file \nQuestion3_P.dpr in the Question3 \nfolder.  \n• \nOpen the incomplete class called \nQuestion3.java in the folders Source \nPackages (src), Question3Package. \n \n \n• \nAdd your examination number as a \ncomment in the first line of the main \nform unit (Question3_U) files. \n• \nAdd your examination number as a \ncomment in the first line of the class \n(Question3). \n \n  \nDo the following: \n \n  \n• \nCompile and execute the program. The program currently has no functionality. An \nexample of the interface is given below. \n  \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            176.28887939453125,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            427.32073974609375,
+            34.50019836425781,
+            524.5303344726562,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION 3: PROBLEM-SOLVING  ",
+          "bbox": [
+            54.0,
+            112.343994140625,
+            258.6960144042969,
+            129.07199096679688
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "two shelves for fragile and non-fragile items respectively. The maximum capacity of the ",
+          "bbox": [
+            54.0,
+            169.1280059814453,
+            519.6962280273438,
+            185.10000610351562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "on the shelf reserved for non-fragile items. The loading zone at the company controls ",
+          "bbox": [
+            54.000030517578125,
+            196.7279815673828,
+            519.6961669921875,
+            212.69998168945312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "text": "Information Technology/P1 \n20 \nDBE/November 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \nThe output area of the GUI labelled 'Loading progress display area' represents the \nstorage area of the truck. An asterisk (*) is used to represent an item placed on a \nshelf. \n  \n \nExample of the display of a fully loaded truck with 20 fragile and 30 non-fragile \nitems: \n  \n \n \n  \n \n• \nWrite code to complete QUESTION 3.1 to QUESTION 3.3 as explained in the \ninstructions below: \n  \n \n3.1 \nButton – [Load item] \n  \n \n \nWrite code to do the following when an item is loaded: \n \n• \nCreate a loading code. \n• \nAdd the item, represented by an asterisk (*), to the correct shelf in the \nloading progress display area. \n  \nLoading code: \n \nThe loading code is compiled using the letter 'F' for fragile items and the \nletters 'NF' for non-fragile items, followed by the sequence number of the item \non the shelf.  \n \nFor example:  \n \nF1 refers to item 1 on the shelf for fragile items.  \nNF6 refers to item 6 on the shelf for non-fragile items.  \n \nAdd item to loading progress display area: \n \nIf there is space on the shelf, create and display the loading code in the text \nbox provided and update the loading progress display area to show the new \nitem. \n \nIf the item cannot be loaded, the loading code must be left empty and a \ndialog box must be used to display the following message: 'Loading of item \ncannot be processed – No loading space' \n  \n \n \nExample of output of the 'Loading progress display area' if the item loaded is \nthe first non-fragile item. In this example five fragile items have already been \nloaded (on the next page): \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            176.28887939453125,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            427.32073974609375,
+            34.50019836425781,
+            524.5303344726562,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "The output area of the GUI labelled 'Loading progress display area' represents the ",
+          "bbox": [
+            75.36000061035156,
+            84.8879623413086,
+            519.6959838867188,
+            100.8599624633789
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "storage area of the truck. An asterisk (*) is used to represent an item placed on a ",
+          "bbox": [
+            75.36000061035156,
+            98.6880111694336,
+            519.6959838867188,
+            114.6600112915039
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Example of the display of a fully loaded truck with 20 fragile and 30 non-fragile ",
+          "bbox": [
+            75.36000061035156,
+            140.0879669189453,
+            519.696044921875,
+            156.05996704101562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Add the item, represented by an asterisk (*), to the correct shelf in the ",
+          "bbox": [
+            124.91999816894531,
+            363.64801025390625,
+            519.8160400390625,
+            379.6199951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "loading progress display area. ",
+          "bbox": [
+            124.91998291015625,
+            377.3280029296875,
+            288.33599853515625,
+            393.29998779296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "letters 'NF' for non-fragile items, followed by the sequence number of the item ",
+          "bbox": [
+            103.68000030517578,
+            446.3280029296875,
+            519.8162231445312,
+            462.29998779296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "NF6 refers to item 6 on the shelf for non-fragile items.  ",
+          "bbox": [
+            103.68000030517578,
+            529.1279296875,
+            394.5359802246094,
+            545.0999755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Add item to loading progress display area: ",
+          "bbox": [
+            101.99996948242188,
+            556.5839233398438,
+            348.6959228515625,
+            573.3119506835938
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "box provided and update the loading progress display area to show the new ",
+          "bbox": [
+            103.68000030517578,
+            598.1279296875,
+            519.8162231445312,
+            614.0999755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Example of output of the 'Loading progress display area' if the item loaded is ",
+          "bbox": [
+            102.0,
+            694.7279663085938,
+            519.8160400390625,
+            710.7000122070312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "the first non-fragile item. In this example five fragile items have already been ",
+          "bbox": [
+            102.0,
+            708.5279541015625,
+            519.8159790039062,
+            724.5
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "text": "Information Technology/P1 \n21 \nDBE/November 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \n \n \n \n \n \nExample of an attempt to load a fragile item when the shelf for fragile items is \nfull: \n \n \n \n \n \n \n \n \n                                                                                                                                     (20) \n \n3.2 \nNOTE: \nIf you could not complete QUESTION 3.1, use the data below to \ncomplete QUESTION 3.2: \n \nNumber of fragile items:  \n4 \nNumber of non-fragile items:  \n13 \n \n \n \n \nButton – [Check load status] \n  \n \n \nThe delivery can be made if the truck has a minimum load of: \n \n• \n50% fragile items (10 fragile items), and  \n• \n50% non-fragile items (15 non-fragile items)  \n \nWhen this button is clicked, a load status report must display a summary of \nthe number of both fragile and non-fragile items, using the following column \nheadings:  \n \n           Item type                Number of items                   Percentage loaded \n \n• If the percentage of items loaded is 50% or more for both fragile and  \nnon-fragile items, the message 'The delivery may progress' must be \ndisplayed. \n  \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            176.28887939453125,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            427.32073974609375,
+            34.50019836425781,
+            524.5303344726562,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Number of non-fragile items:  ",
+          "bbox": [
+            153.24000549316406,
+            472.12799072265625,
+            311.2560119628906,
+            488.0999755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "50% non-fragile items (15 non-fragile items)  ",
+          "bbox": [
+            124.91999053955078,
+            566.927978515625,
+            364.4159851074219,
+            582.9000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "the number of both fragile and non-fragile items, using the following column ",
+          "bbox": [
+            102.0,
+            607.1279296875,
+            519.8161010742188,
+            623.0999755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "non-fragile items, the message '",
+          "bbox": [
+            117.83999633789062,
+            688.3679809570312,
+            300.37200927734375,
+            704.3400268554688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "text": "Information Technology/P1 \n22 \nDBE/November 2014 \n \nNSC \nCopyright reserved  \n \n \n \n• If the percentage of items loaded is less than 50% for fragile OR  \nnon-fragile items, then the message 'The delivery may not progress' \nmust be displayed along with the outstanding number of items for each \ntype required to make up the minimum load. \n  \n \n \nNOTE: \nMarks will be awarded for column formatting and for displaying the \npercentage loaded to TWO decimal places. \n  \n \n \nExample 1: If the load status of the truck is 4 fragile items and 10 non-fragile \nitems, the load status report should be as follows: \n  \n \n \n  \n \n \n  \n \n \n  \n \nExample 2: If the load status of the truck is 12 fragile items and 17 non-fragile \nitems, the load status report should be as follows: \n  \n \n \n  \n \n \n \n(17) \n \n3.3 \nButton – [Clear load] \n  \n \n \n  \n \nInitialise all variables and data structures to prepare for a new load. Also clear \nall text from the output area. \n \n(3) \n \n• Enter your examination number as a comment in the first line of the program file.   \n• Save your program. \n• A printout of the code may be required. \n \n \n \n \nTOTAL SECTION C: \nGRAND TOTAL: \n 40 \n150 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            176.28887939453125,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            427.32073974609375,
+            34.50019836425781,
+            524.5303344726562,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "non-fragile items, then the message '",
+          "bbox": [
+            117.83999633789062,
+            99.5279769897461,
+            328.8120422363281,
+            115.4999771118164
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Example 1: If the load status of the truck is 4 fragile items and 10 non-fragile ",
+          "bbox": [
+            102.0,
+            196.00794982910156,
+            519.8160400390625,
+            211.97994995117188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Example 2: If the load status of the truck is 12 fragile items and 17 non-fragile ",
+          "bbox": [
+            102.0,
+            356.2079772949219,
+            519.8160400390625,
+            372.1799621582031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "all text from the output area. ",
+          "bbox": [
+            102.0,
+            539.8079833984375,
+            254.73599243164062,
+            555.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

@@ -1,0 +1,5057 @@
+{
+  "file": "physical-sciences\\grade-12\\2022\\stanmore\\NW_September_2022_P1_MEMO.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": " \n \n  \n \nCopyright reserved \nPlease turn over \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nMARKS:  150 \n \nTIME:  3 hours  \n \n \n \n \n \n \n \n \nThis question paper consists of 20 pages and 3 data sheets \n \nNATIONAL \nSENIOR CERTIFICATE \nGRADE 12 \nPHYSICAL SCIENCES: PHYSICS (P1) \n \nSEPTEMBER 2022 \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Physical Sciences/P1 \n2 \nNW/September 2022 \nNSC \n \n \nCopyright reserved \nPlease turn over \nINSTRUCTIONS AND INFORMATION \n \n1. \nWrite your name on the ANSWER BOOK. \n \n2. \nThis question paper consists of TEN questions. Answer ALL the questions in  \n \n the ANSWER BOOK. \n \n3 \nStart EACH question on a NEW page in the ANSWER BOOK. \n \n4. \nNumber the answers correctly according to the numbering system used in this \n \nquestion paper. \n \n5. \nLeave ONE line open between sub questions, e.g. between QUESTION 2.1 and \n           QUESTION 2.2. \n \n6. \nYou may use a non-programmable calculator. \n \n7. \nYou may use appropriate mathematical instruments. \n \n8. \nYou are advised to use the attached DATA SHEETS. \n \n9. \nShow ALL formulae and substitutions in ALL calculations. \n \n10. \nRound off your FINAL numerical answers to a minimum of TWO decimal places. \n \n11. \nGive brief motivations, discussions, etc. where required. \n \n12. \nWrite neatly and legibly. \n \n \n \ndownloaded f rom st anmorephysics.com\nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences/P1 ",
+          "bbox": [
+            53.88010025024414,
+            37.26985168457031,
+            152.30877685546875,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "NW/September 2022 ",
+          "bbox": [
+            435.4298095703125,
+            37.26985168457031,
+            531.5886840820312,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "You may use a non-programmable calculator. ",
+          "bbox": [
+            89.90355682373047,
+            305.2571105957031,
+            336.1658020019531,
+            317.2571105957031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Physical Sciences/P1 \n3 \nNW/September 2022 \nNSC \n \n \nCopyright reserved \nPlease turn over \nQUESTION 1: MULTIPLE-CHOICE QUESTIONS \n \nVarious options are given as possible answers to the following questions. Each question \nhas only one correct answer. Choose the answer and write only the letter (A–D) next to \nthe question numbers (1.1 to 1.10) in the ANSWER BOOK, e.g.1.11 E.  \n \n \n \n \n1.1 Which ONE of the following is a conservative force?  \n \n \n \n \n \nA \nFrictional force \n \n \n \n \n \n \nB \nAn applied force \n \n \n \n \n \n \nC \nGravitational force \n \n \n \n \n \n \nD \nTension in a rope \n(2) \n \n \n \n \n1.2 An object with mass m moves with a constant velocity. It undergoes a displacement \nfx in t seconds in the presence of a frictional force F. How much power is required \nto keep the body in motion at this constant velocity? \n \n \n \n \n \nA \nt\nfx  \n \n \n \n \n \n \nB \n2\nFx  \n \n \n \n \n \n \nC \n  \nt\n2\n)\nfx\n(\nF\n \n \n \n \n \n \n \nD \nF( t\nfx ) \n(2) \n \n \ndownloaded f rom st anmorephysics.com\nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences/P1 ",
+          "bbox": [
+            53.88010025024414,
+            37.26985168457031,
+            152.30877685546875,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "NW/September 2022 ",
+          "bbox": [
+            435.4298095703125,
+            37.26985168457031,
+            531.5886840820312,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION 1: MULTIPLE-CHOICE QUESTIONS",
+          "bbox": [
+            52.20000076293945,
+            83.22654724121094,
+            316.88641357421875,
+            95.22654724121094
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Physical Sciences/P1 \n4 \nNW/September 2022 \nNSC \n \n \nCopyright reserved \nPlease turn over \n1.3 Two forces, each of magnitude 300 N are simultaneously applied to a crate at rest \non a frictionless horizontal surface as shown in the diagram below.  \n \n \n \n \n \n \n \n \n \n \nWork will be done by the net force on the crate and the crate will... \n \n \n \n \n \n \nA \naccelerate to the left \n \n \n \n \n \n \nB \nbe lifted off the surface  \n \n \n \n \n \n \nC \naccelerate to the right \n \n \n \n \n \n \nD \nremain rest \n(2) \n \n \n \n \n1.4 A stone falls freely from rest from a certain height. Which one of the following \nquantities could be represented on the y-axis of the graph? \n \n \n \n \n \n \n \n \n \n \n \nA \nVelocity \n \n \n \n \n \n \nB \nAcceleration \n \n \n \n \n \n \nC \nMomentum \n \n \n \n \n \n \nD \nPosition \n(2) \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences/P1 ",
+          "bbox": [
+            53.88010025024414,
+            37.26985168457031,
+            152.30877685546875,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "NW/September 2022 ",
+          "bbox": [
+            435.4298095703125,
+            37.26985168457031,
+            531.5886840820312,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "quantities could be represented on the y-axis of the graph? ",
+          "bbox": [
+            80.54409790039062,
+            434.87652587890625,
+            396.7660217285156,
+            446.87652587890625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Physical Sciences/P1 \n5 \nNW/September 2022 \nNSC \n \n \nCopyright reserved \nPlease turn over \n1.5 \nThe ball is released from rest at point A, h meters above the ground. It slides \ndown and up on a smooth frictionless track ABC. See the diagram below. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nAs the ball slides on the track ABC, it will …  \n \n \n \n \n \nA \nhave maximum kinetic energy and zero potential energy at B \n \n \n \n \n \n \nB \nroll up to a height of ‘z’ m on the opposite slope at C \n \n \n \n \n \n \nC \nlose mechanical energy as it rolls up the opposite slope towards point C \n \n \n \n \n \n \nD \nexperience a gain in kinetic energy which is equal to its potential energy  \nat C \n \n(2) \n \n \n \n \n1.6 \nA source of sound moves away from a stationery observer. The frequency of the \nsound detected by the observer is different from the source frequency because: \n \n \n \n \n \nA the volume of the sound decrease as the source moves away from the \nobserver \n \n \n \n \n \n \nB the speed of sound becomes smaller \n \n \n \n \n \n \nC the wave fronts received by the observer are further apart than the wave front \nfrom the source \n \n \n \n \n \n \nD the wave fronts received by the observer are closer than the wave front from \nthe source \n \n(2) \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences/P1 ",
+          "bbox": [
+            53.88010025024414,
+            37.26985168457031,
+            152.30877685546875,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "NW/September 2022 ",
+          "bbox": [
+            435.4298095703125,
+            37.26985168457031,
+            531.5886840820312,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Physical Sciences/P1 \n6 \nNW/September 2022 \nNSC \n \n \nCopyright reserved \nPlease turn over \n1.7 \nTwo oppositely charged spheres P and Q carry charges of +3 C and -3 C \nrespectively. An object is placed at point Y as indicated in the diagram below.  \n \n \n \n \n \n \n \nThe vector diagram representing the net electric field at point Y is: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(2) \n1.8 \nThe diagram below represents part of a circuit. The potential difference across P \nand Q is V \n \n \n \n \n \n \n \n \n \n \nWhich ONE of the following gives the current through the 3 Ω resistor? \n \n \n \n \n \n \nA \n4\nV  \n \n \n \n \n \n \nB \n6\nV  \n \n \n \n \n \n \nC \n2\nV  \n \n \n \n \n \n \nD \n3\nV  \n \n(2) \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences/P1 ",
+          "bbox": [
+            53.88010025024414,
+            37.26985168457031,
+            152.30877685546875,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "NW/September 2022 ",
+          "bbox": [
+            435.4298095703125,
+            37.26985168457031,
+            531.5886840820312,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Two oppositely charged spheres P and Q carry charges of +3 C and -3 C ",
+          "bbox": [
+            94.70390319824219,
+            83.22654724121094,
+            526.7314453125,
+            95.22654724121094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Physical Sciences/P1 \n7 \nNW/September 2022 \nNSC \n \n \nCopyright reserved \nPlease turn over \n1.9 \nA multi plug enables us to plug many appliances in at the same time so they can \nfunction simultaneously. If a multi plug adaptor connected in parallel is \noverloaded with too many appliances, a trip switch cuts off the electrical supply.  \n \n \n \n \n \nWhich ONE of the following statements best explains the situation? \n \n \n \n \n \nA \nThe effective resistance increases and the current becomes too high \n \n \n \n \n \n \nB  More current is required that can be supplied \n \n \n \n \n \n \nC The effective resistance decreases, resulting in a larger current being drawn \n \n \n \n \n \n \nD The current is divided among all the appliances and is not enough for them all \nto operate \n \n(2) \n \n1.10 Fluorescent lights are used for signage, advertising and coloured lighting. The \nfluorescent tubes consists of mainly argon, neon or krypton gas ... \n \n \n \n \n \nThe type of spectrum formed by these types of lights is… \n \n \n \n \n \nA \nan absorption spectrum \n \n \n \n \n \n \nB \na line emission spectrum \n \n \n \n \n \n \nC continuous spectrum \n \n \n \n \n \n \nD a transmission spectrum \n(2) \n \n[20] \n \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences/P1 ",
+          "bbox": [
+            53.88010025024414,
+            37.26985168457031,
+            152.30877685546875,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "NW/September 2022 ",
+          "bbox": [
+            435.4298095703125,
+            37.26985168457031,
+            531.5886840820312,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "function simultaneously. If a multi plug adaptor connected in parallel is ",
+          "bbox": [
+            94.70390319824219,
+            97.02653503417969,
+            470.3802490234375,
+            109.02653503417969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Physical Sciences/P1 \n8 \nNW/September 2022 \nNSC \n \n \nCopyright reserved \nPlease turn over \nQUESTION 2 (Start on a new page) \n \nElephants are being transported from Kruger National Park to Eastern Cape. They are \nloaded into crates that are pulled up an inclined plane on frictionless rollers.  \n \nThe diagram below shows a crate with an elephant being held stationery on the ramp by \nmeans of a rope parallel to the ramp. The angle of inclination is 15 ̊ and the tension of the \nrope is 5000 N. \n \n \n \n \n \n \n2.1 \nDraw a labelled free-body diagram of all the forces acting on the elephant and \ncrate. (consider crate and elephant as one object) \n \n(3) \n \n \n \n2.2 \nThe crate has a mass of 800 kg. Determine the mass of the elephant. \n(4) \n \n \n \n2.3 \nThe crate is now being pulled up the ramp at CONSTANT ACCELERATION.  \n \n \n \n \n \n2.3.1 \nWhat effect does it have on the net force acting on the elephant and \nthe crate? \n \n \n \n \nChoose from INCREASE, DECREASE OR REMAINS SAME. \n(1) \n \n \n \n \n \n2.3.2 \nExplain your answer in QUESTION 2.3.1  \n(1) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences/P1 ",
+          "bbox": [
+            53.88010025024414,
+            37.26985168457031,
+            152.30877685546875,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "NW/September 2022 ",
+          "bbox": [
+            435.4298095703125,
+            37.26985168457031,
+            531.5886840820312,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "means of a rope parallel to the ramp. The angle of inclination is 15 ̊ and the tension of the ",
+          "bbox": [
+            59.28009033203125,
+            169.47193908691406,
+            547.91650390625,
+            185.82794189453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Draw a labelled free-body diagram of all the forces acting on the elephant and ",
+          "bbox": [
+            94.70390319824219,
+            398.39654541015625,
+            510.83892822265625,
+            410.39654541015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Physical Sciences/P1 \n9 \nNW/September 2022 \nNSC \n \n \nCopyright reserved \nPlease turn over \n2.4 \nIn another experiment, learners investigated the forces acting on an object on \nan inclined plane. The object had a gravitational force of 98 N. The ratio of the \nNORMAL force to that of parallel component force was 7:4 \n \n \n \n \n \n \n2.4.1 \nDefine normal force in words. \n \n (2) \n \n \n \n \n2.4.2 \nCalculate the angle of inclination ø of the ramp \n (3) \n \n \n[14] \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences/P1 ",
+          "bbox": [
+            53.88010025024414,
+            37.26985168457031,
+            152.30877685546875,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "NW/September 2022 ",
+          "bbox": [
+            435.4298095703125,
+            37.26985168457031,
+            531.5886840820312,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "NORMAL force to that of parallel component force was ",
+          "bbox": [
+            94.70391845703125,
+            111.90647888183594,
+            388.96612548828125,
+            123.90647888183594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Calculate the angle of inclination ",
+          "bbox": [
+            137.3000030517578,
+            324.9365234375,
+            313.27740478515625,
+            336.9365234375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Physical Sciences/P1 \n10 \nNW/September 2022 \nNSC \n \n \nCopyright reserved \nPlease turn over \nQUESTION 3 (Start on a new page) \n \n \n \nNomsa is standing on the ground floor of a building. She throws a pencil case vertically \ntowards Mekwe, who is standing on the balcony of the first floor of the building, with \nan initial velocity, v. \n \n \n \nMekwe fails to catch the pencil case as it moves upwards but catches it on its way \nback. Ignore the effects of air friction. \n \n \n \nThe position  time graph below, not drawn to scale, represents the motion of the pencil \ncase when it was thrown up till it reaches Mekwe’s hand. Choose upwards as positive. \n \n \n \n \n \n \n \n \n3.1 \nDefine the term free fall. \n(2) \n \n \n \n \n3.2 \nUse the graph and determine the: \n \n \n \n \n \n \n3.2.1 \nTime in which pencil case’s velocity is 0 m·s-1 \n(1) \n \n \n \n \n \n3.2.2 \nAcceleration of the pencil case at 1,4 s? \n(2) \n \n \n \n \n \n3.2.3 \nTime it takes for the pencil case to reach Mekwe’s hand from the \nmoment Nomsa threw it upwards. \n(2) \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences/P1 ",
+          "bbox": [
+            53.88010025024414,
+            37.26985168457031,
+            152.30877685546875,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "NW/September 2022 ",
+          "bbox": [
+            435.43035888671875,
+            37.26985168457031,
+            531.5892333984375,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            371.4700012207031,
+            612.81982421875,
+            378.5804748535156,
+            620.8598022460938
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Physical Sciences/P1 \n11 \nNW/September 2022 \nNSC \n \n \nCopyright reserved \nPlease turn over \n3.3 \nUse equations of motion and information from the graph to calculate the: \n \n \n \n \n \n \n3.3.1 \nInitial velocity v of the pencil case. \n(3) \n \n \n \n \n \n3.3.2 \nHeight of the pencil case above the ground when Mekwe caught it. \n(3) \n \n \n \n \n3.4 \nDraw an acceleration-time graph for the entire motion of the pencil case. \nIndicate the value of acceleration and time on the graph. \n(2) \n \n \n \n \n3.5 \nWhat does the area under the acceleration time graph represents? \n(1) \n \n \n \n[16] \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences/P1 ",
+          "bbox": [
+            53.88010025024414,
+            37.26985168457031,
+            152.30877685546875,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "NW/September 2022 ",
+          "bbox": [
+            435.43035888671875,
+            37.26985168457031,
+            531.5892333984375,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Draw an acceleration-time graph for the entire motion of the pencil case. ",
+          "bbox": [
+            94.70390319824219,
+            178.98655700683594,
+            512.266357421875,
+            190.98655700683594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "What does the area under the acceleration time graph represents? ",
+          "bbox": [
+            94.70390319824219,
+            224.61656188964844,
+            451.6358947753906,
+            236.61656188964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Physical Sciences/P1 \n12 \nNW/September 2022 \nNSC \n \n \nCopyright reserved \nPlease turn over \nQUESTION 4 (Start on a new page) \n \nTim is playing snooker and positions his cue so that the white ball is lined up with the black \nball. A 0,6 kg white ball moving at a velocity 0,5 m·s-1 collides with a stationery black ball of \nmass 0,8 kg. On contact, the black ball exerts a force of 1,2 N on the white ball.  \n \n \n \n \n \n \n4.1 \nState Newton’s Second Law of motion in terms of momentum. \n(2) \n \n \n \n4.2 \nIf the change in momentum of the white ball is -0,24 kg·m·s-1, calculate the \ntime that the white ball is in contact with the black ball. \n \n(3) \n \n \n \n4.3 \nCalculate the velocity of the white ball after the collision. \n(3) \n \n \n \n4.4 \nOn being struck, the black ball moves forward towards the bumper cushion on \nthe sides of the snooker table and collided elastically with the bumper \ncushion. After collision, the kinetic energy of the black ball is 0,042 J.                 \nCalculate its velocity. \n \n \n \n(3) \n \n \n[11] \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences/P1 ",
+          "bbox": [
+            53.88010025024414,
+            37.26985168457031,
+            152.30877685546875,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "NW/September 2022 ",
+          "bbox": [
+            435.43035888671875,
+            37.26985168457031,
+            531.5892333984375,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-1 ",
+          "bbox": [
+            334.27008056640625,
+            123.73979949951172,
+            343.58544921875,
+            131.77980041503906
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "If the change in momentum of the white ball is -0,24 kg·m·s",
+          "bbox": [
+            94.70390319824219,
+            347.25653076171875,
+            409.7377014160156,
+            359.25653076171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            409.7498779296875,
+            346.36981201171875,
+            416.8603210449219,
+            354.4097900390625
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Physical Sciences/P1 \n13 \nNW/September 2022 \nNSC \n \n \nCopyright reserved \nPlease turn over \nQUESTION 5 (Start on a new page) \n \nVickey a 75 kg learner, jumps off a bridge 60 m above the ground. She has a bungee cord \ntied to her ankles. She falls 25 m before the bungee cord begins to stretch, slowing down her \nfall. The cord stretches 20 m, before the jumper come to rest. Ignore air friction. \n \n \n \n \n5.1 \nWrite down the work-energy theorem in words. \n(2) \n \n \n \n5.2 \nUsing energy principles calculate the kinetic energy of the jumper when she \nhas fallen 25 m. \n(4) \n \n \n \n5.3 \nCalculate the work done by the cord to bring her to rest. \n(3) \n \n \n \n5.4 \nHow much energy is transferred from the jumper to the cord? \n(1) \n \n \n \n5.5  \nCalculate the average force exerted by the cord on the jumper if the cord \nstretches for 20 m before she comes to rest. \n \n(4) \n \n \n \n \n \n[14] \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences/P1 ",
+          "bbox": [
+            53.88010025024414,
+            37.26985168457031,
+            152.30877685546875,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "NW/September 2022 ",
+          "bbox": [
+            435.43035888671875,
+            37.26985168457031,
+            531.5892333984375,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "work-energy theorem",
+          "bbox": [
+            178.10000610351562,
+            480.3565368652344,
+            291.60113525390625,
+            492.3565368652344
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Physical Sciences/P1 \n14 \nNW/September 2022 \nNSC \n \n \nCopyright reserved \nPlease turn over \nQUESTION 6 (Start on a new page) \n \nScientists studying the social interaction of dolphins in captivity connected an \nunderwater sound recorder to an oscilloscope and immersed it in the dolphin tank at \nan aquarium. \n \n \nThey recorded the sound waves emitted by the dolphins as they approached the \nmicrophone. The waves they recorded on the oscilloscope are represented below: \n \n6.1 \nState the Doppler effect in words.  \n(2) \n \n \n \n6.2 \nThe average frequency of the social vocalisations of these dolphins is 38 kHz. \nShow by calculation that the frequency recorded is 2 kHz higher than the actual \nfrequency.  \n \n \n(2) \n \n \n \n6.3 \nExplain why the recorded frequency is higher than the actual frequency. \n(2) \n \n \n \n6.4 \nCalculate the speed at which the dolphins are approaching the recorder.    \nThe speed of sound in water is 1500 m·s-1. \n \n(5) \n \n \n \n6.5 \nAstronomers have used Doppler effect to conclude that galaxies are moving \naway from the Earth. Write a reason to support their conclusion. \n  \n(2) \n \n \n \n[13] \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences/P1 ",
+          "bbox": [
+            53.88010025024414,
+            37.26985168457031,
+            152.30877685546875,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "NW/September 2022 ",
+          "bbox": [
+            435.43035888671875,
+            37.26985168457031,
+            531.5892333984375,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            311.5699462890625,
+            499.98980712890625,
+            318.7003479003906,
+            508.02978515625
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Physical Sciences/P1 \n15 \nNW/September 2022 \nNSC \n \n \nCopyright reserved \nPlease turn over \nQUESTION 7 (Start on a new page) \n \nTwo small identical metal spheres, X and Y, each with a mass of 0,9 g hang from \nthe same fixed point from threads of equal length. When the spheres receive equal \ncharges, they repel each other and come to rest with their centres 40 mm apart and \nthe threads making an angle of 45 ̊ with the vertical. \n \n \n \n \n \n \n \n7.1 State Coulomb’s law in words. \n(2) \n \n \n \n7.2 Draw a force diagram to show all the forces acting on Y. \n(3) \n \n \n \n \n7.3 Calculate the: \n \n \n \n \n \n7.3.1 \nMagnitude and direction of electrostatic force that X exerts on Y. \n(3) \n \n \n \n \n \n \n7.3.2 \nCharge on each sphere. \n(3) \n \n7.4 Three charged particles A, B and C are arranged in a line as shown in the \ndiagram.  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n7.4.1 \nCalculate the magnitude and direction of net electrostatic force on \nparticle C due to the other two charges. \n \n(3) \n \n \n[14] \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences/P1 ",
+          "bbox": [
+            53.88010025024414,
+            37.26985168457031,
+            152.30877685546875,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "NW/September 2022 ",
+          "bbox": [
+            435.43035888671875,
+            37.26985168457031,
+            531.5892333984375,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "the threads making an angle of 45 ̊ with the vertical. ",
+          "bbox": [
+            59.28009033203125,
+            149.07191467285156,
+            336.88629150390625,
+            165.42791748046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Physical Sciences/P1 \n16 \nNW/September 2022 \nNSC \n \n \nCopyright reserved \nPlease turn over \nQUESTION 8 (Start on a new page) \n \nThree identical unknown resistors each of resistance R are connected in circuit to \na battery of emf 24 V and unknown internal resistance ‘r’. An ammeter registers a \ncurrent of 3 A and voltmeter V1 reads 21 V when the switch ‘S’ is closed. \n \n \n \n \n \n8.1 Explain the term internal resistance. \n(2) \n \n \n \n \n8.2 Write down a mathematical expression/formula which relates the voltmeter \nreadings of V2 and V3. \n(1) \n \n \n \n \n8.3 What will be the reading on V2 and V3? \n(2) \n \n \n \n \n8.4 Calculate the: \n \n \n \n \n \n \n8.4.1 \nInternal resistance of the battery.  \n(4) \n \n \n \n \n \n8.4.2 \nResistance of the resistor R. \n(3) \n \n \n \n \n8.5 A car lamp is marked ’12 V, 60 W’. Calculate the quantity of electric charge \nthat passes through any point in the lamp in 2 minutes when operating \naccording to the above mentioned specifications. \n(4) \n \n \n[16] \n \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences/P1 ",
+          "bbox": [
+            53.88010025024414,
+            37.26985168457031,
+            152.30877685546875,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "NW/September 2022 ",
+          "bbox": [
+            435.43035888671875,
+            37.26985168457031,
+            531.5892333984375,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "8.2 Write down a mathematical expression/formula which relates the voltmeter ",
+          "bbox": [
+            59.28010177612305,
+            470.63653564453125,
+            486.357421875,
+            482.63653564453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Physical Sciences/P1 \n17 \nNW/September 2022 \nNSC \n \n \nCopyright reserved \nPlease turn over \nQUESTION 9 (Start on a new page) \n \nThe diagram given below is a schematic representation of an AC generator. \n \n \n \n \n \n \n \n \n \n9.1 Write down the: \n \n \n \n \n \n9.1.1 \nName of the part labelled ‘R’. \n(1) \n \n \n \n \n \n9.1.2 \nFunction of part labelled ‘R’. \n(2) \n \n \n \n \n9.2 State ONE principle on which an AC generator works. \n(2) \n \n \n \n \n9.3 If the armature is rotated in the direction as indicated in the diagram, which \nway will the current flow in the armature?  \n \nChoose from A to B or B to A \n \n \n \n(1) \n \n \n \n9.4 What effect does changing the polarity of the magnets have on the output \nvoltage?  \n \nChoose from INCREASES, DECREASES OR REMAINS THE SAME. \n \n \n \n(1) \n \n \n \n \n9.5 What is the position of the coil, relative to the magnetic field, when the \noutput voltage is at a minimum? \n \n(2) \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences/P1 ",
+          "bbox": [
+            53.88010025024414,
+            37.26985168457031,
+            152.30877685546875,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "NW/September 2022 ",
+          "bbox": [
+            435.43035888671875,
+            37.26985168457031,
+            531.5892333984375,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Physical Sciences/P1 \n18 \nNW/September 2022 \nNSC \n \n \nCopyright reserved \nPlease turn over \n \n \n \n \n9.6 The graph shows the potential delivered by an AC source to a light bulb \nwhich is dissipating 15 W. \n \n \n \n \n \n \n \n \n \n \n \n9.6.1 \nWhat DC voltage would have to be supplied to keep the bulb \nburning at the same brightness? \n \n(3) \n \n \n \n \n \n9.6.2 \nWhat is the peak current through the bulb while it is connected to the \nAC source? \n \n(4) \n \n \n \n \n \n9.6.3 \nDraw a graph of current versus time for the same time period as the \nabove graph. Indicate the values of Imax and Irms on the graph. \n \n(2) \n \n \n[19] \n \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences/P1 ",
+          "bbox": [
+            53.88010025024414,
+            37.26985168457031,
+            152.30877685546875,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "NW/September 2022 ",
+          "bbox": [
+            435.43035888671875,
+            37.26985168457031,
+            531.5892333984375,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "Physical Sciences/P1 \n19 \nNW/September 2022 \nNSC \n \n \nCopyright reserved \nPlease turn over \nQUESTION 10 (Start on a new page) \n \nWhen ultraviolet light shines on the surface of an electrode of a photoelectric cell, \nelectrons are ejected. The velocity of the ejected electrons is measured against the \nfrequency.  \n \n \nThe graph below represents the results obtained. \n \n \n \n \n \n \n \n10.1 Name the physical quantity represented by ‘f1’ on the graph? \n(1) \n \n \n \n \n10.2 Use the information from the graph to calculate the value of f1 \n(5) \n \n \n10.3 A grade 12 learner has a calculator that is powered by a photoelectric cell. The \nphotoelectric cell consists of two conductive plates that are connected in a circuit \nas shown below. The lower plate consists of selenium. \n \n \n \n \n \n \n \n \n10.3.1 \nDefine the term work function in words. \n(2) \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences/P1 ",
+          "bbox": [
+            53.88010025024414,
+            37.26985168457031,
+            152.30877685546875,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "NW/September 2022 ",
+          "bbox": [
+            435.43035888671875,
+            37.26985168457031,
+            531.5892333984375,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "text": "Physical Sciences/P1 \n20 \nNW/September 2022 \nNSC \n \n \nCopyright reserved \n \n \nA learner shone a blue light on the photoelectric cell and found that the calculator \ndid not work. He finds that the calculator works in day light.  \n \n \n \nUse the information given below and answer the questions that follow: \n \n \nFrequency of blue light \nFrequency of \nultraviolet light \nWork function of \nselenium \n3,32 X 1014 Hz \n1,54 X 1016 Hz \n9,44 X 10 -19 J \n \n \n \n \n10.3.2 \nCalculate threshold frequency of selenium? \n(3) \n \n \n \n \n10.3.3 \nWrite a reason why does the photoelectric cell work in day light \nand not in blue light.  \n \n(2) \n \n[13] \n  \nTOTAL:  150 \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences/P1 ",
+          "bbox": [
+            53.88010025024414,
+            37.26985168457031,
+            152.30877685546875,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "NW/September 2022 ",
+          "bbox": [
+            435.43035888671875,
+            37.26985168457031,
+            531.5892333984375,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-19",
+          "bbox": [
+            445.4198913574219,
+            180.0198211669922,
+            456.97039794921875,
+            188.05982971191406
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "text": "Physical Sciences/P1 \n1 \nNW/September 2022 \n \nNSC \n \n \nCopyright reserved \n \n \nDATA FOR PHYSICAL SCIENCES GRADE 12 \nPAPER 1 (PHYSICS) \n \nGEGEWENS VIR FISIESE WETENSKAPPE GRAAD 12 \nVRAESTEL 1 (FISIKA) \n \nTABLE 1:  PHYSICAL CONSTANTS/TABEL 1:  FISIESE KONSTANTES \n \nNAME/NAAM \nSYMBOL/SIMBOOL \nVALUE/WAARDE \nAcceleration due to gravity \nSwaartekragversnelling \ng \n9,8 m·s-2 \nUniversal gravitational constant \nUniversele gravitasiekonstant \nG \n6,67 x 10-11 N·m2·kg-2 \nSpeed of light in a vacuum \nSpoed van lig in 'n vakuum \nc \n3,0 x 108 m·s-1 \nPlanck's constant \nPlanck se konstante \nh \n6,63 x 10-34 J·s \nCoulomb's constant \nCoulomb se konstante \nk \n9,0 x 109 N·m2·C-2 \nCharge on electron \nLading op elektron \ne \n1,6 x 10-19 C \nElectron mass \nElektronmassa \nme \n9,11 x 10-31 kg \nMass of the Earth \nMassa van die Aarde \nM \n5,98 x 1024 kg \nRadius of the Earth \nRadius van die Aarde \nRE \n6,38 x 106 m \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences/P1 ",
+          "bbox": [
+            76.70390319824219,
+            37.62983703613281,
+            175.10877990722656,
+            47.58983612060547
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "NW/September 2022 ",
+          "bbox": [
+            415.3898620605469,
+            37.62983703613281,
+            511.54864501953125,
+            47.58983612060547
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "TABLE 1:  PHYSICAL CONSTANTS/",
+          "bbox": [
+            53.879974365234375,
+            182.94664001464844,
+            256.2725830078125,
+            194.94664001464844
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "/NAAM ",
+          "bbox": [
+            145.10009765625,
+            217.3865203857422,
+            186.47593688964844,
+            229.3865203857422
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "/SIMBOOL",
+          "bbox": [
+            301.01019287109375,
+            217.3865203857422,
+            359.0177001953125,
+            229.3865203857422
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "VALUE/",
+          "bbox": [
+            395.2300109863281,
+            217.3865203857422,
+            437.9980163574219,
+            229.3865203857422
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-2",
+          "bbox": [
+            459.460205078125,
+            238.96983337402344,
+            466.57025146484375,
+            247.0098419189453
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-11",
+          "bbox": [
+            434.8302001953125,
+            262.730224609375,
+            446.38031005859375,
+            270.77020263671875
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-2",
+          "bbox": [
+            493.41998291015625,
+            262.730224609375,
+            500.5304260253906,
+            270.77020263671875
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-1 ",
+          "bbox": [
+            474.6998291015625,
+            286.4898681640625,
+            484.01495361328125,
+            294.52984619140625
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-34",
+          "bbox": [
+            452.26031494140625,
+            310.13018798828125,
+            463.8104248046875,
+            318.170166015625
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-2",
+          "bbox": [
+            484.06024169921875,
+            333.8898010253906,
+            491.1702880859375,
+            341.9297790527344
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-19",
+          "bbox": [
+            452.7398986816406,
+            357.6498107910156,
+            464.2904052734375,
+            365.6897888183594
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-31",
+          "bbox": [
+            453.9399108886719,
+            381.4302062988281,
+            465.49041748046875,
+            389.4701843261719
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "Radius of the Earth ",
+          "bbox": [
+            59.28010177612305,
+            425.059814453125,
+            147.62904357910156,
+            435.01983642578125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Radius van die Aarde ",
+          "bbox": [
+            59.28010177612305,
+            436.33990478515625,
+            157.708740234375,
+            446.2999267578125
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "text": "Physical Sciences/ P1 \n2 \nNW/September 2022 \nNSC \n \n \nCopyright reserved \n \nTABLE 2:  FORMULAE/TABEL 2:  FORMULES \n \nMOTION/BEWEGING \n \nt\na\nv\nv\ni\nf\n\n\n\n \n2\n2\n1\ni\nt\na\nΔt\nv\nΔx\n\n\n\n or/of \n2\n2\n1\ni\nt\na\nΔt\nv\nΔy\n\n\n\n \nx\na\n2\nv\nv\n2\ni\n2\nf\n\n\n\n or/of \ny\na\n2\nv\nv\n2\ni\n2\nf\n\n\n\n \nΔt\n2\nv\nv\nΔx\nf\ni\n\n\n\n\n\n\n\n\n or/of \nΔt\n2\nv\nv\nΔy\nf\ni\n\n\n\n\n\n\n\n\n \n \nFORCE/KRAG \n \nma\nFnet \n \nmv\np \n \nN\nf\ns\nmax\ns\n\n\nN\nf\nk\nk\n\n\n \np\nt\nFnet\n\n\n\n \nf\nmv\np \n\n – \ni\nmv  \nmg\nw \n \n2\n2\n1\nd\nm\nm\nG\nF\n       or/of       \n2\n2\n1\nr\nm\nm\nG\nF\n2\nd\nM\nG\ng \n2r\nM\nG\ng \n \n \nWORK, ENERGY AND POWER/ARBEID, ENERGIE EN DRYWING  \n \nx\nF\nW\n\n\ncos  \nmgh\nU\n          or/of      \nmgh\nEP \n \n2\nmv\n2\n1\nK \n       or/of       \n2\nk\nmv\n2\n1\nE\n\n \nK\nWnet\n\n\n        or/of       \nk\nnet\nE\nW\n\n\n \n \ni\nf\nK\nK\nK\n\n\n\n     or/of      \nki\nkf\nk\nE\nE\nE\n\n\n\n \nU\nK\nWnc\n\n\n\n\n or/of  \np\nk\nnc\nE\nE\nW\n\n\n\n\n \nt\nW\nP\n\n\n \nave\nave\nFv\nP\n\n / \ngemid\ngemid\nFv\nP\n\n   \n \n \nWAVES, SOUND AND LIGHT/GOLWE, KLANK EN LIG \n \n\nf\nv\n  \nf\n1\nT \n  \ns\ns\nL\nL\nf\nv\nv\nv\nv\nf\n\n\n\n             \n \nb\nb\nL\nL\nf\nv\nv\nv\nv\nf\n\n\n\n \nhf\nE \n    or/of    \n\n\nc\nh\nE\n \nk(max)\no\nE\n W\nE\n\n\n  or/of \nmax\no\nK\n W\nE\n\n\n where/waar     \nhf\n \n \nE \n and/en \n0\n0\nhf\nW \nand/en \n2\nmax\n(max)\nk\nmv\n2\n1\nE\n\n   or/of \n2\nmax\nmax\nmv\n2\n1\nK\n\n \nor/of  \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences/ P1 ",
+          "bbox": [
+            53.88010025024414,
+            37.26985168457031,
+            155.06887817382812,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "NW/September 2022 ",
+          "bbox": [
+            435.42999267578125,
+            37.26985168457031,
+            531.5888671875,
+            47.22985076904297
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "TABLE 2:  FORMULAE/",
+          "bbox": [
+            162.73995971679688,
+            83.22642517089844,
+            294.7396240234375,
+            95.22642517089844
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "MOTION/",
+          "bbox": [
+            53.87994384765625,
+            108.54631042480469,
+            105.2042236328125,
+            120.54631042480469
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": " or/",
+          "bbox": [
+            374.3500061035156,
+            139.50657653808594,
+            391.7499694824219,
+            151.50657653808594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " or/",
+          "bbox": [
+            146.89999389648438,
+            169.0265350341797,
+            164.29995727539062,
+            181.0265350341797
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " or/",
+          "bbox": [
+            373.6300048828125,
+            166.98655700683594,
+            391.0295715332031,
+            178.98655700683594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "FORCE/",
+          "bbox": [
+            53.88010025024414,
+            207.4265594482422,
+            99.20438385009766,
+            219.4265594482422
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "       or/",
+          "bbox": [
+            125.54000091552734,
+            324.5765380859375,
+            162.9798126220703,
+            336.5765380859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "WORK, ENERGY AND POWER/",
+          "bbox": [
+            53.88010025024414,
+            363.2165222167969,
+            230.67617797851562,
+            375.2165222167969
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "cos",
+          "bbox": [
+            104.18000030517578,
+            400.196533203125,
+            122.8878173828125,
+            412.196533203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "          or/",
+          "bbox": [
+            329.5899963378906,
+            400.5565185546875,
+            376.9898681640625,
+            412.5565185546875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "       or/",
+          "bbox": [
+            116.9000015258789,
+            439.5565185546875,
+            154.3397979736328,
+            451.5565185546875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "        or/",
+          "bbox": [
+            337.6300048828125,
+            427.4598083496094,
+            371.4533386230469,
+            437.4198303222656
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "     or/",
+          "bbox": [
+            347.7099914550781,
+            457.2198181152344,
+            373.13330078125,
+            467.1798400878906
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " or/",
+          "bbox": [
+            139.5800018310547,
+            482.63653564453125,
+            156.97958374023438,
+            494.63653564453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " / ",
+          "bbox": [
+            123.5,
+            514.6300048828125,
+            130.29522705078125,
+            522.6699829101562
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "WAVES, SOUND AND LIGHT/",
+          "bbox": [
+            53.88010025024414,
+            557.5465698242188,
+            219.82858276367188,
+            569.5465698242188
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "or/",
+          "bbox": [
+            330.43017578125,
+            637.466552734375,
+            344.4700012207031,
+            649.466552734375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "or/",
+          "bbox": [
+            146.2999267578125,
+            674.7865600585938,
+            160.33973693847656,
+            686.7865600585938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "where/",
+          "bbox": [
+            248.93016052246094,
+            674.7865600585938,
+            284.8697204589844,
+            686.7865600585938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " and/",
+          "bbox": [
+            95.54409790039062,
+            697.7265625,
+            122.25548553466797,
+            709.7265625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "and/",
+          "bbox": [
+            189.52999877929688,
+            697.7265625,
+            213.0260009765625,
+            709.7265625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "   or/",
+          "bbox": [
+            316.2699890136719,
+            697.7265625,
+            340.3899230957031,
+            709.7265625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "or/",
+          "bbox": [
+            357.54998779296875,
+            324.8165283203125,
+            371.5898132324219,
+            336.8165283203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "text": " \n \nPhysical Sciences/P1                                                     3 \n            NW/September 2022 \n                                                                                     NSC \n \n \nCopyright reserved \nELECTROSTATICS/ELEKTROSTATIKA \n \n2\n2\n1\nr\nQ\nkQ\nF \n \n2\nr\nkQ\nE \n \nq\nW\nV \n \nq\nF\nE \n \n \ne\nQ\nn \n                        \ne\nq\nQ\nn \n \n \n \nELECTRIC CIRCUITS/ELEKTRIESE STROOMBANE \n \nI\nV\nR \n \nemf (ε )  I(R + r) \n \nemk (ε )  I(R + r) \n...\nR\nR\nR\n2\n1\ns\n\n\n\n \n.\n..\nR\n1\nR\n1\nR\n1\n2\n1\np\n\n\n\n \nI\n\nq\nt \nW  Vq  \n \nW  VI t  \n \nW  I2R t  \n \nW  \nR\nΔt\nV\n2\n \nΔt\nW\nP \n  \n \nP  VI \n \nR\nP\n2I\n\n \nR\nV\nP\n2\n\n \n \nALTERNATING CURRENT/WISSELSTROOM \n \n2\nmax\nrms\nI\nI\n\n             /             \n2\nmaks\nwgk\nI\nI\n\n \n \n2\nV\nV\nmax\nrms \n           /           \n2\nV\nV\nmaks\nwgk \n \nrms\nrms\nave\nV\nP\nI\n\n     /     \nwgk\nwgk\ngemiddeld\nV\nP\nI\n\n \n \nR\nP\n2\nrms\nave\nI\n\n       /      \nR\nP\n2\nwgk\ngemiddeld\nI\n\n \n \nR\nV\nP\n2\nrms\nave \n       /       \nR\nV\nP\n2\nwgk\ngemiddeld \n \n \n \n \n \n \n \nor/of \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences/P1",
+          "bbox": [
+            53.880126953125,
+            48.78974914550781,
+            149.4379119873047,
+            58.74974822998047
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "            NW/September 2022 ",
+          "bbox": [
+            359.23004150390625,
+            48.78974914550781,
+            488.7489318847656,
+            58.74974822998047
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "ELECTROSTATICS/",
+          "bbox": [
+            53.879859924316406,
+            95.10649108886719,
+            165.7561492919922,
+            107.10649108886719
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "ELECTRIC CIRCUITS/",
+          "bbox": [
+            53.88010025024414,
+            263.8564147949219,
+            177.19227600097656,
+            275.8564147949219
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": " I(R + r) ",
+          "bbox": [
+            338.3500061035156,
+            292.4165344238281,
+            382.7257995605469,
+            304.4165344238281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " I(R + r)",
+          "bbox": [
+            340.989990234375,
+            320.8565368652344,
+            381.94610595703125,
+            332.8565368652344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "ALTERNATING CURRENT/",
+          "bbox": [
+            53.88010025024414,
+            555.7465209960938,
+            205.1402587890625,
+            567.7465209960938
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "             /             ",
+          "bbox": [
+            116.9000015258789,
+            594.6265258789062,
+            206.9227294921875,
+            606.6265258789062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "           /           ",
+          "bbox": [
+            123.5,
+            644.4265747070312,
+            200.22695922851562,
+            656.4265747070312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "     /     ",
+          "bbox": [
+            345.07000732421875,
+            594.74658203125,
+            381.8614196777344,
+            606.74658203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "       /      ",
+          "bbox": [
+            338.3500061035156,
+            630.986572265625,
+            385.10150146484375,
+            642.986572265625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "       /       ",
+          "bbox": [
+            338.3500061035156,
+            675.74658203125,
+            388.4375,
+            687.74658203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "or/",
+          "bbox": [
+            117.5,
+            222.9365692138672,
+            131.53981018066406,
+            234.9365692138672
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "text": "Copyright reserved/Kopiereg voorbehou  \n                                     Please turn over/Blaai om asseblief \n \n \n  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nMARKS/ PUNTE:  150 \n \n \n \n \n \n \n \n \n \n \n \n \n \nThese marking guidelines consist of 16 pages including the cognitive table/ \nHierdie nasienriglyne bestaan uit 16 bladsye wat die kognitiewe tabel insluit. \nPHYSICAL SCIENCES: PHYSICS (P1) \nFISIESE WETENSKAPPE: FISIKA (V1) \n \nSEPTEMBER 2022 \n \nMARKING GUIDELINES/NASIENRIGLYNE \nNATIONAL SENIOR CERTIFICATE/ \nNASIONALE SENIOR SERTIFIKAAT \nGRADE/GRAAD 12 \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "/Kopiereg voorbehou",
+          "bbox": [
+            138.26019287109375,
+            784.5098266601562,
+            230.957763671875,
+            794.4698486328125
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/Blaai om asseblief ",
+          "bbox": [
+            445.5400695800781,
+            784.5098266601562,
+            532.329345703125,
+            794.4698486328125
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "MARKS/ ",
+          "bbox": [
+            59.783905029296875,
+            568.4686889648438,
+            110.27576446533203,
+            580.4686889648438
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "These marking guidelines consist of 16 pages including the cognitive table/ ",
+          "bbox": [
+            77.30367279052734,
+            717.063232421875,
+            511.515869140625,
+            734.2352294921875
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "MARKING GUIDELINES/",
+          "bbox": [
+            179.210205078125,
+            497.7330627441406,
+            339.4214782714844,
+            511.7730712890625
+          ],
+          "font": "Arial-BoldMT",
+          "size": 14.039999961853027
+        },
+        {
+          "text": "NATIONAL SENIOR CERTIFICATE/ ",
+          "bbox": [
+            185.92999267578125,
+            207.25216674804688,
+            450.81689453125,
+            230.09092712402344
+          ],
+          "font": "Arial-BoldMT",
+          "size": 15.960000038146973
+        },
+        {
+          "text": "GRADE/GRAAD 12 ",
+          "bbox": [
+            235.25,
+            319.93218994140625,
+            382.86688232421875,
+            342.77093505859375
+          ],
+          "font": "Arial-BoldMT",
+          "size": 15.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "text": "Physical Sciences P1/Fisiese Wetenskappe V1  \n2 \n \n   \n       NW/September 2022 \nNSC/NSS – Marking Guidelines/ Nasienrigliyne \n \n \nCopyright reserved/Kopiereg voorbehou  \n                                     Please turn over/Blaai om asseblief \nQUESTION 1/VRAAG 1   \n \n1.1 \nC \n \n(2) \n \n \n1.2 \nD \n \n(2) \n \n \n1.3 \nA \n \n(2) \n \n \n1.4 \nD \n \n(2) \n \n \n1.5 \nB \n \n(2) \n \n \n1.6 \nC \n \n(2) \n \n \n1.7 \nD \n \n(2) \n \n \n1.8 \nA \n \n(2) \n \n \n1.9 \nC \n \n(2) \n \n \n1.10 \nB \n \n(2) \n \n[20] \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences P1/",
+          "bbox": [
+            53.903900146484375,
+            37.50984191894531,
+            152.1187286376953,
+            47.46984100341797
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "       NW/September 2022 ",
+          "bbox": [
+            413.980224609375,
+            37.50984191894531,
+            529.5691528320312,
+            47.46984100341797
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/NSS – ",
+          "bbox": [
+            208.97010803222656,
+            46.829769134521484,
+            243.41909790039062,
+            59.9869270324707
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/ Nasienrigliyne ",
+          "bbox": [
+            329.11041259765625,
+            49.02973937988281,
+            400.3090515136719,
+            58.98973846435547
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/Kopiereg voorbehou",
+          "bbox": [
+            138.26052856445312,
+            784.509521484375,
+            230.95809936523438,
+            794.4695434570312
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/Blaai om asseblief ",
+          "bbox": [
+            445.5404052734375,
+            784.509521484375,
+            532.3296508789062,
+            794.4695434570312
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION 1/VRAAG 1   ",
+          "bbox": [
+            66.38400268554688,
+            83.82652282714844,
+            205.7060089111328,
+            95.82652282714844
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "text": "Physical Sciences P1/Fisiese Wetenskappe V1  \n3 \n \n   \n       NW/September 2022 \n \n \n \n \n                  NSC/NSS – Marking Guidelines/ Nasienrigliyne \n \n \n     Copyright reserved/Kopiereg voorbehou \n \n                        Please turn over/Blaai om asseblief \n                                         \nQUESTION 2 /VRAAG 2 \n \n \n \n2.1 \n \nAccept the following symbols \nN  \nFN/Normal/Normal force \nNormaal/Normaalkrag \nF  \nFA/Applied force force/ 5000 N \nFA/Toegepaste krag/ 5000 N \nw OR Fg‖ and Fg┴ \nFg/mg/weight/ gravitational force \nFg/mg/gewig/ gravitasiekrag \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(3) \n \n \n \n2.2 \nFg‖ = w sinθ  \n5000 = w sin 15 o   \nw = 19318,52 N \nME = (19318,52) – 800   \n              9,8 \n      = 1171,28 kg  \n \n \n(4) \n \n \n \n2.3.1  Increases/Verhoog.  \n(1) \n \n \n \n2.3.2 \nCrate is moving at constant acceleration/Die krat beweeg teen `n konstante \nversnelling \n(1) \n \n \n \n2.4.1 \nThe force or the component of a force which a surface exerts on an object \nwith which it is in contact, and which is perpendicular to the surface.   \n/Die krag of die komponent van die krag wat `n voorwerp op `n oppervlakte \nuitoefen waarmee dit in kontak is, en wat loodreg op die oppervlakte is.  \n(2 or/of 0)  \n(2) \n \n \n \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences P1/",
+          "bbox": [
+            53.903900146484375,
+            37.50984191894531,
+            152.1187286376953,
+            47.46984100341797
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "       NW/September 2022 ",
+          "bbox": [
+            413.9802551269531,
+            37.50984191894531,
+            529.5692138671875,
+            47.46984100341797
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/NSS – ",
+          "bbox": [
+            268.969970703125,
+            46.829769134521484,
+            303.43890380859375,
+            59.9869270324707
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/ Nasienrigliyne ",
+          "bbox": [
+            388.989990234375,
+            49.02973937988281,
+            460.18902587890625,
+            58.98973846435547
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/Kopiereg voorbehou",
+          "bbox": [
+            152.18019104003906,
+            761.3495483398438,
+            244.9866943359375,
+            771.3095703125
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/Blaai om asseblief ",
+          "bbox": [
+            445.30010986328125,
+            761.3495483398438,
+            532.2088623046875,
+            771.3095703125
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION 2 /VRAAG 2",
+          "bbox": [
+            66.38400268554688,
+            83.82652282714844,
+            200.900146484375,
+            95.82652282714844
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "/Normal/Normal force ",
+          "bbox": [
+            256.7300720214844,
+            290.4965515136719,
+            374.2059631347656,
+            302.4965515136719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Normaal/Normaalkrag ",
+          "bbox": [
+            243.6499786376953,
+            304.1766662597656,
+            364.3661804199219,
+            316.1766662597656
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "/Applied force force/ 5000 N ",
+          "bbox": [
+            256.3699035644531,
+            318.5765075683594,
+            408.43603515625,
+            330.5765075683594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            256.36993408203125,
+            332.2566223144531,
+            259.7059326171875,
+            344.2566223144531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/ 5000 N ",
+          "bbox": [
+            349.8699035644531,
+            332.2566223144531,
+            398.4461669921875,
+            344.2566223144531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/mg/weight/ gravitational force ",
+          "bbox": [
+            255.41014099121094,
+            346.6565246582031,
+            418.15594482421875,
+            358.6565246582031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/mg/",
+          "bbox": [
+            255.41009521484375,
+            360.3362121582031,
+            278.77423095703125,
+            372.3362121582031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "gewig/ gravitasiekrag",
+          "bbox": [
+            278.8100891113281,
+            360.3362121582031,
+            391.47711181640625,
+            372.3362121582031
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": " = w sinθ ",
+          "bbox": [
+            123.97992706298828,
+            388.5220031738281,
+            174.95582580566406,
+            404.87799072265625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "5000 = w sin 15",
+          "bbox": [
+            108.86006164550781,
+            405.4765319824219,
+            193.2312469482422,
+            417.4765319824219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "= 19318,52 N ",
+          "bbox": [
+            119.65999603271484,
+            419.2765197753906,
+            195.5057373046875,
+            431.2765197753906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "= (19318,52) – 800  ",
+          "bbox": [
+            126.49983978271484,
+            429.9219665527344,
+            234.8412322998047,
+            446.2779541015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "      = 1171,28 kg ",
+          "bbox": [
+            108.85997009277344,
+            460.6764831542969,
+            201.93194580078125,
+            472.6764831542969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "2.3.1  Increases/",
+          "bbox": [
+            66.38400268554688,
+            488.1565246582031,
+            164.2756805419922,
+            500.2765197753906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Crate is moving at constant acceleration/",
+          "bbox": [
+            108.86000061035156,
+            517.3465576171875,
+            325.84600830078125,
+            529.3465576171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "with which it is in contact, and which is perpendicular to the surface.   ",
+          "bbox": [
+            108.8599853515625,
+            573.5065307617188,
+            478.5158996582031,
+            585.5065307617188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/Die krag of die komponent van die krag wat `n voorwerp op `n oppervlakte ",
+          "bbox": [
+            108.8599853515625,
+            587.1866455078125,
+            508.923583984375,
+            599.1866455078125
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "/of 0) ",
+          "bbox": [
+            134.90005493164062,
+            614.9065551757812,
+            166.91595458984375,
+            626.9065551757812
+          ],
+          "font": "Arial-BoldItalicMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "text": "Physical Sciences P1/Fisiese Wetenskappe V1  \n4 \n \n   \n       NW/September 2022 \n \n \n \n \n                  NSC/NSS – Marking Guidelines/ Nasienrigliyne \n \n \n     Copyright reserved/Kopiereg voorbehou \n \n                        Please turn over/Blaai om asseblief \n                                         \n2.4.2 \nFg‖ = w sinθ \n      = (98) (sinθ)   \nFg┴ = w cosθ \n       = (98) (cosθ)  \n7 Fg‖  = 4 Fg┴  \n7 (98) (sinθ)  = 4 (98) (cosθ)  \n tanθ = 0,5714 \n  θ     = 25,53 o   \nNote: By using tanθ - 2/3 marks \nNota: Gebruik van tanθ - 2/3 punte \ntan θ = 4     \n            7 \nθ     = 25,53 o   \n \n \n(3) \n \n \n[14] \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences P1/",
+          "bbox": [
+            53.903900146484375,
+            37.50984191894531,
+            152.1187286376953,
+            47.46984100341797
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "       NW/September 2022 ",
+          "bbox": [
+            413.9802551269531,
+            37.50984191894531,
+            529.5692138671875,
+            47.46984100341797
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/NSS – ",
+          "bbox": [
+            268.969970703125,
+            46.829769134521484,
+            303.43890380859375,
+            59.9869270324707
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/ Nasienrigliyne ",
+          "bbox": [
+            388.989990234375,
+            49.02973937988281,
+            460.18902587890625,
+            58.98973846435547
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/Kopiereg voorbehou",
+          "bbox": [
+            152.18019104003906,
+            761.3495483398438,
+            244.9866943359375,
+            771.3095703125
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/Blaai om asseblief ",
+          "bbox": [
+            445.30010986328125,
+            761.3495483398438,
+            532.2088623046875,
+            771.3095703125
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " = w sinθ ",
+          "bbox": [
+            123.97992706298828,
+            80.67195129394531,
+            174.98582458496094,
+            97.0279541015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "      = (98) (sinθ)   ",
+          "bbox": [
+            108.86003112792969,
+            94.47193908691406,
+            203.9058380126953,
+            110.82794189453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "= w cosθ ",
+          "bbox": [
+            128.53976440429688,
+            108.27192687988281,
+            179.54605102539062,
+            124.6279296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "       = (98) (cosθ)  ",
+          "bbox": [
+            108.86005401611328,
+            122.07191467285156,
+            207.26596069335938,
+            138.42791748046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "= 4 F",
+          "bbox": [
+            138.49986267089844,
+            139.02647399902344,
+            166.2318572998047,
+            151.02647399902344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "7 (98) (sinθ)  = 4 (98) (cosθ) ",
+          "bbox": [
+            108.86004638671875,
+            149.67189025878906,
+            261.88299560546875,
+            166.02789306640625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " tanθ = 0,5714 ",
+          "bbox": [
+            108.85997009277344,
+            163.4718780517578,
+            189.26593017578125,
+            179.827880859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "  θ     = 25,53 ",
+          "bbox": [
+            108.86003112792969,
+            177.27186584472656,
+            182.57553100585938,
+            193.62786865234375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Note: By using tanθ - 2/3 marks",
+          "bbox": [
+            108.86006164550781,
+            190.87985229492188,
+            287.5097351074219,
+            208.05184936523438
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Gebruik van tanθ - 2/3 punte",
+          "bbox": [
+            142.93939208984375,
+            205.13584899902344,
+            303.6972961425781,
+            221.85183715820312
+          ],
+          "font": "Arial-BoldItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "tan θ = 4    ",
+          "bbox": [
+            108.8594970703125,
+            218.70191955566406,
+            169.2912139892578,
+            235.05792236328125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "θ     = 25,53 ",
+          "bbox": [
+            108.85942077636719,
+            246.30189514160156,
+            175.95005798339844,
+            262.65789794921875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "text": "Physical Sciences P1/Fisiese Wetenskappe V1  \n5 \n \n   \n       NW/September 2022 \n \n \n \n \n                  NSC/NSS – Marking Guidelines/ Nasienrigliyne \n \n \n     Copyright reserved/Kopiereg voorbehou \n \n                        Please turn over/Blaai om asseblief \n                                         \nQUESTION 3/ VRAAG 3 \n \n \n3.1 \nMotion during which the only force acting on an object is the force of gravity. \nBeweging waar die enigste krag wat op die voorwerp inwerk gravitasiekrag \nis. (2 or/of 0) \n(2)  \n \n \n \n3.2.1 \n1,4 s  \n(1) \n \n \n \n3.2.2 \n9,8 m·s-2   downwards / afwaarts  \n(2) \n \n \n \n3.2.3 \n1,4 + 0,8 = 2,2 s  \n(2) \n \n \n \n3.3.1 \nvf  =  vi  +  aΔt    \n0 = vi + (-9,8) (1,4)  \nvi = 13,72 m·s-1  \n(3) \n \n \n \n3.3.2 \nPOSITIVE MARKING FROM QUESTION 3.3.1 and 3.2.3/  \nPOSITIEWE NASIEN VANAF 3.3.1 and 3.2.3 \n∆y = vi∆t  + ½  a∆t2   \n∆y = (13,72)( 2,2)  + ½  (-9,8 )( 2,22)  \n     = 6,47 m  \n(3) \n3.4 \nPOSITIVE MARKING FROM QUESTION 3.2.3 \nPOSITIEWE NASIEN VANAF 3.2.3 \n \nMarking Criteria \n Labelling -9,8 and 2,2 on the graph  \n Shape and graph lies below x axis  \nNasien kriteria \n Toon -9,8 en 2,2 op die grafiek  \n Vorm van grafiek en grafiek lê onder die x-as  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(2) \n \n \n \n3.5 \nChange in the velocity  \nVerandering is die snelheid  \n(1) \n \n \n[16] \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences P1/",
+          "bbox": [
+            53.903900146484375,
+            37.50984191894531,
+            152.1187286376953,
+            47.46984100341797
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "       NW/September 2022 ",
+          "bbox": [
+            413.9802551269531,
+            37.50984191894531,
+            529.5692138671875,
+            47.46984100341797
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/NSS – ",
+          "bbox": [
+            268.969970703125,
+            46.829769134521484,
+            303.43890380859375,
+            59.9869270324707
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/ Nasienrigliyne ",
+          "bbox": [
+            388.989990234375,
+            49.02973937988281,
+            460.18902587890625,
+            58.98973846435547
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/Kopiereg voorbehou",
+          "bbox": [
+            152.18019104003906,
+            761.3495483398438,
+            244.9866943359375,
+            771.3095703125
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/Blaai om asseblief ",
+          "bbox": [
+            445.30010986328125,
+            761.3495483398438,
+            532.2088623046875,
+            771.3095703125
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION 3/ VRAAG 3",
+          "bbox": [
+            66.38400268554688,
+            83.82652282714844,
+            198.99200439453125,
+            95.82652282714844
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "(2 or/of 0)",
+          "bbox": [
+            143.3000946044922,
+            141.0665740966797,
+            199.0460968017578,
+            153.0665740966797
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-2",
+          "bbox": [
+            148.939697265625,
+            198.73985290527344,
+            156.05018615722656,
+            206.7798614501953
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "/ ",
+          "bbox": [
+            248.44989013671875,
+            199.62657165527344,
+            255.14588928222656,
+            211.62657165527344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "1,4 + 0,8 = 2,2 s ",
+          "bbox": [
+            108.86000061035156,
+            230.85655212402344,
+            199.0698699951172,
+            242.85655212402344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "  =  v",
+          "bbox": [
+            117.019775390625,
+            262.1765441894531,
+            143.4076690673828,
+            274.1765441894531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "  +  a",
+          "bbox": [
+            145.0998992919922,
+            262.1765441894531,
+            172.1597900390625,
+            274.1765441894531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "0 = v",
+          "bbox": [
+            108.8600845336914,
+            276.8163146972656,
+            135.26010131835938,
+            288.8163146972656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " + (-9,8)",
+          "bbox": [
+            136.93978881835938,
+            276.8163146972656,
+            179.31158447265625,
+            288.8163146972656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "= 13,72 m·s",
+          "bbox": [
+            118.8196029663086,
+            291.2163391113281,
+            182.68357849121094,
+            303.2163391113281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            182.6894989013672,
+            290.33001708984375,
+            189.79998779296875,
+            298.3699951171875
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "POSITIVE MARKING FROM QUESTION 3.3.1 and 3.2.3/  ",
+          "bbox": [
+            108.86000061035156,
+            318.8165588378906,
+            424.3960876464844,
+            330.8165588378906
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "∆y = v",
+          "bbox": [
+            108.85986328125,
+            343.2619934082031,
+            141.84776306152344,
+            359.61798095703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "∆t ",
+          "bbox": [
+            143.5395965576172,
+            343.2619934082031,
+            157.555908203125,
+            359.61798095703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+ ½  a∆t",
+          "bbox": [
+            159.8599090576172,
+            343.2619934082031,
+            204.2657470703125,
+            359.61798095703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "∆y = (13,72)( 2,2) ",
+          "bbox": [
+            108.85968780517578,
+            357.0619812011719,
+            205.27879333496094,
+            373.41796875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+ ½  (-9,8 )( 2,2",
+          "bbox": [
+            207.6494903564453,
+            360.2165222167969,
+            290.5812683105469,
+            372.2165222167969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "     = 6,47 m ",
+          "bbox": [
+            108.85948181152344,
+            374.0368347167969,
+            175.98687744140625,
+            386.0368347167969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Labelling -9,8 and 2,2 on the graph ",
+          "bbox": [
+            116.06031036376953,
+            604.2265625,
+            314.1849365234375,
+            616.2265625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Toon -9,8 en 2,2 op die grafiek ",
+          "bbox": [
+            124.70014953613281,
+            647.0665893554688,
+            291.6462707519531,
+            659.0665893554688
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "Vorm van grafiek en grafiek lê onder die x-as ",
+          "bbox": [
+            124.70015716552734,
+            661.7067260742188,
+            367.0060729980469,
+            673.7067260742188
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "text": "Physical Sciences P1/Fisiese Wetenskappe V1  \n6 \n \n   \n       NW/September 2022 \n \n \n \n \n                  NSC/NSS – Marking Guidelines/ Nasienrigliyne \n \n \n     Copyright reserved/Kopiereg voorbehou \n \n                        Please turn over/Blaai om asseblief \n                                         \nQUESTION 4 / VRAAG 4 \n \n4.1 \nThe net force acting on an object is equal to rate of change of momentum of \nthe object \nDie netto krag wat op `n voorwerp inwerk is gelyk aan die verandering in die \nmomentum van die voorwerp \n (2 or/of 0) \n \n \n \n \n(2) \n \n \n4.2  \nFnet ∆t = ∆P  \n(-1,2)(∆t) = (- 0,24)  \n∆t = 0,2 s  \n \n \n(3) \n \n \n4.3 \nOPTION 1 \nFnet ∆t = ∆P = m(vf – vi ) \n(-1,2) (0,2) = 0,6 (vf - 0,5)  \nvf = 0,1 m·s-1 towards east   \nOPTION 2 \n ∆P = m(vf – vi ) \n(-0,24) = 0,6 (vf - 0,5)  \nvf = 0,1 m·s-1 towards east   \n \n \n \n(3) \n \n \n \n4.4 \nEkbefore  =  Ekafter      any one / enige een \n Ek = ½ mv2                       \n0,042 = ½ (0,8)(vf)2  \nvf = 0,32 m·s-1.   \n \n \n \n(3) \n \n \n[11] \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences P1/",
+          "bbox": [
+            53.903900146484375,
+            37.50984191894531,
+            152.1187286376953,
+            47.46984100341797
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "       NW/September 2022 ",
+          "bbox": [
+            413.9802551269531,
+            37.50984191894531,
+            529.5692138671875,
+            47.46984100341797
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/NSS – ",
+          "bbox": [
+            268.969970703125,
+            46.829769134521484,
+            303.43890380859375,
+            59.9869270324707
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/ Nasienrigliyne ",
+          "bbox": [
+            388.989990234375,
+            49.02973937988281,
+            460.18902587890625,
+            58.98973846435547
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/Kopiereg voorbehou",
+          "bbox": [
+            152.18019104003906,
+            761.3495483398438,
+            244.9866943359375,
+            771.3095703125
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/Blaai om asseblief ",
+          "bbox": [
+            445.30010986328125,
+            761.3495483398438,
+            532.2088623046875,
+            771.3095703125
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION 4 / VRAAG 4",
+          "bbox": [
+            66.38400268554688,
+            83.82652282714844,
+            202.3634033203125,
+            95.82652282714844
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": " (2 or/",
+          "bbox": [
+            103.8201904296875,
+            168.18650817871094,
+            136.51992797851562,
+            180.18650817871094
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": " ∆t = ∆P ",
+          "bbox": [
+            122.30012512207031,
+            192.63197326660156,
+            168.7042694091797,
+            208.98797607421875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "(-1,2)(∆t) = (- 0,24) ",
+          "bbox": [
+            103.82009887695312,
+            206.4315948486328,
+            206.9056396484375,
+            222.78759765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "∆t = 0,2 s ",
+          "bbox": [
+            103.82024383544922,
+            220.2616729736328,
+            157.64028930664062,
+            236.61767578125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " ∆t = ∆P = m(v",
+          "bbox": [
+            122.30012512207031,
+            261.6620178222656,
+            199.11277770996094,
+            278.01800537109375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "(-1,2) (0,2) = 0,6 (v",
+          "bbox": [
+            103.81999206542969,
+            278.6165466308594,
+            204.235595703125,
+            290.6165466308594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- 0,5) ",
+          "bbox": [
+            208.7301483154297,
+            278.6165466308594,
+            240.02589416503906,
+            290.6165466308594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " = 0,1 m·s",
+          "bbox": [
+            111.98016357421875,
+            292.4165344238281,
+            165.8601531982422,
+            304.4165344238281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            165.86026000976562,
+            291.53021240234375,
+            173.00042724609375,
+            299.5701904296875
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " ∆P = m(v",
+          "bbox": [
+            321.54998779296875,
+            261.6620178222656,
+            374.01422119140625,
+            278.01800537109375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "(-0,24) = 0,6 (v",
+          "bbox": [
+            321.550048828125,
+            278.6165466308594,
+            400.6300964355469,
+            290.6165466308594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- 0,5) ",
+          "bbox": [
+            405.1000061035156,
+            278.6165466308594,
+            436.5160827636719,
+            290.6165466308594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " = 0,1 m·s",
+          "bbox": [
+            329.71014404296875,
+            292.4165344238281,
+            383.5900573730469,
+            304.4165344238281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            383.58984375,
+            291.53021240234375,
+            390.7003173828125,
+            299.5701904296875
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "=  E",
+          "bbox": [
+            143.0602569580078,
+            319.8965148925781,
+            164.7322235107422,
+            331.8965148925781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "after      any one / ",
+          "bbox": [
+            168.77003479003906,
+            319.8965148925781,
+            265.46600341796875,
+            331.8965148925781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "= ½ mv",
+          "bbox": [
+            121.46046447753906,
+            333.81640625,
+            161.16867065429688,
+            345.81640625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "0,042 = ½ (0,8)(v",
+          "bbox": [
+            103.8201904296875,
+            347.61639404296875,
+            195.5959930419922,
+            359.61639404296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " = 0,32 m·s",
+          "bbox": [
+            111.98016357421875,
+            361.4165344238281,
+            172.48399353027344,
+            373.4165344238281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            172.48995971679688,
+            360.53021240234375,
+            179.60044860839844,
+            368.5701904296875
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "text": "Physical Sciences P1/Fisiese Wetenskappe V1  \n7 \n \n   \n       NW/September 2022 \n \n \n \n \n                  NSC/NSS – Marking Guidelines/ Nasienrigliyne \n \n \n     Copyright reserved/Kopiereg voorbehou \n \n                        Please turn over/Blaai om asseblief \n                                         \nQUESTION 5 / VRAAG 5 \n \n5.1 \nThe net/total work done on an object is equal to the change in the object’s \nkinetic energy.  \n / Die netto werk verrig op `n voorwerp is gelyk aan sy verandering in \nkinetiese energie. \nOR  \nThe work done on an object by a resultant/net force is equal to the change in \nthe objects kinetic energy.  \n / Die werk verrig op `n voorwerp deur `n netto/resultante krag is gelyk aan sy \nverandering in kinetiese energie.  \n \n \n \n \n \n \n \n \n(2) \n \n \n5.2  \nWnc = ∆EK + ∆Ep                                any one / enige een \nWnc = ( EKf - EKi ) + ( Epf – Epi ) \n    0  = (EKf – 0) + ( 0 – (75)(9,8)(25))  \n    EKf = 18375 J  \n \n \n \n \n(4) \n \n \n \n5.3 \nPOSITIVE MARKING FROM QUESTION 5.2 \nPOSITIEWE NASIEN VANAF 5.2 \nWnc = ∆EK + ∆Ep                                 \nWnc = ( EKf - EKi ) + ( Epf – Epi ) \n       = (0-18375) + (0 – (75)(9,8)(20)  \n       = (- 18375) + (-14700) \n       = - 33075 J  \n \n \n \n \n \n \n \n(3) \n5.4 \n33075 J  \n(1) \n5.5 \nPOSITIVE MARKING FROM QUESTION 5.3 \nPOSITIEWE NASIEN VANAF 5.3 \nWnc = F∆x cosθ  \n- 33075  = FT x 20 cos180̊   \nFT = 1653,75 N  \n \n \n \n \n \n(4) \n \n \n[14] \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences P1/",
+          "bbox": [
+            53.903900146484375,
+            37.50984191894531,
+            152.1187286376953,
+            47.46984100341797
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "       NW/September 2022 ",
+          "bbox": [
+            413.9802551269531,
+            37.50984191894531,
+            529.5692138671875,
+            47.46984100341797
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/NSS – ",
+          "bbox": [
+            268.969970703125,
+            46.829769134521484,
+            303.43890380859375,
+            59.9869270324707
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/ Nasienrigliyne ",
+          "bbox": [
+            388.989990234375,
+            49.02973937988281,
+            460.18902587890625,
+            58.98973846435547
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/Kopiereg voorbehou",
+          "bbox": [
+            152.18019104003906,
+            761.3495483398438,
+            244.9866943359375,
+            771.3095703125
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/Blaai om asseblief ",
+          "bbox": [
+            445.30010986328125,
+            761.3495483398438,
+            532.2088623046875,
+            771.3095703125
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION 5 / VRAAG 5",
+          "bbox": [
+            66.38400268554688,
+            83.82652282714844,
+            202.3634033203125,
+            95.82652282714844
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "The net/total work done on an object is equal to the change in the object’s ",
+          "bbox": [
+            103.81999969482422,
+            112.59199523925781,
+            498.6152648925781,
+            128.947998046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/ Die netto werk verrig op `n voorwerp is gelyk aan sy verandering in ",
+          "bbox": [
+            107.18008422851562,
+            143.22666931152344,
+            471.896484375,
+            155.22666931152344
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "The work done on an object by a resultant/net force is equal to the change in ",
+          "bbox": [
+            103.8199234008789,
+            184.74656677246094,
+            513.8444213867188,
+            196.74656677246094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " / ",
+          "bbox": [
+            103.81976318359375,
+            212.2567596435547,
+            113.87592315673828,
+            224.2567596435547
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Die werk verrig op `n voorwerp deur `n netto/resultante krag is gelyk aan sy ",
+          "bbox": [
+            113.89984130859375,
+            212.2567596435547,
+            516.3998413085938,
+            224.2567596435547
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "= ∆E",
+          "bbox": [
+            126.01996612548828,
+            250.50196838378906,
+            151.5438690185547,
+            266.85797119140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " + ∆E",
+          "bbox": [
+            156.9801025390625,
+            250.50196838378906,
+            186.01419067382812,
+            266.85797119140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "                                any one / ",
+          "bbox": [
+            190.4898681640625,
+            253.6565399169922,
+            349.8458557128906,
+            265.6565246582031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " = ( E",
+          "bbox": [
+            123.73980712890625,
+            269.6163024902344,
+            152.73211669921875,
+            281.6163024902344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " - E",
+          "bbox": [
+            160.21987915039062,
+            269.6163024902344,
+            178.9340362548828,
+            281.6163024902344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " ) + ( E",
+          "bbox": [
+            186.04995727539062,
+            269.6163024902344,
+            222.36219787597656,
+            281.6163024902344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "pi",
+          "bbox": [
+            250.369873046875,
+            273.16986083984375,
+            256.59478759765625,
+            281.2098388671875
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " = (E",
+          "bbox": [
+            136.46031188964844,
+            285.5765075683594,
+            162.10414123535156,
+            297.5765075683594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " – 0) + ( 0 – (75)(9,8)(25)) ",
+          "bbox": [
+            169.73020935058594,
+            282.4219665527344,
+            309.40606689453125,
+            298.7779541015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " = 18375 J ",
+          "bbox": [
+            132.86019897460938,
+            301.4165344238281,
+            192.50595092773438,
+            313.4165344238281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "= ∆E",
+          "bbox": [
+            126.01996612548828,
+            363.0823059082031,
+            151.5438690185547,
+            379.43829345703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " + ∆E",
+          "bbox": [
+            156.9801025390625,
+            363.0823059082031,
+            186.01419067382812,
+            379.43829345703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " = ( E",
+          "bbox": [
+            123.73985290527344,
+            382.07666015625,
+            152.73216247558594,
+            394.07666015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " - E",
+          "bbox": [
+            160.2199249267578,
+            382.07666015625,
+            178.93408203125,
+            394.07666015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " ) + ( E",
+          "bbox": [
+            186.0500030517578,
+            382.07666015625,
+            222.36224365234375,
+            394.07666015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "pi",
+          "bbox": [
+            250.36990356445312,
+            385.63018798828125,
+            256.5948181152344,
+            393.670166015625
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "       = (0-18375) ",
+          "bbox": [
+            103.82014465332031,
+            398.036865234375,
+            192.98622131347656,
+            410.036865234375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "+ (0 – (75)(9,8)(20) ",
+          "bbox": [
+            202.25018310546875,
+            394.88232421875,
+            307.2463073730469,
+            411.2383117675781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "       = (- 18375) + (-14700) ",
+          "bbox": [
+            103.81999969482422,
+            413.87652587890625,
+            248.5462188720703,
+            425.87652587890625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "       = - 33075 J ",
+          "bbox": [
+            103.82000732421875,
+            429.7163391113281,
+            190.86727905273438,
+            441.7163391113281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " = F∆x cosθ ",
+          "bbox": [
+            123.73988342285156,
+            489.32196044921875,
+            190.1059112548828,
+            505.6779479980469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- 33075 ",
+          "bbox": [
+            103.81986236572266,
+            508.4366760253906,
+            147.90701293945312,
+            520.4367065429688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " = F",
+          "bbox": [
+            157.0999755859375,
+            508.4366760253906,
+            178.08828735351562,
+            520.4367065429688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " = 1653,75 N ",
+          "bbox": [
+            116.06028747558594,
+            524.306640625,
+            188.46775817871094,
+            536.306640625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "text": "Physical Sciences P1/Fisiese Wetenskappe V1  \n8 \n \n   \n       NW/September 2022 \n \n \n \n \n                  NSC/NSS – Marking Guidelines/ Nasienrigliyne \n \n \n     Copyright reserved/Kopiereg voorbehou \n \n                        Please turn over/Blaai om asseblief \n                                         \nQUESTION 6 / VRAAG 6 \n \n6.1 \nThe change in frequency (or pitch)  of the sound detected by a listener \nbecause the sound source and the listener have different velocities relative to \nthe medium of sound propagation. / Die verandering in die frekwensie \n(toonhoogte) van die waargenome klank deur die luisteraar agv die klankbron \nen die luisteraar wat verskillende snelhede relatief tot mekaar het.  \nOR/OF \nAn (apparent) change in (observed/detected) frequency (pitch), as a result \nof the relative motion between a source and an observer  (listener). \n'n (Skynbare) verandering in(waargenome) frekwensie  (toonhoogte), as \ngevolg  van  die  relatiewe  beweging  tussen  die  bron  en  'n  \nwaarnemer/luisteraar. \n \n(2) \n \n \n \n6.2 \nOPTION 1 \nf(recorded) =     (4)           \n                (1 x 10-4) \n \n= 40000 Hz  \n \n= 40 kHz \n40-38 = 2 kHz  \nOPTION 2 \nf(recorded) =     (2)           \n                (5 x 10-5) \n \n= 40000 Hz  \n \n= 40 kHz \n40-38 = 2 kHz  \n(2) \n \n \n \n6.3 \nWhen the dolphin is moving towards the recorder, there is a compression of \nthe wave fronts, more waves are arriving per second.  \nWanneer die dolfyn na die klankopnemer beweeg vind `n kompressie van \ngolffronte plaas  en meer golwe arriveer per sekonde  \n(2) \n \n \n \n6.4  \nOPTION 1 / OPSIE 1 \n \n40000  = (1500+0)   38000  \n                  (1500-vs)  \nVs = 71,43 m·s-1  \n(5) \n \n \n \n6.5 \nThe light coming from the distant planet observed from the Earth has a lower \nfrequency and therefore a longer wavelength.  \nTherefore it is shifted towards the red end of the spectrum.  \nDie lig vanaf verafgeleë planete wat observeer word van die aarde het `n laer \nfrekwensie en langer golflengte , daarom vind `n verskuiwing na die rooi \ngedeelte van die speltrum plaas  \n(2) \n \n \n[13] \n \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences P1/",
+          "bbox": [
+            53.903900146484375,
+            37.50984191894531,
+            152.1187286376953,
+            47.46984100341797
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "       NW/September 2022 ",
+          "bbox": [
+            413.9802551269531,
+            37.50984191894531,
+            529.5692138671875,
+            47.46984100341797
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/NSS – ",
+          "bbox": [
+            268.969970703125,
+            46.829769134521484,
+            303.43890380859375,
+            59.9869270324707
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/ Nasienrigliyne ",
+          "bbox": [
+            388.989990234375,
+            49.02973937988281,
+            460.18902587890625,
+            58.98973846435547
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/Kopiereg voorbehou",
+          "bbox": [
+            152.18019104003906,
+            761.3495483398438,
+            244.9866943359375,
+            771.3095703125
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/Blaai om asseblief ",
+          "bbox": [
+            445.30010986328125,
+            761.3495483398438,
+            532.2088623046875,
+            771.3095703125
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION 6 / VRAAG 6",
+          "bbox": [
+            66.38400268554688,
+            83.82652282714844,
+            202.3634033203125,
+            95.82652282714844
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "/ Die verandering in die frekwensie ",
+          "bbox": [
+            289.3900146484375,
+            147.4265594482422,
+            476.68499755859375,
+            159.4265594482422
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "OR/",
+          "bbox": [
+            103.81999969482422,
+            195.0665740966797,
+            125.15599822998047,
+            207.0665740966797
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "An (apparent) change in (observed/detected) frequency (pitch),",
+          "bbox": [
+            103.8200912475586,
+            208.86656188964844,
+            442.5401306152344,
+            220.86656188964844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "waarnemer/",
+          "bbox": [
+            103.81999969482422,
+            268.1765441894531,
+            167.14341735839844,
+            280.1765441894531
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "=     (4)        ",
+          "bbox": [
+            146.41998291015625,
+            315.8165588378906,
+            211.41775512695312,
+            327.8165588378906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-4",
+          "bbox": [
+            193.97021484375,
+            330.8900451660156,
+            201.08070373535156,
+            338.9300231933594
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "= 40000 Hz  ",
+          "bbox": [
+            139.8201904296875,
+            347.6165771484375,
+            208.22608947753906,
+            359.6165771484375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "= 40 kHz ",
+          "bbox": [
+            139.8201904296875,
+            363.4767761230469,
+            190.82611083984375,
+            375.4767761230469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "40-38 = 2 kHz ",
+          "bbox": [
+            103.8201904296875,
+            379.31658935546875,
+            182.1862335205078,
+            391.31658935546875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "=     (2)          ",
+          "bbox": [
+            358.14996337890625,
+            315.8165588378906,
+            429.7477111816406,
+            327.8165588378906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-5",
+          "bbox": [
+            405.6998291015625,
+            330.8900451660156,
+            412.8099060058594,
+            338.9300231933594
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "= 40000 Hz  ",
+          "bbox": [
+            351.5498046875,
+            347.6165771484375,
+            419.95574951171875,
+            359.6165771484375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "= 40 kHz ",
+          "bbox": [
+            351.5498046875,
+            363.4767761230469,
+            402.55572509765625,
+            375.4767761230469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "40-38 = 2 kHz ",
+          "bbox": [
+            315.5498046875,
+            379.31658935546875,
+            393.84942626953125,
+            391.31658935546875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "OPTION 1 / OPSIE 1 ",
+          "bbox": [
+            103.81999969482422,
+            494.0365295410156,
+            219.86614990234375,
+            506.0365295410156
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "  = (1500+0)  ",
+          "bbox": [
+            146.419921875,
+            546.5065307617188,
+            218.54612731933594,
+            558.5065307617188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "                  (1500-v",
+          "bbox": [
+            103.81999969482422,
+            562.3465576171875,
+            204.6500701904297,
+            574.3465576171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " = 71,43 m·s",
+          "bbox": [
+            115.93991088867188,
+            578.186767578125,
+            182.92422485351562,
+            590.186767578125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            182.93011474609375,
+            577.300048828125,
+            190.0402069091797,
+            585.3400268554688
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "text": "Physical Sciences P1/Fisiese Wetenskappe V1  \n9 \n \n   \n       NW/September 2022 \n \n \n \n \n                  NSC/NSS – Marking Guidelines/ Nasienrigliyne \n \n \n     Copyright reserved/Kopiereg voorbehou \n \n                        Please turn over/Blaai om asseblief \n                                         \nQUESTION 7 / VRAAG 7  \n \n \n \n7.1 \nThe magnitude of the electrostatic force exerted by one point charge (Q1) on \nanother point charge (Q2) is directly proportional to the product \nof the magnitudes of their charges and inversely proportional to the square \nof the distance (r) between them   \n/ Die grootte van die elektrostatiese krag wat deur een puntlading (Q1) op 'n \nander puntlading (Q2) uitgeoefen word, is direk eweredig aan die produk van \ndie groottes van die ladings  en omgekeerd eweredig aan die kwadraat van \ndie afstand (r) tussen hulle  \n  \n \n \n \n \n \n \n \n(2) \n \n \n \n7.2 \n \n \nAccept the following symbols \nT  \nTension in the spring / Spanning in die tou \nF \nElectrostatic force of repulsion / Elektrostatiese \nafstotingskrag \nw  \nFg/mg/weight/Fearth on sphere/gravitational force \nFg/mg/gewig/F aarde op sfeer/gravitasiekrag force \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(3) \n \n \n \n7.3.1 \nForces are in equilibrium / Kragte is in ewewig \nw = mg  \n    = (0,0009)(9,8)  \n    = 0,0088 N \ntan 45 ̊ =  (F )    \n                (0,0088) \n             =0,008 N repulsion to the right. / afstotend na regs \n \n \n \n \n \n \n \n \n(3) \n \n \n \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences P1/",
+          "bbox": [
+            53.903900146484375,
+            37.50984191894531,
+            152.1187286376953,
+            47.46984100341797
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "       NW/September 2022 ",
+          "bbox": [
+            413.9802551269531,
+            37.50984191894531,
+            529.5692138671875,
+            47.46984100341797
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/NSS – ",
+          "bbox": [
+            268.969970703125,
+            46.829769134521484,
+            303.43890380859375,
+            59.9869270324707
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/ Nasienrigliyne ",
+          "bbox": [
+            388.989990234375,
+            49.02973937988281,
+            460.18902587890625,
+            58.98973846435547
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/Kopiereg voorbehou",
+          "bbox": [
+            152.18019104003906,
+            761.3495483398438,
+            244.9866943359375,
+            771.3095703125
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/Blaai om asseblief ",
+          "bbox": [
+            445.30010986328125,
+            761.3495483398438,
+            532.2088623046875,
+            771.3095703125
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION 7 / VRAAG 7 ",
+          "bbox": [
+            66.38400268554688,
+            83.82652282714844,
+            205.82583618164062,
+            95.82652282714844
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "/ Die grootte van die elektrostatiese krag wat deur een puntlading (Q",
+          "bbox": [
+            115.94000244140625,
+            178.62657165527344,
+            478.7312927246094,
+            190.62657165527344
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "Tension in the spring / Spanning in die tou",
+          "bbox": [
+            165.6199951171875,
+            440.63653564453125,
+            389.79705810546875,
+            452.63653564453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Electrostatic force of repulsion / Elektrostatiese ",
+          "bbox": [
+            165.6199951171875,
+            454.9165344238281,
+            418.53369140625,
+            466.9165344238281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/mg/weight/F",
+          "bbox": [
+            177.4102325439453,
+            482.99652099609375,
+            246.01370239257812,
+            494.99652099609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/gravitational force ",
+          "bbox": [
+            302.1102294921875,
+            482.99652099609375,
+            403.6361083984375,
+            494.99652099609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/mg/",
+          "bbox": [
+            177.41046142578125,
+            496.6766357421875,
+            200.7745819091797,
+            508.6766357421875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/F",
+          "bbox": [
+            232.25025939941406,
+            496.6766357421875,
+            242.9422607421875,
+            508.6766357421875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            296.59014892578125,
+            496.6766357421875,
+            299.9261474609375,
+            508.6766357421875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Forces are in equilibrium / ",
+          "bbox": [
+            115.94000244140625,
+            533.6665649414062,
+            257.5460205078125,
+            545.6665649414062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "w = mg  ",
+          "bbox": [
+            115.94000244140625,
+            547.5868530273438,
+            161.6361541748047,
+            559.5868530273438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "    = (0,0009)(9,8) ",
+          "bbox": [
+            115.94000244140625,
+            563.4266967773438,
+            212.3708038330078,
+            575.4266967773438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "    = 0,0088 N ",
+          "bbox": [
+            115.94005584716797,
+            579.3869018554688,
+            191.66624450683594,
+            591.3869018554688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "tan 45 ̊ =  (F )   ",
+          "bbox": [
+            115.94004821777344,
+            592.0720825195312,
+            198.38624572753906,
+            608.4281005859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "             =0,008 N repulsion to the right. / ",
+          "bbox": [
+            115.94011688232422,
+            648.74658203125,
+            333.8861083984375,
+            660.74658203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "text": "Physical Sciences P1/Fisiese Wetenskappe V1  \n10 \n \n   \n       NW/September 2022 \n \n \n \n \n                  NSC/NSS – Marking Guidelines/ Nasienrigliyne \n \n \n     Copyright reserved/Kopiereg voorbehou \n \n                        Please turn over/Blaai om asseblief \n                                         \n7.3.2 \nPOSITIVE MARKING FROM QUESTION 7.1.3 \nPOSITIEWE NASIEN VANAF 7.1.3 \nF =\n2\n2\n1\nr\nQ\nkQ\n \n \n0,0088  = (9x 109) ( Q)2            \n                      (0,04)2 \nQ = 3,8 x 10-8 C    Accept the range 3,8 to 3,9  x 10-8 C  \nQ = 3,8 x 10-8 C    Aanvaar omvang 3,8 tot 3,9  x 10-8 C \n  \n \n \n \n \n \n \n(3) \n \n \n \n7.4.1 \nF =\n2\n2\n1\nr\nQ\nkQ\n \n \n‘F’ at ‘C’ due to A \n \nFCA =( 9,0 x 109) (4 x 10-6 ) (8 x 10-6 )  \n                         0,52 \n      = 1,152 N  to the right / na regs \n‘F’ at ‘C’ due to B \n \nFCB =( 9,0 x 109) (4 x 10-6 ) (3x 10-6 )  \n                         0,22 \n      = 2,7 N  to the left / na links \nNet electrostatic force at C =1,152 -2,7 = - 1,548 N· to the left   \nNetto elektrostatiesekrag by C =1,152 -2,7 = - 1,548 N· na links   \n  \n \n \n \n \n \n \n \n \n \n \n \n \n     (3) \n \n \n[14] \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences P1/",
+          "bbox": [
+            53.903900146484375,
+            37.50984191894531,
+            152.1187286376953,
+            47.46984100341797
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "       NW/September 2022 ",
+          "bbox": [
+            413.980224609375,
+            37.50984191894531,
+            529.5691528320312,
+            47.46984100341797
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/NSS – ",
+          "bbox": [
+            268.96990966796875,
+            46.829769134521484,
+            303.4388427734375,
+            59.9869270324707
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/ Nasienrigliyne ",
+          "bbox": [
+            388.98992919921875,
+            49.02973937988281,
+            460.18896484375,
+            58.98973846435547
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/Kopiereg voorbehou",
+          "bbox": [
+            152.1801300048828,
+            761.3495483398438,
+            244.98663330078125,
+            771.3095703125
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/Blaai om asseblief ",
+          "bbox": [
+            445.300048828125,
+            761.3495483398438,
+            532.2088012695312,
+            771.3095703125
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "F =",
+          "bbox": [
+            115.93999481201172,
+            124.26628112792969,
+            133.61599731445312,
+            136.2662811279297
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "0,0088  = (9x 10",
+          "bbox": [
+            115.9397201538086,
+            149.58641052246094,
+            203.03005981445312,
+            161.58641052246094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Q = 3,8 x 10",
+          "bbox": [
+            115.93968963623047,
+            181.2664031982422,
+            181.73545837402344,
+            193.2664031982422
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-8",
+          "bbox": [
+            181.84979248046875,
+            180.3800506591797,
+            188.9598846435547,
+            188.42005920410156
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-8",
+          "bbox": [
+            396.9399108886719,
+            180.3800506591797,
+            404.0503845214844,
+            188.42005920410156
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "Q = 3,8 x 10",
+          "bbox": [
+            115.94000244140625,
+            196.98667907714844,
+            181.72369384765625,
+            208.98667907714844
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "-8",
+          "bbox": [
+            181.85020446777344,
+            196.5800018310547,
+            188.96029663085938,
+            204.62001037597656
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-8",
+          "bbox": [
+            400.29998779296875,
+            196.5798797607422,
+            407.4100646972656,
+            204.61988830566406
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "F =",
+          "bbox": [
+            115.94000244140625,
+            241.7765350341797,
+            133.61599731445312,
+            253.7765350341797
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " =( 9,0 x 10",
+          "bbox": [
+            134.4197998046875,
+            282.8163146972656,
+            194.8699951171875,
+            294.8163146972656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-6",
+          "bbox": [
+            243.28973388671875,
+            281.92999267578125,
+            250.4002227783203,
+            289.969970703125
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-6",
+          "bbox": [
+            297.78985595703125,
+            281.92999267578125,
+            304.90032958984375,
+            289.969970703125
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "      = 1,152 N  to the right / ",
+          "bbox": [
+            115.93994903564453,
+            314.4964904785156,
+            261.7461242675781,
+            326.4964904785156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " =( 9,0 x 10",
+          "bbox": [
+            134.42027282714844,
+            346.2965087890625,
+            194.87046813964844,
+            358.2965087890625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-6",
+          "bbox": [
+            243.29022216796875,
+            345.4097900390625,
+            250.4007110595703,
+            353.44976806640625
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-6",
+          "bbox": [
+            294.4305114746094,
+            345.4097900390625,
+            301.54058837890625,
+            353.44976806640625
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "      = 2,7 N  to the left / ",
+          "bbox": [
+            115.94058990478516,
+            377.9965515136719,
+            240.9869842529297,
+            389.9965515136719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Net electrostatic force at C =1,152 -2,7 = - 1,548 N· to the left  ",
+          "bbox": [
+            115.940673828125,
+            393.9567565917969,
+            448.2762451171875,
+            405.9567565917969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Netto elektrostatiesekrag by C =1,152 -2,7 = - 1,548 N· na links  ",
+          "bbox": [
+            115.94036865234375,
+            409.6766662597656,
+            458.95635986328125,
+            421.6766662597656
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 34,
+      "text": "Physical Sciences P1/Fisiese Wetenskappe V1  \n11 \n \n   \n       NW/September 2022 \n \n \n \n \n                  NSC/NSS – Marking Guidelines/ Nasienrigliyne \n \n \n     Copyright reserved/Kopiereg voorbehou \n \n                        Please turn over/Blaai om asseblief \n                                         \nQUESTION 8 / VRAAG 8 \n \n \n \n8.1 \nInternal resistance is the resistance found inside the battery due to the \nmovement of charges.  \nInterne weerstand is die weestand in die battery as gevolg van die beweging \nvan lading   \n(2) \n \n \n \n8.2 \nV2 = 2V3 \nOR \nV3 = ½ V2 \n(1) \n \n \n \n8.3 \nV1 = V2 + V3  \n21 = V2 + ½ V2  \nV2 = 14 V  \nV3 = 7 V  \n(2) \n \n \n \n8.4.1 \nVlost = 24-21 \n       = 3 V  \nVlost = Ir  \n3     = 3r  \nr      =1 Ω  \n \n \n \n(4) \n \n \n \n8.4.2 \nOPTION 1 \nR= V   \n      I \nV2 = 14 V \n14 = 3R  \n R = 4,67 Ω  \n \n OPTION 2 \nR= V   \n      I \nV3 = 7 V \n7 = 3RT \n7 = (3)(R)   \n            2 \n R = 4,67 Ω  \n(3) \n \n \n \n8.5 \nP = VI \n60 = 12 x I  \n I = 5 A \nQ = It  \n    = 5x2x60  \n    = 600 C            \n(4) \n \n \n[16] \n \n \n \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences P1/",
+          "bbox": [
+            53.903900146484375,
+            37.50984191894531,
+            152.1187286376953,
+            47.46984100341797
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "       NW/September 2022 ",
+          "bbox": [
+            413.980224609375,
+            37.50984191894531,
+            529.5691528320312,
+            47.46984100341797
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/NSS – ",
+          "bbox": [
+            268.96990966796875,
+            46.829769134521484,
+            303.4388427734375,
+            59.9869270324707
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/ Nasienrigliyne ",
+          "bbox": [
+            388.98992919921875,
+            49.02973937988281,
+            460.18896484375,
+            58.98973846435547
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/Kopiereg voorbehou",
+          "bbox": [
+            152.1801300048828,
+            761.3495483398438,
+            244.98663330078125,
+            771.3095703125
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/Blaai om asseblief ",
+          "bbox": [
+            445.300048828125,
+            761.3495483398438,
+            532.2088012695312,
+            771.3095703125
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION 8 / VRAAG 8",
+          "bbox": [
+            66.38400268554688,
+            83.82652282714844,
+            202.33177185058594,
+            95.82652282714844
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": " = 2V",
+          "bbox": [
+            121.33968353271484,
+            191.82652282714844,
+            149.74378967285156,
+            203.82652282714844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " = ½ V",
+          "bbox": [
+            121.3397216796875,
+            223.65647888183594,
+            156.34402465820312,
+            235.65647888183594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " = V",
+          "bbox": [
+            121.33968353271484,
+            253.2965545654297,
+            143.0,
+            265.2965393066406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " + V",
+          "bbox": [
+            147.49981689453125,
+            253.2965545654297,
+            169.16012573242188,
+            265.2965393066406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "21 = V",
+          "bbox": [
+            108.85995483398438,
+            269.1363220214844,
+            143.95956420898438,
+            281.1363220214844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " + ½ V",
+          "bbox": [
+            148.45999145507812,
+            269.1363220214844,
+            183.4398193359375,
+            281.1363220214844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " = 14 V ",
+          "bbox": [
+            121.3395767211914,
+            284.9765319824219,
+            163.0396270751953,
+            296.9765319824219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " = 7 V ",
+          "bbox": [
+            121.33965301513672,
+            300.8163146972656,
+            156.45181274414062,
+            312.8163146972656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " = 24-21 ",
+          "bbox": [
+            129.37994384765625,
+            330.5765380859375,
+            177.02574157714844,
+            342.5765380859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "       = 3 V ",
+          "bbox": [
+            108.86004638671875,
+            344.37652587890625,
+            164.01202392578125,
+            356.37652587890625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " = I",
+          "bbox": [
+            129.37997436523438,
+            360.2163391113281,
+            146.3719024658203,
+            372.2163391113281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "3     = 3r ",
+          "bbox": [
+            108.8600082397461,
+            376.0765380859375,
+            156.61973571777344,
+            388.0765380859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "r      =1 Ω ",
+          "bbox": [
+            108.85993957519531,
+            388.7618103027344,
+            162.1996612548828,
+            405.1177978515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "R= V  ",
+          "bbox": [
+            108.86000061035156,
+            440.0365295410156,
+            142.51988220214844,
+            452.0365295410156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "= 14 V",
+          "bbox": [
+            123.61976623535156,
+            471.8365478515625,
+            158.59912109375,
+            483.8365478515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "14 = 3R ",
+          "bbox": [
+            108.85997009277344,
+            487.6764221191406,
+            154.66348266601562,
+            499.6764221191406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " R = 4,67 Ω ",
+          "bbox": [
+            108.8599853515625,
+            500.3617248535156,
+            173.6000518798828,
+            516.7177124023438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "R= V  ",
+          "bbox": [
+            318.07000732421875,
+            440.0365295410156,
+            351.7298889160156,
+            452.0365295410156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "= 7 V",
+          "bbox": [
+            332.83013916015625,
+            471.8365478515625,
+            361.1978454589844,
+            483.8365478515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "7 = 3R",
+          "bbox": [
+            318.0699157714844,
+            487.6764221191406,
+            353.82958984375,
+            499.6764221191406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "7 = (3)(R)  ",
+          "bbox": [
+            318.0699157714844,
+            503.5162658691406,
+            376.3172912597656,
+            515.5162963867188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " R = 4,67 Ω ",
+          "bbox": [
+            318.0698547363281,
+            532.1917724609375,
+            382.8103332519531,
+            548.5477905273438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "P = VI ",
+          "bbox": [
+            108.86000061035156,
+            572.9065551757812,
+            145.19601440429688,
+            584.9065551757812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "60 = 12 x I ",
+          "bbox": [
+            108.86000061035156,
+            588.746337890625,
+            168.54714965820312,
+            600.746337890625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " I = 5 A ",
+          "bbox": [
+            108.85991668701172,
+            604.5865478515625,
+            150.59591674804688,
+            616.5865478515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Q = It ",
+          "bbox": [
+            108.85991668701172,
+            620.5463256835938,
+            141.90769958496094,
+            632.5463256835938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "    = 5x2x60 ",
+          "bbox": [
+            108.85993194580078,
+            636.3865356445312,
+            174.5474395751953,
+            648.3865356445312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "    = 600 C  ",
+          "bbox": [
+            108.8598403930664,
+            652.226318359375,
+            171.30755615234375,
+            664.226318359375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 35,
+      "text": "Physical Sciences P1/Fisiese Wetenskappe V1  \n12 \n \n   \n       NW/September 2022 \n \n \n \n \n                  NSC/NSS – Marking Guidelines/ Nasienrigliyne \n \n \n     Copyright reserved/Kopiereg voorbehou \n \n                        Please turn over/Blaai om asseblief \n                                         \nQUESTION 9 / VRAAG 9 \n \n9.1.1 \nSlip rings / Sleepringe  \n(1) \n \n  \n \n9.1.2 \nSlip rings keep the armature in contact with the brushes, and thus ensure \nflow of current to the external circuit.  \nSleepringe hou die spoel in kontak met die koolstofborsels en verseker die \nvloei van stroom na die eksterne stroombaan  \n (2) \n \n \n \n9.2 \nInduction of an electromotive force by the motion of conductor across a \nmagnetic field. \nOR \nWhenever there is a change in the magnetic flux linkage with a conductor an \nemf is induced.  \nInduksie van 'n elektromotoriese krag deur die beweging van 'n geleier oor 'n \nmagnetiese veld. \nOF \nWanneer daar `n verandering in die magnetiese vloedkoppeling is met `n \ngeleier waarin `n emk dan geïnduseer word  \n(2) \n \n \n \n9.3 \nA to B / A na B \n(1) \n \n \n \n9.4 \nRemains the same  Bly dieselfde  \n(1) \n \n \n \n9.5 \nCoil will be parallel to the field / Spoel sal parallel aan die veld wees \n(2) \n \n \n \n9.6.1 \nVrms  =  \n2\nmax\nV\n        \n Vrms  =  \n2\n17\n   \nVrms  = 12,02 V  \nVwgk  =  \n2\nmax\nV\n        \n Vwgk  =  \n2\n17\n  \nVwgk  = 12,02 V  \n \n(3) \n \n \n \n \n \n \n \n \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences P1/",
+          "bbox": [
+            53.903900146484375,
+            37.50984191894531,
+            152.1187286376953,
+            47.46984100341797
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "       NW/September 2022 ",
+          "bbox": [
+            413.980224609375,
+            37.50984191894531,
+            529.5691528320312,
+            47.46984100341797
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/NSS – ",
+          "bbox": [
+            268.96990966796875,
+            46.829769134521484,
+            303.4388427734375,
+            59.9869270324707
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/ Nasienrigliyne ",
+          "bbox": [
+            388.98992919921875,
+            49.02973937988281,
+            460.18896484375,
+            58.98973846435547
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/Kopiereg voorbehou",
+          "bbox": [
+            152.1801300048828,
+            761.3495483398438,
+            244.98663330078125,
+            771.3095703125
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/Blaai om asseblief ",
+          "bbox": [
+            445.300048828125,
+            761.3495483398438,
+            532.2088012695312,
+            771.3095703125
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION 9 / VRAAG 9 ",
+          "bbox": [
+            66.38400268554688,
+            83.82652282714844,
+            205.70591735839844,
+            95.82652282714844
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": " / ",
+          "bbox": [
+            168.65003967285156,
+            115.38652038574219,
+            178.82618713378906,
+            127.38652038574219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "A to B / A na B",
+          "bbox": [
+            108.86000061035156,
+            379.9165344238281,
+            187.55543518066406,
+            391.9165344238281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Coil will be parallel to the field",
+          "bbox": [
+            108.86000061035156,
+            438.1165466308594,
+            266.9530334472656,
+            450.1165466308594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " / ",
+          "bbox": [
+            285.4300842285156,
+            438.1165466308594,
+            295.48583984375,
+            450.1165466308594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Spoel sal parallel aan die veld wees",
+          "bbox": [
+            295.5101623535156,
+            438.1165466308594,
+            486.1394348144531,
+            450.1165466308594
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "  =  ",
+          "bbox": [
+            130.3396453857422,
+            476.63653564453125,
+            150.57180786132812,
+            488.63653564453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "  =  ",
+          "bbox": [
+            133.58006286621094,
+            513.7463989257812,
+            153.93214416503906,
+            525.7463989257812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "= 12,02 V ",
+          "bbox": [
+            135.860107421875,
+            537.866455078125,
+            190.87965393066406,
+            549.866455078125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "  =  ",
+          "bbox": [
+            131.06007385253906,
+            562.4664916992188,
+            151.4121551513672,
+            574.4664916992188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "  =  ",
+          "bbox": [
+            134.41981506347656,
+            599.6665649414062,
+            154.7718963623047,
+            611.6665649414062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "= 12,02 V  ",
+          "bbox": [
+            136.69989013671875,
+            623.786865234375,
+            195.02572631835938,
+            635.786865234375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 36,
+      "text": "Physical Sciences P1/Fisiese Wetenskappe V1  \n13 \n \n   \n       NW/September 2022 \n \n \n \n \n                  NSC/NSS – Marking Guidelines/ Nasienrigliyne \n \n \n     Copyright reserved/Kopiereg voorbehou \n \n                        Please turn over/Blaai om asseblief \n                                         \n9.6.2 \nPOSITIVE MARKING FROM \nQUESTION 9.2.1 \nPave = Irms x Vrms  \n15   = Irms x 12,02  \nIrms  = 1,25 A \n \n2\nmax\nrms\nI\nI\n\n \n2\n=\nmax\nI\n1,25\n \nImax   = 1,77 A  \nPOSITIEWE NASIEN VANAF \nVRAAG 9.2.1 \nPgem = Iwgk x Vwgk  \n15   = Iwgk x 12,02  \nIwgk  = 1,25 A \n2\nmax\nrms\nI\nI\n\n \n2\n=\nmax\nI\n1,25\n \nImaks   = 1,77 A  \n \n(5) \n \n \n \n \n9.6.3 \nPOSITIVE MARKING FROM QUESTION 9.2.2 \nPOSITIEWE NASIEN VANAF VRAAG 9.2.2 \n \n \n \nMarking Criteria / Nasien kriteria \n Labelling Imax on the graph / Imaks aangedui op die grafiek \n Labelling Irms on the graph / Iwgk aangedui op die grafiek \n \n(2) \n \n \n[19] \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences P1/",
+          "bbox": [
+            53.903900146484375,
+            37.50984191894531,
+            152.1187286376953,
+            47.46984100341797
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "       NW/September 2022 ",
+          "bbox": [
+            413.980224609375,
+            37.50984191894531,
+            529.5691528320312,
+            47.46984100341797
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/NSS – ",
+          "bbox": [
+            268.96990966796875,
+            46.829769134521484,
+            303.4388427734375,
+            59.9869270324707
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/ Nasienrigliyne ",
+          "bbox": [
+            388.98992919921875,
+            49.02973937988281,
+            460.18896484375,
+            58.98973846435547
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/Kopiereg voorbehou",
+          "bbox": [
+            152.1801300048828,
+            761.3495483398438,
+            244.98663330078125,
+            771.3095703125
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/Blaai om asseblief ",
+          "bbox": [
+            445.300048828125,
+            761.3495483398438,
+            532.2088012695312,
+            771.3095703125
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " = I",
+          "bbox": [
+            129.73963928222656,
+            111.42649841308594,
+            146.73194885253906,
+            123.42649841308594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "15   = I",
+          "bbox": [
+            108.85987854003906,
+            125.22648620605469,
+            146.01193237304688,
+            137.2264862060547
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "  = 1,25 A ",
+          "bbox": [
+            125.6595687866211,
+            139.02647399902344,
+            180.625244140625,
+            151.02647399902344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "=",
+          "bbox": [
+            131.7206573486328,
+            209.79747009277344,
+            138.61376953125,
+            221.349853515625
+          ],
+          "font": "ArialMT",
+          "size": 11.552373886108398
+        },
+        {
+          "text": "= 1,77 A ",
+          "bbox": [
+            134.06016540527344,
+            233.37657165527344,
+            182.37193298339844,
+            245.37657165527344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " = I",
+          "bbox": [
+            341.7102355957031,
+            111.42649841308594,
+            358.7021179199219,
+            123.42649841308594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "15   = I",
+          "bbox": [
+            318.0701599121094,
+            125.22648620605469,
+            355.2221984863281,
+            137.2264862060547
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "  = 1,25 A ",
+          "bbox": [
+            335.5900573730469,
+            139.02647399902344,
+            390.6463317871094,
+            151.02647399902344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "=",
+          "bbox": [
+            340.8706359863281,
+            195.9974822998047,
+            347.7637634277344,
+            207.54986572265625
+          ],
+          "font": "ArialMT",
+          "size": 11.552373886108398
+        },
+        {
+          "text": "= 1,77 A ",
+          "bbox": [
+            347.3497619628906,
+            219.5765838623047,
+            395.6494140625,
+            231.5765838623047
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Marking Criteria / Nasien kriteria ",
+          "bbox": [
+            108.86001586914062,
+            430.5567321777344,
+            296.32568359375,
+            442.5567321777344
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": " on the graph / I",
+          "bbox": [
+            194.4501190185547,
+            445.196533203125,
+            278.556396484375,
+            457.196533203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " on the graph / I",
+          "bbox": [
+            192.8897705078125,
+            459.83673095703125,
+            276.9007263183594,
+            471.83673095703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 37,
+      "text": "Physical Sciences P1/Fisiese Wetenskappe V1  \n14 \n \n   \n       NW/September 2022 \nNSC/NSS – Marking Guidelines/ Nasienrigliyne \n \n \nCopyright reserved/Kopiereg voorbehou  \n                                      \n \n \n \nQUESTION 10 / VRAAG 10 \n \n10.1 \n Threshold frequency / Drumpelfrekwensie \n(1) \n \n \n \n10.2 \nE = Wo + Ek(max)      any one  / enige een   \nE = hfo + ½ mv2                 \n(6,63 x 10-34) (5 x 1015) = (6,63 x 10-34)( fo) + (½ x 9,1 x 10-31)(5 x 105)2 \nf0 = 4,8 X 1015 Hz          \n(5) \n \n \n \n10.3.1 \nThe work function of a metal is the minimum energy that an electron needs \nto be emitted from the metal surface   \nDie werksfunksie van `n metaal is die minimum hoeveelheid energie \nbenodig om elektrone uit die oppervlakte van die metaal vry te stel                 \n(2 or/of 0) \n(2) \n \n \n \n10.3.2 \nWo = hfo  \n9,44 X 10 -19 = (6,63 x 10-34)( fo)  \nfo = 1,42 X 1015 Hz  \n(3) \n \n \n \n10.3.3 \nThe frequency of blue light is less than that of threshold frequency of \nselenium,and the frequency of ultraviolet light (found in day light) is \ngreater than threshold frequency of selenium. \nDie frekwensie van blou lig is laer as die drumpelfrekwensie van \nselenium,en die frekwensie van unltraviolet lig (wat in die dag gekry \nword) is groter as die drumpelfrekwensie van selenium. \n(2) \n \n \n[13] \n \n \n \n \nTOTAL/TOTAAL:  \n150 \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences P1/",
+          "bbox": [
+            53.903900146484375,
+            37.50984191894531,
+            152.1187286376953,
+            47.46984100341797
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "       NW/September 2022 ",
+          "bbox": [
+            413.980224609375,
+            37.50984191894531,
+            529.5691528320312,
+            47.46984100341797
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/NSS – ",
+          "bbox": [
+            208.97010803222656,
+            46.829769134521484,
+            243.41909790039062,
+            59.9869270324707
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/ Nasienrigliyne ",
+          "bbox": [
+            329.11041259765625,
+            49.02973937988281,
+            400.3090515136719,
+            58.98973846435547
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/Kopiereg voorbehou",
+          "bbox": [
+            138.26052856445312,
+            784.509521484375,
+            230.95809936523438,
+            794.4695434570312
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION 10 / VRAAG 10 ",
+          "bbox": [
+            59.30390167236328,
+            85.26652526855469,
+            212.0660400390625,
+            97.26652526855469
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": " Threshold frequency / ",
+          "bbox": [
+            108.86000061035156,
+            116.70652770996094,
+            231.49871826171875,
+            128.70652770996094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "E = W",
+          "bbox": [
+            108.86000061035156,
+            148.3865203857422,
+            141.65599060058594,
+            160.3865203857422
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " + E",
+          "bbox": [
+            146.41970825195312,
+            148.3865203857422,
+            168.103759765625,
+            160.3865203857422
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "      any one  / enige een  ",
+          "bbox": [
+            192.4099578857422,
+            148.3865203857422,
+            327.8523254394531,
+            160.3865203857422
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "E = hf",
+          "bbox": [
+            108.85969543457031,
+            162.1869354248047,
+            140.50390625,
+            174.1869354248047
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " + ½ mv",
+          "bbox": [
+            145.0995330810547,
+            162.1869354248047,
+            188.16787719726562,
+            174.1869354248047
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-34",
+          "bbox": [
+            162.37962341308594,
+            175.10020446777344,
+            173.92974853515625,
+            183.1402130126953
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "= (6,63 x 10",
+          "bbox": [
+            243.28933715820312,
+            175.98692321777344,
+            306.93707275390625,
+            187.98692321777344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-34",
+          "bbox": [
+            307.029541015625,
+            175.10020446777344,
+            318.57965087890625,
+            183.1402130126953
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "+ (½ x 9,1 x 10",
+          "bbox": [
+            354.1893310546875,
+            175.98692321777344,
+            433.78515625,
+            187.98692321777344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-31",
+          "bbox": [
+            433.8994445800781,
+            175.10020446777344,
+            445.4495544433594,
+            183.1402130126953
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " = 4,8 X 10",
+          "bbox": [
+            116.77992248535156,
+            189.7865447998047,
+            175.02769470214844,
+            201.7865447998047
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "(2 or/of 0)",
+          "bbox": [
+            108.85981750488281,
+            272.6165466308594,
+            163.61561584472656,
+            284.6165466308594
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": " = hf",
+          "bbox": [
+            124.8197250366211,
+            300.2165222167969,
+            148.31593322753906,
+            312.2165222167969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-19",
+          "bbox": [
+            163.69981384277344,
+            313.13018798828125,
+            175.24993896484375,
+            321.170166015625
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " = (6,63 x 10",
+          "bbox": [
+            175.24981689453125,
+            314.0165100097656,
+            242.25730895996094,
+            326.0165100097656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-34",
+          "bbox": [
+            242.32986450195312,
+            313.13018798828125,
+            253.8800048828125,
+            321.170166015625
+          ],
+          "font": "ArialMT",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " = 1,42 X 10",
+          "bbox": [
+            116.77992248535156,
+            327.8165283203125,
+            181.73550415039062,
+            339.8165283203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "TOTAL/",
+          "bbox": [
+            413.260009765625,
+            465.8365173339844,
+            456.43585205078125,
+            477.8365173339844
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 38,
+      "text": "Physical Sciences P1/Fisiese Wetenskappe V1  \n15 \n \n   \n       NW/September 2022 \n \n \n \n \n                  NSC/NSS – Marking Guidelines/ Nasienrigliyne \n \n \n     Copyright reserved/Kopiereg voorbehou \n \n \n                                         \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences P1/",
+          "bbox": [
+            53.903900146484375,
+            37.50984191894531,
+            152.1187286376953,
+            47.46984100341797
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "       NW/September 2022 ",
+          "bbox": [
+            413.980224609375,
+            37.50984191894531,
+            529.5691528320312,
+            47.46984100341797
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/NSS – ",
+          "bbox": [
+            268.96990966796875,
+            46.829769134521484,
+            303.4388427734375,
+            59.9869270324707
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/ Nasienrigliyne ",
+          "bbox": [
+            388.98992919921875,
+            49.02973937988281,
+            460.18896484375,
+            58.98973846435547
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/Kopiereg voorbehou",
+          "bbox": [
+            152.1801300048828,
+            761.3495483398438,
+            244.98663330078125,
+            771.3095703125
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 39,
+      "text": "Physical Sciences P1/Fisiese Wetenskappe V1  \n16 \n \n   \n       NW/September 2022 \n \n \n \n \n                  NSC/NSS – Marking Guidelines/ Nasienrigliyne \n \n \n     Copyright reserved/Kopiereg voorbehou \n \n \n                                         \n \n \nDownloaded f rom Stanmorephysics. com\n",
+      "math_regions": [
+        {
+          "text": "Physical Sciences P1/",
+          "bbox": [
+            53.903900146484375,
+            37.50984191894531,
+            152.1187286376953,
+            47.46984100341797
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "       NW/September 2022 ",
+          "bbox": [
+            413.980224609375,
+            37.50984191894531,
+            529.5691528320312,
+            47.46984100341797
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/NSS – ",
+          "bbox": [
+            268.96990966796875,
+            46.829769134521484,
+            303.4388427734375,
+            59.9869270324707
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/ Nasienrigliyne ",
+          "bbox": [
+            388.98992919921875,
+            49.02973937988281,
+            460.18896484375,
+            58.98973846435547
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "/Kopiereg voorbehou",
+          "bbox": [
+            152.1801300048828,
+            761.3495483398438,
+            244.98663330078125,
+            771.3095703125
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

@@ -1,0 +1,1858 @@
+{
+  "file": "information-technology\\grade-12\\2022\\2022_November_P1_QP_Afr.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Kopiereg voorbehou \nBlaai om asseblief \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nPUNTE:  150 \n \nTYD:  3 uur \n \n   \n \n \n \n \n \n \nHierdie vraestel bestaan uit 22 bladsye. \n \n \n \n \n \nINLIGTINGSTEGNOLOGIE V1 \n \nNOVEMBER 2014 \nNASIONALE \nSENIOR SERTIFIKAAT \nGRAAD 12 \n",
+      "math_regions": []
+    },
+    {
+      "page": 3,
+      "text": "Inligtingstegnologie/V1 \n2 \nDBE/November 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \nINSTRUKSIES EN INLIGTING \n \n \n \n1. \nHierdie vraestel is in DRIE afdelings verdeel. Kandidate moet AL DRIE afdelings \nbeantwoord. \n \n \n2. \nDie duur van hierdie eksamen is drie uur. As gevolg van die aard van hierdie eksamen \nis dit belangrik om kennis te neem dat jy nie toegelaat sal word om die eksamenlokaal \nvoor die einde van die eksamensessie te verlaat nie. \n \n \n3. \nHierdie vraestel is opgestel met programmeringsterme wat nie programmeringstaal- \nspesifiek is nie (Delphi/Java (deur die Netbeans IDE te gebruik)). \n \n \n4. \nMaak seker dat jy die vrae volgens die spesifikasies wat in elke vraag gegee word, \nbeantwoord. Punte sal slegs volgens die voorgeskrewe spesifikasies toegeken word. \n \n \n5. \nBeantwoord in elke vraag slegs wat gevra is. Byvoorbeeld, indien die vraag nie \ndatavalidering vereis nie, sal geen punte vir datavalidering toegeken word nie. \n \n \n6. \nJou programme moet so gekodeer word dat dit met enige data sal werk en nie net met \ndie voorbeelddata wat voorsien is of enige data-uittreksels wat in die vraestel verskyn \nnie. \n \n \n7. \nRoetines soos soek, sorteer en seleksie moet vanuit eerste beginsels ontwikkel word. \nJy mag nie die ingeboude funksies van 'n programmeringstaal vir enige van hierdie \nroetines gebruik nie. \n \n \n8. \nAlle datastrukture moet deur jou as programmeerder verklaar word. Jy mag nie \nkomponente wat in die koppelvlak voorsien is, gebruik om data te stoor en later weer \nop te roep nie. \n \n \n9. \nJy moet jou werk gereeld stoor op die disket wat aan jou gegee is of die skyfspasie wat \naan jou toegeken is vir hierdie eksamensessie. \n \n \n10. \nMaak seker dat jou eksamennommer as kommentaar in elke program verskyn wat jy \nkodeer, asook op elke gebeurtenis wat aangedui word. \n \n \n11. \nIndien dit vereis word, druk die programmeringskode van al die programme/klasse wat \njy voltooi het. Jy sal 'n halfuur tyd vir drukwerk gegun word na die eksamensessie. \n \n \n12. \nAan die einde van hierdie eksamensessie moet jy 'n disket/CD/DVD/geheuestokkie met \nal jou werk daarop gestoor, inlewer OF jy moet seker maak dat jou werk op die \nskyfspasie wat vir hierdie eksamensessie aan jou toegeken is, gestoor is. Maak seker \ndat alle lêers gelees kan word. \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            157.44456481933594,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            434.4023132324219,
+            34.50019836425781,
+            531.6118774414062,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Hierdie vraestel is opgestel met programmeringsterme wat nie programmeringstaal- ",
+          "bbox": [
+            87.72000122070312,
+            209.0879669189453,
+            555.9359741210938,
+            225.05996704101562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "spesifiek is nie (Delphi/Java (deur die Netbeans IDE te gebruik)). ",
+          "bbox": [
+            87.72000122070312,
+            222.88795471191406,
+            435.21600341796875,
+            238.85995483398438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "die voorbeelddata wat voorsien is of enige data-uittreksels wat in die vraestel verskyn ",
+          "bbox": [
+            87.72000122070312,
+            347.0879821777344,
+            555.9359741210938,
+            363.0599670410156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Indien dit vereis word, druk die programmeringskode van al die programme/klasse wat ",
+          "bbox": [
+            87.72000122070312,
+            581.5679931640625,
+            555.9359741210938,
+            597.5400390625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Aan die einde van hierdie eksamensessie moet jy 'n disket/CD/DVD/geheuestokkie met ",
+          "bbox": [
+            87.72000122070312,
+            622.9679565429688,
+            555.9359741210938,
+            638.9400024414062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Inligtingstegnologie/V1 \n3 \nDBE/November 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n13. \nDie lêers wat jy benodig om hierdie vraestel te voltooi, is aan jou gegee op 'n \ndisket/CD/DVD/geheuestokkie of op die skyfspasie wat aan jou toegeken is in \ndie vorm van 'n wagwoordbeskermde, uitvoerbare lêer: \n \n• Delphi-leerders moet die lêer DelphiDataAFR.exe gebruik \n• Java-leerders moet die lêer JavaDataAFR.exe gebruik \n \nDoen die volgende: \n \n• Dubbelkliek op die lêer \n• Klik op die 'extract'-knoppie  \n• Sleutel die volgende wagwoord in:   Transport@(!$ \n \nLys van lêers wat in die lêergids DelphiDataAFR/JavaDataAFR voorsien is \n(nadat dit onttrek is): \n \n \nDelphi-lêers \nJava (Netbeans)-lêers \n  \n \n \n \n  \n \nVraag1: \nVraag1: \n  \n \nVraag1_P.dpr \nVraag1_P.res \nVraag1_U.dfm \nVraag1_U.pas \nVraag1.form \nVraag1.java \n \n  \n \n \n \n  \n \nVraag2: \nVraag2: \n  \n \nAflewering_U.pas \nAfleweringsInligting.txt  \nVraag2_P.dpr \nVraag2_P.res \nVraag2_U.dfm \nVraag2_U.pas \nAflewering.java \nAfleweringsInligting.txt \nVraag2.form \nVraag2.java \n \n  \n \n \n \n  \n \nVraag3: \nVraag3: \n  \n \nVraag3_P.dpr  \nVraag3_P.res \nVraag3_U.dfm \nVraag3_U.pas \nVraag3.form  \nVraag3.java \n  \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            157.44456481933594,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            434.4023132324219,
+            34.50019836425781,
+            531.6118774414062,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "disket/CD/DVD/geheuestokkie of op die skyfspasie wat aan jou toegeken is in ",
+          "bbox": [
+            87.72000122070312,
+            98.6880111694336,
+            519.696044921875,
+            114.6600112915039
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Delphi-leerders moet die lêer ",
+          "bbox": [
+            94.91999816894531,
+            140.92799377441406,
+            261.0960388183594,
+            156.89999389648438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Java-leerders moet die lêer ",
+          "bbox": [
+            94.91996002197266,
+            155.44801330566406,
+            252.33602905273438,
+            171.42001342773438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Klik op die 'extract'-knoppie  ",
+          "bbox": [
+            94.91996002197266,
+            226.1280059814453,
+            255.5759735107422,
+            242.10000610351562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Lys van lêers wat in die lêergids DelphiDataAFR/JavaDataAFR voorsien is ",
+          "bbox": [
+            87.72000122070312,
+            268.10400390625,
+            519.6961059570312,
+            284.8320007324219
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Delphi-lêers ",
+          "bbox": [
+            86.4000015258789,
+            309.50396728515625,
+            158.37599182128906,
+            326.2319641113281
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Java (Netbeans)-lêers ",
+          "bbox": [
+            314.5199890136719,
+            309.50396728515625,
+            441.9360046386719,
+            326.2319641113281
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Inligtingstegnologie/V1 \n4 \nDBE/November 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \nSCENARIO: \n \nSuperTrans Afleweringsdienste is 'n nasionale vervoermaatskappy met takke regoor \nSuid-Afrika. Jy word versoek om hulp te verleen met sommige van die \nprogrammatuurtoepassings wat die maatskappy beoog om binnekort te implementeer. \n  \n \nAFDELING A \n  \n \nVRAAG 1: ALGEMENE PROGRAMMERINGSVAARDIGHEDE \n  \n \nINSTRUKSIES: \n \n  \nDelphi-programmeerders \nJava-programmeerders \n• \nDie projek Vraag1 is in die \nDelphiDataAFR-lêergids voorsien.  \n• Die projek Vraag1 is in die \nJavaDataAFR-lêergids voorsien.  \n \n \n• \nMaak die onvoltooide projeklêer \nVraag1_P.dpr in die Vraag1-lêergids \noop. \n• \nMaak die onvoltooide klas met die \nnaam Vraag1.java wat in die lêergids \nSource Packages (src), \nVraag1Package voorkom, oop. \n \n \n• \nVoeg jou eksamennommer as \nkommentaar in die eerste reël van die \nhoofvormeenheid (Vraag1_U) -lêer by. \n• \nVoeg jou eksamennommer as \nkommentaar in die eerste reël van die \nklas (Vraag1) by. \n \n \n \nDoen die volgende: \n \n  \n• \nKompileer en voer die program uit. Die koppelvlak vertoon vyf verskillende \nafdelings met die opskrifte Vraag 1.1 tot Vraag 1.5. Die program het tans geen \nfunksionaliteit nie. 'n Voorbeeld van die koppelvlak word hieronder gegee: \n  \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            157.44456481933594,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            434.4023132324219,
+            34.50019836425781,
+            531.6118774414062,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Suid-Afrika. Jy word versoek om hulp te verleen met sommige van die ",
+          "bbox": [
+            54.0,
+            123.1679916381836,
+            519.696044921875,
+            139.13998413085938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Delphi-programmeerders ",
+          "bbox": [
+            96.4800033569336,
+            240.9840087890625,
+            243.21600341796875,
+            257.7120056152344
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Java-programmeerders",
+          "bbox": [
+            338.0400085449219,
+            240.9840087890625,
+            471.4320373535156,
+            257.7120056152344
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêergids voorsien.  ",
+          "bbox": [
+            163.8000030517578,
+            271.0079650878906,
+            268.656005859375,
+            286.9799499511719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêergids voorsien.  ",
+          "bbox": [
+            390.4800109863281,
+            271.0079650878906,
+            495.21600341796875,
+            286.9799499511719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêergids ",
+          "bbox": [
+            228.2400360107422,
+            309.7679748535156,
+            277.5360412597656,
+            325.7399597167969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": ") -lêer by. ",
+          "bbox": [
+            230.8800048828125,
+            389.927978515625,
+            284.8559875488281,
+            405.89996337890625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Inligtingstegnologie/V1 \n5 \nDBE/November 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n• \nVoltooi die kode vir elke afdeling van VRAAG 1 soos in VRAAG 1.1 tot  \nVRAAG 1.5 hieronder beskryf word. \n  \n \n1.1 \nKnoppie – [Bevestig aflewering] \n  \n \n \n \n \n \nVerkry die volgende data uit die relevante komponente: \n \n• \nVertrekpunt uit die Vertrekpunt-kombinasielys ('combo box') \n• \nBestemming uit die Bestemming-kombinasielys ('combo box') \n• \nGetal kilometer uit die Kilometer-teksblokkie ('text box') \n \nSkep 'n reël met teks as afvoer wat die vertrekpunt, die bestemming en die \ngetal kilometer aandui, soos in die voorbeeld hieronder getoon word. Plaas \ndie saamgestelde reël teks in die etiketkomponent ('label component') wat \nvoorsien is. \n \n \n \n \n \n \n \nVoorbeeld van moontlike toevoer: \n  \n \n \n \n \n \n \n  \n \n \nVereiste afvoer: \n \n  \n \n \n \n(5) \n \n1.2 \nKnoppie – [Afleweringskoste] \n  \n \n \n \n \n \nDie volgende komponente word voorsien: \n \n• 'n Lysblokkie ('list box') wat die gewigskategorieë van aflewerings in terme \nvan kodes (A1–A4) in die volgende formaat aandui:  \n \n<kode><spasie><(interval in kg)> \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nDie volgende tarief per gewigskategorie is van toepassing: \n  \n \n \n \n \n \nKategorie \nTarief per kilometer \nA1 \nA2 \nA3 \nA4 \nR0,60 \nR1,00 \nR1,25 \nR1,65 \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            157.44456481933594,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            434.4023132324219,
+            34.50019836425781,
+            531.6118774414062,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-kombinasielys ('combo box') ",
+          "bbox": [
+            293.0400085449219,
+            172.7279815673828,
+            450.3359680175781,
+            188.69998168945312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-kombinasielys ('combo box') ",
+          "bbox": [
+            302.39996337890625,
+            187.3679962158203,
+            459.6959533691406,
+            203.33999633789062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-teksblokkie ('text box') ",
+          "bbox": [
+            299.7599792480469,
+            202.0080108642578,
+            424.2959289550781,
+            217.98001098632812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Inligtingstegnologie/V1 \n6 \nDBE/November 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \n• 'n Merkblokkie ('check box') wat aandui of spoedpos gebruik moet word. \n'n Standaardbedrag van R100,00 word vir spoedpos gehef. \n \n \n \n \n  \n \nWanneer die gebruiker op die Afleweringskoste-knoppie klik, moet die getal \nkilometer wat in VRAAG 1.1 ingesleutel is, die gewigskategorie wat gekies is \nen of spoedpos vereis word of nie, gebruik word om die afleweringskoste te \nbereken. \n \n \n \n \n  \n \nVoorbeeld van die afvoer indien die getal kilometer 635 is, die gewig van die \nitem wat afgelewer word in die A2-kategorie is, en spoedpos vereis word: \n \n \n \n \n  \n \n \n \n(10) \n \n \n  \n1.3 \nKnoppie – [Afleweringsboks se nommer] \n  \n \n \n  \n \nItems wat afgelewer moet word, moet in spesifieke afleweringsbokse geplaas \nword. Die regte afleweringsboks vir elke individuele item moet bepaal word \ndeur die kriteria hieronder te gebruik: \n \n• Daar is vyf afleweringsbokse wat van 1 tot 5 genommer is. \n• Alle spoedpositems moet in afleweringsboks 4 geplaas word.  \n• Alle ander items wat afgelewer moet word, sal ewekansig ('randomly') in \ndie oorblywende afleweringsbokse (1, 2, 3 of 5) geplaas word.  \n \nVertoon die nommer van die afleweringsboks waarin die item geplaas moet \nword. \n \n \n \n \nVoorbeeld van afvoer indien spoedpos in VRAAG 1.2 versoek is (op die \nvolgende bladsy): \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            157.44456481933594,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            434.4023132324219,
+            34.50019836425781,
+            531.6118774414062,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-knoppie klik, moet die getal ",
+          "bbox": [
+            365.2799987792969,
+            127.96797943115234,
+            519.8160400390625,
+            143.93997192382812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "item wat afgelewer word in die A2-kategorie is, en spoedpos vereis word: ",
+          "bbox": [
+            102.0,
+            211.6079864501953,
+            493.5360107421875,
+            227.57998657226562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Inligtingstegnologie/V1 \n7 \nDBE/November 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \n \n \n \n \n \n  \n \nVoorbeeld van afvoer indien spoedpos NIE in VRAAG 1.2 vereis word NIE: \n  \n \n \n  \n \n \n \n \n \n \nLET WEL: As gevolg van die aard van die ewekansige ('random') funksie \nmag die waarde van die afleweringsboks wat in die skermskoot \nhierbo vertoon word, verskil van die waarde wat deur jou program \nvertoon word. \n \n(9) \n \n1.4 \nKnoppie – [Valideer strepieskode] \n  \n \n \n  \n \n'n Universele Produkkode (UPK) ('Universal Product Code (UPC)')  \n-strepieskode word op items wat afgelewer moet word, gedruk. Die prentjie op \ndie volgende bladsy toon 'n voorbeeld van 'n UPK-strepieskode: \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            157.44456481933594,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            434.4023132324219,
+            34.50019836425781,
+            531.6118774414062,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-strepieskode word op items wat afgelewer moet word, gedruk. Die prentjie op ",
+          "bbox": [
+            102.0,
+            684.64794921875,
+            519.8160400390625,
+            700.6199951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "die volgende bladsy toon 'n voorbeeld van 'n UPK-strepieskode: ",
+          "bbox": [
+            102.0,
+            698.447998046875,
+            444.8160095214844,
+            714.4200439453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Inligtingstegnologie/V1 \n8 \nDBE/November 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \n \n \n \n \nDie nommer van die strepieskode bestaan uit twaalf syfers. Byvoorbeeld, die \nnommer van die strepieskode wat in die prentjie hierbo getoon word, is \n639382000393. Die laaste syfer van 'n UPK word 'n kontrolesyfer genoem. \nDie kontrolesyfer word deur 'n skandeerder gebruik om te bepaal of 'n \nstrepieskode geldig is of nie. \n \nGebruik die algoritme hieronder en skryf kode vir die Valideer strepieskode-\nknoppie. Die kode moet die kontrolesyfer kontroleer en 'n boodskap vertoon \nwat aandui of die strepieskode geldig is of nie.  \n \n \n \n \n \n \n \nAlgoritme: \n \n \n \n \n1. \nstrepieskode  teksblokkie se waarde \n \n \n \n2. \nsomOnewePlekke  0 \n \n \n \n3. \nsomEwePlekke  0 \n \n \n \n4. \nlus van die eerste syfer tot by die tweede laaste syfer van strepieskode \n \n \n \n5. \n  indien die logikaposisie van die syfer in die strepieskode ewe is \n \nsomEwePlekke  somEwePlekke + syfer by posisie \n  anders \n \nsomOnewePlekke  somOnewePlekke + syfer by posisie \n \n \n \n6. \nsom  somOnewePlekke * 3 + somEwePlekke \n \n \n \n7. \nkontrolesyfer  10 – (som modulus 10) \n \n \n \n8. \nindien kontrolesyfer = laaste syfer van strepieskode \nvertoon die kontrolesyfer en 'n gepaste boodskap wat aandui dat \ndie strepieskode geldig is \nanders \nvertoon 'n gepaste boodskap wat aandui dat die strepieskode \nongeldig is \n \n \n \n \nVoorbeeld: \n \n \n \n \n \n \n \nIndien die strepieskode 639382000393 is, dan is: \n \nsomOnewePlekke = 6+9+8+0+0+9 = 32 \nsomEwePlekke = 3+3+2+0+3 = 11 \n \n \n \n \n \n \n \nVoorbeeld van moontlike afvoer vir 'n geldige strepieskode: \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            157.44456481933594,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            434.4023132324219,
+            34.50019836425781,
+            531.6118774414062,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-",
+          "bbox": [
+            512.760009765625,
+            263.3279724121094,
+            516.7559814453125,
+            279.2999572753906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " somEwePlekke + syfer by posisie ",
+          "bbox": [
+            270.0,
+            408.5279846191406,
+            455.0159912109375,
+            424.4999694824219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " somOnewePlekke + syfer by posisie ",
+          "bbox": [
+            284.6400146484375,
+            436.12799072265625,
+            484.4159851074219,
+            452.0999755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " somOnewePlekke * 3 + somEwePlekke ",
+          "bbox": [
+            175.1999969482422,
+            449.927978515625,
+            392.3760070800781,
+            465.89996337890625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "indien kontrolesyfer = laaste syfer van strepieskode ",
+          "bbox": [
+            137.39999389648438,
+            477.5279846191406,
+            413.8559875488281,
+            493.4999694824219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "somOnewePlekke = 6+9+8+0+0+9 = 32 ",
+          "bbox": [
+            137.39999389648438,
+            622.7279663085938,
+            353.2559814453125,
+            638.7000122070312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "somEwePlekke = 3+3+2+0+3 = 11 ",
+          "bbox": [
+            137.39999389648438,
+            636.5279541015625,
+            324.8160095214844,
+            652.5
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Inligtingstegnologie/V1 \n9 \nDBE/November 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \nVoorbeeld van moontlike afvoer vir 'n ongeldige strepieskode: \n \n \n \n \n \n \n \n \n \n(14) \n \n1.5 \nKnoppie – [Vertoon en stoor aflewerings] \n \n \n \n \nAl die aflewerings vir Desember 2014 is in die gegewe skikking met die naam \narrDesAflewerings gestoor. Die formaat van elke inskrywing in die skikking \nis soos volg: \n \n<datum><spasie><vertrekpunt><spasie>na<spasie><bestemming> \n \nVoorbeeld: \n \n2014-12-01 Durban na Kaapstad \n \n \n \n \nDie gebruiker moet 'n stad uit die kombinasielys wat voorsien is, kies. Al die \naflewerings gedurende Desember 2014 na of van die stad wat gekies is, moet \nin die afvoerarea wat voorsien is, vertoon word en ook na 'n tekslêer geskryf \nword. \n \nSkryf kode om die volgende te doen: \n \n \n \n \n  \n \n• Skep 'n tekslêer waar die naam van die lêer saamgestel is deur die teks \n'Desember2014' met die naam van die stad wat gekies is, te kombineer. \n \n \n \n \n  \n \nVoorbeeld: \n \nIndien \nDurban \ngekies \nis, \nmoet \ndie \nnaam \nvan \ndie \ntekslêer \nDesember2014Durban.txt wees. \n \n \n \n \n  \n \n• Gebruik die data wat in die arrDesAflewerings-skikking gestoor is en \nvertoon die aflewerings na en van die stad wat gekies is in die afvoerarea \nwat voorsien is. Gebruik die naam van die stad as 'n opskrif.  \n \n \n \n \n• Stoor die aflewerings na en van die stad wat gekies is in die tekslêer wat \ngeskep is – een aflewering per reël. \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            157.44456481933594,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            434.4023132324219,
+            34.50019836425781,
+            531.6118774414062,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "2014-12-01 Durban na Kaapstad ",
+          "bbox": [
+            102.0,
+            346.7279968261719,
+            280.0559997558594,
+            362.6999816894531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-skikking gestoor is en ",
+          "bbox": [
+            388.32000732421875,
+            583.0079345703125,
+            519.8160400390625,
+            598.97998046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Inligtingstegnologie/V1 \n10 \nDBE/November 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \nVoorbeeld van die inhoud van die afvoerarea indien die stad Durban \ngekies word: \n \n \n \n \n \n  \n \n \n \n \n \nVoorbeeld van die inhoud van die Desember2014Durban.txt-tekslêer: \n \n \n \n \n \n  \n \n \n(12) \n \n \n• Sleutel jou eksamennommer as kommentaar in die eerste reël van die programlêer \nin. \n• Stoor jou program. \n• 'n Drukstuk van die kode mag vereis word. \n \n \n \nTOTAAL AFDELING A:  50 \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            157.44456481933594,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            434.38238525390625,
+            34.50019836425781,
+            531.5919799804688,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-tekslêer: ",
+          "bbox": [
+            444.1199951171875,
+            284.0879821777344,
+            496.7760009765625,
+            300.0599670410156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Inligtingstegnologie/V1 \n11 \nDBE/November 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \nAFDELING B \n  \n \nVRAAG 2: OBJEK-GEORIËNTEERDE PROGRAMMERING  \n  \n \nSuperTrans Afleweringsdienste besit vyf vragmotors. Die vragmotors word as lig-, \nmedium- of swaardiensvragmotors geklassifiseer. Die vragmotors word op vier \nverskillende roetes (RN1 tot RN4) gebruik om vragte af te lewer.  \n  \n \nINSTRUKSIES: \n \n  \nDelphi-programmeerders \nJava-programmeerders \nDie projek Vraag2 is in die \nDelphiDataAFR-lêergids voorsien en \nbevat: \n \no \n'n Hoofvormeenheid met die naam \nVraag2_U.pas \no \n'n Onvoltooide eenheidlêer met die \nnaam Aflewering_U.pas  \no \n'n Tekslêer (AfleweringsInligting.txt) \nwat inligting oor aflewerings bevat \n \nDie projek Vraag2 is in die \nJavaDataAFR-lêergids voorsien en \nbevat:  \n \no 'n GGK ('GUI') -klaslêer met die naam \nVraag2.java \no 'n Onvoltooide objekklaslêer met die \nnaam Aflewering.java  \no 'n Tekslêer (AfleweringsInligting.txt) \nwat inligting oor aflewerings bevat \n \n• \nMaak die onvoltooide projeklêer met \ndie naam Vraag2_P.dpr in die \nVraag2-lêergids oop. \n• \nMaak die onvoltooide klas met die \nnaam Vraag2.java en \nAflewering.java in die lêergids \nSource Packages (src), \nVraag2Package oop. \n \n• \nBesigtig ('View') (Ctrl+F12) die \neenheidlêer Aflewering_U.pas en \nvoeg jou eksamennommer as \nkommentaar in die eerste reël van \nbeide lêer Vraag2_U.pas en \nAflewering_U.pas in. \n• \nVoeg jou eksamennommer as \nkommentaar in die eerste reël van \nbeide klas Vraag2.java en \nAflewering.java in. \n \n \nDoen die volgende: \n  \n \n  \n• \nKompileer en voer die program uit. Die program het tans geen funksionaliteit nie. \n'n Voorbeeld van die koppelvlak verskyn op die volgende bladsy: \n  \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            157.44456481933594,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            434.38238525390625,
+            34.50019836425781,
+            531.5919799804688,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "VRAAG 2: OBJEK-GEORIËNTEERDE PROGRAMMERING ",
+          "bbox": [
+            54.0,
+            112.343994140625,
+            381.33587646484375,
+            129.07199096679688
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "SuperTrans Afleweringsdienste besit vyf vragmotors. Die vragmotors word as lig-, ",
+          "bbox": [
+            54.0,
+            141.52796936035156,
+            519.6959838867188,
+            157.49996948242188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "medium- of swaardiensvragmotors geklassifiseer. Die vragmotors word op vier ",
+          "bbox": [
+            54.0,
+            155.3279571533203,
+            519.6961059570312,
+            171.29995727539062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Delphi-programmeerders",
+          "bbox": [
+            95.16000366210938,
+            227.1839599609375,
+            238.6320037841797,
+            243.91195678710938
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Java-programmeerders",
+          "bbox": [
+            336.8399963378906,
+            227.1839599609375,
+            470.2319641113281,
+            243.91195678710938
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêergids",
+          "bbox": [
+            141.24000549316406,
+            258.4079895019531,
+            187.44003295898438,
+            274.3799743652344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            367.9200134277344,
+            258.4079895019531,
+            371.916015625,
+            274.3799743652344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " 'n GGK ('GUI') -klaslêer met die naam ",
+          "bbox": [
+            302.280029296875,
+            299.6879577636719,
+            513.6959838867188,
+            315.6599426269531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêergids oop. ",
+          "bbox": [
+            116.76000213623047,
+            424.72796630859375,
+            192.6959991455078,
+            440.699951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Besigtig ('View') (Ctrl+F12) die ",
+          "bbox": [
+            75.36000061035156,
+            480.76800537109375,
+            240.4560089111328,
+            496.739990234375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Inligtingstegnologie/V1 \n12 \nDBE/November 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \n \n• \nVoltooi die kode vir hierdie program soos in VRAAG 2.1 en VRAAG 2.2 hieronder \ngespesifiseer word. \n  \n \n2.1 \nDie gegewe onvoltooide objekklas (TAflewering/Aflewering) bevat die \nvolgende kode: \n \n• \nDie verklaring van vyf attribute wat 'n aflewering-objek beskryf \n• \nDie verklaring van 'n tweedimensionele skikking wat gebruik moet word \nom tolgeld te bepaal \n• \n'n toString-metode \n  \n \n \nDie attribute van 'n aflewering-objek is die volgende: \n  \n \nName van attribute \n \nDelphi \nJava \nBeskrywing  \nfAfleweringNom \nafleweringNom \nNommer wat aan 'n spesifieke \naflewering toegeken is, byvoorbeeld \n1, 2, ensovoorts \nfVragmotorNom \nvragmotorNom \nVragmotor se nommer, byvoorbeeld \nTr1, Tr2, Tr3, Tr4 of Tr5 \nfBrandstofGebruik \nbrandstofGebruik Brandstof wat tydens die aflewering \ngebruik is \nfOdoBegin \nodoBegin \nOdometerlesing aan die begin van \ndie aflewering \nfOdoEind \nodoEind \nOdometerlesing na voltooiing van \ndie aflewering \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            157.44456481933594,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            434.38238525390625,
+            34.50019836425781,
+            531.5919799804688,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "TAflewering/Aflewering",
+          "bbox": [
+            315.0,
+            365.6639709472656,
+            448.4521484375,
+            382.3919677734375
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-objek beskryf ",
+          "bbox": [
+            390.47998046875,
+            408.0480041503906,
+            468.4559631347656,
+            424.0199890136719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-metode ",
+          "bbox": [
+            190.32000732421875,
+            451.12799072265625,
+            237.6959991455078,
+            467.0999755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-objek is die volgende: ",
+          "bbox": [
+            264.4800109863281,
+            478.7279968261719,
+            387.09600830078125,
+            494.6999816894531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Inligtingstegnologie/V1 \n13 \nDBE/November 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \nVoltooi die kode in die gegewe aflewering-klas (TAflewering/Aflewering) \nsoos in VRAAG 2.1.1 tot VRAAG 2.1.4 hieronder beskryf word: \n  \n \n \n2.1.1 \nSkryf kode vir 'n konstruktormetode wat die aflewering se nommer, \nvragmotor se nommer, odometerlesing aan die begin van die \naflewering en die odometerlesing na voltooiing van die aflewering \nas parameterwaardes ontvang. Ken hierdie waardes aan die \nrelevante attribute van die objekklas toe.  \n \n(3) \n \n \n2.1.2 \nSkryf 'n wysigingsmetode ('mutator method') en 'n toegangsmetode \n('accessor method') vir die fBrandstofGebruik/brandstofGebruik-\nattribuut. \n \n(4) \n \n \n \n \n \n \n2.1.3 \nSkryf 'n metode met die naam berekenAfstand om die afstand wat \nafgelê is, te bereken en terug te stuur volgens die begin- en eind-\nodometerlesings van die aflewering.  \n \n(3) \n \n \n2.1.4 \nVerskillende tolgelde moet op verskillende tolroetes betaal word. \nDie roetes wat gebruik word, is RN1, RN2, RN3 en RN4. Tolgeld \nop hierdie roetes is afhanklik van die tipe vragmotor wat gebruik \nword. Die maatskappy se vragmotors is soos volg geklassifiseer: \n \n• Ligtediensvragmotors: Tr1, Tr2 \n• Mediumdiensvragmotor: Tr3 \n• Swaardiensvragmotors:  Tr4, Tr5  \n \n \n \n \n \n'n Tweedimensionele skikking met die naam tolGeld bevat die \ntolgeld vir die verskillende roetes vir verskillende tipes vragmotors \nen is as deel van die gegewe kode voorsien. Die inhoud van die \nskikking kan soos volg voorgestel word: \n \n \n \n \n \n \n \n \n \n \nLigtediens- \nvragmotor \nMediumdiens- \nvragmotor \nSwaardiens- \nvragmotor \nRN1 \nR105,50 \nR135,00 \nR210,00 \nRN2 \nR35,00 \nR54,00 \nR82,00 \nRN3 \nR85,00 \nR129,00 \nR205,00 \nRN4 \nR112,00 \nR170,00 \nR219,00 \n \n \n \n \n \n \n \n \n \n \nRye:  \nVerteenwoordig die roetes RN1 tot RN4 \nKolomme:  \nVerteenwoordig die tipes vragmotors \n \n \n \n \n \nSkryf 'n metode met die naam bepaalTolGeld om die tolgeld wat \nvir die aflewering betaalbaar is, te bepaal en terug te stuur. Die \nmetode moet die roete (RN1, RN2, RN3 of RN4) as 'n parameter \nontvang. Gebruik die tweedimensionele skikking met die naam \ntolGeld om die tolgeld vir die roete en tipe vragmotor wat vir die \naflewering gebruik is, op te soek.  \n \nLET WEL:  Dit is verpligtend om die gegewe tweedimensionele \nskikking in jou oplossing te gebruik om die tolgeld op \nte soek. \n \n(10) \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            157.44456481933594,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            434.38238525390625,
+            34.50019836425781,
+            531.5919799804688,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-klas (",
+          "bbox": [
+            343.67999267578125,
+            82.60799407958984,
+            378.99603271484375,
+            98.57999420166016
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "TAflewering/Aflewering",
+          "bbox": [
+            378.9599914550781,
+            82.4639892578125,
+            512.53173828125,
+            99.1919937133789
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "fBrandstofGebruik/brandstofGebruik",
+          "bbox": [
+            302.5200500488281,
+            215.78399658203125,
+            512.4719848632812,
+            232.51199340820312
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            512.5199584960938,
+            215.92799377441406,
+            516.5159301757812,
+            231.89999389648438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "afgelê is, te bereken en terug te stuur volgens die begin- en eind-",
+          "bbox": [
+            155.39999389648438,
+            268.8479919433594,
+            516.5159912109375,
+            284.8199768066406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Ligtediens- ",
+          "bbox": [
+            211.8000030517578,
+            496.6080017089844,
+            273.9360046386719,
+            512.5800170898438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Mediumdiens- ",
+          "bbox": [
+            292.67999267578125,
+            496.6080017089844,
+            371.4960021972656,
+            512.5800170898438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Swaardiens- ",
+          "bbox": [
+            386.3999938964844,
+            496.6080017089844,
+            456.45599365234375,
+            512.5800170898438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Inligtingstegnologie/V1 \n14 \nDBE/November 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n2.2 \n'n Tekslêer met die naam AfleweringsInligting.txt bevat 'n onbekende getal \nreëls met inligting oor vorige voltooide aflewerings. Elke reël met inligting \nbevat data oor 'n enkele aflewering in die volgende formaat:  \n  \n \n \n \n \n \n<afleweringsnommer>#<vragmotor se nommer>#<odometerlesing na \nvoltooiing van die aflewering> \n  \n \n \nVoorbeeld van sommige van die data in die tekslêer met die naam \nAfleweringsInligting.txt: \n  \n \n \n1#Tr1#121110 \n2#Tr2#8010 \n3#Tr3#15021 \n4#Tr4#700 \n5#Tr1#121453 \n6#Tr3#15653 \n: \n \n \nDie data van die eerste aflewering kan soos volg geïnterpreteer word: \n \n• Aflewering 1 identifiseer die aflewering. \n• Vragmotor Tr1 is vir die aflewering gebruik. \n• Die lesing op die odometer na voltooiing van die aflewering was 121110. \n \n \nDoen die volgende om die kode vir elke knoppie in die hoofvormeenheid \n(Delphi)/GGK ('GUI')-klas (Java) soos hieronder beskryf word, te voltooi: \n \n \n2.2.1 \nKnoppie – [Kry data uit lêer] \n  \n \n \n \n• Kies die spesifieke vragmotor wat gebruik gaan word uit die \ngegewe Vragmotornommer-kombinasielys. \n \n• Gebruik die gegewe tekslêer AfleweringsInligting.txt om die \nvolgende te bepaal: \n \no \nNuwe afleweringsnommer \n \nDie afleweringsnommer vir die nuwe aflewering sal op die \nlaaste aflewering wat in die tekslêer gestoor is, se nommer \nvolg. Indien die inligting van 20 aflewerings in die tekslêer \ngestoor is, sal die nommer van die nuwe aflewering 21 \nwees. \n \no \nBegin-odometerlesing \n  \nDie odometerlesing van die laaste aflewering wat deur die \ngeselekteerde vragmotor gedoen is, moet as die begin-\nodometerlesing vir die nuwe aflewering gebruik word. \n \n \nVoorbeeld: \n \n \nIndien vragmotor Tr4 gekies is en die odometerlesing wat \nna voltooiing van die laaste aflewering vir Tr4 in die \ntekslêer gestoor is 1648 is, moet die waarde 1648 aan die \nbegin van die nuwe aflewering as die odometerlesing \ngebruik word. \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            157.44456481933594,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            434.38238525390625,
+            34.50019836425781,
+            531.5919799804688,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "(Delphi)/GGK ('GUI')-klas (Java) soos hieronder beskryf word, te voltooi: ",
+          "bbox": [
+            104.4000015258789,
+            403.7279968261719,
+            491.135986328125,
+            419.6999816894531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-kombinasielys. ",
+          "bbox": [
+            330.1199951171875,
+            466.6080017089844,
+            416.1360168457031,
+            482.5799865722656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Begin-odometerlesing ",
+          "bbox": [
+            202.79998779296875,
+            622.583984375,
+            332.8559875488281,
+            639.31201171875
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "geselekteerde vragmotor gedoen is, moet as die begin-",
+          "bbox": [
+            202.7999725341797,
+            650.3280029296875,
+            516.3959350585938,
+            666.300048828125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Inligtingstegnologie/V1 \n15 \nDBE/November 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \n \n• Vertoon die nuwe afleweringsnommer en die begin- \nodometerlesing in die teksblokkies wat voorsien is. \n \n• Vertoon 'n gepaste boodskap in 'n dialoogblokkie en beëindig \ndie program indien geen toegang tot die tekslêer verkry kan \nword nie. \n \n \n \n \n \nVoorbeeld van die inhoud van die relevante teksblokkies indien \nvragmotor Tr4 gekies is: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nLET WEL: \nIndien jy nie die vereiste inligting uit die gegewe \ntekslêer kan lees nie, sleutel die nommer en begin-\nodometerlesing van die nuwe aflewering in die \nteksblokkies in om met die res van die program te \nkan voortgaan. \n \n(14) \n \n \n2.2.2 \nKnoppie – [Nuwe aflewering] \n  \n \n \n \nOm 'n nuwe Aflewering-objek te skep moet die gebruiker eers die \neind-odometerlesing vir die aflewering in die gegewe teksblokkie \ninsleutel. \n \nLET WEL: Die eind-odometerlesing wat die gebruiker insleutel \nmoet groter wees as die vorige odometerlesing vir die \nvragmotor, omdat dit die begin-odometerlesing vir \nhierdie aflewering is. Geen validering is nodig nie. \n \nLET WEL: Die Aflewering-objek se veranderlike is reeds globaal \nverklaar as deel van die gegewe kode. \n  \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            157.44456481933594,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            434.38238525390625,
+            34.50019836425781,
+            531.5919799804688,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "begin- ",
+          "bbox": [
+            480.3599853515625,
+            82.10400390625,
+            519.6959838867188,
+            98.8320083618164
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "tekslêer kan lees nie, sleutel die nommer en begin-",
+          "bbox": [
+            230.39999389648438,
+            443.8079833984375,
+            516.3960571289062,
+            459.77996826171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Aflewering-",
+          "bbox": [
+            227.63999938964844,
+            535.7039794921875,
+            292.71600341796875,
+            552.4320068359375
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "eind-odometerlesing vir die aflewering in die gegewe teksblokkie ",
+          "bbox": [
+            158.63999938964844,
+            549.64794921875,
+            519.696044921875,
+            565.6199951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Die eind-odometerlesing wat die gebruiker insleutel ",
+          "bbox": [
+            215.27999877929688,
+            588.64794921875,
+            519.696044921875,
+            604.6199951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "vragmotor, omdat dit die begin-odometerlesing vir ",
+          "bbox": [
+            224.0400390625,
+            616.2479248046875,
+            519.696044921875,
+            632.2200317382812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-objek se veranderlike is reeds globaal ",
+          "bbox": [
+            307.67999267578125,
+            655.3679809570312,
+            519.696044921875,
+            671.3400268554688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Inligtingstegnologie/V1 \n16 \nDBE/November 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \n \nSkryf kode vir die Nuwe aflewering-knoppie om die volgende te \ndoen: \n  \n \n \n \n• \nGebruik die nuwe afleweringsnommer, die vragmotor se \nnommer, \ndie \nodometerlesing \naan \ndie \nbegin \nen \ndie \nodometerlesing aan die einde van die aflewering om die \nAflewering-objek te skep.  \n \n• \nVertoon 'n boodskap wat aandui dat die objek suksesvol  \ngeskep is.  \n  \n \n \n \n  \n \n \n \n  \n \n \n \n• \nKry die afstand wat afgelê is deur die berekenAfstand-\nmetode te roep en die geskatte liter brandstof wat vir die \naflewering gebruik is, te bereken. Gebruik die volgende \ninligting: \n \nEen liter brandstof word gebruik vir elke vyf kilometer wat \nafgelê word. \n \nGebruik die metode wat jy in VRAAG 2.1 geskryf het om die \nfBrandstofGebruik-/brandstofGebruik-attribuut gelyk te stel \naan hierdie berekende waarde. \n \n \n \n \n \nLET WEL: Die volgende knoppies moet geaktiveer word: \n \n• \nKontroleer brandstof gebruik \n• \nBereken tolgeld \n \n(10) \n \n \n2.2.3 \nKnoppie – [Vertoon aflewering] \n \nVertoon die objek in die afvoerarea wat voorsien is deur die \ntoString-metode te gebruik. \n \n \n \n \n \nVoorbeeld van die afvoer vir vragmotor Tr4 met 'n eind-\nodometerlesing van 2000: \n  \n \n \n \n \n \n(2) \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            157.44456481933594,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            434.38238525390625,
+            34.50019836425781,
+            531.5919799804688,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-knoppie om die volgende te ",
+          "bbox": [
+            358.20001220703125,
+            84.8879623413086,
+            519.6961059570312,
+            100.8599624633789
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-objek te skep.  ",
+          "bbox": [
+            241.44000244140625,
+            168.40797424316406,
+            326.135986328125,
+            184.37997436523438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            512.4000244140625,
+            281.4479675292969,
+            516.39599609375,
+            297.4199523925781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "fBrandstofGebruik-",
+          "bbox": [
+            181.55996704101562,
+            405.38397216796875,
+            291.6359558105469,
+            422.1119689941406
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            291.5999450683594,
+            405.5279846191406,
+            294.9359436035156,
+            421.4999694824219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-attribuut gelyk te stel ",
+          "bbox": [
+            395.7599182128906,
+            405.5279846191406,
+            519.6959838867188,
+            421.4999694824219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-metode te gebruik. ",
+          "bbox": [
+            204.60000610351562,
+            559.0079345703125,
+            311.3760070800781,
+            574.97998046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Voorbeeld van die afvoer vir vragmotor Tr4 met 'n eind-",
+          "bbox": [
+            158.63999938964844,
+            586.6079711914062,
+            516.635986328125,
+            602.5800170898438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Inligtingstegnologie/V1 \n17 \nDBE/November 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \n2.2.4 \nKnoppie – [Kontroleer brandstof gebruik] \n  \n \n \n \nDaar word van die bestuurder van die vragmotor verwag om die \nbrandstoftenk na afloop van elke aflewering te hervul. Weens die \naard van die roetes, mag die hoeveelheid brandstof wat nodig is \nom die tenk te hervul soms van die hoeveelheid brandstof wat vir \ndie aflewering bereken is, verskil. \n \nSkryf kode om die volgende te doen: \n \n• \nSleutel die hoeveelheid brandstof wat gebruik word om die \ntenk te hervul in die gegewe teksblokkie in.  \n \nWENK: Die waarde 75 kan gebruik word om die kode te toets. \n \n \n \n \n \n• \nKry die berekende hoeveelheid brandstof wat gebruik is uit die \nrelevante attribuut in die objekklas. \n \n \n \n \n \n• \nBereken die verskil tussen die brandstof wat gebruik is om die \ntenk te hervul en die berekende hoeveelheid brandstof wat in \ndie relevante attribuut van die Aflewering-objek gestoor is. \n \n \n \n \n \n  \n \n \no \nIndien die verskil \nminder as 10% is, moet die \nfBrandstofGebruik-/brandstofGebruik-attribuut verander \nword deur die waarde gelyk te stel aan die nuwe waarde \nwat in die teksblokkie ingesleutel is. \n \n \n'n Gepaste boodskap moet in die gegewe teksblokkie \nvertoon word om aan te dui of die waarde van die \nfBrandstofGebruik-/brandstofGebruik-attribuut verander \nis of nie. \n \n \n \n \n \nVoorbeeld van die afvoer indien die aflewering deur \nvragmotor Tr4 gedoen is en die werklike brandstof gebruik \n75,0 is: \n  \n \n \n \n \n  \n \n \n \no \nIndien die verskil groter of gelyk aan 10% is, moet 'n \nfoutboodskap vertoon word en die waarde van die \nfBrandstofGebruik-/brandstofGebruik-attribuut moet nie \nverander word nie. \n  \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            157.44456481933594,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            434.38238525390625,
+            34.50019836425781,
+            531.5919799804688,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-objek gestoor is. ",
+          "bbox": [
+            403.79998779296875,
+            363.2879943847656,
+            498.45599365234375,
+            379.2599792480469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "fBrandstofGebruik-",
+          "bbox": [
+            202.8000030517578,
+            404.5439758300781,
+            312.8760070800781,
+            421.27197265625
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            312.8399963378906,
+            404.68798828125,
+            316.1759948730469,
+            420.65997314453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-attribuut verander ",
+          "bbox": [
+            416.9999694824219,
+            404.68798828125,
+            519.6959838867188,
+            420.65997314453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "fBrandstofGebruik-",
+          "bbox": [
+            202.8000030517578,
+            487.343994140625,
+            312.8760070800781,
+            504.0719909667969
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            312.8399963378906,
+            487.4880065917969,
+            316.1759948730469,
+            503.4599914550781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-attribuut verander ",
+          "bbox": [
+            416.9999694824219,
+            487.4880065917969,
+            519.6959838867188,
+            503.4599914550781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "fBrandstofGebruik-",
+          "bbox": [
+            202.8000030517578,
+            710.7839965820312,
+            312.8760070800781,
+            727.5120239257812
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "/",
+          "bbox": [
+            312.8399963378906,
+            710.927978515625,
+            316.1759948730469,
+            726.9000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-attribuut moet nie ",
+          "bbox": [
+            416.9999694824219,
+            710.927978515625,
+            519.6959838867188,
+            726.9000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "Inligtingstegnologie/V1 \n18 \nDBE/November 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \n \nVoorbeeld van die afvoer indien die aflewering deur \nvragmotor Tr4 gedoen is en die werklike brandstof gebruik \n85,0 is:  \n  \n \n \n \n \n \n(9) \n \n \n2.2.5 \nKnoppie – [Bereken tolgeld] \n  \n \n \n \nOm die tolgeld te bepaal vir die roete wat vir die nuwe aflewering \ngebruik word, moet die roete se nommer (byvoorbeeld RN3) in die \ngegewe teksblokkie ingesleutel word. Hierdie roetenommer moet \nas 'n parameter na die bepaalTolGeld-metode gestuur word. \n \nDie tolgeld moet in die gegewe etiketkomponent vertoon word. Die \nbedrag moet as geldeenheid (rand) tot TWEE desimale plekke \nvertoon word. \n \nVoorbeeld van die afvoer indien die aflewering deur vragmotor Tr4 \nop roete RN3 gedoen is: \n \n \n \n \n \n \n \n(5) \n \n• Maak seker dat jou eksamenommer as kommentaar in die eerste reël van die klas en \ndie vorm verskyn.  \n• Stoor al die lêers. \n• Druk die kode vir beide klasse wat jy geskep het, indien drukstukke verlang word. \n \n \nTOTAAL AFDELING B:  60 \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            157.44456481933594,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            434.38238525390625,
+            34.50019836425781,
+            531.5919799804688,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "-metode gestuur word. ",
+          "bbox": [
+            363.8400573730469,
+            306.8879699707031,
+            487.05596923828125,
+            322.8599548339844
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "text": "Inligtingstegnologie/V1 \n19 \nDBE/November 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \nAFDELING C \n  \n \nVRAAG 3: PROBLEEMOPLOSSING \n  \n \nSuperTrans Afleweringsdienste bied 'n daaglikse spoeddiens van Kaapstad na \nJohannesburg aan. Die stoorruimte in die vragmotor wat vir die aflewerings gebruik \nword, is in twee rakke vir breekbare en nie-breekbare items onderskeidelik verdeel. Die \nmaksimum kapasiteit van die rak wat vir breekbare items gereserveer is, is 20 items \nterwyl 'n maksimum van 30 items op die rak vir nie-breekbare items geplaas kan word. \nDie laaisone by die maatskappy beheer die verwydering van 'n vrag, die laai van die \nitems in die trok en die kontrolering van die status van die vrag in die trok op enige \ngegewe tydstip.  \n  \n \n'n Onvoltooide program om die laai van die vragmotors te bestuur, is voorsien. \n  \n \nINSTRUKSIES: \n \n  \nDelphi-programmeerders \nJava-programmeerders \n• \nDie projek Vraag3 is in die \nDelphiDataAFR-lêergids voorsien.  \n \n• Die projek Vraag3 is in die \nJavaDataAFR-lêergids voorsien.  \n \n• \nMaak die onvoltooide projeklêer \nVraag3_P.dpr in die Vraag3-lêergids \noop.  \n• \nMaak die onvoltooide klas met die \nnaam Vraag3.java in die lêergids \nSource Packages (src), \nVraag3Package oop. \n \n \n• \nVoeg jou eksamennommer as \nkommentaar in die eerste reël van die \nhoofvormeenheid (Vraag3_U)-lêers by. \n• \nVoeg jou eksamennommer as \nkommentaar in die eerste reël van \ndie klas (Vraag3) by. \n \n  \nDoen die volgende: \n \n  \n• \nKompileer en voer die program uit. Die program het tans geen funksionaliteit nie. \n'n Voorbeeld van die koppelvlak word hieronder gegee. \n  \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            157.44456481933594,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            434.38238525390625,
+            34.50019836425781,
+            531.5919799804688,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "word, is in twee rakke vir breekbare en nie-breekbare items onderskeidelik verdeel. Die ",
+          "bbox": [
+            54.0,
+            166.8479766845703,
+            519.6959838867188,
+            182.81997680664062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "terwyl 'n maksimum van 30 items op die rak vir nie-breekbare items geplaas kan word. ",
+          "bbox": [
+            54.0,
+            194.4479522705078,
+            519.696044921875,
+            210.41995239257812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Delphi-programmeerders",
+          "bbox": [
+            100.08000183105469,
+            321.50396728515625,
+            243.552001953125,
+            338.2319641113281
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Java-programmeerders",
+          "bbox": [
+            341.6400146484375,
+            321.50396728515625,
+            475.0319519042969,
+            338.2319641113281
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêergids voorsien.  ",
+          "bbox": [
+            163.8000030517578,
+            351.5279846191406,
+            268.656005859375,
+            367.4999694824219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêergids voorsien.  ",
+          "bbox": [
+            397.55999755859375,
+            351.5279846191406,
+            502.29595947265625,
+            367.4999694824219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "-lêergids ",
+          "bbox": [
+            228.2400360107422,
+            393.7679748535156,
+            277.5360412597656,
+            409.7399597167969
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": ")-lêers by. ",
+          "bbox": [
+            231.1199951171875,
+            477.4079895019531,
+            287.7359924316406,
+            493.3799743652344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "text": "Inligtingstegnologie/V1 \n20 \nDBE/November 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \nDie afvoerarea van die GGK ('GUI') met die naam 'Laaivordering-vertoonarea' \nverteenwoordig die stoorarea van die vragmotor. 'n Sterretjie (*) word gebruik om \n'n item wat op 'n rak geplaas is, voor te stel. \n  \n \nVoorbeeld van die afvoer van 'n volgelaaide vragmotor met 20 breekbare en  \n30 nie-breekbare items: \n  \n \n \n  \n \n• \nSkryf kode om VRAAG 3.1 tot VRAAG 3.3 soos in die instruksies hieronder \nverduidelik word, te voltooi: \n  \n \n3.1 \nKnoppie – [Laai item] \n  \n \n \nSkryf kode om die volgende te doen wanneer 'n item gelaai word: \n \n• \nSkep 'n laaikode. \n• \nVoeg die item, wat deur 'n sterretjie (*) voorgestel word, op die regte rak \nin die laaivordering-vertoonarea by. \n \nLaaikode: \n \nDie laaikode word saamgestel uit die letter 'B' vir breekbare items en die \nletters 'NB' vir nie-breekbare items, gevolg deur die reeksnommer van die \nitem op die rak. \n \nByvoorbeeld:  \n \nB1 verwys na item 1 op die rak vir breekbare items.  \nNB6 verwys na item 6 op die rak vir nie-breekbare items.  \n \nVoeg item by laaivordering-vertoonarea: \n \nIndien daar plek op die rak is, skep en vertoon die laaikode in die teksblokkie \nwat voorsien word en dateer die laaivordering-vertoonarea op om die nuwe \nitem te vertoon. \n \nIndien die item nie gelaai kan word nie, moet die laaikode oopgelaat word en \n'n dialoogblokkie moet gebruik word om die volgende boodskap te vertoon: \n'Laai van item kan nie verwerk word nie – Geen laaispasie nie' \n  \n \n \nVoorbeeld van afvoer van die 'Laaivordering-vertoonarea' indien die item wat \ngelaai word 'n nie-breekbare item is. In hierdie voorbeeld is vyf breekbare \nitems reeds gelaai (op die volgende bladsy): \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            157.44456481933594,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            434.38238525390625,
+            34.50019836425781,
+            531.5919799804688,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Die afvoerarea van die GGK ('GUI') met die naam 'Laaivordering-vertoonarea' ",
+          "bbox": [
+            75.36000061035156,
+            84.8879623413086,
+            519.6959838867188,
+            100.8599624633789
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "verteenwoordig die stoorarea van die vragmotor. 'n Sterretjie (*) word gebruik om ",
+          "bbox": [
+            75.36000061035156,
+            98.6880111694336,
+            519.6958618164062,
+            114.6600112915039
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "30 nie-breekbare items: ",
+          "bbox": [
+            75.36000061035156,
+            153.88795471191406,
+            204.8159942626953,
+            169.85995483398438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Voeg die item, wat deur 'n sterretjie (*) voorgestel word, op die regte rak ",
+          "bbox": [
+            124.92003631591797,
+            359.8079833984375,
+            519.8161010742188,
+            375.77996826171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "in die laaivordering-vertoonarea by. ",
+          "bbox": [
+            124.92001342773438,
+            373.60797119140625,
+            316.4159851074219,
+            389.5799560546875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "letters 'NB' vir nie-breekbare items, gevolg deur die reeksnommer van die ",
+          "bbox": [
+            103.68000030517578,
+            442.6080017089844,
+            519.816162109375,
+            458.5799865722656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "NB6 verwys na item 6 op die rak vir nie-breekbare items.  ",
+          "bbox": [
+            103.67999267578125,
+            525.4078979492188,
+            411.69598388671875,
+            541.3799438476562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Voeg item by laaivordering-vertoonarea: ",
+          "bbox": [
+            101.99998474121094,
+            552.8638916015625,
+            335.4959716796875,
+            569.5919189453125
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "wat voorsien word en dateer die laaivordering-vertoonarea op om die nuwe ",
+          "bbox": [
+            102.0,
+            594.407958984375,
+            519.8160400390625,
+            610.3800048828125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Voorbeeld van afvoer van die 'Laaivordering-vertoonarea' indien die item wat ",
+          "bbox": [
+            102.0,
+            691.0079345703125,
+            519.816162109375,
+            706.97998046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "gelaai word 'n nie-breekbare item is. In hierdie voorbeeld is vyf breekbare ",
+          "bbox": [
+            102.0,
+            704.8079833984375,
+            519.8161010742188,
+            720.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "text": "Inligtingstegnologie/V1 \n21 \nDBE/November 2014 \n \nNSS \nKopiereg voorbehou \nBlaai om asseblief \n \n \n \n \n \n \n \n \nVoorbeeld van 'n poging om 'n breekbare item te laai as die rak vir breekbare \nitems reeds vol is: \n  \n \n \n  \n \n \n                                                                                                                                   (20) \n \n3.2 \nLET WEL: Indien jy nie VRAAG 3.1 kon voltooi nie, gebruik die data \nhieronder om VRAAG 3.2 te voltooi: \n \nGetal breekbare items:  \n4 \nGetal nie-breekbare items:  \n13 \n \n \n \n \nKnoppie – [Kontroleer vragstatus] \n  \n \n \n'n Aflewering kan gedoen word indien die vragmotor 'n minimum vrag het van: \n \n• \n50% breekbare items (10 breekbare items), en  \n• \n50% nie-breekbare items (15 nie-breekbare items)  \n \nWanneer hierdie knoppie geklik word, moet 'n vragstatusverslag 'n \nopsomming van beide die getal breekbare en nie-breekbare items vertoon, \ndeur die volgende kolomopskrifte te gebruik:  \n \n           Tipe item                Getal items                   Persentasie gelaai \n \n• Indien die persentasie wat gelaai is, 50% of meer vir beide breekbare en \nnie-breekbare items is, moet die boodskap 'Die aflewering mag \nvoortgaan' vertoon word. \n  \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            157.44456481933594,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            434.38238525390625,
+            34.50019836425781,
+            531.5919799804688,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Getal nie-breekbare items:  ",
+          "bbox": [
+            167.39999389648438,
+            470.2079772949219,
+            315.45599365234375,
+            486.1799621582031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "50% nie-breekbare items (15 nie-breekbare items)  ",
+          "bbox": [
+            124.91996002197266,
+            568.4879760742188,
+            399.095947265625,
+            584.4600219726562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "opsomming van beide die getal breekbare en nie-breekbare items vertoon, ",
+          "bbox": [
+            101.99993896484375,
+            609.8880004882812,
+            519.81591796875,
+            625.8600463867188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "nie-breekbare items is, moet die boodskap '",
+          "bbox": [
+            117.83999633789062,
+            693.407958984375,
+            392.8919677734375,
+            709.3800048828125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "text": "Inligtingstegnologie/V1 \n22 \nDBE/November 2014 \n \nNSS \nKopiereg voorbehou  \n \n \n \n• Indien die persentasie items wat gelaai is minder as 50% vir breekbare OF \nnie-breekbare items is, moet die boodskap 'Die aflewering mag nie \nvoortgaan nie' vertoon word, asook die getal uitstaande items van elke \ntipe wat nodig is om die minimum vrag te bereik. \n  \n \n \nLET WEL: \nPunte sal vir kolomformatering en die vertoon van die \npersentasies tot TWEE desimale plekke toegeken word. \n  \n \n \nVoorbeeld 1: Indien die vragstatus van die vragmotor 4 breekbare items en \n10 nie-breekbare items is, moet die vragstatusverslag soos \nvolg lyk:  \n  \n \n \n  \n \n \n  \n \n \n  \n \nVoorbeeld 2: Indien die vragstatus van die vragmotor 12 breekbare items  \nen 17 nie-breekbare items is, moet die vragstatusverslag soos \nvolg lyk: \n  \n \n \n  \n \n \n \n(17) \n \n3.3 \nKnoppie – [Verwyder vrag] \n  \n \n \n  \n \nInisialiseer al die veranderlikes en datastrukture om vir 'n nuwe vrag voor te \nberei. Verwyder ook alle teks uit die afvoerarea. \n \n(3) \n \n• Sleutel jou eksamennommer as kommentaar in die eerste reël van die programlêer \nin. \n• Stoor jou program. \n• 'n Drukstuk van die kode mag vereis word. \n \n \n \n \nTOTAAL AFDELING C: \nGROOTTOTAAL: \n 40 \n150 \n \n",
+      "math_regions": [
+        {
+          "text": "Inligtingstegnologie/V1 ",
+          "bbox": [
+            54.0,
+            34.50019836425781,
+            157.44456481933594,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/November 2014 ",
+          "bbox": [
+            434.38238525390625,
+            34.50019836425781,
+            531.5919799804688,
+            47.7569580078125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "nie-breekbare items is, moet die boodskap '",
+          "bbox": [
+            117.83999633789062,
+            99.5279769897461,
+            374.1720886230469,
+            115.4999771118164
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "10 nie-breekbare items is, moet die vragstatusverslag soos ",
+          "bbox": [
+            181.67999267578125,
+            209.80799865722656,
+            519.8160400390625,
+            225.77999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "en 17 nie-breekbare items is, moet die vragstatusverslag soos ",
+          "bbox": [
+            181.67999267578125,
+            380.8079833984375,
+            519.8159790039062,
+            396.77996826171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

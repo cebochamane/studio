@@ -1,0 +1,1646 @@
+{
+  "file": "information-technology\\grade-12\\2022\\2022_Feb-March_P1_QP_Eng_1.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Copyright reserved \n \nPlease turn over \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nMARKS:  120 \n \nTIME:  3 hours \n \n \n \n \n \n \n \n \nThis question paper consists of 32 pages, 3 annexures and an information sheet. \n \n \n \nINFORMATION TECHNOLOGY P1 \n \nFEBRUARY/MARCH 2011 \nNATIONAL \nSENIOR CERTIFICATE\nGRADE 12 \n",
+      "math_regions": [
+        {
+          "text": "FEBRUARY/MARCH 2011 ",
+          "bbox": [
+            212.88052368164062,
+            438.36810302734375,
+            385.5264587402344,
+            453.9697570800781
+          ],
+          "font": "Arial-BoldMT",
+          "size": 13.979999542236328
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Information Technology/P1 \n2 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nINSTRUCTIONS AND INFORMATION \n \n \n1. \nThis is a three-hour examination.  Because of the nature of this examination it \nis important to note that you will not be permitted to leave the examination \nroom before the end of the examination session. \n \n \n2. \nAnswer SECTION A (for Delphi programmers) OR SECTION B (for Java \nprogrammers). \n \n \n3. \nYou require the files listed below in order to answer the questions.  They are \nEITHER on a stiffy disk OR CD issued to you, OR the invigilator/teacher will \ntell you where to find them on the hard drive of the workstation you are using \nOR in a network folder: \n \nQUESTION 1 \nDelphi:  \nJava:  \nQuestion1_P.dpr \nRecruitment.class  \nQuestion1_P.res \nRecruitmentDB  \nQuestion1_U.dfm \ntblAgencies.txt  \nQuestion1_U.pas \ntblClients.txt  \nRecruitmentDB  \nTestRecruitment.java \ntblAgencies.txt  \ntblClients.txt \n \nQUESTION 2  \nDelphi:  \nJava:  \nJobs.txt  \nCity.java \nQuestion2_P.dpr \nJobs.txt \nQuestion2_P.res \nTestCity.java \nQuestion2_U.dfm \n \nQuestion2_U.pas \nuCity.pas \n \nQUESTION 3 \nDelphi: \nJava:  \nQuestion3_P.dpr \nTestVisitors.java \nQuestion3_P.res \n \nQuestion3_U.dfm \n \nQuestion3_U.pas \n \nIf a disk (CD or stiffy) containing the above files was issued to you, write your \nexamination number on the label. \n \n \n4. \nSave your work at regular intervals as a precaution against power failures. \n \n \n5. \nSave ALL your solutions in folders with the number of the question and your \nexamination \nnumber \nas \nthe \nname \nof \nthe \nfolder, \nfor \nexample \nQuest2_3020160012. \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.3564453125,
+            36.17158508300781,
+            536.6907958984375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "This is a three-hour examination.  Because of the nature of this examination it ",
+          "bbox": [
+            101.80078125,
+            109.85966491699219,
+            519.5567016601562,
+            123.25166320800781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "EITHER on a stiffy disk OR CD issued to you, OR the invigilator/teacher will ",
+          "bbox": [
+            101.81999206542969,
+            220.1996307373047,
+            519.5504150390625,
+            233.5916290283203
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Information Technology/P1 \n3 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n6. \nType in your examination number as a comment in the first line of each \nprogram. \n \n \n7. \nRead ALL the questions carefully.  Do not do more than the questions \nrequire. \n \n \n8. \nDuring the examination, you may use the manuals originally supplied with the \nhardware and software.  You may also use the HELP functions of the \nsoftware.  Java candidates may use the Java API files. You may NOT \nrefer to any other resource material.   \n \n \n9. \nAt the end of this examination session you will be required to hand in the disk \nor CD with all your work saved on it OR you must make sure that all your \nwork has been saved on the hard drive/network as explained to you by the \ninvigilator/teacher.  Ensure that all files can be read.   \n \n \n10. \nThe invigilator will inform you whether you should hand in printouts of the \nprogramming code of all the questions you have done.  \n \n \n11. \nIf printing is required, all printing of programming questions that you have \ndone will take place within an hour of the completion of the examination. \n \n \n12. \nComplete the information sheet attached to this question paper and hand it in \nat the end of this examination session. \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.3564453125,
+            36.17158508300781,
+            536.6907958984375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "work has been saved on the hard drive/network as explained to you by the ",
+          "bbox": [
+            101.8199462890625,
+            261.59954833984375,
+            519.5883178710938,
+            274.9915466308594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "invigilator/teacher.  Ensure that all files can be read.   ",
+          "bbox": [
+            101.8199462890625,
+            275.3995361328125,
+            387.3624572753906,
+            288.7915344238281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Information Technology/P1 \n4 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nSECTION A \n \nAnswer ALL the questions in this section only if you studied Delphi. \n  \n \nSCENARIO \n \nPeople are always looking for better job opportunities. There are many recruitment \nagencies as well as training institutions involved in the employment industry. All of \nthese agencies and institutions need appropriate software to be able to operate \nefficiently.  \n  \n \nQUESTION 1:  DELPHI PROGRAMMING AND DATABASE \n \n \nAn independent career company keeps track of a list of recruitment agencies and the \ndetails of their clients. A database named RecruitmentDB has been developed to \nstore their data. An incomplete program has been developed to process queries on the \ndata in the given database. Your task will be to complete this program. \n  \n \nThe database named RecruitmentDB as well as an incomplete Delphi project named \nQuestion1_P.dpr are in the folder named Question 1 Delphi.   \n  \n \nNOTE:   The design of the tables in the RecruitmentDB database and sample data for \nthis question can be found in ANNEXURE A:  Table Description Sheet. \n \nNOTE:  If you cannot use the database provided follow the instructions in \nANNEXURE B to create the database before you answer any of \nQUESTIONS 1.1 to 1.7.  \n  \n \nNOTE:  Make a copy of the RecruitmentDB database BEFORE you start with the \nsolution. You will need a copy of the original database to be able to test your \nprogram thoroughly. \n  \n \nDo the following: \n \n• Rename the folder Question 1 Delphi as Quest1_X, where X should be replaced \nwith your examination number.      \n• Open Delphi and then open the file Question1_P.dpr in the folder Quest1_X.  The \nprogram displays eight buttons as well as a DBGrid that will be used as an output \ncomponent (see example on the next page). \n• Add your examination number to the right of 'Question 1 –' in the caption of the \nform. \n• Go to File/Save As … and save the unit as Question1_UXXXX (where XXXX must \nbe replaced with the last FOUR digits of your examination number).  \n• Go to File/Save Project As … and save the project as Question1_PXXXX (where \nXXXX must be replaced with the last FOUR digits of your examination number).  \n• The program should be able to connect to the database named RecruitmentDB. \nWhen you do QUESTION 1.1 (which follows on the next page) and you find that the \nconnectivity is not in place, use the steps supplied in ANNEXURE C to establish \nconnection with the database.  \n  \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.3564453125,
+            36.17158508300781,
+            536.6907958984375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " Go to File/Save As … and save the unit as ",
+          "bbox": [
+            59.39982223510742,
+            649.679443359375,
+            304.2021179199219,
+            663.0714111328125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Go to File/Save Project As … and save the project as ",
+          "bbox": [
+            59.39982223510742,
+            678.0594482421875,
+            368.8941345214844,
+            691.451416015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Information Technology/P1 \n5 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nNOTE: If your program cannot connect to the database, make sure that the database \nfile RecruitmentDB is in the same folder as your program. Your program will \nnot work if the database file is in a folder other than the folder containing the \nprogram. If this is the case, copy the database file RecruitmentDB into the \nsame folder as your program. \n  \n \nNOTE:   If you still cannot establish connectivity with the database when you execute \nthe program, you must still do the SQL code and submit it for marking.   \n \nMarks will only be awarded for the programming code that contains the SQL \nstatements in the unit named Question1_UXXXX.   \n \nWhen you execute the program, the interface below will be displayed. An error will be \ndisplayed when the buttons are clicked, due to the incomplete SQL statements. \n \n \n  \n                        \nDo the following: \n \nComplete the SQL statements in Question1_UXXXX.pas for each button as indicated \nin QUESTIONS 1.1 to 1.7 below. The code to execute the SQL statements and to \ndisplay the contents in the DBGrid has been given to you. You only need to complete \nthe SQL statements and some input statements, as required in the Question1_UXXXX \nunit.  \n  \n \n1.1 \nA student needs to place her CV with a reputable agency. She needs a list of \nagencies that indicates the number of clients they have previously placed and \nother important information about the company. Complete the code for the \nOption A button by formulating an SQL statement to display all the details of \nagencies stored in the tblAgencies table. Display the results in descending \norder according to the NumPrevPlacements field. \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.3564453125,
+            36.17158508300781,
+            536.6907958984375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Information Technology/P1 \n6 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \nExample of the output for the first seven records: \n \n   \n \n: \n \n \n \n \n \n \n \n \n \n \n(4) \n \n1.2 \nA corporate company would like to provide bursaries to all clients that are \npart-time and earn a salary of less than R15 000. Complete the code for the \nOption B button by formulating an SQL statement to display Name, Surname \nand Salary of all clients that are part-time and earn a salary of less than \nR15 000. \n \nExample of the output: \n \n       \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n  \n(4) \n \n1.3 \nClients complained that there are too few agencies that operate \ninternationally. The career company needs to provide the clients with the \nnumber of agencies that operate internationally. Complete the code for the \nOption C button by formulating an SQL statement to display the number of \nrecruitment agencies that operate internationally. \n \nExample of the output: \n \n \n \n \n \n \n \n \n \n \n \n(4) \n \n1.4 \nAn agency that places a client will receive 10% of the client's salary as \ncommission. Complete the code for the Option D button by formulating an \nSQL statement that will display the Name, Surname, Salary and a \ncalculated field for commission, rounded off to TWO decimal places. Name \nthe calculated field AgentComm. \n \nExample of the output for the first seven records (on the next page): \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.3564453125,
+            36.17158508300781,
+            536.6907958984375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "part-time and earn a salary of less than R15 000. Complete the code for the ",
+          "bbox": [
+            101.81996154785156,
+            264.47955322265625,
+            519.4906616210938,
+            277.8715515136719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " of all clients that are part-time and earn a salary of less than ",
+          "bbox": [
+            163.5,
+            292.07952880859375,
+            519.5398559570312,
+            305.4715270996094
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Information Technology/P1 \n7 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n \n: \n \n \n \n \n(5) \n \n1.5 \nA new agency has been established. This agency operates locally and does \nnot offer clients international job opportunities. Complete the code for the \nOption E button by formulating an SQL statement that will insert the \nfollowing record: \n \nAgencyName: Jobs Unlimited \nProvince: Western Cape \nNumPrevPlacements: 0  \n \nExample of the output: \n \n \n \nHINT:  Run Option A to verify that the record has been inserted. \n \n \n \n \n \n(4) \n \n1.6 \nThe provinces of Western Cape and Gauteng would like to certify all the \nclients who have been placed at agencies in these provinces. Complete the \ncode for the Option F button by formulating an SQL statement to display the \nName, Surname, AgencyName and Province of clients who have been \nplaced by agencies in these two provinces. \n \nExample of the output (on the next page): \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.3564453125,
+            36.17158508300781,
+            536.6907958984375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Information Technology/P1 \n8 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(6) \n \n1.7 \nThe career company must be able to view lists of clients who have been \nplaced by agencies before any specific cut-off date. Complete the code for the \nOption G button by asking the user to enter the name of the agency and the \ncut-off date. Formulate an SQL statement to display the Name, Surname and \nDatePlaced of all the clients who have been placed by the specified agency \nbefore the specified cut-off date. \n \nExample of the input and output of all the clients placed by Boss Agencies \nbefore 30/04/2010: \n \n \n \n \n \n \nNOTE:  Any format of the date will be accepted. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(8) \n \n• Enter your examination number as a comment in the first line of the file named \nQuestion1_UXXXX.pas containing the SQL statements.  \n• Save \nthe \nunit \nQuestion1_UXXXX \nand \nthe \nproject \nQuestion1_PXXXX \n(File/Save All).   \n• A printout for the code of the Question1_UXXXX.pas file will possibly be required \n(see Instruction 10 on page 3). \n \n           \n \n \n \n \n[35] \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.3564453125,
+            36.17158508300781,
+            536.6907958984375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "placed by agencies before any specific cut-off date. Complete the code for the ",
+          "bbox": [
+            101.82000732421875,
+            355.7397155761719,
+            519.6886596679688,
+            369.1317138671875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "cut-off date. Formulate an SQL statement to display the ",
+          "bbox": [
+            101.82000732421875,
+            383.3396911621094,
+            401.5129699707031,
+            396.731689453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "before the specified cut-off date. ",
+          "bbox": [
+            101.82003784179688,
+            410.9396667480469,
+            276.53997802734375,
+            424.3316650390625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "30/04/2010",
+          "bbox": [
+            139.2000732421875,
+            452.3396301269531,
+            199.19407653808594,
+            465.73162841796875
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "(File/Save All).  ",
+          "bbox": [
+            71.87994384765625,
+            739.3796997070312,
+            156.5867462158203,
+            752.7716674804688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Information Technology/P1 \n9 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nQUESTION 2:  DELPHI – OBJECT-ORIENTED PROGRAMMING \n  \n \nA recruitment agency has identified a need where graduates from tertiary education\ninstitutions often want to know which city offers the best job opportunities for them. This \nagency has asked each of its branches in various cities to supply them with a list of job\nopportunities available in their cities and the salaries associated with these job\nopportunities. \n \nThe agency needs software which will allow graduates to analyse the job opportunities \nof a particular city to decide whether they will be available for employment in that city.  \n  \n \nThe agency identified two categories of job opportunities for graduates, namely \ndiploma job opportunities and degree job opportunities. A city is a good choice for \na graduate if  \n \n• the number of job opportunities for their category (diploma or degree) is higher than \nthe number of job opportunities available for the other category; and \n• the average monthly salary of all job opportunities in the city is higher than the \nmonthly salary they require to live comfortably.  \n \nEXAMPLE: \n \nJohn is a graduate and has a degree in engineering. He requires a salary of at least \nR10 000 per month to live comfortably.  \nDurban has five diploma and ten degree job opportunities.  \nThe average salary of the job opportunities in Durban is R12 500 per month.  \n \nThis makes Durban a suitable city for John in which to look for employment, since  \n \n• the number of degree job opportunities is higher than the number of diploma job \nopportunities;  AND  \n• the average salary of the job opportunities in Durban is higher than the salary John \nrequires. \n \nThe agency only deals with the following specific careers in each category: \n \nDiploma job opportunities:  secretary, mechanic, electrician, beautician, nurse, \nplumber  \nDegree job opportunities:  doctor, programmer, architect, teacher, lawyer, engineer \n  \n \nThe branch of the agency in each city has compiled a text file with specific job \nopportunities available in that city. The data stored in the text file named Jobs.txt \ncontains the information on the job opportunities available in a single city. The \nformat of the information in the text file is as follows (on the next page): \n  \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.3564453125,
+            36.17158508300781,
+            536.6907958984375,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "QUESTION 2:  DELPHI – OBJECT-ORIENTED PROGRAMMING ",
+          "bbox": [
+            53.880001068115234,
+            84.59971618652344,
+            410.04351806640625,
+            97.99171447753906
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Information Technology/P1 \n10 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nName of the city \nJob Title \nSalary \nJob Title \nSalary  \n \netc. \n \nAn example of the data in the text file is as follows: \n \nCape Town \nMechanic \n6500 \nArchitect \n14500 \nDoctor \n25000 \netc.  \n \nYou are required to complete the given program in the folder Question 2 Delphi (as \nindicated in QUESTION 2.1 and QUESTION 2.2 that follow below) to process ONE \ntext file of a single city. \n  \n \nDo the following: \n  \n \n• Rename the folder Question 2 Delphi as Quest2_X (where X must be replaced \nwith your examination number).  \n• Open Delphi and then open the file Question2_P.dpr in the folder Quest2_X. \n• Go to File/Save As … and save the unit as Question2_UXXXX (where XXXX must \nbe replaced with the last FOUR digits of your examination number).  \n• Open the unit uCity.pas. \n• Go to File/Save As … and save the unit as uCityXXXX.pas (where XXXX must be \nreplaced with the last FOUR digits of your examination number).  \n• Go to File/Save Project As … and save the project as Question2_PXXXX (where \nXXXX must be replaced with the last FOUR digits of your examination number).  \n  \n \nYou have been given a program containing incomplete code in the Question 2 Delphi \nfolder. Open the program and complete the code according to the following \ninstructions: \n  \n \n2.1 \nThe object class named uCityXXXX.pas contains fields and methods that \ndescribe the state of available job opportunities in a single city. Note the \nfollowing: \n \n• All the fields in this class should be private and all methods public.  \n• Parts of this class have been placed in comment symbols in order to get it \nto compile.  Remove the comment symbols from the statements during the \ncompletion of the program. \n• Modify code in the given methods and write some additional methods, as \ndescribed on the next page. \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.35345458984375,
+            36.17158508300781,
+            536.6878051757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " Go to File/Save As … and save the unit as ",
+          "bbox": [
+            59.40000534057617,
+            454.9795227050781,
+            304.2443542480469,
+            468.37152099609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Go to File/Save As … and save the unit as ",
+          "bbox": [
+            59.40000534057617,
+            497.9995422363281,
+            306.40435791015625,
+            511.39154052734375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Go to File/Save Project As … and save the project as ",
+          "bbox": [
+            59.4000358581543,
+            526.3795166015625,
+            368.96636962890625,
+            539.771484375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Information Technology/P1 \n11 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n2.1.1 \nCreate private fields with the following names to hold the data of \na city. Choose appropriate data types for the fields: \n \n• cityName – name of the city \n• diplomaJobs – the total number of available diploma job \nopportunities in the city \n• degreeJobs – the total number of available degree job \nopportunities in the city \n• salaryTotal – the total of the salaries of all of the available \ndegree and diploma job opportunities in the city added together \n \nNOTE:  It is important that you use the field names given in bold \nabove in order for the given code to work correctly. \n \n \n \n \n \n \n \n \n \n \n \n \n(3) \n \n \n2.1.2 \nYou have been provided with a default constructor method. Write \nan additional constructor method which receives one parameter \nfor the city's name. Initialise the name field using the parameter \nvalue and initialise the other fields to a value of zero. \n \nNOTE: Add the word 'overload' to the declaration of both  \nconstructors in the 'Interface' section of the class as soon \nas the code for the second constructor has been done, for \nexample: \n \n \n \nPublic Create: overload;   \n \n \n \n \n \n \n \n \n \n \n(3) \n \n \n2.1.3 \nYou have been provided with two methods (procedure methods) \nthat do not return any information named addDipJob and \naddDegJob that each receives a salary as a parameter. When \ncalled, these methods increase the number of diploma and degree \njob opportunities by one respectively and add the value of the \nsalary parameter to the total salary field.  \n  \nFor example, calling the addDegJob method with a parameter \nvalue of 2000 will increase the number of degree job opportunities \nin the city by one and add R2 000 to the salary total for that city. \n \nDo the following: \n \n• \nRemove the comment symbols from the code of each of these \ntwo given methods.  \n• \nWrite a method (function method) called averageSalary which \ncalculates and returns the average salary for the city, rounded \noff to TWO decimal places. The average salary is calculated as \nfollows: \n \ntotal salary/(number of diploma job opportunities + \nnumber of degree job opportunities) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(5) \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.35345458984375,
+            36.17158508300781,
+            536.6878051757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "total salary/(number of diploma job opportunities + ",
+          "bbox": [
+            179.82000732421875,
+            708.1196899414062,
+            519.5736083984375,
+            721.5116577148438
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Information Technology/P1 \n12 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n2.1.4 \nWrite a 'get' method called getCityName to return the name of the \ncity. \n \n(2) \n \n \n2.1.5 \nWrite a method (function method) called isMatchCity that returns \neither 'true' or 'false'. This method must receive two parameters: \n \n• \nA number indicating the minimum salary required \n• \nText indicating a job category (''Diploma'' or ''Degree'') \n \nThe method returns true if BOTH of the following conditions are \nmet: \n \n• \nThe average salary of the available job opportunities in the city \nmust be more than the minimum salary required which is \nindicated by the salary parameter. \n• \nThe city must have more job opportunities for the job category \nspecified by the job category parameter than the other job \ncategory, for example if the job category parameter is Diploma, \nthe city must have more diploma than degree job opportunities. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(5) \n \n \n2.1.6 \nYou have been provided with a method (function method) called \ntoString that constructs and returns a string with information which \nindicates the city name, the total number of diploma job \nopportunities, the total number of degree job opportunities and the \naverage salary in that city.  However, the format of the returned \nstring is incorrect and the code has been inserted as a comment.  \n \n• \nRemove the comment symbols from the given code. \n• \nModify (Change) the given code so that it returns the \ninformation in the following format: \n \nCity : name \nDiploma Jobs : diplomaJobs<tab>Degree Jobs : degreeJobs \nAverage Salary : R averageSalary \n \n \nExample of the output: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(4) \n \n2.2 \nIn the Question2_UXXXX.pas file (the main unit) you have been provided \nwith code that includes the following: \n \n• \nTwo string arrays which contain the job titles that the agency deals with in \neach job category (diploma and degree) \n• \nA method (function method) called jobCategory. This method accepts a \njob title as a parameter and returns a string (''Diploma'' for a diploma job \nand ''Degree'' for a degree job) indicating the category that the job \nbelongs to.   \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.35345458984375,
+            36.17158508300781,
+            536.6878051757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Information Technology/P1 \n13 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \nEXAMPLE: \n \nWith the parameter ''Mechanic'' the method will return ''Diploma'' as a result. \nWith the parameter ''Doctor'' the method will return ''Degree'' as a result. \n \nThe following menu will be displayed when you execute the program: \n  \n \n \nDo the following: \n \n• \nAdd your examination number to the right of  'Question 2 –' in the caption \nof the form. \n• \nWrite code to do the following in the Question2_UXXXX.pas file (the \nmain unit) in the given program: \n \n \n \n \n \n2.2.1 \nRead information from the text file Jobs.txt according to the steps \nbelow. The code must be written in the OnActivate event handler \nof the form.  \n \n \n \n \n(a) \n \n \n(b) \n \n \n(c) \n \n \n \n(d) \n \n \n \n \n \n \n \n \n \n(e) \n \nTest if the text file exists. Display a suitable message if the file \ndoes not exist and terminate the program. \n \nRead the first line from the text file and store this as the city's \nname. \n \nCreate a single object of type TCity. You do not need to \ncreate an array of these objects as the information of only one \ncity will be processed each time the program is executed. \n \nUse a loop to do the following: \n \n• \nRead two lines of text (the job and its salary) from the text \nfile each time the loop executes. \n• \nUse the function jobCategory to determine the category \nof the job (''Diploma'' or ''Degree''). \n• \nBased on the result of the previous step, call either one of \nthe following methods in the TCity class: addDipJob or \naddDegJob. \n \nUse a counter to keep track of how many job opportunities \nwere processed from the text file. \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.35345458984375,
+            36.17158508300781,
+            536.6878051757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Information Technology/P1 \n14 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n \n(f) \n \nDisplay the total number of job opportunities processed, as \nshown below. \n \n \n \n \n \n \n \n \n \n(20) \n \n \n2.2.2 \nComplete the code for Option A as follows: \n \nWhen the user selects this menu option, the program must display \nthe information for the city by calling the toString method of the \nTCity class. \n \nExample of the output: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(2) \n \n \n2.2.3 \nComplete the code for Option B as follows:  \n \nWhen the user selects this option, the program must \n \n• \nask the user to input what type of qualification they have \n(Diploma or Degree); \n• \nask the user to input what their minimum required salary is; \n• \nuse the isMatchCity method from the TCity class as well as \nthe values for qualification and salary entered by the user to \ndetermine whether the city meets the candidate's job-hunting \nrequirements (discussed in QUESTION 2.1.5). Display \nuser-friendly output indicating the result. \n \nExamples of the input and output (on the next page): \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.35345458984375,
+            36.17158508300781,
+            536.6878051757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "determine whether the city meets the candidate's job-hunting ",
+          "bbox": [
+            179.81997680664062,
+            510.0596923828125,
+            519.5733032226562,
+            523.45166015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "user-friendly output indicating the result. ",
+          "bbox": [
+            179.81997680664062,
+            537.65966796875,
+            396.0215148925781,
+            551.0516357421875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Information Technology/P1 \n15 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n \n  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nAnother example of the input and output: \n \n  \n \n \n  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(5) \n \n• Make sure your examination number is a comment in the first line of the main class \nQuestion2_UXXXX.pas, as well as the object class uCityXXXX.pas.   \n• Save all the files (File/Save All). \n• Printouts of the code for the classes Question2_UXXXX.pas and uCityXXXX.pas \nmay be required (see Instruction 10 on page 3). \n \n           \n \n \n \n[49] \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.35345458984375,
+            36.17158508300781,
+            536.6878051757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " Save all the files (File/Save All).",
+          "bbox": [
+            59.40000534057617,
+            537.1195678710938,
+            240.612060546875,
+            550.5115356445312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Information Technology/P1 \n16 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nQUESTION 3:  DELPHI – PROGRAMMING  \n  \n \nLearners who want to enrol for a BSc IT degree at university were requested to e-mail \ntheir names and the name and mark of their best subject to the recruitment agency. \nThe recruitment agency will process the information using prescribed criteria and \nsupply a local university with the names of the candidates who met the criteria. The \nuniversity wants to invite these candidates to spend a day on campus.  \n \n \nYou have received an incomplete program in the folder named Question 3 Delphi. \nThe program generates an array of 20 strings, each containing the name of a potential \nBSc IT student, his/her best subject and the mark for that subject in the following \nformat: \n \nFirst name Last name, Best subject: Mark of best subject \n \nExample of the first five entries in the array: \n \n \narrLearners[1] := 'Susan Thompson,Maths:77'; \n   \narrLearners[2] := 'Eric Ntumba,IT:89'; \n   \narrLearners[3] := 'Sean Franklin,Accounting:70'; \n   \narrLearners[4] := 'Mohammed Naidoo,Maths:68'; \n   \narrLearners[5] := 'Rowan Huntley,IT:77';  \n     : \n  \n \nDo the following: \n \n• Rename the folder named Question 3 Delphi as Quest3_X (where X should be \nreplaced with your examination number).  \n• Open the Delphi program in this folder.  \n• Save the unit as ('File/Save As') Visitors_UXXXX and the project as \n('File/Save Project As') Visitors_PXXXX inside the folder (XXXX should be \nreplaced with the last FOUR digits of your examination number).  \n• Add your examination number to the right of 'Question 3 –' in the caption of the \nform. \n• Execute the program. A menu with the following options will be displayed (on the \nnext page): \n  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.35345458984375,
+            36.17158508300781,
+            536.6878051757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Learners who want to enrol for a BSc IT degree at university were requested to e-mail ",
+          "bbox": [
+            53.8800048828125,
+            111.35966491699219,
+            519.59716796875,
+            124.75166320800781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "BSc IT student, his/her best subject and the mark for that subject in the following ",
+          "bbox": [
+            53.8800048828125,
+            220.91966247558594,
+            519.6846923828125,
+            234.31166076660156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "arrLearners[1] := 'Susan Thompson,Maths:77'; ",
+          "bbox": [
+            89.8788070678711,
+            315.03570556640625,
+            413.8259582519531,
+            328.6197204589844
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "arrLearners[2] := 'Eric Ntumba,IT:89'; ",
+          "bbox": [
+            89.87640380859375,
+            328.65570068359375,
+            370.63079833984375,
+            342.2397155761719
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "arrLearners[3] := 'Sean Franklin,Accounting:70'; ",
+          "bbox": [
+            89.87640380859375,
+            342.2156982421875,
+            442.61871337890625,
+            355.7997131347656
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "arrLearners[4] := 'Mohammed Naidoo,Maths:68'; ",
+          "bbox": [
+            89.87640380859375,
+            355.835693359375,
+            421.0223388671875,
+            369.4197082519531
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "arrLearners[5] := 'Rowan Huntley,IT:77';  ",
+          "bbox": [
+            89.87640380859375,
+            369.39569091796875,
+            392.2271728515625,
+            382.9797058105469
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": " Save the unit as ('File/Save As') ",
+          "bbox": [
+            59.40000534057617,
+            477.23974609375,
+            285.3359375,
+            490.6317443847656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "('File/Save Project As') ",
+          "bbox": [
+            71.8800048828125,
+            490.979736328125,
+            206.3135528564453,
+            504.3717346191406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Information Technology/P1 \n17 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n \nDo the following: \n  \n \n3.1 \nLearners who indicated that Maths, Science or IT is their best subject and \nwho have a mark of 70 or more for this subject, are the successful candidates \nand will be invited to visit the university. Write code in the onCreate \nEventhandler to select names from the given array that meet the criteria for \nvisiting the university and place these names in a visitors' array.  \n \nNOTE:  You can assume that all the marks will contain two digits. \n \n \n \n \n \n \n(12) \n \n3.2 \nWrite a subprogram to alphabetically sort the array with the names of \nselected candidates. Remember that this array will contain an unknown \nnumber of elements.  \n \n \n(6) \n \n3.3 \nWrite code for the Option A button that will display an alphabetically sorted \nlist with the names of the selected candidates. Use the subprogram written in \nQUESTION 3.2 to sort the names alphabetically. \n \nExample of the output: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(4) \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.35345458984375,
+            36.17158508300781,
+            536.6878051757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "Information Technology/P1 \n18 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n3.4 \nTemporary student numbers must be generated for the learners who were \nselected to visit the university. Write code for the Option B button to do the \nfollowing: \n \n• \nUse the subprogram written in QUESTION 3.2 to sort the array of \nselected names. \n• \nGenerate a student number for each learner as follows: \no \nGet the first three consonants from the name of the learner. The \nstudent number may contain only capital letters. \n \nNOTE: All the letters from the alphabet except the vowels \n \n(A, E, I, O, U) are consonants. \no \nGenerate a three-digit random number. \no \nJoin the three consonants and the randomly generated number in a \nstring to form a student number consisting of six characters. \n• \nDisplay the names of the selected learners and their temporary student \nnumbers. Display a suitable heading and subheadings.  \n \nExample of the output: \n \nNOTE: The student numbers will be different every time the program is \nexecuted due to the numbers being randomly generated.  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(14) \n \n• Enter your examination number as a comment in the first line of the unit \nVisitors_UXXXX, as well as any other unit(s) you may have created. \n• Save the unit (or units) and the project ('File/Save All').       \n• A printout of the code for the unit as Visitors_UXXXX, as well as any other unit(s) \nyou may have created, may be required (see Instruction 10 on page 3). \n \n           \n \n \n \n[36] \n \n \nTOTAL SECTION A:\n 120 \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.35345458984375,
+            36.17158508300781,
+            536.6878051757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Generate a three-digit random number. ",
+          "bbox": [
+            149.8823699951172,
+            235.61961364746094,
+            361.4062194824219,
+            249.01161193847656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Save the unit (or units) and the project ('File/Save All').  ",
+          "bbox": [
+            59.400020599365234,
+            630.4197387695312,
+            368.0662841796875,
+            643.8117065429688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "text": "Information Technology/P1 \n19 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nSECTION B \n \nAnswer ALL the questions in this section only if you studied Java.  \n  \n \nSCENARIO \n \nPeople are always looking for better job opportunities. There are many recruitment \nagencies as well as training institutions involved in the employment industry. All of \nthese agencies and institutions need appropriate software to be able to operate \nefficiently. \n  \n \nQUESTION 1:   JAVA PROGRAMMING AND DATABASE \n  \n \nAn independent career company keeps track of a list of recruitment agencies and the \ndetails of their clients. A database named RecruitmentDB has been developed to \nstore their data. An incomplete program has been developed to process queries on the \ndata in the given database. Your task will be to complete this program. \n  \n \nThe database named RecruitmentDB, as well as an incomplete Java program, are \nsaved in the folder named Question 1 Java. The folder contains a test class named \nTestRecruitment.java and an object class named Recruitment.class which will \ndisplay the results of the queries. \n  \n \nNOTE: \n \n \n \nNOTE: \n \n \n \nNOTE: \nThe design of the tables in the RecruitmentDB database and the sample \ndata for this question can be found in ANNEXURE A: Table Description \nSheet. \n \nIf you cannot use the database provided follow the instructions in \nANNEXURE B to create the database before you answer any of \nQUESTIONS 1.1 to 1.7. \n \nMake a copy of the RecruitmentDB database BEFORE you start with the \nsolution. You will need a copy of the original database to be able to test your \nprogram thoroughly. \n  \n \nDo the following: \n \n• Rename the folder Question 1 Java as Quest1_X, where X should be replaced \n \nwith your examination number.  \n• Open the incomplete program TestRecruitment.java in the Quest1_X folder.  \n• Change the name of the class to TestRecruitmentXXXX (where XXXX must  be \n \nreplaced with the last FOUR digits of your examination number).  \n• Save the class as TestRecruitmentXXXX.java (where XXXX must be replaced \n \nwith the last FOUR digits of your examination number). \n \n \nThe connectivity code as well as the code to display the results have already been \nwritten as part of the given code in the file named Recruitment.class.   \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.35345458984375,
+            36.17158508300781,
+            536.6878051757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "text": "Information Technology/P1 \n20 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nNOTE: \n \n \n \n \nIf your program cannot connect to the database, make sure that the database \nfile RecruitmentDB is in the same folder as. If this is not the case, copy the \ndatabase file RecruitmentDB into the same folder as your program. Your \nprogram will not work if the database file is in a folder other than the folder \ncontaining your Java program. \n  \n \nNOTE: If you still cannot establish connectivity with the database when you execute \nthe program, you must still do the SQL code and submit it for marking. \n  \n \nMarks will only be awarded for the programming code which contains the SQL \nstatements in the file named TestRecruitmentXXXX.java. \n \nWhen you compile and execute the TestRecruitmentXXXX.java file, the menu below \nwill be displayed. However, if you enter any of the options (A to G), the program will not \nwork because of the incomplete SQL statements.  \n \n \n \n \nDo the following: \n \n \nComplete the SQL statements in TestRecruitmentXXXX.java for each menu option, \nas indicated in QUESTIONS 1.1 to 1.7 below. The code to pass the SQL statements to \nthe relevant methods in the Recruitment.class file has been given to you. You need \nonly complete the SQL statements and some input statements as required in the \nTestRecruitmentXXXX.java file.  \n  \n \n1.1 \nA student needs to place her CV with a reputable agency. She needs a list of \nagencies that indicates the number of clients they have previously placed and \nother important information about the company. Complete the code for the \nOption A menu option by formulating an SQL statement to display all the \ndetails of agencies stored in the tblAgencies table. Display the results in \ndescending order according to NumPrevPlacements field. \n \nExample of the output for the first seven records (on the next page): \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.35345458984375,
+            36.17158508300781,
+            536.6878051757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "text": "Information Technology/P1 \n21 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n  : \n \n \n \n \n \n \n \n \n(4) \n \n \n1.2 \nA corporate company would like to provide bursaries to all clients that are \npart-time and earn a salary of less than R15 000. Complete the code for the \nOption B menu option by formulating an SQL statement to display Name, \nSurname and Salary of all clients that are part-time and earn a salary of less \nthan R15 000.  \n \nExample of the output: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(4) \n \n1.3 \nClients complained that there are too few agencies that operate \ninternationally. The career company needs to provide the clients with the \nnumber of agencies that operate internationally. Complete the code for the \nOption C menu option by formulating an SQL statement to display the \nnumber of recruitment agencies that operate internationally. Store the \ncalculated field in Count.  \n \nExample of the output: \n \n \n \n \n \n \n \n \n \n \n \n \n(4) \n \n1.4 \nAn agency that places a client will receive 10% of the client's salary as \ncommission. Complete the code for the Option D menu option by formulating \nan SQL statement that will display the Name, Surname, Salary and a \ncalculated field for commission, rounded off to TWO decimal places. Name \nthis calculated field AgentComm.  \n \nExample of the output for the first seven records: \n \n  : \n(5) \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.35345458984375,
+            36.17158508300781,
+            536.6878051757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "part-time and earn a salary of less than R15 000. Complete the code for the ",
+          "bbox": [
+            101.81999206542969,
+            211.9796600341797,
+            519.4906616210938,
+            225.3716583251953
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " of all clients that are part-time and earn a salary of less ",
+          "bbox": [
+            216.66000366210938,
+            239.5796356201172,
+            519.549560546875,
+            252.9716339111328
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "text": "Information Technology/P1 \n22 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n1.5 \nA new agency has been established. This agency operates locally and does \nnot offer clients international job opportunities. Complete the code for the \nOption E menu option by formulating an SQL statement that will insert the \nfollowing record: \n \nAgencyName: Jobs Unlimited \nProvince: Western Cape \nNumPrevPlacements: 0  \n \nExample of the output: \n                  \n \n \nHINT:  Run Option A to verify that the record has been inserted. \n \n \n \n \n \n \n \n \n \n \n \n \n(4) \n \n1.6 \nThe provinces of Western Cape and Gauteng would like to certify all the \nclients who have been placed at agencies in these provinces. Complete the \ncode for the Option F button by formulating an SQL statement to display the \nName, Surname, AgencyName and Province of clients who have been \nplaced by agencies in these two provinces. \n \nExample of the output: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(6) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.35345458984375,
+            36.17158508300781,
+            536.6878051757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "text": "Information Technology/P1 \n23 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n1.7 \nThe career company must be able to view lists of clients who have been \nplaced by agencies before any specific cut-off date. Complete the code for the \nOption G menu option by asking the user to enter the name of the agency \nand the cut-off date. Formulate an SQL statement to display the Name, \nSurname and DatePlaced of all the clients who have been placed by the \nspecified agency before the specified cut-off date. \n \nExample of the input and output of all the clients placed by Boss Agencies \nbefore 30/04/2010: \n \n \n \n \n \n \n \n \n \n \n \n \n \nNOTE: Any format of the date will be accepted. \n  \n \n \n \n \n \n \n \n \n(8) \n \n• Enter your examination number as a comment in the first line of the file named \nTestRecruitmentXXXX.java containing the SQL statements. \n• Save the TestRecruitmentXXXX.java file. \n• A printout for the code of the TestRecruitmentXXXX.java file will possibly be \nrequired (see Instruction 10 on page 3). \n \n           \n \n \n \n[35] \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.35345458984375,
+            36.17158508300781,
+            536.6878051757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "placed by agencies before any specific cut-off date. Complete the code for the ",
+          "bbox": [
+            101.82000732421875,
+            96.05967712402344,
+            519.6886596679688,
+            109.45167541503906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "and the cut-off date. Formulate an SQL statement to display the ",
+          "bbox": [
+            101.82000732421875,
+            123.65965270996094,
+            476.89691162109375,
+            137.05165100097656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "specified agency before the specified cut-off date. ",
+          "bbox": [
+            101.82000732421875,
+            151.25962829589844,
+            369.2375183105469,
+            164.65162658691406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "30/04/2010",
+          "bbox": [
+            139.2000732421875,
+            192.59959411621094,
+            199.19407653808594,
+            205.99159240722656
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "text": "Information Technology/P1 \n24 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nQUESTION 2:  JAVA – OBJECT-ORIENTED PROGRAMMING \n  \n \nA recruitment agency has identified a need where graduates from tertiary education \ninstitutions often want to know which city offers the best job opportunities for them. \nThis agency has asked each of its branches in various cities to supply them with a list \nof job opportunities available in their cities and the salaries associated with these job \nopportunities. \n \nThe agency needs software which will allow graduates to analyse the job opportunities \nof a particular city to decide whether they will be available for employment in that city. \n  \n \nThe agency identified two categories of job opportunities for graduates, namely \ndiploma job opportunities and degree job opportunities. A city is a good choice for \na graduate if  \n \n• \nthe number of job opportunities for their category (diploma or degree) is higher \nthan the number of job opportunities available for the other category; and \n• \nthe average monthly salary of all job opportunities in the city is higher than the \nmonthly salary they require to live comfortably.  \n \nEXAMPLE: \n \nJohn is a graduate and has a degree in engineering. He requires a salary of at least \nR10 000 per month to live comfortably.  \nDurban has five diploma and ten degree job opportunities.  \nThe average salary of the job opportunities in Durban is R12 500 per month.  \n \nThis makes Durban a suitable city for John in which to look for employment, since  \n \n• \nthe number of degree job opportunities is higher than the number of diploma job \nopportunities; AND  \n• \nthe average salary of job opportunities in Durban is higher than the salary John \nrequires. \n \nThe agency only deals with the following specific careers in each category: \n \nDiploma job opportunities: secretary, mechanic, electrician, beautician, nurse, \nplumber  \nDegree job opportunities: doctor, programmer, architect, teacher, lawyer, engineer \n \n \nThe branch of the agency in each city has compiled a text file with specific job \nopportunities available in that city. The data stored in the text file named Jobs.txt \ncontains the information on the job opportunities available in a single city. The \nformat of the information in the text file is as follows (on the next page): \n \n  \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.35345458984375,
+            36.17158508300781,
+            536.6878051757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "QUESTION 2:  JAVA – OBJECT-ORIENTED PROGRAMMING ",
+          "bbox": [
+            53.880001068115234,
+            82.31968688964844,
+            397.93072509765625,
+            95.71168518066406
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "text": "Information Technology/P1 \n25 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nName of the city \nJob Title \nSalary \nJob Title \nSalary  \n \netc. \n \n  \nAn example of the data in the text file is as follows: \n \nCape Town \nMechanic \n6500 \nArchitect \n14500 \nDoctor \n25000 \netc.  \n \nYou are required to complete the given program in the folder Question 2 Java (as \nindicated in QUESTION 2.1 and QUESTION 2.2 that follow below) to process ONE \ntext file of a single city. \n \n \nDo the following: \n \n \n• Rename the folder Question 2 Java as Quest2_X (where X represents your \nexamination number).  \n• Rename the City.java file in the folder Quest2_X as CityXXXX.java (where XXXX \nmust be replaced with the last FOUR digits of your examination number). \n• Open the CityXXXX.java file. \n• Change the class name and constructor method to CityXXXX (where XXXX \nmust be replaced with the last FOUR digits of your examination number). \n• Add your examination number as a comment in the first line of the CityXXXX.java \nclass. Save the file. \n• Rename the TestCity.java file in the folder Quest2_X as TestCityXXXX.java \n(where XXXX must be replaced with the last FOUR digits of your examination \nnumber). \n• Open the TestCityXXXX.java file. \n• Change the class name to TestCityXXXX (where XXXX must be replaced with the \nlast FOUR digits of your examination number). Save the file. \n  \n \nYou have been given two files containing incomplete code in the Question 2 Java \nfolder. Open the files and complete the code according to the following instructions: \n  \n \n2.1 \nThe object class named CityXXXX.java contains fields and methods that \ndescribe the state of available job opportunities in a single city. Note the \nfollowing: \n \n• \nAll the fields in this class should be private and all methods public.  \n• \nParts of this class have been placed in comment symbols in order to get \nit to compile. Remove the comment symbols from the statements during \nthe completion of the program. \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.35345458984375,
+            36.17158508300781,
+            536.6878051757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "text": "Information Technology/P1 \n26 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n• \nModify code in the given methods and write some additional methods, as \ndescribed below. \n  \n \n \n2.1.1 \nCreate private fields with the following names to hold the data of \na city. Choose appropriate data types for the fields: \n \n• cityName – name of the city \n• diplomaJobs – the total number of available diploma job \nopportunities in the city \n• degreeJobs – the total number of available degree job \nopportunities in the city \n• salaryTotal – the total of the salaries of all of the available \ndegree and diploma job opportunities in the city added together \n \n \n \n \n \n \n \n \n \n \n \n \n \n NOTE: \nIt is important that you use the field names given in \nbold above in order for the given code to work correctly. \n \n(3) \n \n \n2.1.2 \nYou have been provided with a default constructor method. Write \nan additional constructor method which accepts one parameter \nfor the city's name. Initialise the name field using the parameter \nvalue and initialise the other fields to zero. \n \n \n \n(3) \n \n \n2.1.3 \nYou have been provided with two void methods named addDipJob \nand addDegJob that each receives a salary as a parameter. When \ncalled, these methods increase the number of diploma and degree \njob opportunities by one respectively and add the value of the \nsalary parameter to the total salary field.  \n \nFor example, calling the addDegJob method with a parameter \nvalue of 2000 will increase the number of degree job opportunities \nin the city by one and add R2 000 to the salary total for that city. \n \nDo the following: \n \n• \nRemove the comment symbols from the code of each of these \ntwo given methods.  \n• \nWrite a method called averageSalary which calculates and \nreturns the average salary for the city, rounded off to TWO \ndecimal places. The average salary is calculated as follows: \n \n \ntotal salary/(number of available diploma job opportunities \n+ number of available degree job opportunities) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(5) \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.35345458984375,
+            36.17158508300781,
+            536.6878051757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "total salary/(number of available diploma job opportunities ",
+          "bbox": [
+            179.82252502441406,
+            639.8992919921875,
+            519.5557861328125,
+            653.291259765625
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "+ number of available degree job opportunities)",
+          "bbox": [
+            179.82012939453125,
+            653.6993408203125,
+            450.93402099609375,
+            667.09130859375
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "text": "Information Technology/P1 \n27 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n2.1.4 \nWrite a 'get' method called getCityName to return the name of the \ncity. \n \n(2) \n \n \n2.1.5 \nWrite a method called isMatchCity that returns either 'true' or \n'false'. This method must receive two parameters: \n \n• \nA number indicating the minimum salary required \n• \nText indicating a job category (''Diploma'' or ''Degree'') \n \nThe method returns true if BOTH of the following conditions are \nmet: \n \n• \nThe average salary of the available job opportunities in the \ncity must be more than the minimum salary required which is \nindicated by the salary parameter.  \n• \nThe city must have more job opportunities in the job category \nspecified by the job category parameter than the other job \ncategory, for example if the job category parameter is \n'Diploma', the city must have more diploma than degree job \nopportunities. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(5) \n \n \n2.1.6 \nYou have been provided with a method called toString that \nconstructs and returns a string with information which indicates the \ncity name, the total number of diploma job opportunities, the total \nnumber of degree job opportunities and the average salary in that \ncity. However, the format of the returned string is incorrect and \ntherefore the code has been inserted as a comment.  \n \n• \nRemove the comment symbols from the given code. \n• \nModify (Change) the given code so that it returns the \ninformation in the following format: \n \nCity : name \nDiploma Jobs : diplomaJobs<tab>Degree Jobs : degreeJobs \nAverage Salary : R averageSalary \n \n \nExample of the output: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(4) \n \n2.2 \nIn the TestCityXXXX.java file (the main class) you have been provided with \ncode that includes the following: \n \n• \nTwo string arrays which contain the job titles that the agency deals with in \neach job category (diploma and degree) \n• \nA static method called jobCategory. This method accepts a job title as a \nparameter and returns a string (''Diploma'' for a diploma job and ''Degree'' \nfor a degree job) indicating the category that the job belongs to. \n \n  \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.35345458984375,
+            36.17158508300781,
+            536.6878051757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "text": "Information Technology/P1 \n28 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nEXAMPLE: \n \n \nWith the parameter ''Mechanic'' the method will return ''Diploma'' as a result. \nWith the parameter ''Doctor'' the method will return ''Degree'' as a result. \n \nThe following menu will be displayed when you execute the program: \n \n \n \nDo the following: \n \n• \nEnter your examination number as a comment in the first line of the \nprogram TestCityXXXX.java. \n• \nWrite code to do the following in the TestCityXXXX.java file in the given \nprogram: \n \n \n \n \n2.2.1 \nRead information from the text file Jobs.txt according to the \nfollowing steps: \n \n \n \n \n(a) \n \n \n(b) \n \n \n(c) \n \n \n \n(d) \n \n \n \n \n \n \n \n \n(e) \n \nTest if the text file exists. Display a suitable message if the file \ndoes not exist and terminate the program. \n \nRead the first line from the text file and store this as the city's \nname. \n \nCreate a single object of type City. You do not need to create \nan array of these objects as the information of only one city \nwill be processed each time the program is executed. \n \nUse a loop to do the following: \n• \nRead two lines of text (the job and its salary) from the text \nfile each time the loop executes. \n• \nUse the method jobCategory to determine the category \nof the job (''Diploma'' or ''Degree''). \n• \nBased on the result of the previous step, call either one of \nthe following methods from the City class: addDipJob or \naddDegJob. \n \nUse a counter to keep track of how many job opportunities \nwere processed from the text file. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.35345458984375,
+            36.17158508300781,
+            536.6878051757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "text": "Information Technology/P1 \n29 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n \n(f) \nDisplay the total number of job opportunities processed, as \nshown below. \n \n \n \n \n \n \n(20) \n \n \n2.2.2 \nComplete the code for Option A as follows: \n \nWhen the user selects this option, the program must display the \ninformation for the city by invoking the toString method of the City \nclass. \n \nExample of the output: \n \n \n \n \n \n \n \n \n \n \n \n \n \n(2) \n \n \n2.2.3 \nComplete the code for Option B as follows:  \n \nWhen the user selects this option, the program must \n \n• \nask the user to input what type of qualification he/she has \n(Diploma or Degree); \n• \nask the user to input what his/her minimum required salary is; \n• \nuse the isMatchCity method from the City class as well as \nthe values for qualification and salary entered by the user to \ndetermine whether the city meets the candidate's job hunting \nrequirements (discussed in QUESTION 2.1.5). Display user-\nfriendly output indicating the result. \n \nExample of the input and output: \n \n \n \nAnother example of the input and output: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(5) \n \n• Make sure your examination number is entered as a comment in the first line of the \nclass TestCityXXXX.java, as well as the object class CityXXXX.java.   \n• Save all the files (File/Save All). \n• Printouts of the code for the classes TestCityXXXX.java and CityXXXX.java may \nbe required (see Instruction 10 on page 3). \n \n           \n \n \n \n[49] \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.35345458984375,
+            36.17158508300781,
+            536.6878051757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "ask the user to input what type of qualification he/she has ",
+          "bbox": [
+            185.8224334716797,
+            392.0397033691406,
+            519.5377197265625,
+            405.43170166015625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "ask the user to input what his/her minimum required salary is; ",
+          "bbox": [
+            185.8224334716797,
+            420.4197082519531,
+            515.2647094726562,
+            433.81170654296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "requirements (discussed in QUESTION 2.1.5). Display user-",
+          "bbox": [
+            185.8199920654297,
+            476.3996887207031,
+            516.2059326171875,
+            489.79168701171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Save all the files (File/Save All).",
+          "bbox": [
+            59.40000534057617,
+            716.2797241210938,
+            240.612060546875,
+            729.6716918945312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "text": "Information Technology/P1 \n30 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nQUESTION 3:  JAVA – PROGRAMMING  \n  \n \nLearners who want to enrol for a BSc IT degree at university were requested to e-mail \ntheir names and the name and mark of their best subject to the recruitment agency. \nThe recruitment agency will process the information using prescribed criteria and \nsupply a local university with the names of the candidates who met the criteria. The \nuniversity wants to invite these candidates to spend a day on campus. \n \n \nYou have received an incomplete program in the folder named Question 3 Java. The \nprogram generates an array of 20 strings, each containing the name of a potential BSc \nIT student, his/her best subject and the mark for that subject in the following format: \n \nFirst name Last name, Best subject: Mark of best subject \n \nExample of the first five entries in the array: \n \n    arrLearners[0] = \"Susan Thompson,Maths:77\"; \n    arrLearners[1] = \"Eric Ntumba,IT:89\"; \n    arrLearners[2] = \"Sean Franklin,Accounting:70\"; \n    arrLearners[3] = \"Mohammed Naidoo,Maths:68\"; \n    arrLearners[4] = \"Rowan Huntley,IT:77\"; \n      : \n  \n \nDo the following: \n \n• Rename the folder named Question 3 Java as Quest3_X (where X should be \nreplaced with your examination number).   \n• Rename the file TestVisitors.java in this folder as TestVisitorsXXXX.java (XXXX \nshould be replaced with the last FOUR digits of your examination number). \n• Open the file (incomplete program) TestVisitorsXXXX.java. Change the name of \nthe class to TestVisitorsXXXX.  \n• Add your examination number as a comment in the first line of the program. \n• Execute the program. A menu with the following options will be displayed: \n \n \n \nDo the following (on the next page): \n  \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.35345458984375,
+            36.17158508300781,
+            536.6878051757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Learners who want to enrol for a BSc IT degree at university were requested to e-mail ",
+          "bbox": [
+            53.880001068115234,
+            109.01969909667969,
+            519.59716796875,
+            122.41169738769531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "IT student, his/her best subject and the mark for that subject in the following format: ",
+          "bbox": [
+            53.8800048828125,
+            218.6396942138672,
+            499.499755859375,
+            232.0316925048828
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "    arrLearners[0] = \"Susan Thompson,Maths:77\"; ",
+          "bbox": [
+            53.8800048828125,
+            301.2357177734375,
+            399.423583984375,
+            314.8197326660156
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "    arrLearners[1] = \"Eric Ntumba,IT:89\"; ",
+          "bbox": [
+            53.8800048828125,
+            314.855712890625,
+            356.2308349609375,
+            328.4397277832031
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "    arrLearners[2] = \"Sean Franklin,Accounting:70\"; ",
+          "bbox": [
+            53.8800048828125,
+            328.41571044921875,
+            428.21875,
+            341.9997253417969
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "    arrLearners[3] = \"Mohammed Naidoo,Maths:68\"; ",
+          "bbox": [
+            53.8800048828125,
+            342.03570556640625,
+            406.62237548828125,
+            355.6197204589844
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "    arrLearners[4] = \"Rowan Huntley,IT:77\"; ",
+          "bbox": [
+            53.8800048828125,
+            355.595703125,
+            370.62841796875,
+            369.1797180175781
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "text": "Information Technology/P1 \n31 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n3.1 \nLearners who indicated that Maths, Science or IT is their best subject and \nwho have a mark of 70 or more for this subject, are the successful candidates \nand will be invited to visit the university. Write code to be executed before the \nmenu is displayed to select names from the given array that meet the criteria \nfor visiting the university and place these names in a visitors' array.  \n \nNOTE: You can assume that all the marks will contain two digits. \n \n \n \n \n \n \n(12) \n \n3.2 \nWrite a method to alphabetically sort the array with the names of selected \ncandidates. Remember that this array will contain an unknown number of \nelements.  \n \n \n(6) \n \n3.3 \nWrite code for the Option A button that will display an alphabetically sorted \nlist with the names of the selected candidates. Use the method written in \nQUESTION 3.2 to sort the names alphabetically. \n \nExample of the output: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(4) \n \n3.4 \nTemporary student numbers must be generated for the learners who were \nselected to visit the university. Write code for the Option B button to do the \nfollowing: \n \n• \nUse the method written in QUESTION 3.2 to sort the array of selected \nlearners. \n• \nGenerate a student number for each learner as follows: \no \nGet the first three consonants from the name of the learner. The \n \nstudent number may contain only capital letters. \n \nNOTE: All the letters from the alphabet except the vowels (A, E, I, \n \nO, U) are consonants. \no \nGenerate a three-digit random number. \no \nJoin the three consonants and the randomly generated number in a \n \nstring to form a student number consisting of six characters. \n• \nDisplay the names of the selected learners and their temporary student \nnumbers. Display a suitable heading and subheadings.  \n \nExample of the output (on the next page): \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.35345458984375,
+            36.17158508300781,
+            536.6878051757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Generate a three-digit random number. ",
+          "bbox": [
+            155.88243103027344,
+            659.0397338867188,
+            367.40625,
+            672.4317016601562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "text": "Information Technology/P1 \n32 \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \n \n \n \n \nNOTE: \nThe student numbers will be different every time the program is \nexecuted due to the numbers being randomly generated. \n \n \n \n \n  \n \n \n \n \n \n \n \n \n \n \n \n(14) \n \n• Enter your examination number as a comment in the first line of the class \nTestVisitorsXXXX.java, as well as any other class(es) you have created with code.\n• Save the class(es).       \n• A printout of the code for the class TestVisitorsXXXX.java, as well as any other \nclass(es) you have created, may be required (see Instruction 10 on page 3). \n \n           \n \n \n \n[36] \n \nTOTAL SECTION B:\nGRAND TOTAL:\n 120 \n120 \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.20814514160156,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.35345458984375,
+            36.17158508300781,
+            536.6878051757812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 34,
+      "text": "Information Technology/P1 \n \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \nANNEXURE A: Table Description Sheet \n \nThis sheet shows the data structure and sample data for the tables used in the RecruitmentDB database in Question 1. \n \ntblAgencies Table Structure \n \n \n \ntblAgencies Table Sample Data \n \n \ntblClients Table Structure \n \n \n \ntblClients Table Sample Data \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            36.17190170288086,
+            665.8793334960938,
+            47.35422134399414,
+            788.1895141601562
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            36.17190170288086,
+            59.403770446777344,
+            47.35422134399414,
+            161.720947265625
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 35,
+      "text": "Information Technology/P1 \n \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \n \n \nANNEXURE B: Instructions to create the database RecruitmentDB.mdb \n \nIf you cannot use the database provided, do the following: \n \n• \nUse the two text files named tblAgencies and tblClients that have been supplied. Create your own database with the name \nRecruitmentDB with a table named tblAgencies and another table named tblClients in the folder called Question 1 Delphi or \nQuestion 1 Java.   \n• \nChange the data types and the sizes of the fields in the two tables according to the specifications given below. \n  \n \nThe tblAgencies table stores data on the agencies that recruit clients. The fields in the tblAgencies table are defined as follows: \n \nField Name \nType \nSize \nDescription \nAgencyName  \nText \n30  \nA unique name entered for each agency \nProvince  \nText \n30     \nProvince where the agency is located \nInternational \nYes/No \n         \nYes means the agency offers international jobs \nNumPrevPlacements \nNumber \nLongint \nThe number of clients who were placed by the company previously \n \nSee ANNEXURE A for an example of the data in the tblAgencies table. \n \nThe tblClients table stores data on the clients of each agency. The fields in the tblClients table are defined as follows: \n \nField Name \nType \nSize \nDescription \nClientNo \nAutoNumber \nLongint \nA unique number assigned to each client  \nName \nText \n30     \nFirst name of the client \nSurname                             Text            \n30               Surname of the client     \nDatePlaced                         Date/Time \nShortDate \nDate the client was replaced \nPlacedBy                            Text \n30              \nName of the agency that placed the client \nSalary                                 Currency                              Salary the client earns \nFullTime                              Yes/No                                Yes if the client is employed full-time \n \nSee ANNEXURE A for an example of the data in the tblClients table. \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            36.17190170288086,
+            665.8793334960938,
+            47.35422134399414,
+            788.1895141601562
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            36.17190170288086,
+            59.403770446777344,
+            47.35422134399414,
+            161.720947265625
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Yes/No ",
+          "bbox": [
+            272.46002197265625,
+            601.4815063476562,
+            285.8520202636719,
+            644.179931640625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "DatePlaced                         Date/Time ",
+          "bbox": [
+            421.91998291015625,
+            584.1187133789062,
+            435.3119812011719,
+            788.1895751953125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "FullTime                              Yes/No                                Yes if the client is employed full-time ",
+          "bbox": [
+            463.3199462890625,
+            293.06243896484375,
+            476.7119445800781,
+            788.1895751953125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 36,
+      "text": "Information Technology/P1 \n \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \n \n \n \nANNEXURE C: Instructions to connect to the database in Delphi \n \nIf you cannot use the database provided, do the following: \n \n• \nClick on the ADOQuery component named qryRec. \n• \nClick on the Ellipse button (three dots) to the right of the 'ConnectionString' \nproperty in the Object Inspector. \n• \nClick on the Build button which takes you to the Data Link Properties dialogue box.\n• \nClick on the Provider tab to open the Provider tab sheet and select Microsoft Jet \n4.0 OLE DB Provider. Click on the Next button.  \n• \nThe Connection tab sheet will be displayed. The first option on the Connection tab \nsheet provides an Ellipse button (three dots) that allows you to browse and look \nfor the RecruitmentDB file. You will find this file in the Question 1 Delphi folder. \nOnce you have found it, select the RecruitmentDB file and click on the Open \nbutton. \n• \nRemove the user name Admin. \n• \nClick on the Test Connection button. \n• \nClick OK on each one of the open dialogue windows. \n  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.1891632080078,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.34649658203125,
+            36.17158508300781,
+            536.664794921875,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 37,
+      "text": "Information Technology/P1 \n \nDBE/Feb. – Mar. 2011 \n \nNSC \nCopyright reserved \n \n \nINFORMATION TECHNOLOGY PAPER 1 \nFEBRUARY/MARCH 2011 \n \nINFORMATION SHEET (to be completed by candidates) \n \nNAME OF PROVINCE ________________________________________________________  \nCENTRE NUMBER __________________________________________________________  \nEXAMINATION NUMBER _____________________________________________________  \nWORKSTATION NUMBER ____________________________________________________  \nDATE OF EXAMINATION______________________________________________________  \n \nFOLDER NAME _____________________________________________________________  \n \nEnter the file name used for each answer and tick if saved. \nQuestion \nnumber \nFile  \nname \nSaved\n(tick9)\nMaximum \nmark \nMark \nachieved \nMarker \ninitial/ \ncode \n \n1 \n \n \n35 \n \n \n \n2 \n \n \n49 \n \n \n \n3 \n \n \n36 \n \n \nTOTAL \n120 \n \n \n \nComment (for official use only) \n__________________________________________________________________________  \n__________________________________________________________________________  \n__________________________________________________________________________  \n__________________________________________________________________________  \n__________________________________________________________________________  \n__________________________________________________________________________  \n \nProgramming language used \n(Mark appropriate box with a cross (X).) \nDelphi \nJava \n \n \n \n120 \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.1891632080078,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            434.34649658203125,
+            36.17158508300781,
+            536.664794921875,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "FEBRUARY/MARCH 2011 ",
+          "bbox": [
+            220.3800048828125,
+            100.67967224121094,
+            368.3232727050781,
+            114.07167053222656
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "initial/ ",
+          "bbox": [
+            511.0799865722656,
+            421.3197021484375,
+            549.1859130859375,
+            434.7117004394531
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

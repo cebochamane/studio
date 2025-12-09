@@ -1,0 +1,17 @@
+beautifulsoup4>=4.9.0
+requests>=2.25.0
+python-dotenv>=0.15.0
+pandas>=1.2.0
+PyMuPDF>=1.18.0
+python-docx>=0.8.10
+tqdm>=4.56.0
+loguru>=0.5.3
+google>=3.0.0
+PyPDF2>=3.0.0
+pdfminer.six>=20201018
+lxml>=4.6.3
+html5lib>=1.1
+urllib3>=1.26.5
+certifi>=2020.12.5
+chardet>=4.0.0
+idna>=2.10

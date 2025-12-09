@@ -1,0 +1,2012 @@
+{
+  "total_files": 334,
+  "successful": 334,
+  "failed": 0,
+  "errors": [],
+  "files": [
+    {
+      "file": "information-technology\\grade-12\\IT_practical_book_grade12.pdf",
+      "status": "success",
+      "pages": 369,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\IT_teachers_guide_grade12.pdf",
+      "status": "success",
+      "pages": 228,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\IT_theory_book_grade12.pdf",
+      "status": "success",
+      "pages": 300,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_Feb-March_P1_MEMO_Afr.pdf",
+      "status": "success",
+      "pages": 30,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_Feb-March_P1_MEMO_Afr_1.pdf",
+      "status": "success",
+      "pages": 33,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_Feb-March_P1_MEMO_Eng.pdf",
+      "status": "success",
+      "pages": 30,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_Feb-March_P1_MEMO_Eng_1.pdf",
+      "status": "success",
+      "pages": 32,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_Feb-March_P1_QP_Afr.pdf",
+      "status": "success",
+      "pages": 17,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_Feb-March_P1_QP_Afr_1.pdf",
+      "status": "success",
+      "pages": 20,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_Feb-March_P1_QP_Eng.pdf",
+      "status": "success",
+      "pages": 17,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_Feb-March_P1_QP_Eng_1.pdf",
+      "status": "success",
+      "pages": 20,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_Feb-March_P2_MEMO_Afr.pdf",
+      "status": "success",
+      "pages": 11,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_Feb-March_P2_MEMO_Afr_1.pdf",
+      "status": "success",
+      "pages": 13,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_Feb-March_P2_MEMO_Eng.pdf",
+      "status": "success",
+      "pages": 11,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_Feb-March_P2_MEMO_Eng_1.pdf",
+      "status": "success",
+      "pages": 13,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_Feb-March_P2_QP_Afr.pdf",
+      "status": "success",
+      "pages": 20,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_Feb-March_P2_QP_Afr_1.pdf",
+      "status": "success",
+      "pages": 18,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_Feb-March_P2_QP_Eng.pdf",
+      "status": "success",
+      "pages": 20,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_Feb-March_P2_QP_Eng_1.pdf",
+      "status": "success",
+      "pages": 18,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_May-June_P1_MEMO_Afr.pdf",
+      "status": "success",
+      "pages": 31,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_May-June_P1_MEMO_Afr_1.pdf",
+      "status": "success",
+      "pages": 33,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_May-June_P1_MEMO_Eng.pdf",
+      "status": "success",
+      "pages": 31,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_May-June_P1_MEMO_Eng_1.pdf",
+      "status": "success",
+      "pages": 31,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_May-June_P1_QP_Afr.pdf",
+      "status": "success",
+      "pages": 22,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_May-June_P1_QP_Afr_1.pdf",
+      "status": "success",
+      "pages": 20,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_May-June_P1_QP_Eng.pdf",
+      "status": "success",
+      "pages": 22,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_May-June_P1_QP_Eng_1.pdf",
+      "status": "success",
+      "pages": 20,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_May-June_P2_MEMO_Afr.pdf",
+      "status": "success",
+      "pages": 13,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_May-June_P2_MEMO_Afr_1.pdf",
+      "status": "success",
+      "pages": 14,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_May-June_P2_MEMO_Eng.pdf",
+      "status": "success",
+      "pages": 13,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_May-June_P2_MEMO_Eng_1.pdf",
+      "status": "success",
+      "pages": 14,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_May-June_P2_QP_Afr.pdf",
+      "status": "success",
+      "pages": 16,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_May-June_P2_QP_Afr_1.pdf",
+      "status": "success",
+      "pages": 16,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_May-June_P2_QP_Eng.pdf",
+      "status": "success",
+      "pages": 16,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_May-June_P2_QP_Eng_1.pdf",
+      "status": "success",
+      "pages": 16,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_November_P1_MEMO_Afr.pdf",
+      "status": "success",
+      "pages": 27,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_November_P1_MEMO_Eng.pdf",
+      "status": "success",
+      "pages": 27,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_November_P1_QP_Afr.pdf",
+      "status": "success",
+      "pages": 19,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_November_P1_QP_Eng.pdf",
+      "status": "success",
+      "pages": 19,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_November_P2_MEMO_Afr.pdf",
+      "status": "success",
+      "pages": 17,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_November_P2_MEMO_Eng.pdf",
+      "status": "success",
+      "pages": 17,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_November_P2_QP_Afr.pdf",
+      "status": "success",
+      "pages": 18,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_November_P2_QP_Eng.pdf",
+      "status": "success",
+      "pages": 18,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_P1_MEMO_Afr.pdf",
+      "status": "success",
+      "pages": 33,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_P1_MEMO_Eng.pdf",
+      "status": "success",
+      "pages": 33,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_P1_QP_Afr.pdf",
+      "status": "success",
+      "pages": 23,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_P1_QP_Eng.pdf",
+      "status": "success",
+      "pages": 23,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_P2_MEMO_Afr.pdf",
+      "status": "success",
+      "pages": 14,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_P2_MEMO_Eng.pdf",
+      "status": "success",
+      "pages": 19,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_P2_QP_Afr.pdf",
+      "status": "success",
+      "pages": 17,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2020\\2020_P2_QP_Eng.pdf",
+      "status": "success",
+      "pages": 18,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_Feb-March_P1_MEMO_Afr.pdf",
+      "status": "success",
+      "pages": 34,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_Feb-March_P1_MEMO_Afr_1.pdf",
+      "status": "success",
+      "pages": 30,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_Feb-March_P1_MEMO_Eng.pdf",
+      "status": "success",
+      "pages": 34,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_Feb-March_P1_MEMO_Eng_1.pdf",
+      "status": "success",
+      "pages": 28,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_Feb-March_P1_QP_Afr.pdf",
+      "status": "success",
+      "pages": 20,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_Feb-March_P1_QP_Afr_1.pdf",
+      "status": "success",
+      "pages": 37,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_Feb-March_P1_QP_Eng.pdf",
+      "status": "success",
+      "pages": 20,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_Feb-March_P1_QP_Eng_1.pdf",
+      "status": "success",
+      "pages": 37,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_Feb-March_P2_MEMO_Afr.pdf",
+      "status": "success",
+      "pages": 20,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_Feb-March_P2_MEMO_Eng.pdf",
+      "status": "success",
+      "pages": 20,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_Feb-March_P2_MEMO_Eng_1.pdf",
+      "status": "success",
+      "pages": 14,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_Feb-March_P2_QP_Afr.pdf",
+      "status": "success",
+      "pages": 22,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_Feb-March_P2_QP_Afr_1.pdf",
+      "status": "success",
+      "pages": 22,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_Feb-March_P2_QP_Eng.pdf",
+      "status": "success",
+      "pages": 22,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_Feb-March_P2_QP_Eng_1.pdf",
+      "status": "success",
+      "pages": 18,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_November_P1_MEMO_Afr.pdf",
+      "status": "success",
+      "pages": 29,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_November_P1_MEMO_Eng.pdf",
+      "status": "success",
+      "pages": 29,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_November_P1_QP_Afr.pdf",
+      "status": "success",
+      "pages": 23,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_November_P1_QP_Eng.pdf",
+      "status": "success",
+      "pages": 23,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_November_P2_MEMO_Afr.pdf",
+      "status": "success",
+      "pages": 18,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_November_P2_MEMO_Eng.pdf",
+      "status": "success",
+      "pages": 18,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_November_P2_QP_Afr.pdf",
+      "status": "success",
+      "pages": 17,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_November_P2_QP_Eng.pdf",
+      "status": "success",
+      "pages": 17,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_P1_MEMO_Afr.pdf",
+      "status": "success",
+      "pages": 32,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_P1_MEMO_Eng.pdf",
+      "status": "success",
+      "pages": 33,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_P1_QP_Afr.pdf",
+      "status": "success",
+      "pages": 28,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_P1_QP_Eng.pdf",
+      "status": "success",
+      "pages": 28,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_P2_MEMO_Afr.pdf",
+      "status": "success",
+      "pages": 19,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_P2_MEMO_Eng.pdf",
+      "status": "success",
+      "pages": 14,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_P2_QP_Afr.pdf",
+      "status": "success",
+      "pages": 19,
+      "diagrams": 0
+    },
+    {
+      "file": "information-technology\\grade-12\\2022\\2022_P2_QP_Eng.pdf",
+      "status": "success",
+      "pages": 19,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\Gr12_Mathematics_Learner_Eng.pdf",
+      "status": "success",
+      "pages": 486,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2022\\mathematics_grade-12_2022_MEMO_None.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2022\\mathematics_grade-12_2022_MEMO_None_en.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2022\\mathematics_grade-12_2022_QP_1.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2022\\mathematics_grade-12_2022_QP_1_afr.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2022\\mathematics_grade-12_2022_QP_1_en.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2022\\mathematics_grade-12_2022_QP_2.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2022\\mathematics_grade-12_2022_QP_2_afr.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2022\\mathematics_grade-12_2022_QP_2_en.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2023\\mathematics_grade-12_2023_MEMO_None.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2023\\mathematics_grade-12_2023_MEMO_None_en.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2023\\mathematics_grade-12_2023_QP_1.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2023\\mathematics_grade-12_2023_QP_1_afr.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2023\\mathematics_grade-12_2023_QP_1_en.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2023\\mathematics_grade-12_2023_QP_2.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2023\\mathematics_grade-12_2023_QP_2_afr.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2023\\mathematics_grade-12_2023_QP_2_en.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2024\\mathematics_grade-12_2024_MEMO_None.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2024\\mathematics_grade-12_2024_MEMO_None_en.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2024\\mathematics_grade-12_2024_QP_1.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2024\\mathematics_grade-12_2024_QP_1_afr.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2024\\mathematics_grade-12_2024_QP_1_en.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2024\\mathematics_grade-12_2024_QP_2.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2024\\mathematics_grade-12_2024_QP_2_afr.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2024\\mathematics_grade-12_2024_QP_2_en.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2025\\Mathematics P1 May-June 2025 Eng.pdf",
+      "status": "success",
+      "pages": 10,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2025\\Mathematics P1 May-June 2025 MG Afr & Eng.pdf",
+      "status": "success",
+      "pages": 15,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2025\\Mathematics P2 May-June 2025 Eng.pdf",
+      "status": "success",
+      "pages": 14,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2025\\Mathematics P2 May-June 2025 MG Afr & Eng.pdf",
+      "status": "success",
+      "pages": 23,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2025\\mathematics_grade-12_2025_MEMO_None.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2025\\mathematics_grade-12_2025_MEMO_None_en.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2025\\mathematics_grade-12_2025_QP_1.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2025\\mathematics_grade-12_2025_QP_1_afr.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2025\\mathematics_grade-12_2025_QP_1_en.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2025\\mathematics_grade-12_2025_QP_2.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2025\\mathematics_grade-12_2025_QP_2_afr.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "mathematics\\grade-12\\2025\\mathematics_grade-12_2025_QP_2_en.pdf",
+      "status": "success",
+      "pages": 1,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\stanmore\\June_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 14,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\stanmore\\June_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 18,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\stanmore\\March_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 12,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\stanmore\\March_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 8,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\stanmore\\MEMO.pdf",
+      "status": "success",
+      "pages": 6,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\stanmore\\MP_QP.pdf",
+      "status": "success",
+      "pages": 21,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\stanmore\\November_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 14,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\stanmore\\November_P1_QP.pdf",
+      "status": "success",
+      "pages": 20,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\stanmore\\November_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 10,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\stanmore\\November_P2_QP.pdf",
+      "status": "success",
+      "pages": 10,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\stanmore\\P1_MEMO.pdf",
+      "status": "success",
+      "pages": 16,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\stanmore\\P1_QP.pdf",
+      "status": "success",
+      "pages": 17,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\stanmore\\P2_MEMO.pdf",
+      "status": "success",
+      "pages": 19,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\stanmore\\QP.pdf",
+      "status": "success",
+      "pages": 11,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\stanmore\\September_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 28,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\stanmore\\September_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 28,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2014\\stanmore\\November_2014_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 20,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2014\\stanmore\\Trial_2014_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 28,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2015\\stanmore\\June_2015_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 14,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2015\\stanmore\\June_2015_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 18,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2015\\stanmore\\March_2015_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 12,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2015\\stanmore\\March_2015_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 12,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2015\\stanmore\\November_2015_P1_QP.pdf",
+      "status": "success",
+      "pages": 22,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2015\\stanmore\\November_2015_P2_QP.pdf",
+      "status": "success",
+      "pages": 20,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2015\\stanmore\\Trial_2015_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 28,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2015\\stanmore\\Trial_2015_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 26,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2016\\stanmore\\2016_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 12,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2016\\stanmore\\2016_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 14,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2016\\stanmore\\June_2016_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 18,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2016\\stanmore\\June_2016_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 20,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2016\\stanmore\\November_2016_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 38,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2016\\stanmore\\November_2016_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 45,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2017\\stanmore\\2017_P1_QP.pdf",
+      "status": "success",
+      "pages": 16,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2017\\stanmore\\2017_QP.pdf",
+      "status": "success",
+      "pages": 9,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2017\\stanmore\\FS_June_2017_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 28,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2017\\stanmore\\June_2017_P2_QP.pdf",
+      "status": "success",
+      "pages": 24,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2017\\stanmore\\November_2017_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 42,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2017\\stanmore\\November_2017_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 31,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2017\\stanmore\\September_2017_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 26,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2017\\stanmore\\September_2017_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 26,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2018\\stanmore\\2018_P2_QP.pdf",
+      "status": "success",
+      "pages": 22,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2018\\stanmore\\2018_QP.pdf",
+      "status": "success",
+      "pages": 18,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2018\\stanmore\\June_2018_MEMO.pdf",
+      "status": "success",
+      "pages": 32,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2018\\stanmore\\March_2018_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 33,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2018\\stanmore\\March_2018_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 36,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2018\\stanmore\\November_2018_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 29,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2018\\stanmore\\November_2018_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 18,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2019\\stanmore\\2019_MEMO.pdf",
+      "status": "success",
+      "pages": 3,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2019\\stanmore\\2019_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 30,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2019\\stanmore\\2019_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 27,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2019\\stanmore\\2019_QP.pdf",
+      "status": "success",
+      "pages": 5,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2019\\stanmore\\June_2019_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 23,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2019\\stanmore\\June_2019_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 20,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2019\\stanmore\\March_2019_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 13,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2019\\stanmore\\March_2019_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 13,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2019\\stanmore\\November_2019_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 46,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2019\\stanmore\\November_2019_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 38,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2019\\stanmore\\September_2019_MEMO.pdf",
+      "status": "success",
+      "pages": 25,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2019\\stanmore\\September_2019_P1_QP.pdf",
+      "status": "success",
+      "pages": 17,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2019\\stanmore\\Trial_2019_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 38,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2020\\stanmore\\June_2020_MEMO.pdf",
+      "status": "success",
+      "pages": 32,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2020\\stanmore\\June_2020_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 28,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2020\\stanmore\\March_2020_P2_QP.pdf",
+      "status": "success",
+      "pages": 10,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2020\\stanmore\\MP_2020_MEMO.pdf",
+      "status": "success",
+      "pages": 8,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2020\\stanmore\\November_2020_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 38,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2020\\stanmore\\November_2020_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 36,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2020\\stanmore\\September_2020_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 33,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2020\\stanmore\\September_2020_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 34,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2021\\stanmore\\2021_MEMO.pdf",
+      "status": "success",
+      "pages": 21,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2021\\stanmore\\2021_QP.pdf",
+      "status": "success",
+      "pages": 36,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2021\\stanmore\\EC_Trial_2021_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 36,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2021\\stanmore\\GP_Trial_2021_P2_QP.pdf",
+      "status": "success",
+      "pages": 22,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2021\\stanmore\\June_2021_MEMO.pdf",
+      "status": "success",
+      "pages": 16,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2021\\stanmore\\June_2021_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 31,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2021\\stanmore\\June_2021_P1_QP.pdf",
+      "status": "success",
+      "pages": 20,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2021\\stanmore\\June_2021_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 31,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2021\\stanmore\\June_2021_P2_QP.pdf",
+      "status": "success",
+      "pages": 20,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2021\\stanmore\\June_2021_QP.pdf",
+      "status": "success",
+      "pages": 10,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2021\\stanmore\\March_2021_MEMO.pdf",
+      "status": "success",
+      "pages": 23,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2021\\stanmore\\MP_2021_MEMO.pdf",
+      "status": "success",
+      "pages": 5,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2021\\stanmore\\November_2021_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 46,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2021\\stanmore\\November_2021_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 40,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2021\\stanmore\\Trial_2021_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 37,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2021\\stanmore\\Trial_2021_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 40,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2022\\stanmore\\2022_MEMO.pdf",
+      "status": "success",
+      "pages": 12,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2022\\stanmore\\EC_September_2022_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 37,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2022\\stanmore\\EC_September_2022_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 42,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2022\\stanmore\\FS_June_2022_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 34,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2022\\stanmore\\FS_June_2022_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 33,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2022\\stanmore\\FS_September_2022_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 34,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2022\\stanmore\\June_2022_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 21,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2022\\stanmore\\June_2022_P1_QP.pdf",
+      "status": "success",
+      "pages": 19,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2022\\stanmore\\June_2022_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 22,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2022\\stanmore\\March_2022_MEMO.pdf",
+      "status": "success",
+      "pages": 20,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2022\\stanmore\\MP_2022_MEMO.pdf",
+      "status": "success",
+      "pages": 9,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2022\\stanmore\\MP_September_2022_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 37,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2022\\stanmore\\MP_September_2022_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 33,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2022\\stanmore\\November_2022_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 53,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2022\\stanmore\\November_2022_P1_QP.pdf",
+      "status": "success",
+      "pages": 28,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2022\\stanmore\\November_2022_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 37,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2022\\stanmore\\NW_September_2022_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 39,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2022\\stanmore\\NW_September_2022_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 38,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2022\\stanmore\\September_2022_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 35,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2022\\stanmore\\September_2022_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 31,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2022\\stanmore\\Trial_2022_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 34,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2023\\stanmore\\EC_2023_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 35,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2023\\stanmore\\EC_June_2023_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 34,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2023\\stanmore\\EC_June_2023_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 38,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2023\\stanmore\\EC_March_2023_MEMO.pdf",
+      "status": "success",
+      "pages": 21,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2023\\stanmore\\EC_September_2023_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 42,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2023\\stanmore\\FS_2023_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 34,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2023\\stanmore\\FS_March_2023_MEMO.pdf",
+      "status": "success",
+      "pages": 23,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2023\\stanmore\\FS_Trial_2023_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 32,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2023\\stanmore\\GP_2023_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 35,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2023\\stanmore\\GP_June_2023_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 34,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2023\\stanmore\\GP_June_2023_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 26,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2023\\stanmore\\GP_September_2023_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 39,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2023\\stanmore\\June_2023_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 49,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2023\\stanmore\\June_2023_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 40,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2023\\stanmore\\KZN_June_2023_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 31,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2023\\stanmore\\KZN_June_2023_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 27,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2023\\stanmore\\KZN_Trial_2023_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 34,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2023\\stanmore\\KZN_Trial_2023_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 31,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2023\\stanmore\\LP_2023_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 24,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2023\\stanmore\\LP_September_2023_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 33,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2023\\stanmore\\March_2023_MEMO.pdf",
+      "status": "success",
+      "pages": 19,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2023\\stanmore\\MP_2023_MEMO.pdf",
+      "status": "success",
+      "pages": 11,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2023\\stanmore\\MP_2023_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 36,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2023\\stanmore\\MP_March_2023_MEMO.pdf",
+      "status": "success",
+      "pages": 26,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2023\\stanmore\\MP_September_2023_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 31,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2023\\stanmore\\November_2023_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 46,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2023\\stanmore\\November_2023_P1_QP.pdf",
+      "status": "success",
+      "pages": 30,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2023\\stanmore\\November_2023_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 39,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2023\\stanmore\\NW_2023_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 33,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\2024_QP.pdf",
+      "status": "success",
+      "pages": 4,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\EC_June_2024_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 31,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\EC_June_2024_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 40,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\FS_March_2024_MEMO.pdf",
+      "status": "success",
+      "pages": 23,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\FS_September_2024_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 39,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\FS_September_2024_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 31,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\GP_June_2024_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 31,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\GP_June_2024_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 34,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\GP_March_2024_QP.pdf",
+      "status": "success",
+      "pages": 13,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\GP_September_2024_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 40,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\GP_September_2024_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 38,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\June_2024_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 38,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\June_2024_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 40,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\KZN_June_2024_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 18,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\KZN_June_2024_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 23,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\KZN_March_2024_MEMO.pdf",
+      "status": "success",
+      "pages": 22,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\KZN_September_2024_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 29,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\KZN_September_2024_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 35,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\KZN_Trial_2024_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 24,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\LP_June_2024_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 34,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\LP_March_2024_MEMO.pdf",
+      "status": "success",
+      "pages": 25,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\LP_September_2024_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 34,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\LP_September_2024_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 27,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\MP_2024_MEMO.pdf",
+      "status": "success",
+      "pages": 9,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\MP_September_2024_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 30,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\MP_September_2024_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 29,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\November_2024_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 38,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\November_2024_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 49,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\NW_2024_MEMO.pdf",
+      "status": "success",
+      "pages": 117,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\NW_June_2024_P1_QP.pdf",
+      "status": "success",
+      "pages": 16,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\NW_June_2024_P2_QP.pdf",
+      "status": "success",
+      "pages": 18,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\NW_September_2024_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 40,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\NW_September_2024_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 33,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\WC_2024_QP.pdf",
+      "status": "success",
+      "pages": 80,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\WC_September_2024_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 44,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2024\\stanmore\\WC_September_2024_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 34,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\2025_QP.pdf",
+      "status": "success",
+      "pages": 8,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\EC_2025_MEMO.pdf",
+      "status": "success",
+      "pages": 7,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\EC_June_2025_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 35,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\EC_June_2025_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 33,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\EC_March_2025_QP.pdf",
+      "status": "success",
+      "pages": 12,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\EC_September_2025_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 37,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\EC_September_2025_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 37,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\FS_June_2025_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 31,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\FS_June_2025_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 31,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\FS_March_2025_MEMO.pdf",
+      "status": "success",
+      "pages": 29,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\FS_September_2025_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 33,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\FS_September_2025_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 32,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\GP_June_2025_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 33,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\GP_June_2025_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 34,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\GP_September_2025_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 35,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\GP_September_2025_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 31,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\June_2025_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 40,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\June_2025_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 42,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\KZN_June_2025_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 25,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\KZN_March_2025_MEMO.pdf",
+      "status": "success",
+      "pages": 23,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\KZN_September_2025_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 30,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\KZN_September_2025_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 30,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\LP_2025_MEMO.pdf",
+      "status": "success",
+      "pages": 10,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\LP_2025_QP.pdf",
+      "status": "success",
+      "pages": 7,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\LP_June_2025_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 30,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\LP_June_2025_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 19,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\LP_March_2025_MEMO.pdf",
+      "status": "success",
+      "pages": 31,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\LP_March_2025_QP.pdf",
+      "status": "success",
+      "pages": 12,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\LP_September_2025_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 38,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\LP_September_2025_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 27,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\MP_2025_MEMO.pdf",
+      "status": "success",
+      "pages": 10,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\MP_June_2025_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 35,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\MP_June_2025_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 33,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\MP_March_2025_MEMO.pdf",
+      "status": "success",
+      "pages": 19,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\MP_September_2025_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 37,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\MP_September_2025_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 31,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\NC_September_2025_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 32,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\NC_September_2025_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 34,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\November_2025_P1_QP.pdf",
+      "status": "success",
+      "pages": 19,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\NW_June_2025_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 32,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\NW_March_2025_MEMO.pdf",
+      "status": "success",
+      "pages": 28,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\NW_September_2025_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 33,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\NW_September_2025_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 33,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\WC_September_2025_P1_MEMO.pdf",
+      "status": "success",
+      "pages": 37,
+      "diagrams": 0
+    },
+    {
+      "file": "physical-sciences\\grade-12\\2025\\stanmore\\WC_September_2025_P2_MEMO.pdf",
+      "status": "success",
+      "pages": 34,
+      "diagrams": 0
+    }
+  ]
+}

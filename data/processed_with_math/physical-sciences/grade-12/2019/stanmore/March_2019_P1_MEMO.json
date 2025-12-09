@@ -1,0 +1,823 @@
+{
+  "file": "physical-sciences\\grade-12\\2019\\stanmore\\March_2019_P1_MEMO.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Downloaded from Stanmorephysics.com\n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Downloaded from Stanmorephysics.com\n",
+      "math_regions": []
+    },
+    {
+      "page": 3,
+      "text": "Downloaded from Stanmorephysics.com\n",
+      "math_regions": []
+    },
+    {
+      "page": 4,
+      "text": "",
+      "math_regions": []
+    },
+    {
+      "page": 5,
+      "text": "Downloaded from Stanmorephysics.com\n",
+      "math_regions": []
+    },
+    {
+      "page": 6,
+      "text": "",
+      "math_regions": []
+    },
+    {
+      "page": 7,
+      "text": "",
+      "math_regions": []
+    },
+    {
+      "page": 8,
+      "text": "",
+      "math_regions": []
+    },
+    {
+      "page": 9,
+      "text": "Physical Sciences \n \n \n \n \n1 \n \n \n \nMarch 2019 Common Test  \nNSC – Memorandum  \nCopyright Reserved \n \n \n \n \n \n \n \n \n \nPlease Turn Over \n  This memorandum consists of 5 pages including this page. \nMARKS: \n50 \n  TIME       :  1 hour \nPHYSICAL SCIENCES P1 \nMEMORANDUM \nCOMMON TEST \nMARCH 2019 \nNATIONAL  \nSENIOR CERTIFICATE \nGRADE 12 \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": []
+    },
+    {
+      "page": 10,
+      "text": "Physical Sciences \n \n \n \n \n2 \n \n \n \nMarch 2019 Common Test  \nNSC – Memorandum  \nCopyright Reserved \n \n \n \n \n \n \n \n \n \nPlease Turn Over \n \nPHYSICAL SCIENCES PAPER ONE \n \nQUESTION 1 \n \n1.1 \nB  \n \n \n \n \n \n \n \n \n \n \n(2) \n1.2 \nD  \n \n \n \n \n \n \n \n \n \n \n(2) \n1.3 \nC  \n \n \n \n \n \n \n \n \n \n \n(2) \n1.4      D         \n \n \n \n \n \n \n \n                 \n \n(2) \n \n \n \n \n \n \n \n \n \n \n \n \n \n[8] \n \n \n \n \n \n \n \n \n \n \n \nQUESTION 2 \n \n2.1  \nAn object upon which the only force acting is the force of gravity.  \n \n(2) \n \n \nNB: \nIF MOTION IS BROKEN DOWN FOR QUESTIONS 2.2.1 AND 2.2.2 \n \nINTO PARTS ACCEPT THE ANSWERS \n \n \n \n \n \n \n \n \n \n \n \n \n \n2.2.1  \n \n \n \n \n \n \n \n \n(4) \n \n POSITIVE MARKING FROM 2.2.1 \n \n2.2.2 OPTION 1 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n          OPTION 2 \n           \n \n \n \n  \n \n \n \n \n   \n \n \n \n \n \n \n           (4) \n \n \n \n \n \n \nUpward is positive  \n \n \nUpward is negative \n             vf2 = vi2 + 2ay   \n \n \n vf2 = vi2 + 2ay  \n(-71,45)2 = 152 + 2(-9,8) y  \n \n(71,45)2 = (-15)2 + 2(9,8) y  \n             y = -248,98   \n \n \n            y = 248,98   \n               h = 248,98m \n \n \n              h = 248,98m \nUpward is positive  \n \n \nUpward is negative \n          vf   =  vi + at  \n \n \n          vf  =  vi + at  \n -71,45 = 15 + (-9,8)t   \n \n71,45   = -15 + 9,8t  \n           t = 8,82 s   \n \n \n \nt = 8,82 s  \n \nUpward is positive  \n \n \nUpward is negative \n y = vit +\nat2   \n \n \ny = vit +\nat2  \n      = (15)(8,82)+\n(-9,8)(8,82)2 \n      = (-15)(8,82)+\n(9,8)(8,82)2 \n      = -248,88 \n \n                            = 248,88 m \n \n    h= 248,88m  \n \n \n \n   h = 248,88m \n \n1\n2\n1\n2\n1\n2\n1\n2\n",
+      "math_regions": [
+        {
+          "text": " = v",
+          "bbox": [
+            141.97999572753906,
+            647.9199829101562,
+            161.635986328125,
+            661.2999877929688
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " + 2a",
+          "bbox": [
+            167.77999877929688,
+            647.9199829101562,
+            194.83998107910156,
+            661.2999877929688
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " = v",
+          "bbox": [
+            353.95001220703125,
+            647.9199829101562,
+            373.6059875488281,
+            661.2999877929688
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " + 2a",
+          "bbox": [
+            379.75,
+            647.9199829101562,
+            406.8099670410156,
+            661.2999877929688
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "(-71,45)",
+          "bbox": [
+            85.94400024414062,
+            662.6799926757812,
+            128.052001953125,
+            676.0599975585938
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "= 15",
+          "bbox": [
+            145.33999633789062,
+            662.6799926757812,
+            168.93199157714844,
+            676.0599975585938
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " + 2(-9,8) ",
+          "bbox": [
+            173.4199981689453,
+            662.6799926757812,
+            225.76998901367188,
+            676.0599975585938
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "= (-15)",
+          "bbox": [
+            357.30999755859375,
+            662.6799926757812,
+            392.9859924316406,
+            676.0599975585938
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " + 2(9,8) ",
+          "bbox": [
+            397.3900146484375,
+            662.6799926757812,
+            445.8580017089844,
+            676.0599975585938
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "y = -248,98   ",
+          "bbox": [
+            136.6999969482422,
+            677.3200073242188,
+            207.0260009765625,
+            690.7000122070312
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "y = 248,98   ",
+          "bbox": [
+            349.3900146484375,
+            677.3200073242188,
+            415.72601318359375,
+            690.7000122070312
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "               h = 248,98m",
+          "bbox": [
+            85.94400024414062,
+            691.1400146484375,
+            203.0480499267578,
+            704.52001953125
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "h = 248,98m",
+          "bbox": [
+            348.7900085449219,
+            691.1400146484375,
+            415.7500305175781,
+            704.52001953125
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "   =  v",
+          "bbox": [
+            136.4600067138672,
+            349.9100036621094,
+            166.22000122070312,
+            363.28997802734375
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " + a",
+          "bbox": [
+            167.89999389648438,
+            349.9100036621094,
+            188.2279815673828,
+            363.28997802734375
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "  =  v",
+          "bbox": [
+            352.510009765625,
+            349.9100036621094,
+            378.9100036621094,
+            363.28997802734375
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " + a",
+          "bbox": [
+            380.5899963378906,
+            349.9100036621094,
+            400.9179992675781,
+            363.28997802734375
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " -71,45",
+          "bbox": [
+            94.8239974975586,
+            364.66998291015625,
+            132.18800354003906,
+            378.0499572753906
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " = 15 + (-9,8)",
+          "bbox": [
+            141.74000549316406,
+            364.66998291015625,
+            211.14198303222656,
+            378.0499572753906
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "   = -15 + 9,8",
+          "bbox": [
+            350.4700012207031,
+            364.66998291015625,
+            418.41400146484375,
+            378.0499572753906
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "t = 8,82 s ",
+          "bbox": [
+            138.97999572753906,
+            379.3299865722656,
+            191.94796752929688,
+            392.7099609375
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "t = 8,82 s ",
+          "bbox": [
+            354.19000244140625,
+            379.3299865722656,
+            407.2659912109375,
+            392.7099609375
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "y = v",
+          "bbox": [
+            96.6240005493164,
+            507.489990234375,
+            122.29199981689453,
+            520.8699951171875
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "t +",
+          "bbox": [
+            131.3000030517578,
+            507.489990234375,
+            145.0279998779297,
+            520.8699951171875
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "y = v",
+          "bbox": [
+            309.2900085449219,
+            507.489990234375,
+            334.9580078125,
+            520.8699951171875
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "t +",
+          "bbox": [
+            343.989990234375,
+            507.489990234375,
+            357.71795654296875,
+            520.8699951171875
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "      = (15)(8,82)",
+          "bbox": [
+            85.94400024414062,
+            538.1199951171875,
+            169.13600158691406,
+            551.5
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            178.5800018310547,
+            538.1199951171875,
+            185.58799743652344,
+            551.5
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "(-9,8)(8,82)",
+          "bbox": [
+            197.4499969482422,
+            538.1199951171875,
+            257.6059875488281,
+            551.5
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "      = (-15)(8,82)",
+          "bbox": [
+            301.9700012207031,
+            538.1199951171875,
+            389.14599609375,
+            551.5
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            398.5899963378906,
+            538.1199951171875,
+            405.5979919433594,
+            551.5
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "      = -248,88 ",
+          "bbox": [
+            85.94400024414062,
+            561.1600341796875,
+            160.3159942626953,
+            574.5400390625
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "                            = 248,88 m ",
+          "bbox": [
+            229.97000122070312,
+            561.1600341796875,
+            387.0459899902344,
+            574.5400390625
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "    h= 248,88m",
+          "bbox": [
+            85.94400024414062,
+            574.9599609375,
+            163.01600646972656,
+            588.3399658203125
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "   h = 248,88m",
+          "bbox": [
+            301.9700012207031,
+            574.9599609375,
+            379.0300598144531,
+            588.3399658203125
+          ],
+          "font": "Arial",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Physical Sciences \n \n \n \n \n3 \n \n \n \nMarch 2019 Common Test  \nNSC – Memorandum  \nCopyright Reserved \nPlease Turn Over \nOPTION 3 \nt\nVi\nVf\ny\n\n\n\n\n\n\n\n\n2\n \n82\n,8\n2\n15\n45\n,\n71\n\n\n\n\n\n\n\ny\n \ny\n= 248,88 m \nh =  248,88m  \n2.3 \n \n \n \n \n \n \n \n \n \n \n \n(5) \n \n \n \n \n \n \n \n \n \n \n \n[15] \nQUESTION 3 \n3.1 \nCriteria \n\nStarts at 15m.s-1 \n\nEnds at -71,45m.s-1 \n\nTime to reach ground (8,82s)  \n\nStraight line (shape) \n\nLine below time axis longer than line above \n\nIf upwards is negative:  maximum 3/5 \nFg \nFf \nN \nF \nT \n \n \n \n \n \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "= 248,88 m ",
+          "bbox": [
+            59.63999938964844,
+            166.9087677001953,
+            118.04932403564453,
+            179.21836853027344
+          ],
+          "font": "Arial",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "h =  248,88m",
+          "bbox": [
+            42.599998474121094,
+            184.5487823486328,
+            107.21710968017578,
+            196.85838317871094
+          ],
+          "font": "Arial",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            293.3299865722656,
+            511.0737609863281,
+            300.4373474121094,
+            520.0383911132812
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "Ends at -71,45m.s",
+          "bbox": [
+            212.4499969482422,
+            526.0899658203125,
+            309.9500732421875,
+            539.469970703125
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            310.010009765625,
+            525.7138061523438,
+            317.11737060546875,
+            534.6784057617188
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "If upwards is negative:  maximum 3/5 ",
+          "bbox": [
+            212.4499969482422,
+            584.6799926757812,
+            427.84637451171875,
+            598.0599975585938
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Physical Sciences \n \n \n \n \n4 \n \n \n \nMarch 2019 Common Test  \nNSC – Memorandum  \nCopyright Reserved \n \n \n \n \n \n \n \n \n \nPlease Turn Over \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n         (5) \n \n3.2  \nA force that opposes the motion of a moving object relative to a  \n       \nsurface.  \n \n \n \n \n \n \n \n \n \n \n(2) \n \n3.3.1  \n \n \n  \n \n \n \n \n \n \n \n \n \n \n \n \n \n(4) \n \n \n3.3.2 Positive marking from QUESTION 3.3.1 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(4) \n \n3.4.1  Decrease   \n \n \n \n \n \n \n \n \n \n(1) \n \n3.4.2  fk  cos  \n          cos decreases with increasing value of   \n \n \n \n \n \n \n \n \nor   \n \n \nAs θ increases,  normal force decreases  \n \n \n \n \n \n(2) \n \n \n \n \n \n \n \n \n \n \n \n \n \n[18] \n \n \n \nNotes :   Accepted Labels \nMark \nw \nweight / FG / Fg  \n \nFf \nfrictional force / friction \n \nF \napplied force \n \nN \nnormal force \n \nT \nTension in string \n \n \nAny additional force: deduct 1 mark  \n \n \nSubtract one mark if lines do not touch the dot \n \n \nSubtract one mark if arrows are not shown  \n \nFnet = ma  \nT + f = ma \n    \nT – 4 = (2)(0,5)  \n      T = 5 N  \nFnet = ma                      \nF + (-f) + (-T) = ma \n F – 6 – 5 = (3)(0,5)  \n             F = 12,50 N  \n– \n",
+      "math_regions": [
+        {
+          "text": " cos",
+          "bbox": [
+            96.74400329589844,
+            554.199951171875,
+            118.80840301513672,
+            567.5799560546875
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "          cos",
+          "bbox": [
+            42.599998474121094,
+            571.0,
+            97.33199310302734,
+            584.3800048828125
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "weight / F",
+          "bbox": [
+            128.5399932861328,
+            101.26875305175781,
+            176.2880096435547,
+            113.5783462524414
+          ],
+          "font": "Arial",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "/ F",
+          "bbox": [
+            183.6199951171875,
+            101.26875305175781,
+            196.6140594482422,
+            113.5783462524414
+          ],
+          "font": "Arial",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "frictional force / friction",
+          "bbox": [
+            128.5399932861328,
+            116.98878479003906,
+            238.69859313964844,
+            129.2983856201172
+          ],
+          "font": "Arial",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "= ma  ",
+          "bbox": [
+            124.81999969482422,
+            306.22998046875,
+            158.39599609375,
+            319.6099548339844
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "T + f = ma ",
+          "bbox": [
+            104.05999755859375,
+            320.0299987792969,
+            162.11599731445312,
+            333.40997314453125
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "= (2)(0,5) ",
+          "bbox": [
+            144.25999450683594,
+            333.8299865722656,
+            197.27597045898438,
+            347.2099609375
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "      T = 5 N ",
+          "bbox": [
+            104.05999755859375,
+            347.6300048828125,
+            167.13197326660156,
+            361.0099792480469
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " = ma                     ",
+          "bbox": [
+            122.54000091552734,
+            434.4100036621094,
+            222.8599395751953,
+            447.78997802734375
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "F + (-f) + (-T) = ma ",
+          "bbox": [
+            104.05999755859375,
+            448.0899963378906,
+            207.14599609375,
+            461.469970703125
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "= (3)(0,5) ",
+          "bbox": [
+            167.66000366210938,
+            461.8899841308594,
+            220.6759796142578,
+            475.26995849609375
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "             F = 12,50 N ",
+          "bbox": [
+            104.05999755859375,
+            475.69000244140625,
+            213.8119659423828,
+            489.0699768066406
+          ],
+          "font": "Arial",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Physical Sciences \n \n \n \n \n5 \n \n \n \nMarch 2019 Common Test  \nNSC – Memorandum  \nCopyright Reserved \n \n \n \n \n \n \n \n \n \nPlease Turn Over \nQUESTION 4 \n4.1 The product of the resultant/net force acting on an object and the time the resultant \n      / net force acts on the object.  \n \n \n \n \n \n \n \n(2) \n4.2.1  \ntotal impulse = area under the graph  \n=  ½(1)(6) + (3-1)(6) + ½(5-3)(6)       \n= 21 N.s  \nNB: if the first step is not there allocate 2 marks in the \n2nd step. \ntotal impulse = area under the graph  \n= ½(5+2)(6)  \n                   = 21 N.s                                            \nNB: if the first step is not there allocate 2 \nmarks in the 2nd step. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(3) \n4.2.2 Positive marking from QUESTION 4.2.1 \n    \n \n \n \n \n \n \n \n \n \n \n \n(3) \n4.3 \nRemains the same  \n \n \n(1) \n \n \n[9] \nTotal Marks:  50 \n \n \n \n       \nFnetΔt = m (vf – vi)  \n    21 = 2 (vf  - 10)  \n       vf = 20,5 m.s-1 \nDownloaded from Stanmorephysics.com\n",
+      "math_regions": [
+        {
+          "text": "4.1 The product of the resultant/net force acting on an object and the time the resultant ",
+          "bbox": [
+            42.599998474121094,
+            94.03996276855469,
+            505.75567626953125,
+            107.41996002197266
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "      / net force acts on the object. ",
+          "bbox": [
+            42.599998474121094,
+            107.83995056152344,
+            220.10635375976562,
+            121.2199478149414
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "total impulse = area under the graph ",
+          "bbox": [
+            48.2400016784668,
+            153.7999725341797,
+            244.83238220214844,
+            167.1799774169922
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "=",
+          "bbox": [
+            120.26000213623047,
+            167.59996032714844,
+            127.26800537109375,
+            180.97996520996094
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "½(1)(6) + (3-1)(6) + ½(5-3)(6) ",
+          "bbox": [
+            132.25999450683594,
+            167.59996032714844,
+            292.2259826660156,
+            180.97996520996094
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "= 21 N.s ",
+          "bbox": [
+            120.26000213623047,
+            181.3999481201172,
+            168.71600341796875,
+            194.7799530029297
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "total impulse = area under the graph ",
+          "bbox": [
+            324.42999267578125,
+            153.7999725341797,
+            521.001953125,
+            167.1799774169922
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "= ½(5+2)(6) ",
+          "bbox": [
+            396.42999267578125,
+            167.59996032714844,
+            463.0359802246094,
+            180.97996520996094
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "                   = 21 N.s ",
+          "bbox": [
+            324.42999267578125,
+            181.3999481201172,
+            444.8380126953125,
+            194.7799530029297
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "Δt = m (v",
+          "bbox": [
+            108.5,
+            321.22998046875,
+            156.86000061035156,
+            334.6099548339844
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "    21 = 2 (v",
+          "bbox": [
+            90.02400207519531,
+            335.0299987792969,
+            150.50039672851562,
+            348.40997314453125
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " - 10) ",
+          "bbox": [
+            154.94000244140625,
+            335.0299987792969,
+            186.2360076904297,
+            348.40997314453125
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "= 20,5 m.s",
+          "bbox": [
+            123.86000061035156,
+            348.8299865722656,
+            180.2120361328125,
+            362.2099609375
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            180.25999450683594,
+            348.4537658691406,
+            187.3673553466797,
+            357.4183654785156
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

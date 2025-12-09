@@ -1,0 +1,1308 @@
+{
+  "file": "physical-sciences\\grade-12\\2017\\stanmore\\2017_P1_QP.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": " \n \nNATIONAL \nSENIOR CERTIFICATE \n \n \nGRADE 12 \n \n \nJUNE 2017 \n \nPHYSICAL SCIENCES P1 \n \nMARKS: \n150 \n \n \nTIME: \n3 hours \n \n \nThis question paper consists of 12 pages, including a 2 page data sheet. \n \n \n \n*JPHSCE1* \n",
+      "math_regions": [
+        {
+          "text": "*JPHSCE1* ",
+          "bbox": [
+            271.3772888183594,
+            665.6796264648438,
+            358.71630859375,
+            698.0616455078125
+          ],
+          "font": "IDAutomationHC39M",
+          "size": 9.0
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "text": "2 \nPHYSICAL SCIENCES P1 \n(EC/JUNE 2017) \n \nCopyright reserved \n \nPlease turn over \nINSTRUCTIONS AND INFORMATION \n \n \n \n1. \nWrite your NAME and SURNAME in the appropriate space on the ANSWER \nBOOK. \n \n \n \n \n2. \nAnswer ALL the questions. \n \n \n \n \n3. \nNon-programmable calculators may be used. \n \n \n \n \n4. \nAppropriate mathematical instruments may be used. \n \n \n \n \n5. \nNumber the questions correctly according to the numbering system used in \nthis question paper. \n \n \n \n \n6. \nYou are advised to use the attached DATA SHEETS. \n \n \n \n \n7. \nThe formulae and substitutions must be shown in ALL calculations. \n \n \n \n \n8. \nGive brief motivations, discussions, etc. where required. \n \n \n \n \n9. \nRound off your final numerical answers to a minimum of TWO decimal \nplaces. \n \n \n \n \n10. \nStart EACH question on a NEW page. \n \n \n \n \n11. \nAll diagrams are not necessarily drawn according to scale. \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "(EC/JUNE 2017)",
+          "bbox": [
+            471.5799865722656,
+            38.80375671386719,
+            531.69482421875,
+            47.76835632324219
+          ],
+          "font": "Arial,Bold",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "Non-programmable calculators may be used. ",
+          "bbox": [
+            100.45999908447266,
+            156.9199676513672,
+            343.2460021972656,
+            170.2999725341797
+          ],
+          "font": "Arial",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "(EC/JUNE 2017) \nPHYSICAL SCIENCES P1 \n3 \n \nCopyright reserved \n \nPlease turn over \nQUESTION 1: MULTIPLE-CHOICE QUESTIONS \n \n \n \nFour possible options are provided as answers to the following questions.  Each \nquestion has only ONE correct answer.  Choose the best answer and write down \nA, B, C or D next to the question number (1.1 to 1.10) on your ANSWER BOOK. \n \n \n \n1.1 \nWhen an object falls freely near the earth’s surface, its acceleration is \nalways … \n \n \n \n \n \nA. \nincreasing in a downward direction. \n \n \nB. \ndecreasing in a downward direction. \n \n \nC. \n9,8 m·s-2 in an upward direction. \n \n \nD. \n9,8 m·s-2 in a downward direction. \n(2) \n \n \n \n \n1.2 \nWhen two cars collide head-on, the collision is inelastic if … \n \n \n \n \n \nA. \nthe change in momentum is zero. \n \n \nB. \nthe sum of their initial kinetic energies is not equal to sum of their final \nkinetic energies. \n \n \nC. \nthe sum of their initial kinetic energies is equal to sum of their final \nkinetic energies. \n \n \nD. \ntotal linear momenta before collision is not equal total linear momenta \nafter collision. \n(2) \n \n \n \n \n1.3 \nA school bus suddenly comes to a stop, and all the backpacks on the floor \nstart to slide forward. The backpacks slide forward because … \n \n \n \n \n \nA. \nthe backpacks resist a change in their state of motion. \n \n \nB. \nthere is a pushing force applied by the floor on the backpacks. \n \n \nC. \nthe backpacks experience a pulling force in a forward direction. \n \n \nD. \nthe weight of the backpacks decreased as the bus was stopping. \n(2) \n \n \n \n \n1.4 \n \n \nThe diagram above shows a statue resting on a table. FG is the force of \ngravity on the statue, FN is the force of the table on the statue and F'N is the \nforce of the statue on the table. The action-reaction pair demonstrated in the \nabove diagram is: \n \n \n \n \n \nA. \n(FG + F'N) and FN \n \n \nB. \nF'N and FN \n \n \nC. \nFG and F'N \n \n \nD. \nFG and FN \n(2) \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "(EC/JUNE 2017)",
+          "bbox": [
+            56.63999938964844,
+            38.80375671386719,
+            116.75507354736328,
+            47.76835632324219
+          ],
+          "font": "Arial,Bold",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "QUESTION 1: MULTIPLE-CHOICE QUESTIONS ",
+          "bbox": [
+            62.040000915527344,
+            60.29997253417969,
+            330.1659851074219,
+            73.67996978759766
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "-2",
+          "bbox": [
+            178.10000610351562,
+            211.74375915527344,
+            185.2102508544922,
+            220.70835876464844
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-2",
+          "bbox": [
+            178.10000610351562,
+            225.5737762451172,
+            185.2102508544922,
+            234.5383758544922
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "When two cars collide head-on, the collision is inelastic if … ",
+          "bbox": [
+            96.50399780273438,
+            253.5499725341797,
+            416.6860046386719,
+            266.9299621582031
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "force of the statue on the table. The action-reaction pair demonstrated in the ",
+          "bbox": [
+            96.50399780273438,
+            644.2000122070312,
+            504.0460205078125,
+            657.5800170898438
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " + F'",
+          "bbox": [
+            155.5399932861328,
+            685.6199951171875,
+            178.8199920654297,
+            699.0
+          ],
+          "font": "Arial",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "4 \nPHYSICAL SCIENCES P1 \n(EC/JUNE 2017) \n \nCopyright reserved \n \nPlease turn over \n1.5 \nThe diagram below shows a spacecraft orbiting above the earth. \n \n \n \n \n \n \n \n \n \n \nThe force gravity on the spacecraft on earth is FE. What is the force of gravity \non the spacecraft when it orbits two earths’ radii from the earth’s center? \n \n \n \n \n \nA. \n1\n4 FE \n \n \nB. \n4 FE \n \n \nC. \n1\n2 FE \n \n \nD. \n2FE \n(2) \n \n \n \n \n1.6 \nWhen a police car with a siren approaches you, it emits sound waves.  The \nsound waves that reach you have a … wavelength and a … frequency. \n \n \n \n \n \nA. \nshorter \nhigher \n \n \n \nB. \nlonger \nhigher \n \n \n \nC. \nshorter \nlower \n \n \n \nD. \nlonger \nlower \n \n(2) \n \n \n \n \n1.7 \nA test charge placed in an electric field around a negative point experiences \nan electrostatic force of attraction (F). Which of the following graphs best \nrepresents the relationship between the force (F) and the distance (d) \nbetween the test charge and the point charge? \n \n \n \n \n \nA. \n \n \nB. \n \n \nC. \n \n \nD. \n \n(2) \n \n \n \nMotion \n \n \n2𝑟𝐸 \n𝑟𝐸 \n",
+      "math_regions": [
+        {
+          "text": "(EC/JUNE 2017)",
+          "bbox": [
+            471.5799865722656,
+            38.80375671386719,
+            531.69482421875,
+            47.76835632324219
+          ],
+          "font": "Arial,Bold",
+          "size": 8.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "(EC/JUNE 2017) \nPHYSICAL SCIENCES P1 \n5 \n \nCopyright reserved \n \nPlease turn over \n1.8 \nAn observer on the earth that observes an approaching light source.  He will \nnotice that the light from the object will have a shorter wavelength because \nthe distance between the wavefronts (λ) … \n \n \n \n \n \nA. \nincreases as the source moves towards the observer. \n \n \nB. \ndecreases as the source moves towards the observer. \n \n \nC. \ndecreases as the source catches up with its emitted waves. \n \n \nD. \nincreases as the source moves away from its emitted waves. \n(2) \n \n \n \n \n1.9 \nA force for which the net work done in moving an object between two points is \ndependant of the path taken is called … \n \n \n \n \n \nA. \na non-conservative force. \n \n \nB. \nan electrostatic force between the surface and the object. \n \n \nC. \na conservative force. \n \n \nD. \na pulling force. \n(2) \n \n \n \n \n1.10 Two identical balls, M and N, are both thrown from a cliff. Ball M is thrown \ndirectly upwards and N is thrown directly downwards. Both balls will hit the \nbottom of the cliff. If both balls were given the same initial speed, which ball \nwill hit the bottom of the cliff with a greater velocity? \n \n \n \n \n \nA. \nBoth balls with have the same velocity at the bottom of the cliff \n \n \nB. \nBall M \n \n \nC. \nBall N \n \n \nD. \nBall M will reach the bottom first \n(2) \n \n \n \n[20] \nQUESTION 2 \n \n \n \n2.1 \nA person throws a ball upward into the air with an initial velocity of 15 m·s-1. \nIgnore the effects of air resistance. \n \n \n \n \n \n2.1.1 \nWhat is the physics name given to any object, like the ball above, \nwhere ONLY the gravitational force of the earth is acting on it? \n(1) \n \n \n \n \n \n2.1.2 \nCalculate how high it goes up before coming down. \n(4) \n \n \n \n \n \n2.1.3  Calculate how long the ball is in the air before it comes back to the \nhand. \n(3) \n \n \n \n \n \n2.1.4 \nCalculate the time it takes the ball to pass a point of 8 m above the \nperson’s hand. \n(5) \n \n \n \n \n \n2.1.5 \nDraw position vs. time graph indicating the following times: at point of \nprojection, at 8 m above the hand, at maximum height, back at the \nthrower’s hand. \n(4) \n \n \n \n \n2.2 \nA stone is dropped from the roof of a building. A second stone was thrown, from \nthe same height, straight down 2 s after the first stone had been dropped with \nan initial velocity of 30 m·s-1.  After having covered the same displacement, the \ntwo stones reach the ground at the same time. \n \nHow long did it take the second stone to reach the ground? \n(6) \n \n \n[23] \n",
+      "math_regions": [
+        {
+          "text": "(EC/JUNE 2017)",
+          "bbox": [
+            56.63999938964844,
+            38.80375671386719,
+            116.75507354736328,
+            47.76835632324219
+          ],
+          "font": "Arial,Bold",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "a non-conservative force. ",
+          "bbox": [
+            138.02000427246094,
+            223.6699676513672,
+            276.0260009765625,
+            237.0499725341797
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            486.3399963378906,
+            454.43377685546875,
+            493.45025634765625,
+            463.39837646484375
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            236.4499969482422,
+            723.5238037109375,
+            243.56024169921875,
+            732.4884033203125
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "6 \nPHYSICAL SCIENCES P1 \n(EC/JUNE 2017) \n \nCopyright reserved \n \nPlease turn over \nQUESTION 3 \n \n \n \n3.1 \nA golf ball of mass 0,045 kg is hit off the tee at a speed of 45 m·s-1. The golf \nclub was in contact with the ball for 3,5 × 10-3 s.  \n \n \n \n \n \n3.1.1 \nDefine the term impulse. \n(2) \n \n \n \n \n \n3.1.2 \nCalculate the impulse imparted to the golf ball. \n(3) \n \n \n \n \n \n3.1.3 \nCalculate the average force exerted on the ball by the golf club. \n(2) \n \n \n \n \n3.2 \nA tennis ball of mass 60 g strikes the wall perpendicularly at a velocity of \n12 m·s-1. It rebounds at a velocity of 10 m·s-1.  \n \n \n \n \n \n \n3.2.1 \nCalculate the change in momentum of the tennis ball. \n(5) \n \n \n \n \n \n3.2.2 \nWhat is the magnitude of impulse of the wall on the ball? \n(1) \n \n \n \n \n3.3 \nA block of mass m = 2,20 kg slides down slides down a 30° incline which is \n3,6 m high. At the bottom, it strikes a stationary block of mass M = 7,00 kg \nresting on a horizontal surface. \n \n \n \n \n \n \n \nAssume that all surfaces are frictionless. \n \n \n \n \n \n3.3.1 \nDefine the Principle of Conservation of Linear Momentum in words. \n(2) \n \n \n \n \n \n3.3.2 \nThe block of mass m stops immediately after collision. Calculate the \nmagnitude of the velocity of the block of mass M just after collision. \n(6) \n \n \n \n[21] \n \n \n \n \n \n \n3,6 m \n30° \nM \n",
+      "math_regions": [
+        {
+          "text": "(EC/JUNE 2017)",
+          "bbox": [
+            471.5799865722656,
+            38.80375671386719,
+            531.69482421875,
+            47.76835632324219
+          ],
+          "font": "Arial,Bold",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            441.54998779296875,
+            87.54380798339844,
+            448.69024658203125,
+            96.50840759277344
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-3",
+          "bbox": [
+            329.2300109863281,
+            101.34379577636719,
+            336.3402404785156,
+            110.30839538574219
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            133.33999633789062,
+            225.5737762451172,
+            140.4502410888672,
+            234.5383758544922
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            327.30999755859375,
+            225.5737762451172,
+            334.4202575683594,
+            234.5383758544922
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " = 2,20 kg slides down slides down a 30° incline which is ",
+          "bbox": [
+            194.69000244140625,
+            308.6300048828125,
+            497.91400146484375,
+            322.0099792480469
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " = 7,00 kg ",
+          "bbox": [
+            436.8699951171875,
+            322.42999267578125,
+            493.25201416015625,
+            335.8099670410156
+          ],
+          "font": "Arial",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "(EC/JUNE 2017) \nPHYSICAL SCIENCES P1 \n7 \n \nCopyright reserved \n \nPlease turn over \nQUESTION 4 \n \n \n \n4.1 \nA skier in the diagram below, initially at rest, has just begun descending a 30° \nslope. \n \n \n \n \n \n \n \n \n \n \n \nAssuming that the coefficient of kinetic friction (µK) is 0,10. \n \n \n \n \n \n \n4.1.1 \nDraw a free-body diagram of all the forces acting on the skier. \n(3) \n \n \n \n \n \n4.1.2 \nCalculate her acceleration down the slope \n(5) \n \n \n \n \n \n4.1.3 \nCalculate the magnitude of the velocity she will reach after 4,0 s. \n(3) \n \n \n \n \n4.2 \nA system of two objects, an elevator and a counterweight, suspended by a \npulley and light cable is shown in the diagram below. \n \n \n \n \n \n \n \n \n \n \nThe mass of the elevator with four people inside is mE = 1 150 kg and its \nmass is 850 kg when empty. The mass of the counterweight is mC = 1 000 kg. \n \nIgnore the mass of the pulley and the mass of the cable.  \n \n \n \n \n \n \n4.2.1 \nDefine Newton’s Second Law of motion in words. \n(2) \n \n \n \n \n \n4.2.2 \nCalculate the acceleration of the elevator. \n(6) \n \n \n \n \n \n4.2.3 \nCalculate the tension in the cable. \n(3) \n \n \n \n[22] \n \n \n \n \n30° \nElevator car \n \n𝑎⃑𝐸 \n \n𝑎⃑𝐶 \n \n \nmE = 1 150 kg \nCounterweight \nmC = 1 000 kg \n",
+      "math_regions": [
+        {
+          "text": "(EC/JUNE 2017)",
+          "bbox": [
+            56.63999938964844,
+            38.80375671386719,
+            116.75507354736328,
+            47.76835632324219
+          ],
+          "font": "Arial,Bold",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "Draw a free-body diagram of all the forces acting on the skier. ",
+          "bbox": [
+            138.13999938964844,
+            292.30999755859375,
+            469.0360107421875,
+            305.6899719238281
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " = 1 150 kg and its ",
+          "bbox": [
+            382.510009765625,
+            580.9599609375,
+            484.0660095214844,
+            594.3399658203125
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " = 1 000 kg. ",
+          "bbox": [
+            446.739990234375,
+            594.760009765625,
+            513.0759887695312,
+            608.1400146484375
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " = 1 150 kg ",
+          "bbox": [
+            232.72999572753906,
+            520.8099975585938,
+            295.70599365234375,
+            534.1900024414062
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " = 1 000 kg ",
+          "bbox": [
+            338.8299865722656,
+            537.760009765625,
+            401.8059997558594,
+            551.1400146484375
+          ],
+          "font": "Arial",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "8 \nPHYSICAL SCIENCES P1 \n(EC/JUNE 2017) \n \nCopyright reserved \n \nPlease turn over \nQUESTION 5 \n \n \n \n5.1 \nA car is travelling along a straight horizontal road. A force of 600 N is applied \nto the car in the direction that it is travelling, speeding it up. While it is speeding \nup it covers a distance of 30 m. Calculate the work done on the car. \n(3) \n \n \n \n5.2 \nA box of mass 100 kg was resting on a flat horizontal surface when a force of \n300 N was applied to pull at acting at angle of 60° to the horizontal. The box \nmoved a displacement of 6 m to the east while experiencing a frictional force \nof 50 N. \n \n \n \n \n \n \n \n \n \n \n \n5.2.1 \nCalculate the amount of work done by the frictional force on the box. \n(3) \n \n \n \n \n \n5.2.2 \nCalculate the net work done on the box. \n(4) \n \n \n \n \n5.3 \nThe driver of a 800 kg car travelling at a speed of 20,5 m·s-1 applies the car’s \nbrakes when a red light is observed. The car’s brakes provide a frictional force \nof 6 000 N. \n \n \n \n \n \n \n5.3.1 \nDefine the work-energy theorem in words. \n(2) \n \n \n \n \n \n5.3.2 \nDetermine the stopping distance of the car. \n(5) \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "(EC/JUNE 2017)",
+          "bbox": [
+            471.5799865722656,
+            38.80375671386719,
+            531.69482421875,
+            47.76835632324219
+          ],
+          "font": "Arial,Bold",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "300 N was applied to pull at acting at angle of 60° to the horizontal. The box ",
+          "bbox": [
+            96.6240005493164,
+            156.9199676513672,
+            502.29400634765625,
+            170.2999725341797
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            407.5899963378906,
+            460.0737609863281,
+            414.70025634765625,
+            469.0383605957031
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "work-energy theorem",
+          "bbox": [
+            196.1300048828125,
+            515.530029296875,
+            309.4940185546875,
+            528.885986328125
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "(EC/JUNE 2017) \nPHYSICAL SCIENCES P1 \n9 \n \nCopyright reserved \n \nPlease turn over \n5.4 \nThe diagram below shows a box that was stationary, being pushed with a \nconstant force of 450 N across a frictionless horizontal surface which is 60 cm \nlong. \n \n \n \n \n \n \n \nThe box then moves up an incline due to the same force of 450 N. The \ncoefficient of kinetic friction between the box and the inclined surface is 0,34. \n \n \n \n \n \n5.4.1 \nCalculate the net work done on the object as it moves from point A and \nreaches point B with a velocity of 25 m·s-1. \n(3) \n \n \n \n \n \n5.4.2 \nWhat is magnitude of the kinetic friction experienced by the box as \nmoves from point B to point C? \n(4) \n \n \n \n \n \n5.4.3 \nDraw a free body diagram of all forces acting on the box when it is at \npoint C. \n(4) \n \n \n \n \n \n5.4.4 \nCalculate the net work done on the box as it reaches point C. \n(4) \n \n \n \n \n \n5.4.5 \nWhat would be the gravitational potential energy of the box at C? \n(3) \n \n \n \n[35] \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "(EC/JUNE 2017)",
+          "bbox": [
+            56.63999938964844,
+            38.80375671386719,
+            116.75507354736328,
+            47.76835632324219
+          ],
+          "font": "Arial,Bold",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            352.989990234375,
+            335.3737487792969,
+            360.1002502441406,
+            344.3383483886719
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "10 \nPHYSICAL SCIENCES P1 \n(EC/JUNE 2017) \n \nCopyright reserved \n \nPlease turn over \nQUESTION 6 \n \n \n \n6.1 \nThe siren of a moving ambulance emits waves at a frequency of 350 Hz. The \nfrequency of the sound as heard by the listener standing along the road is \n400 Hz. \n \n \n \n \n \n \n6.1.1 \nDefine the Doppler Effect. \n(2) \n \n \n \n \n \n6.1.2 \nWas the ambulance moving towards or away from the listener? \nExplain your answer, making special reference to frequency, \nwavefronts and wavelength. \n(4) \n \n \n \n \n \n6.1.3 \nIf the speed of sound in the air is 340 m·s-1, determine the velocity at \nwhich the ambulance was moving. \n(4) \n \n \n \n \n6.2 \nA police car travelling down a road at constant speed emits sound waves from \nits siren. A lady stands on the side of the road with a detector which registers \nsound waves at a frequency of 450 Hz as the police car approaches her. After \npassing her, and moving away at the same constant speed, sound waves of \nfrequency 390 Hz are registered.  Assume that the speed of sound in air is \n343 m·s-1. \n \nCalculate: \n \n \n \n \n \n \n6.2.1 \nThe speed at which the ambulance is moving.  \n(7) \n \n \n \n \n \n6.2.2 \nThe frequency at which the siren emits the sound waves.  \n(3) \n \n \n \n[20] \n \n \nQUESTION 7 \n \n \n \n \n7.1 \nThree point charges are in a straight line. Their charges are  \nQ1 = +4 × 10−9 C, Q2 = +2 × 10−9 C and Q3 = -6 × 10−9 C. The distance \nbetween Q1 and Q2 is 2 × 10−2 m and the distance between Q2 and Q3 is \n4 × 10−2 m. \n \n \n \n \n \n \n \n \n \n \n \n \n7.1.1 \nDefine Coulomb’s Law in words \n(2) \n \n \n \n \n \n7.1.2 \nWhat is the net electrostatic force on Q2 due to the other two charges? \n(7) \n \n \n \n[9] \n \n \n \n \nTOTAL: \n150 \n \n \n",
+      "math_regions": [
+        {
+          "text": "(EC/JUNE 2017)",
+          "bbox": [
+            471.5799865722656,
+            38.80375671386719,
+            531.69482421875,
+            47.76835632324219
+          ],
+          "font": "Arial,Bold",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            358.510009765625,
+            225.5737762451172,
+            365.6202392578125,
+            234.5383758544922
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-1",
+          "bbox": [
+            140.3000030517578,
+            335.9737548828125,
+            147.41024780273438,
+            344.9383544921875
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " = +4 ",
+          "bbox": [
+            110.66000366210938,
+            501.8499755859375,
+            141.33200073242188,
+            515.22998046875
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "−",
+          "bbox": [
+            165.13999938964844,
+            501.9537658691406,
+            169.83535766601562,
+            510.9023132324219
+          ],
+          "font": "Arial,Italic",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " = +2 ",
+          "bbox": [
+            206.69000244140625,
+            501.8499755859375,
+            237.3619842529297,
+            515.22998046875
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "−",
+          "bbox": [
+            261.1700134277344,
+            501.9537658691406,
+            265.8653869628906,
+            510.9023132324219
+          ],
+          "font": "Arial,Italic",
+          "size": 8.039999961853027
+        },
+        {
+          "text": " = ",
+          "bbox": [
+            322.75,
+            501.8499755859375,
+            336.4059753417969,
+            515.22998046875
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "-",
+          "bbox": [
+            336.30999755859375,
+            501.8499755859375,
+            340.3059997558594,
+            515.2059326171875
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "−",
+          "bbox": [
+            374.1099853515625,
+            501.9537658691406,
+            378.80535888671875,
+            510.9023132324219
+          ],
+          "font": "Arial,Italic",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "−",
+          "bbox": [
+            249.0500030517578,
+            515.7537841796875,
+            253.745361328125,
+            524.7022705078125
+          ],
+          "font": "Arial,Italic",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "−",
+          "bbox": [
+            130.6999969482422,
+            529.5537719726562,
+            135.39535522460938,
+            538.5022583007812
+          ],
+          "font": "Arial,Italic",
+          "size": 8.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "(EC/JUNE 2017) \nPHYSICAL SCIENCES P1 \n11 \n \nCopyright reserved \n \nPlease turn over \nDATA FOR PHYSICAL SCIENCES GRADE 12 \nPAPER 1 (PHYSICS) \n \nGEGEWENS VIR FISIESE WETENSKAPPE GRAAD 12 \nVRAESTEL 1 (FISIKA) \n \nTABLE 1:  PHYSICAL CONSTANTS/TABEL 1:  FISIESE KONSTANTES \n \nNAME/NAAM \nSYMBOL/SIMBOOL \nVALUE/WAARDE \nAcceleration due to gravity \nSwaartekragversnelling \ng \n9,8 m·s-2 \nUniversal gravitational constant \nUniversele gravitasiekonstant \nG \n6,67 × 10-11 N·m2·kg-2 \nSpeed of light in a vacuum \nSpoed van lig in 'n vakuum \nc \n3,0 × 108 m·s-1 \nPlanck's constant \nPlanck se konstante \nh \n6,63 × 10-34 J·s \nCoulomb's constant \nCoulomb se konstante \nk \n9,0 × 109 N·m2·C-2 \nCharge on electron \nLading op elektron \n-e \n-1,6 × 10-19 C \nElectron mass \nElektronmassa \nme \n9,11 × 10-31 kg \nMass of Earth \nMassa van Aarde \nM \n5,98 × 1024 kg \nRadius of Earth \nRadius van Aarde \nRE \n6,38 × 106 m \n \n \nTABLE 2:  FORMULAE/TABEL 2:  FORMULES \n \nMOTION/BEWEGING \n \nt\na\nv\nv\ni\nf\n\n\n\n \n2\n2\n1\ni\nt\na\nΔt\nv\nΔx\n\n\n\n or/of \n2\n2\n1\ni\nt\na\nΔt\nv\nΔy\n\n\n\n \nx\na\n2\nv\nv\n2\ni\n2\nf\n\n\n\n or/of \ny\na\n2\nv\nv\n2\ni\n2\nf\n\n\n\n \nΔt\n2\nv\nv\nΔx\nf\ni\n\n\n\n\n\n\n\n\n or/of \nΔt\n2\nv\nv\nΔy\nf\ni\n\n\n\n\n\n\n\n\n \n \n \nFORCE / KRAG \n \nma\nFnet \n \nmv\np\n \nN\nμ\n=\nf\ns\nmax\ns\nN\nμ\n=\nf\nk\nk\ni\nf\nnet\nmv\n- \nmv\n=\np\nΔ\np\nΔ\n=\nt\nΔ\nF\n \nmg\nw \n \n2\n2\n1\nd\nm\nm\nG\n=\nF\n       or/of       \n2\n2\n1\nr\nm\nm\nG\n=\nF\n2\nd\nM\nG\n=\ng\n2r\nM\nG\n=\ng\n \n \n \n \nor/of  \n",
+      "math_regions": [
+        {
+          "text": "(EC/JUNE 2017)",
+          "bbox": [
+            56.63999938964844,
+            38.80375671386719,
+            116.75507354736328,
+            47.76835632324219
+          ],
+          "font": "Arial,Bold",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "TABLE 1:  PHYSICAL CONSTANTS/",
+          "bbox": [
+            62.040000915527344,
+            143.11997985839844,
+            264.4319763183594,
+            156.49998474121094
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "/NAAM ",
+          "bbox": [
+            153.25999450683594,
+            174.5599822998047,
+            194.66600036621094,
+            187.91598510742188
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "/SIMBOOL",
+          "bbox": [
+            309.2900085449219,
+            174.5599822998047,
+            367.2979736328125,
+            187.91598510742188
+          ],
+          "font": "Arial,Italic",
+          "size": 12.0
+        },
+        {
+          "text": "VALUE/",
+          "bbox": [
+            403.510009765625,
+            174.5599822998047,
+            446.32598876953125,
+            187.9399871826172
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "-2",
+          "bbox": [
+            467.739990234375,
+            196.62376403808594,
+            474.8502502441406,
+            205.58836364746094
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-11",
+          "bbox": [
+            443.7099914550781,
+            220.38377380371094,
+            455.290283203125,
+            229.34837341308594
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-2",
+          "bbox": [
+            502.29998779296875,
+            220.38377380371094,
+            509.4102478027344,
+            229.34837341308594
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-1 ",
+          "bbox": [
+            483.4599914550781,
+            245.25376892089844,
+            492.7751159667969,
+            254.21836853027344
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-34",
+          "bbox": [
+            461.1400146484375,
+            270.2137756347656,
+            472.6902770996094,
+            279.1783752441406
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-2",
+          "bbox": [
+            492.82000732421875,
+            293.9737854003906,
+            499.93023681640625,
+            302.9383850097656
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-e ",
+          "bbox": [
+            307.8500061035156,
+            318.1099853515625,
+            321.885986328125,
+            331.4899597167969
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "-1,6 × 10",
+          "bbox": [
+            415.6300048828125,
+            318.1099853515625,
+            463.4259948730469,
+            331.4899597167969
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "-19",
+          "bbox": [
+            463.5400085449219,
+            317.7337341308594,
+            475.09027099609375,
+            326.6983337402344
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "-31",
+          "bbox": [
+            462.82000732421875,
+            341.3737487792969,
+            474.3702697753906,
+            350.3383483886719
+          ],
+          "font": "Arial",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "Radius of Earth ",
+          "bbox": [
+            67.46399688720703,
+            384.77618408203125,
+            138.98887634277344,
+            395.881591796875
+          ],
+          "font": "Arial",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Radius van Aarde ",
+          "bbox": [
+            67.46399688720703,
+            396.1761779785156,
+            149.6688690185547,
+            407.26165771484375
+          ],
+          "font": "Arial,Italic",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "TABLE 2:  FORMULAE/",
+          "bbox": [
+            62.040000915527344,
+            422.28997802734375,
+            194.04000854492188,
+            435.6699523925781
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "MOTION/",
+          "bbox": [
+            62.040000915527344,
+            445.2099914550781,
+            113.39599609375,
+            458.5899658203125
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": " or/",
+          "bbox": [
+            382.75,
+            473.5299987792969,
+            400.1499938964844,
+            486.90997314453125
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " or/",
+          "bbox": [
+            154.94000244140625,
+            501.8499755859375,
+            172.33999633789062,
+            515.22998046875
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " or/",
+          "bbox": [
+            381.6700134277344,
+            501.6099853515625,
+            399.07000732421875,
+            514.989990234375
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "FORCE / ",
+          "bbox": [
+            62.040000915527344,
+            541.9599609375,
+            114.0719985961914,
+            555.3399658203125
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "=",
+          "bbox": [
+            95.65518188476562,
+            591.7028198242188,
+            102.91561889648438,
+            604.6273193359375
+          ],
+          "font": "Arial",
+          "size": 12.004526138305664
+        },
+        {
+          "text": "=",
+          "bbox": [
+            306.73236083984375,
+            591.8812866210938,
+            313.8634338378906,
+            605.47900390625
+          ],
+          "font": "Arial",
+          "size": 12.203007698059082
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            121.2919921875,
+            629.0538940429688,
+            128.29132080078125,
+            643.0303955078125
+          ],
+          "font": "Arial",
+          "size": 12.315841674804688
+        },
+        {
+          "text": "=",
+          "bbox": [
+            87.1518325805664,
+            629.0538940429688,
+            94.21852111816406,
+            643.0303955078125
+          ],
+          "font": "Arial",
+          "size": 12.315841674804688
+        },
+        {
+          "text": "=",
+          "bbox": [
+            100.6011962890625,
+            609.7378540039062,
+            107.66788482666016,
+            623.71435546875
+          ],
+          "font": "Arial",
+          "size": 12.315841674804688
+        },
+        {
+          "text": "=",
+          "bbox": [
+            80.92251586914062,
+            658.9006958007812,
+            88.21124267578125,
+            672.4214477539062
+          ],
+          "font": "Arial",
+          "size": 12.302184104919434
+        },
+        {
+          "text": "       or/",
+          "bbox": [
+            133.5800018310547,
+            659.0799560546875,
+            171.01998901367188,
+            672.4599609375
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "=",
+          "bbox": [
+            214.02252197265625,
+            658.9006958007812,
+            221.31124877929688,
+            672.4214477539062
+          ],
+          "font": "Arial",
+          "size": 12.302184104919434
+        },
+        {
+          "text": "=",
+          "bbox": [
+            303.94970703125,
+            658.9006958007812,
+            310.97137451171875,
+            672.4214477539062
+          ],
+          "font": "Arial",
+          "size": 12.074714660644531
+        },
+        {
+          "text": "=",
+          "bbox": [
+            429.98468017578125,
+            658.9006958007812,
+            436.9753112792969,
+            672.4214477539062
+          ],
+          "font": "Arial",
+          "size": 12.047978401184082
+        },
+        {
+          "text": "or/",
+          "bbox": [
+            365.8299865722656,
+            657.6400146484375,
+            379.8699951171875,
+            671.02001953125
+          ],
+          "font": "Arial",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "",
+      "math_regions": []
+    },
+    {
+      "page": 13,
+      "text": "12 \nPHYSICAL SCIENCES P1 \n(EC/JUNE 2017) \n \nCopyright reserved \n \nPlease turn over \nWORK, ENERGY AND POWER/ARBEID, ENERGIE EN DRYWING \n \nma\nFnet \n \nmv\np\n \nN\nμ\n=\nf\ns\nmax\ns\nN\nμ\n=\nf\nk\nk\ni\nf\nnet\nmv\n- \nmv\n=\np\nΔ\np\nΔ\n=\nt\nΔ\nF\n \nmg\nw \n \n2\n2\n1\nd\nm\nm\nG\n=\nF\n       or/of       \n2\n2\n1\nr\nm\nm\nG\n=\nF\n2\nd\nM\nG\n=\ng\n2r\nM\nG\n=\ng\n \n \nWAVES, SOUND AND LIGHT/GOLWE, KLANK EN LIG \n \n\nf\nv\n  \nf\n1\nT \n  \ns\ns\nL\nL\nf\nv\nv\nv\nv\nf\n\n\n\n             \n \nb\nb\nL\nL\nf\nv\nv\nv\nv\nf\n\n\n\n \nhf\nE\n    or /of    \n\n\nc\nh\nE\n \nk(max)\no\nE\n+\n W\n=\nE\n  or/of \nmax\no\nK\n+\n W\n=\nE\n where/waar \nhf\n \n \nE \n and/en \n0\n0\nhf\nW \nand/en \n2\nmax\n(max)\nk\nmv\n2\n1\n=\nE\n   or/of \n2\nmax\nmax\nmv\n2\n1\n=\nK\n \n \nELECTROSTATICS / ELEKTROSTATIKA \n \n2\n2\n1\nr\nQ\nkQ\nF\n \n2r\nkQ\nE \n \nq\nW\nV \n \nq\nF\nE \n \n \ne\nQ\n=\nn\n                        \ne\nq\nQ\n=\nn\n \n \n \n \n \nor/of  \nor/of \n",
+      "math_regions": [
+        {
+          "text": "(EC/JUNE 2017)",
+          "bbox": [
+            471.5799865722656,
+            38.80375671386719,
+            531.69482421875,
+            47.76835632324219
+          ],
+          "font": "Arial,Bold",
+          "size": 8.039999961853027
+        },
+        {
+          "text": "WORK, ENERGY AND POWER/",
+          "bbox": [
+            62.040000915527344,
+            60.29997253417969,
+            238.8359832763672,
+            73.67996978759766
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "=",
+          "bbox": [
+            95.65518188476562,
+            110.15222930908203,
+            102.91561889648438,
+            123.07725524902344
+          ],
+          "font": "Arial",
+          "size": 12.00475025177002
+        },
+        {
+          "text": "=",
+          "bbox": [
+            306.73236083984375,
+            110.33064270019531,
+            313.8634338378906,
+            123.92887115478516
+          ],
+          "font": "Arial",
+          "size": 12.203235626220703
+        },
+        {
+          "text": "- ",
+          "bbox": [
+            121.2919921875,
+            147.50389099121094,
+            128.29132080078125,
+            161.48043823242188
+          ],
+          "font": "Arial",
+          "size": 12.315841674804688
+        },
+        {
+          "text": "=",
+          "bbox": [
+            87.1518325805664,
+            147.50389099121094,
+            94.21852111816406,
+            161.48043823242188
+          ],
+          "font": "Arial",
+          "size": 12.315841674804688
+        },
+        {
+          "text": "=",
+          "bbox": [
+            100.6011962890625,
+            128.18783569335938,
+            107.66788482666016,
+            142.1643829345703
+          ],
+          "font": "Arial",
+          "size": 12.315841674804688
+        },
+        {
+          "text": "=",
+          "bbox": [
+            80.92251586914062,
+            177.3346405029297,
+            88.21124267578125,
+            190.83457946777344
+          ],
+          "font": "Arial",
+          "size": 12.292718887329102
+        },
+        {
+          "text": "       or/",
+          "bbox": [
+            133.5800018310547,
+            177.4399871826172,
+            171.01998901367188,
+            190.8199920654297
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "=",
+          "bbox": [
+            214.02252197265625,
+            177.3346405029297,
+            221.31124877929688,
+            190.83457946777344
+          ],
+          "font": "Arial",
+          "size": 12.292718887329102
+        },
+        {
+          "text": "=",
+          "bbox": [
+            303.94970703125,
+            177.3346405029297,
+            310.97137451171875,
+            190.83457946777344
+          ],
+          "font": "Arial",
+          "size": 12.065424919128418
+        },
+        {
+          "text": "=",
+          "bbox": [
+            429.98468017578125,
+            177.3346405029297,
+            436.9753112792969,
+            190.83457946777344
+          ],
+          "font": "Arial",
+          "size": 12.03870964050293
+        },
+        {
+          "text": "WAVES, SOUND AND LIGHT/",
+          "bbox": [
+            62.040000915527344,
+            212.35997009277344,
+            227.98800659179688,
+            225.73997497558594
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "or /",
+          "bbox": [
+            339.30999755859375,
+            291.469970703125,
+            356.6860046386719,
+            304.8499450683594
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            108.01097106933594,
+            323.4306945800781,
+            115.27641296386719,
+            337.0284118652344
+          ],
+          "font": "Arial",
+          "size": 12.317432403564453
+        },
+        {
+          "text": "=",
+          "bbox": [
+            79.56369018554688,
+            323.4306945800781,
+            86.82913208007812,
+            337.0284118652344
+          ],
+          "font": "Arial",
+          "size": 12.317432403564453
+        },
+        {
+          "text": "or/",
+          "bbox": [
+            155.17999267578125,
+            323.75,
+            169.21998596191406,
+            337.1299743652344
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "+",
+          "bbox": [
+            222.22689819335938,
+            323.52740478515625,
+            229.44149780273438,
+            337.08892822265625
+          ],
+          "font": "Arial",
+          "size": 12.257904052734375
+        },
+        {
+          "text": "=",
+          "bbox": [
+            194.058837890625,
+            323.52740478515625,
+            201.2734375,
+            337.08892822265625
+          ],
+          "font": "Arial",
+          "size": 12.257904052734375
+        },
+        {
+          "text": "where/",
+          "bbox": [
+            258.8900146484375,
+            323.75,
+            294.83001708984375,
+            337.1299743652344
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": " and/",
+          "bbox": [
+            104.41999816894531,
+            351.8299865722656,
+            131.13201904296875,
+            365.2099609375
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "and/",
+          "bbox": [
+            198.2899932861328,
+            351.8299865722656,
+            221.78599548339844,
+            365.2099609375
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "=",
+          "bbox": [
+            274.048095703125,
+            351.70068359375,
+            281.2022399902344,
+            365.221435546875
+          ],
+          "font": "Arial",
+          "size": 12.188091278076172
+        },
+        {
+          "text": "or/",
+          "bbox": [
+            333.30999755859375,
+            351.8299865722656,
+            347.3500061035156,
+            365.2099609375
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "=",
+          "bbox": [
+            391.9761047363281,
+            351.70068359375,
+            399.1774597167969,
+            365.221435546875
+          ],
+          "font": "Arial",
+          "size": 12.228226661682129
+        },
+        {
+          "text": "ELECTROSTATICS / ",
+          "bbox": [
+            62.040000915527344,
+            388.3299865722656,
+            180.62396240234375,
+            401.7099609375
+          ],
+          "font": "Arial,Bold",
+          "size": 12.0
+        },
+        {
+          "text": "=",
+          "bbox": [
+            81.4228286743164,
+            513.8007202148438,
+            88.3026123046875,
+            527.3214721679688
+          ],
+          "font": "Arial",
+          "size": 11.952088356018066
+        },
+        {
+          "text": "=",
+          "bbox": [
+            194.15817260742188,
+            514.417724609375,
+            201.2853240966797,
+            527.5831909179688
+          ],
+          "font": "Arial",
+          "size": 12.004178047180176
+        },
+        {
+          "text": "or/",
+          "bbox": [
+            365.8299865722656,
+            175.99998474121094,
+            379.8699951171875,
+            189.37998962402344
+          ],
+          "font": "Arial",
+          "size": 12.0
+        },
+        {
+          "text": "or/",
+          "bbox": [
+            131.05999755859375,
+            513.3699951171875,
+            145.09999084472656,
+            526.75
+          ],
+          "font": "Arial",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "",
+      "math_regions": []
+    },
+    {
+      "page": 15,
+      "text": "",
+      "math_regions": []
+    },
+    {
+      "page": 16,
+      "text": "",
+      "math_regions": []
+    }
+  ],
+  "diagrams": []
+}

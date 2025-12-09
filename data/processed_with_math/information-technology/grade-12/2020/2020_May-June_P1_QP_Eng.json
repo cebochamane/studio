@@ -1,0 +1,1170 @@
+{
+  "file": "information-technology\\grade-12\\2020\\2020_May-June_P1_QP_Eng.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Copyright reserved \nPlease turn over \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nSENIOR CERTIFICATE EXAMINATIONS \n \n \n \n \n \n \n \nINFORMATION TECHNOLOGY P1 \n \n2017 \n \n \n \nMARKS:  150 \n \nTIME:  3 hours \n \n \n \n \n \n \n \n \nThis question paper consists of 21 pages. \n \n",
+      "math_regions": []
+    },
+    {
+      "page": 3,
+      "text": "Information Technology/P1 \n2 \nDBE/2017 \n \nNSC \nCopyright reserved \n \nPlease turn over \n \n \nINSTRUCTIONS AND INFORMATION \n \n \n \n1. \nThis question paper is divided into THREE sections. Candidates must answer \nALL THREE sections. \n \n \n2. \nThe duration of this examination is three hours. Because of the nature of this \nexamination it is important to note that you will not be permitted to leave the \nexamination room before the end of the examination session. \n \n \n3. \nThis question paper is set with programming terms that are not specific to any \nparticular programming language (Delphi/Java (using the Netbeans IDE)). \n \n \n4. \nMake sure that you answer the questions according to the specifications that \nare given in each question. Marks will be awarded according to the set \nrequirements. \n \n \n5. \nAnswer only what is asked in each question. For example, if the question does \nnot ask for data validation, then no marks will be awarded for data validation. \n \n \n6. \nYour programs must be coded in such a way that they will work with any data \nand not just the sample data supplied or any data extracts that appear in the \nquestion paper. \n \n \n7. \nRoutines, such as search, sort and selection, must be developed from first \nprinciples. You may NOT use the built-in features of a programming language \nfor any of these routines. \n \n \n8. \nAll data structures must be defined by you, the programmer, unless the data \nstructures are supplied.   \n \n \n9. \nYou must save your work regularly on the disk/CD/DVD/flash disk you have \nbeen given, or on the disk space allocated to you for this examination session. \n \n \n10. \nMake sure that your examination number appears as a comment in every \nprogram that you code, as well as on every event indicated. \n \n \n11. \nIf required, print the programming code of all the programs/classes that you \ncompleted. You will be given half an hour printing time after the examination \nsession. \n \n \n12. \nAt the end of this examination session you must hand in a disk/CD/DVD/flash \ndisk with all your work saved on it OR you must make sure that all your work \nhas been saved on the disk space allocated to you for this examination \nsession. Ensure that all files can be read. \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.1688690185547,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.12615966796875,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "particular programming language (Delphi/Java (using the Netbeans IDE)). ",
+          "bbox": [
+            94.68000030517578,
+            223.6079864501953,
+            489.57598876953125,
+            239.57998657226562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "principles. You may NOT use the built-in features of a programming language ",
+          "bbox": [
+            94.68000030517578,
+            416.68798828125,
+            519.576171875,
+            432.65997314453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "You must save your work regularly on the disk/CD/DVD/flash disk you have ",
+          "bbox": [
+            94.68000030517578,
+            499.4880065917969,
+            519.5759887695312,
+            515.4600219726562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "If required, print the programming code of all the programs/classes that you ",
+          "bbox": [
+            94.68000030517578,
+            582.2879638671875,
+            519.5762329101562,
+            598.260009765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "At the end of this examination session you must hand in a disk/CD/DVD/flash ",
+          "bbox": [
+            94.68000030517578,
+            637.4879760742188,
+            519.5762939453125,
+            653.4600219726562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Information Technology/P1 \n3 \nDBE/2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n13. \nThe files that you need to complete this question paper have been given to \nyou on the disk/CD/DVD/flash disk or on the disk space allocated to you. The \nfiles are provided in the form of password-protected executable files. \n \nNOTE:   \n \n• \nDelphi candidates must use the file DelphiDataENGJune2017.exe. \n• \nJava candidates must use the file JavaDataENGJune2017.exe. \n \nDo the following: \n \n• \nDouble click on the password-protected executable file. \n• \nClick on the extract button. \n• \nEnter the following password: AiR%$Port \n \nOnce extracted, the following list of files will be available in the folder \nDelphiDataENGJune2017/JavaDataENGJune2017: \n  \n \n \nDELPHI FILES \nJAVA (NETBEANS) FILES \n  \n \n \n \n  \n \nQuestion1:  \nQuestion1: \n  \n \nGold.jpg \nNonMember.jpg \nPlatinum.jpg \nQuestion1_P.dpr  \nQuestion1_P.dprj \nQuestion1_P.res \nQuestion1_U.dfm \nQuestion1_U.pas \nSilver.jpg \nGold.jpg \nNonMember.jpg \nPlatinum.jpg \nQuestion1.form \nQuestion1.java \nSilver.jpg \n \n  \n \n \n \n  \n \nQuestion2:  \nQuestion2: \n  \n \nDataQ2.txt \nFlight_U.pas  \nQuestion2_P.dpr \nQuestion2_P.dprj \nQuestion2_P.res \nQuestion2_U.dfm \nQuestion2_U.pas \nDataQ2.txt \nFlight.java  \nQuestion2.form \nQuestion2.java \n \n  \n \n \n \n  \n \nQuestion3: \nQuestion3: \n  \n \nQuestion3_P.dpr \nQuestion3_P.dprj \nQuestion3_P.res \nQuestion3_U.dfm \nQuestion3_U.pas \n \nPopulateArrays.java \nQuestion3.form \nQuestion3.java \n \n  \n \n \n \n  \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.1688690185547,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.12615966796875,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "you on the disk/CD/DVD/flash disk or on the disk space allocated to you. The ",
+          "bbox": [
+            101.76000213623047,
+            99.4079818725586,
+            519.5761108398438,
+            115.3799819946289
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "files are provided in the form of password-protected executable files. ",
+          "bbox": [
+            101.76000213623047,
+            113.20796966552734,
+            467.97601318359375,
+            129.17996215820312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Double click on the password-protected executable file. ",
+          "bbox": [
+            124.67993927001953,
+            239.8079376220703,
+            421.5359191894531,
+            255.77993774414062
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "DelphiDataENGJune2017/JavaDataENGJune2017",
+          "bbox": [
+            101.76000213623047,
+            310.2239990234375,
+            381.9119873046875,
+            326.9519958496094
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Information Technology/P1 \n4 \nDBE/2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nSCENARIO \n \nA number of different software programs are used at an airport to assist staff in \nconfirming and validating details of flights and passengers. \n \n \n \nSECTION A \n  \n \nQUESTION 1: GENERAL PROGRAMMING SKILLS \n  \n \nA software program is used by the airline to capture initial passenger registration \ninformation. This information is used to update the passenger profile and to assist the \nairline to cater for the passengers on board.  \n \n \n \nINSTRUCTIONS: \n  \n \nDELPHI PROGRAMMERS \nJAVA PROGRAMMERS \n• Open the incomplete project file called \nQuestion1_P.dpr in the Question1 \nfolder. \n• Open the incomplete class called \nQuestion1.java in the folder \nSource Packages (src), \nQuestion1Package in the Question1 \nfolder. \n \n \n• Enter your examination number as a \ncomment in the first line of the main \nform unit called Question1_U.pas. \n• Enter your examination number as a \ncomment in the first line of the class \ncalled Question1.java. \n \nDo the following: \n  \n \n  \n• Compile and execute the program. The graphical user interface (GUI) displays five \nsections named Question 1_1 to Question 1_5. Currently the program has no \nfunctionality.  \n \n• Complete the code for the program, as described in QUESTION 1.1 to \nQUESTION 1.5 on the next page. \n \n \n \n  \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.1688690185547,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.12615966796875,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Information Technology/P1 \n5 \nDBE/2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nExample of graphical user interface (GUI): \n \n  \n \n1.1 \nFor the purpose of this question you may assume that all passengers are \ntravelling on international flights. Passengers on international flights must \nhave a valid passport and passengers younger than 16 years must be \naccompanied by an adult.  \n \n \n \n \nWrite code to obtain the passenger's age from the text box provided, test \nwhether the correct check boxes are ticked and display a suitable message to \nindicate whether the passenger's boarding is confirmed, or not. \n \n \n \n \n \n \n \nExample of output if the passenger is 23 years old and has a valid passport: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.1688690185547,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.12615966796875,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Information Technology/P1 \n6 \nDBE/2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \nExample of output if the passenger is 14 years old and has a valid passport, \nbut is not accompanied by an adult: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nExample of output if the passenger is 14 years old, has a valid passport and \nis accompanied by an adult: \n \n \n \n \n \n \n \n \n \n(7) \n \n1.2 \nA list box is provided with the names of different airlines and the maximum \nluggage weight allowed per passenger. The format of the text in the list box is \nas follows: \n \n \n \n \n \n<airline name>#<maximum weight>kg \n \n \n \nAn amount of R50,00 per kilogram has to be paid if the passenger's luggage \nweight exceeds the maximum weight specified by the airline. The amount to \nbe paid per kilogram has been declared as a constant in the provided code. \n \n \n \nWrite code to do the following: \n \n \n \n \n \n• Obtain the passenger's luggage weight from the text box and the \nmaximum luggage weight allowed for the airline selected from the list box.  \n \n• Use the information obtained to calculate the excess weight, if any.  \n \n• Use the constant variable and the calculated excess weight to determine \nthe cost of the excess weight of the passenger's luggage. \n \n• Display the excess weight and the cost of the excess weight. The cost \nmust be formatted to a currency with TWO decimal places.  \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.1688690185547,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.12615966796875,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Information Technology/P1 \n7 \nDBE/2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \nExample of output if the passenger's luggage weighs 35,89 kg (35.89kg) and \nUKAL airline has been selected in the list box:  \n \n \n \n \n \n \n \n \n \n \n \nExample of output if the passenger's luggage weighs 12,5 kg (12.5kg) and \nKAA airline has been selected in the list box: \n \n \n \n \n \n \n(10) \n \n1.3 \n \nThe flight catering company prepares passenger meals in advance to cater \nfor the number of passengers on the flight. The meal options are vegetarian \nand non-vegetarian. The standard policy of the catering company is to \nprepare one third vegetarian meals and two thirds non-vegetarian meals.  \nIf the number of passengers does not divide exactly into three parts, the \nremaining number of meals prepared after dividing by three must be  \nnon-vegetarian. \n \n \n \n \n \n \n \nWrite code to do the following: \n \n \n \n \n• Obtain the number of passengers from the text box provided. \n \n \n \n \n \n \n \n• Determine and display the number of vegetarian meals and the number of \nnon-vegetarian meals that must be prepared for the passengers. \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.1688690185547,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.12615966796875,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "and non-vegetarian. The standard policy of the catering company is to ",
+          "bbox": [
+            102.239990234375,
+            520.0079345703125,
+            519.8160400390625,
+            535.97998046875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "prepare one third vegetarian meals and two thirds non-vegetarian meals.  ",
+          "bbox": [
+            102.23999786376953,
+            533.8079833984375,
+            523.0559692382812,
+            549.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "non-vegetarian. ",
+          "bbox": [
+            102.23999786376953,
+            575.2079467773438,
+            188.9759979248047,
+            591.1799926757812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "non-vegetarian meals that must be prepared for the passengers. ",
+          "bbox": [
+            120.23999786376953,
+            666.5279541015625,
+            465.69598388671875,
+            682.5
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Information Technology/P1 \n8 \nDBE/2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \nExample of output if there are 180 passengers: \n \n \n \n \n \n \n \n \n \n \n \n \nExample of output if there are 242 passengers: \n \n \n \n \n \n \n \n \n \n(5) \n \n \n \n \n1.4 \nThe boarding time of flights is thirty-five minutes before the time of departure. \nThe user has to enter the time of departure in the format <hour>h<minute>. \n \nWrite code to do the following: \n \n• Obtain the time of departure from the text box provided.  \n \n• Validate the time of departure to ensure that the following applies: \n \no The format must be <hour>h<minute>. \n \no The hour value must be less than or equal to 23 and must consist of \ntwo digits. \n \no The minute value must be less than or equal to 59 and must consist of \ntwo digits. \n \n \n \n \n \n \n \n• If the time of departure is invalid, use a dialog box to display a suitable \nmessage and clear the time of departure text box. \n \n• If the time of departure is valid, calculate and display the boarding time in \nthe text box provided. \n \n \n \n \nExample of output if the time of departure is 14h40: \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.1688690185547,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.12615966796875,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "The boarding time of flights is thirty-five minutes before the time of departure. ",
+          "bbox": [
+            102.23999786376953,
+            349.4880065917969,
+            519.8159790039062,
+            365.4599914550781
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Information Technology/P1 \n9 \nDBE/2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \nExample of output if the time of departure is 17h15: \n \n \n \n \n \n \n \n \n \n \n \n \nExample of output if the time of departure is invalid or entered in the incorrect \nformat, for example 15:67: \n \n \n \n \n \n \n \n \n \n(17) \n \n \n \n \n1.5 \nA passenger who has a flyer card can earn points, depending on the distance \ntravelled and whether the passenger has a silver, gold or platinum card. The \nlist of benefits for each type of flyer card is saved as separate image files. The \nnames of the image files are Silver.jpg, Gold.jpg, Platinum.jpg and \nNonMember.jpg. The default image file, NonMember.jpg, is displayed in the \nimage component provided. \n \n \n \n \n \n \n \nWrite code to do the following: \n \n \n \n \n• Obtain the distance travelled from the text box provided. \n \n \n \n \n \n \n \n• Select the type of flyer card from the radio buttons provided. \n \n \n \n \n \n \n \n• Display the corresponding image file for the flyer card selected. \n \n \n \n \n \n \n \n• Calculate the points earned as follows: \n \no All card passengers will earn one point for every 1,6 kilometres \ntravelled. \n \no Gold card passengers will earn additional bonus points, calculated at \n15% of the distance travelled. \n \no Platinum card passengers will earn additional bonus points, calculated \nat 20% of the distance travelled. \n \no The total points must be rounded down to the nearest whole number.  \n \n \n \n \n \n \n \n• The panel named pnlPoints must be shown if a card was selected.  \nThe total points earned must be displayed in this panel. \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.1688690185547,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.12615966796875,
+            35.17991638183594,
+            531.4918823242188,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Information Technology/P1 \n10 \nDBE/2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \nExample of output if the distance is 1 233 kilometres and the passenger has a \nsilver flyer card: \n \n \n \n \n \n \n \n \n \n \n \nExample of output if the distance is 1 560 kilometres and the passenger has a \ngold flyer card: \n \n \n \n \n \n \n \n \n \n(11) \n \n \n \n \n• Enter your examination number as a comment in the first line of the program file. \n• Save your program. \n• Make a printout of the code if required. \n \n \n \nTOTAL SECTION A:  50 \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.1688690185547,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.11614990234375,
+            35.17991638183594,
+            531.4818725585938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Information Technology/P1 \n11 \nDBE/2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nSECTION B \n  \n \nQUESTION 2: OBJECT-ORIENTATED PROGRAMMING \n \n \n \nAirlines store details of flights and passengers to assist staff in verifying information \npromptly. \n \n \n \nDo the following: \n \nDELPHI PROGRAMMERS \nJAVA PROGRAMMERS \n• Open the incomplete project file called \nQuestion2_P.dpr and the class called \nFlight_U.pas. \n• Open the incomplete classes called \nQuestion2.java and Flight.java in the \nfolder Source Packages (src), \nQuestion2Package. \n \n• Enter your examination number as a \ncomment in the first line of both files \nQuestion2_U.pas and Flight_U.pas. \n• Enter your examination number as a \ncomment in the first line of both \nclasses Question2.java and \nFlight.java. \n \n• Complete the code for this program as specified in QUESTION 2.1 and \nQUESTION 2.2 below. \n  \n \n2.1 \nA partially completed object class called TFlight/Flight has been provided.  \nIt contains the attributes of a flight and the code for one method.   \n \n \n \n \nComplete the code in the given flight class called TFlight/Flight, as described \nin QUESTION 2.1.1 to QUESTION 2.1.6 that follow. \n  \n \n \nThe table below contains descriptions of the attributes of a flight object. \n  \n \nNAMES OF ATTRIBUTES \nDESCRIPTION \nDelphi \nJAVA \nfFlightNumber \nflightNumber  \nFlight number \nfCity \ncity \nName of the destination city \nfDate \ndate \nDate of the flight in the format \nYYYY/MM/DD \nfNumPassengers \nnumPassengers \nNumber of passengers booked \non the flight \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.1688690185547,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.11614990234375,
+            35.17991638183594,
+            531.4818725585938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION 2: OBJECT-ORIENTATED PROGRAMMING ",
+          "bbox": [
+            53.880001068115234,
+            113.06396484375,
+            365.2560119628906,
+            129.79196166992188
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "TFlight/Flight",
+          "bbox": [
+            329.0400085449219,
+            418.7039794921875,
+            405.0360412597656,
+            435.4319763183594
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "TFlight/Flight",
+          "bbox": [
+            365.5199890136719,
+            460.1039733886719,
+            441.51605224609375,
+            476.83197021484375
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "YYYY/MM/DD ",
+          "bbox": [
+            342.7200012207031,
+            604.7279663085938,
+            422.0159912109375,
+            620.7000122070312
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Information Technology/P1 \n12 \nDBE/2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n2.1.1 \nWrite code for a constructor to do the following: \n \n• Receive the flight number, destination city and date of the flight \nas parameters. \n \n• Assign the relevant parameter values to the respective attributes.  \n \n• Call the given setNumPassengers method to set the \nfNumPassengers/NumPassengers attribute to 0. \n \n(5) \n \n \n2.1.2 \nWrite accessor methods for the fFlightNumber/flightNumber and \nfNumPassengers/numPassengers attributes.  \n \n(4) \n \n \n2.1.3 \nWrite a method called increasePassengers to increase the attribute \nof the number of passengers by 1. \n \n(2) \n \n \n \n2.1.4 \nWrite a method called calcPercBooked that will receive the \nmaximum number of passengers for the flight as a parameter and \ncalculate and return the percentage of seats booked.  \n \nUse the formula:  \n \n \npassengers booked / maximum number of passengers * 100 \n \n(4) \n \n \n2.1.5 \nWrite a toString method to display the details of a flight in the \nfollowing format:  \n \n \n \n \n \n \n \n \n \nFlight number: <flight number>  \nDestination: <city> \nDeparture date: <date> \nNumber of passengers booked: <number of passengers booked> \n \n \n \n \nExample of output: \n \n \n \n \n \n \n \n(5) \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.1688690185547,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.11614990234375,
+            35.17991638183594,
+            531.4818725585938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "fNumPassengers/NumPassengers",
+          "bbox": [
+            169.44000244140625,
+            198.26397705078125,
+            364.8721008300781,
+            214.99197387695312
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "fFlightNumber/flightNumber",
+          "bbox": [
+            331.0799865722656,
+            225.86395263671875,
+            491.0282287597656,
+            242.59194946289062
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "fNumPassengers/numPassengers",
+          "bbox": [
+            151.44000244140625,
+            239.66400146484375,
+            345.5520324707031,
+            256.3919982910156
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "passengers booked / maximum number of passengers * 100 ",
+          "bbox": [
+            186.83999633789062,
+            391.6080017089844,
+            511.0559997558594,
+            407.5799865722656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Information Technology/P1 \n13 \nDBE/2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n2.2 \nGraphical user interface (GUI): \n \n \n \n \n \n \n \n \n \n \n \n \nData supplied: \n \n \n \n \n \n \n \nA text file called DataQ2.txt has been supplied. Each line of text in the file \ncontains data of a passenger booked for a flight in the following format: \n \n \n \n \n \n \n \n<flight number>-<passenger number>four spaces<passenger name> \n \n \n \n \nExample of the first six lines of text stored in the text file: \n \n \n \n \nSA528-01    Gregory Thomas \nSA528-02    Henry Kensington \nMA230-01    Sebastian Johnson \nKU137-01    Henrietta Botha \nBA630-01    Samson Nduli \nBA630-02    Mary Nduli \n \n \n \n \n \n \n \nThe data in the first two lines of text can be interpreted as follows: \n \n \n \n \n \n \n \nLine 1: On flight SA528, the name of passenger number 1 is \nGregory Thomas \n \n \n \n \n \n \n \nLine 2: On flight SA528, the name of passenger number 2 is \nHenry Kensington \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.1688690185547,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.11614990234375,
+            35.17991638183594,
+            531.4818725585938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "<flight number>-<passenger number>four spaces<passenger name> ",
+          "bbox": [
+            101.76000213623047,
+            424.400146484375,
+            510.9839782714844,
+            445.7183837890625
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "SA528-01    Gregory Thomas ",
+          "bbox": [
+            101.76000213623047,
+            480.3201599121094,
+            279.9839782714844,
+            501.6383972167969
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "SA528-02    Henry Kensington ",
+          "bbox": [
+            101.76000213623047,
+            492.8001403808594,
+            293.21563720703125,
+            514.1183471679688
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "MA230-01    Sebastian Johnson ",
+          "bbox": [
+            101.75999450683594,
+            505.2752990722656,
+            299.81756591796875,
+            526.593505859375
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "KU137-01    Henrietta Botha ",
+          "bbox": [
+            101.75999450683594,
+            517.64013671875,
+            286.61370849609375,
+            538.9583740234375
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "BA630-01    Samson Nduli ",
+          "bbox": [
+            101.75999450683594,
+            530.1152954101562,
+            266.79693603515625,
+            551.4335327148438
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "BA630-02    Mary Nduli",
+          "bbox": [
+            101.76000213623047,
+            542.60009765625,
+            247.001220703125,
+            563.9183349609375
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 11.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Information Technology/P1 \n14 \nDBE/2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \nDo the following to complete the code for the buttons in the main form unit \n(Delphi)/GUI class (Java) as described below. \n \n \n \n \n \n \n \nNOTE:  The object objFlight has been declared in the program. \n \n \n \n \n2.2.1 \nButton [Question 2.2.1] \n \n \n \n \n \n \n \n \n \nA combo box containing the details of the different flights is given. \n \n \n \n \n \nThe contents of the combo box is as follows: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nThe format of each line of text in the combo box is as follows: \n \n \n \n \n \n \n \n \n \n<flight number>#<destination city>#<date of flight> \n \n \n \n \n \n \n \n \n \nThe data in the first line of the combo box can be interpreted as \nfollows: \n \n \n \n \n \n \n \n \n \nLine 1: Flight SA528 to Johannesburg will depart on 2017-07-22. \n \n \n \n \n \n \n \n \n \nThe user must select a flight from the combo box. \n \nWrite code to do the following: \n \n• Use the selected flight details to instantiate the object objFlight. \n \n• Enable the buttons for QUESTION 2.2.2 and QUESTION 2.2.3. \n \n• Display a message to indicate that the flight object has been \ninstantiated. \n \n \n \n \n \n \n \n \n \nExample of output: \n \n \n \n \n \n \n \n \n \n \n \n(12) \n \n \n2.2.2 \nButton [Question 2.2.2] \n \n \n \n \n \n \n \n \n \nWrite code to do the following: \n \n \n \n \n \n \n \n \n \n• Check whether or not the DataQ2.txt text file exists. \n \n \n \n \n \n \n \n \n \n• If the text file does NOT exist, display a suitable message and \nclose the program. \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.1688690185547,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.11614990234375,
+            35.17991638183594,
+            531.4818725585938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "(Delphi)/GUI class (Java) as described below. ",
+          "bbox": [
+            101.04000091552734,
+            94.72798919677734,
+            347.8559875488281,
+            110.69998931884766
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "2017-07-22",
+          "bbox": [
+            439.55999755859375,
+            418.343994140625,
+            500.9519958496094,
+            435.0719909667969
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Information Technology/P1 \n15 \nDBE/2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n \n• Do the following if the text file exists: \n \n \n \n \n \n \n \n \n \no Loop through the file. \n \nRead a line of text (passenger details) in the file. \n \nIf the passenger read in the file is on the selected flight: \n \n- Display the line of text as read in the text file.  \n \n- Use the increasePassengers method to update the \nnumber of passengers. \n \n \n \n \n \no Use the toString method to display the updated information \nof the flight. \n \n \n \n \n \nExample of output for flight MA230 to Cape Town: \n \n \n \n \n \n \n \n(15) \n \n \n2.2.3 \nButton [Question 2.2.3] \n \n \n \n \n \nUse a dialog box to ask the user to enter the maximum number of \npassengers for the flight. Use the calcPercBooked method to \ndetermine the percentage of seats booked for the flight. Display a \nsuitable message if the flight is fully booked, for example:  \n \n \n \nIf the flight is NOT fully booked, display the booking percentage to \nONE decimal place and use a dialog box to enter the name a new \npassenger. The new passenger's details must be saved to the text \nfile and the number of passengers booked must be updated. The \nupdated information must be displayed in the output area. \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.1688690185547,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.11614990234375,
+            35.17991638183594,
+            531.4818725585938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "- Display the line of text as read in the text file.  ",
+          "bbox": [
+            188.63999938964844,
+            189.88795471191406,
+            447.5759582519531,
+            205.85995483398438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "- Use the ",
+          "bbox": [
+            188.63999938964844,
+            210.52796936035156,
+            253.7760009765625,
+            226.49996948242188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "updated information must be displayed in the output area. ",
+          "bbox": [
+            151.44000244140625,
+            726.887939453125,
+            461.0159912109375,
+            742.8599853515625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Information Technology/P1 \n16 \nDBE/2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n \nThe format of all lines in the text file DataQ2.txt must be as follows: \n \n \n \n \n \n<flight number>-<passenger number>4 spaces<passenger name> \n \n \n \n \n \n \n \n \nNOTE: The first passenger on a flight has the number 01, the \nsecond passenger has the number 02, and so on. \n \n \n \n \n \nExample of input from the user and output if flight MA230 is \nselected, the maximum number of passengers is 50 and the flight is \nnot fully booked. Graham Barkley is added as a passenger to the \nflight: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(13) \n \n• Enter your examination number as a comment in the first line of the class and the \nform. \n• Save your program. \n• Print the code contained in both the class and the form if required. \n \n \nTOTAL SECTION B:  \n60 \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.1688690185547,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.11614990234375,
+            35.17991638183594,
+            531.4818725585938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "<flight number>-<passenger number>4 spaces<passenger name>",
+          "bbox": [
+            151.44000244140625,
+            109.2662124633789,
+            517.0148315429688,
+            129.65757751464844
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 10.5600004196167
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Information Technology/P1 \n17 \nDBE/2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nSECTION C \n  \n \nQUESTION 3:  PROBLEM-SOLVING PROGRAMMING \n \n \n \nThe new airline company, Soaring Eagles, wants to optimise the check-in process of \ntheir passengers. The number of counters that will be opened and manned by their \nstaff will depend on the number of customers in the queue. If a flight is delayed, the \npassengers on the delayed flight will be requested to queue at a separate counter. \n \nDo the following: \n \nDELPHI PROGRAMMERS \nJAVA PROGRAMMERS \n• Open the incomplete project file called \nQuestion3_P.dpr in the Question3 \nfolder.  \n• Open the incomplete class called \nQuestion3.java in the folder Source \nPackages (src), Question3Package \nin the Question3 folder. \n \n• Enter your examination number as a \ncomment in the first line of the main \nform unit called Question3_U.pas. \n• Enter your examination number as a \ncomment in the first line of the class \ncalled Question3.java. \n \nRead the following sections before attempting the solution: \n \n \n \n \n \n• GUI and data supplied \n \n \n \n \n \n• Program requirements \n \n \n \n \n \n• Mark allocation \n \n \n \nNOTE: \n \n \n \n \n \n• You may NOT modify data supplied manually. Code must be added to manipulate \nthe data supplied according to the requirements. \n \n \n \n \n \n• The use of good programming techniques and modular design must be applied in \nthe design and coding of your solution. \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.1688690185547,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.11614990234375,
+            35.17991638183594,
+            531.4818725585938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION 3:  PROBLEM-SOLVING PROGRAMMING ",
+          "bbox": [
+            53.880001068115234,
+            111.86395263671875,
+            356.0159912109375,
+            128.59194946289062
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "The new airline company, Soaring Eagles, wants to optimise the check-in process of ",
+          "bbox": [
+            53.880001068115234,
+            139.9679718017578,
+            519.5759887695312,
+            155.93997192382812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "Information Technology/P1 \n18 \nDBE/2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \nSupplied graphical user interface (GUI): \n \n \n \n \n \nThe supplied GUI contains components for events that need to take place.  \n \n \n \n \n \n \n \n \n \n \n \nUse the program requirements in the questions that follow to decide on a suitable output \ncomponent to be placed in the output area labelled Airline counters in the GUI. \n \n \n \n \n \nSupplied data: \n \n \n \n \n \nA one-dimensional array called arrPassengers has been declared and will contain the \ninformation of passengers who must collect their boarding passes at the check-in \ncounters at the airport. Supplied code will populate the arrPassengers array with an \nunknown number of elements obtained from the arrPosPassengers array when the \nprogram is executed. The number of elements allocated to the arrPassengers array will \nbe in the range from 1 to 35 and will be determined randomly. \n \nYou must use the arrPassengers array in your code. \n \nThe format of the data in the arrPassengers array is as follows: \n \n(B – business class or E – economy class), the position of the passenger in the queue \n(starting at 01) and the flight number, as shown below:  \n \n \n \n<Passenger class><position of passenger in the queue>;<flight number> \n \n \n \nExample of passenger information in the arrPassengers array: \n \nE01;TDB2506 \nB02;TDB2506 \nE01;TDB1305 \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.1688690185547,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.11614990234375,
+            35.17991638183594,
+            531.4818725585938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "component to be placed in the output area labelled ",
+          "bbox": [
+            53.880001068115234,
+            445.6080017089844,
+            326.8560791015625,
+            461.5799865722656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "A one-dimensional array called ",
+          "bbox": [
+            53.880001068115234,
+            496.24798583984375,
+            224.85601806640625,
+            512.219970703125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "information of passengers who must collect their boarding passes at the check-in ",
+          "bbox": [
+            53.880001068115234,
+            510.0480041503906,
+            526.5359497070312,
+            526.02001953125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "text": "Information Technology/P1 \n19 \nDBE/2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n \nA two-dimensional array called arrGrid with nine rows and four columns has been \ndeclared. In your solution this array will not necessarily contain 36 elements, as the \nnumber of passengers contained in the arrPassengers array will determine the number \nof elements contained in the arrGrid array. \n \n \n \nProgram requirements: \n \n \n \n \n3.1 \nButton [3.1 – Queues at check-in counters] \n \n \n \n \n \n \n \nThe program must place the passengers waiting for their boarding passes \n(contained in the arrPassengers array) in queues at the check-in counters.  \nThe number of passengers contained in the arrPassenger array determines the \nnumber of open check-in counters by using the following criteria: \n \nNUMBER OF OPEN \nCHECK-IN COUNTERS \nNUMBER OF PASSENGERS TO \nRECEIVE BOARDING PASSES \n1 \nLess than 10 \n2 \n10 to 16 \n3 \n17 to 24 \n4 \nMore than 24 \n \n \n \n \n \nDo the following: \n \n• Use the arrGrid two-dimensional array to represent the open check-in \ncounters and passengers allocated to these counters. Passengers must be \nallocated to counters as follows: \n \no Business class passengers must be placed first in the queues at the \ncheck-in counters, followed by economy class passengers. \n \no The passengers must be distributed as evenly as possible amongst the \nqueues at the check-in counters, as shown in the examples of output that \nfollow. \n \n• Display suitable headings for the check-in counters.  \n \n• Display the class and number of the passengers.  \n \n \n \n \nExample of output if 16 passengers are waiting to receive boarding passes: \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.1688690185547,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.11614990234375,
+            35.17991638183594,
+            531.4818725585938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "A two-dimensional array called ",
+          "bbox": [
+            53.880001068115234,
+            85.60799407958984,
+            229.29600524902344,
+            101.57999420166016
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Button [3.1 – Queues at check-in counters]",
+          "bbox": [
+            87.5999984741211,
+            182.06396484375,
+            331.59600830078125,
+            198.79196166992188
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": " array) in queues at the check-in counters.  ",
+          "bbox": [
+            271.8000183105469,
+            223.9679718017578,
+            523.7760009765625,
+            239.93997192382812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "number of open check-in counters by using the following criteria: ",
+          "bbox": [
+            86.87997436523438,
+            252.6480255126953,
+            432.45599365234375,
+            268.6200256347656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "CHECK-IN COUNTERS ",
+          "bbox": [
+            131.52000427246094,
+            298.10400390625,
+            264.21600341796875,
+            314.8320007324219
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": " two-dimensional array to represent the open check-in ",
+          "bbox": [
+            199.91998291015625,
+            419.3280029296875,
+            520.5359497070312,
+            435.29998779296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "check-in counters, followed by economy class passengers. ",
+          "bbox": [
+            124.31999969482422,
+            488.3280029296875,
+            439.89599609375,
+            504.29998779296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "queues at the check-in counters, as shown in the examples of output that ",
+          "bbox": [
+            124.32000732421875,
+            529.7279052734375,
+            520.5359497070312,
+            545.699951171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Display suitable headings for the check-in counters.  ",
+          "bbox": [
+            93.12001037597656,
+            571.9678955078125,
+            386.4960021972656,
+            587.93994140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "text": "Information Technology/P1 \n20 \nDBE/2017 \n \nNSC \nCopyright reserved \nPlease turn over \n \n \n \nExample of output if 33 passengers are waiting to receive boarding passes: \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nNOTE: \nThe output is determined by the number of elements that the \narrPassengers array contains. \n \n \n \n \n \n \n3.2 \nButton [3.2 – Passengers on delayed flight] \n \n \n \n \n \n \n \nWhen a flight is delayed the passengers booked on the delayed flight must be \nremoved from the queues at the open check-in counters and placed in a queue \nat a separate counter. A combo box with flight numbers is provided to select the \nflight number of a delayed flight.  \n \n \n \n \n \n \n \nThe user must select the delayed flight and click on the QUESTION 3.2 button.  \n \nThe program must do the following: \n \n• Remove the information of all passengers booked on the delayed flight from \nthe queues at the check-in counters and display their details in the output \narea provided. \n \n• Update the display of the queues at the check-in counters. The passengers \nat the check-in counters must still be distributed evenly amongst the \ncounters; first the business class passengers and then the economic class \npassengers.  \n \n \n \n \nExample of output if flight TDB2506 was selected from the combo box as a \ndelayed flight and the arrPassengers array contains 33 elements: \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.1688690185547,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.11614990234375,
+            35.17991638183594,
+            531.4818725585938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "removed from the queues at the open check-in counters and placed in a queue ",
+          "bbox": [
+            87.5999984741211,
+            331.8479919433594,
+            520.5360717773438,
+            347.8199768066406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "the queues at the check-in counters and display their details in the output ",
+          "bbox": [
+            105.60003662109375,
+            454.60797119140625,
+            520.5360107421875,
+            470.5799865722656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "area provided. ",
+          "bbox": [
+            105.5999984741211,
+            468.4079895019531,
+            185.61599731445312,
+            484.3799743652344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Update the display of the queues at the check-in counters. The passengers ",
+          "bbox": [
+            93.1199951171875,
+            497.447998046875,
+            520.5360717773438,
+            513.4199829101562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "at the check-in counters must still be distributed evenly amongst the ",
+          "bbox": [
+            105.60003662109375,
+            511.1279602050781,
+            520.5360107421875,
+            527.0999755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "text": "Information Technology/P1 \n21 \nDBE/2017 \n \nNSC \nCopyright reserved \n \n \nMark allocation: \n \n \n \n \n \nREQUIREMENTS \nMAXIMUM \nMARKS \n \n \nQUESTION 3.1 \n \n \nDetermine number of open counters and number of passengers per row \n6 \n \n \nAllocate position according to passenger class \n5 \n \n \nCopy information from given array to correct data structure \n8 \n \n \nDisplay passengers in queues at correct number of counters \n7 \n \n \nQUESTION 3.2 \n \n \nDetermine and display passengers on the delayed flight \n6 \n \n \nRemove passengers on delayed flight from queues  \n6 \n \n \nUpdate information in data structures and output \n2 \n \n \n \n• Enter your examination number as a comment in the first line of the program file. \n• Save your program. \n• Make a printout of the code if required. \n \n \n \n  \n \n \nTOTAL SECTION C: \nGRAND TOTAL: \n \n40 \n150 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.17991638183594,
+            176.1688690185547,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/2017 ",
+          "bbox": [
+            483.11614990234375,
+            35.17991638183594,
+            531.4818725585938,
+            48.35699462890625
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 9.960000038146973
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

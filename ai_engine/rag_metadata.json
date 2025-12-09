@@ -1,0 +1,11 @@
+{
+  "total_documents": 3,
+  "sources": [
+    "CAPS Mathematics Grade 12",
+    "CAPS Life Sciences Grade 12",
+    "CAPS Physical Sciences Grade 12"
+  ],
+  "types": [
+    "curriculum"
+  ]
+}

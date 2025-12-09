@@ -1,0 +1,1082 @@
+{
+  "file": "information-technology\\grade-12\\2022\\2022_Feb-March_P1_QP_Eng.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Copyright reserved  \nPlease turn over \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nMARKS:  120 \n \nTIME:  3 hours \n \n \n \n \n \n \n \nThis question paper consists of 15 pages and 3 annexures \nconsisting of 4 pages in total.\nINFORMATION TECHNOLOGY P1 \n \nFEBRUARY/MARCH 2014 \nNATIONAL \nSENIOR CERTIFICATE \nGRADE 12 \n",
+      "math_regions": [
+        {
+          "text": "FEBRUARY/MARCH 2014 ",
+          "bbox": [
+            212.87362670898438,
+            439.18304443359375,
+            385.49542236328125,
+            458.75482177734375
+          ],
+          "font": "Arial-BoldMT",
+          "size": 14.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Information Technology/P1 \n2 \nDBE/Feb.–Mar. 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \nINSTRUCTIONS AND INFORMATION \n  \n \n1. \nThe duration of this examination is three hours. Because of the nature of this \nexamination it is important to note that you will not be permitted to leave the \nexamination room before the end of the examination session. \n  \n \n2. \nNo distinction has been made between the two programming languages in \nthis question paper with regard to the formulation of the questions on \nprogramming. Where required, specific instructions have been provided for \nDelphi and Java candidates respectively. \n  \n \n3. \nYou require the files listed below in order to answer the questions. The \ninvigilator/teacher will tell you where to find them. \n \n  \n \nQuestion1_Delphi:  \nQuestion1_Java: \n  \n \nQuestion1DB.mdb \nQuestion1P.dpr \nQuestion1P.res \nQuestion1U.dfm \nQuestion1U.pas \ntblRespondents.txt \ntblStudents.txt  \nQuestion1.java \nQuestion1DB.mdb  \ntblRespondents.txt \ntblStudents.txt \nTestQuestion1.java  \n \n  \n \n \n \n  \n \nQuestion2_Delphi:  \nQuestion2_Java: \n  \n \nDataQ2.txt \nQuestion2P.dpr  \nQuestion2P.res \nQuestion2U.dfm \nQuestion2U.pas \nuStudent.pas \nDataQ2.txt \nStudent.java \nTestQuestion2.java \n  \n \n \n \n  \n \nQuestion3_Delphi: \nQuestion3_Java: \n  \n \nDataQ3_Delphi.txt \nDataQ3_Java.txt \nMenuQ3_Java.txt \n  \n \n \n \n  \n \nIf you received the files above on an external medium (DVD, CD, stiffy or \nflash drive) write your examination number on the label. \n  \n \n4. \nType your examination number as a comment in the first line of each program \nfile that contains your programming code. \n  \n \n5. \nYour program should always be coded to answer the question in such a way \nthat it will run with different sets of input data. \n  \n \n6. \nRead ALL the questions carefully. Do not do more than the questions require.   \n \n7. \nRead the entire question before you answer any subquestions.  \n  \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            439.919677734375,
+            35.22023010253906,
+            536.6412353515625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "invigilator/teacher will tell you where to find them. ",
+          "bbox": [
+            101.76000213623047,
+            251.2079620361328,
+            365.97601318359375,
+            267.1799621582031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Information Technology/P1 \n3 \nDBE/Feb.–Mar. 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n8. \nSave your work at regular intervals as a precaution against power failures. \n  \n \n9. \nDuring the examination, you may use the manuals originally supplied with the \nhardware and software. You may also use the HELP functions of the \nsoftware. Java candidates may use the Java API files. You may NOT use any \nother resource material.   \n  \n \n10. \nAt the end of this examination session, you must hand in the external medium \nwith all your work saved on it OR you must make sure that all your work has \nbeen saved on the network as explained to you by the invigilator/teacher.   \n  \n \n11. \nEnsure that all files saved on the external medium or network can be read. \n  \n \n12. \nIf required, make printouts of the programming code for all of the questions \nyou have done.  \n  \n \n13. \nAll printing of the questions that you have done will take place within an hour \nof the completion of this examination. \n  \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            439.919677734375,
+            35.22023010253906,
+            536.6412353515625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "been saved on the network as explained to you by the invigilator/teacher.   ",
+          "bbox": [
+            101.76000213623047,
+            209.80799865722656,
+            499.4159851074219,
+            225.77999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Information Technology/P1 \n4 \nDBE/Feb.–Mar. 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \nSCENARIO \n \nMuch research is done internationally on the use of technology. TechnoSA is a \ncompany that is busy with market research on the use of technology by South African \ncitizens.  \n  \n \nQUESTION 1:  PROGRAMMING AND DATABASE \n  \n \nTechnoSA uses students as field officers who request members of the public to \ncomplete a questionnaire. \n \n \n \nA Microsoft Office Access database named Question1DB.mdb, two text files named \ntblRespondents.txt and tblStudents.txt and an incomplete program are provided in \nthe folder named Question1_XXXX, where XXXX refers to the programming language \nyou have studied.  \n  \n \n  \nThe design of the tables in the Question1DB database and sample data for each table \ncan be found in ANNEXURE A.   \n  \n \n  \nNOTE: \nSome of the data that was captured in the tblRespondents table is \nincorrect. Part of your task will be to rectify these mistakes. \n  \n \nDo the following: \n  \n \n  \n• \nMake a backup copy of the Question1DB database BEFORE you start answering \nthe questions. You will need a copy of the original database to be able to test your \nprogram thoroughly. \n  \n \n  \n• \nRename the given folder for QUESTION 1 by replacing the name of the \nprogramming language you have studied with your examination number. \n  \n \n  \n• \nOpen the given incomplete program for QUESTION 1. \n  \n \n  \n• \nAdd your examination number as a comment in the first line of the program file. \n  \n \n  \n• \nCompile and execute the program. The interface displays eight menu options: \nOption A to Option G, and a Quit option.  \n \nNOTE: \n \no \nAn error message will be displayed if any of Option A to Option G are selected, \ndue to the incomplete SQL statements. \n \no \nIf you experience any problems using the database or connecting to the \ndatabase, refer to ANNEXURE B (Delphi)/ANNEXURE C (Java) for \ntroubleshooting hints. \n \no \nIf you still experience database problems, you must nevertheless do the SQL \ncode and submit it for marking. Marks will only be awarded for the \nprogramming code that contains the SQL statements. \n  \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            439.919677734375,
+            35.22023010253906,
+            536.6412353515625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "ANNEXURE B (Delphi)/ANNEXURE C (Java) ",
+          "bbox": [
+            215.27999877929688,
+            695.6640014648438,
+            495.0960693359375,
+            712.3920288085938
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Information Technology/P1 \n5 \nDBE/Feb.–Mar. 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n• \nComplete the code for each menu option by formulating an appropriate  \nSQL statement to display the results for the respective queries as described in \nQUESTIONS 1.1 to 1.7 below. \n  \nNOTE: The code to some input statements and the code to execute the SQL \nstatements and display the results of the queries have already been \nwritten as part of the given code. \n  \n \n1.1 \nMenu Option A \n \n \n \n \nDisplay all the details of the respondents stored in the tblRespondents table, \nsorted by the QuestID field and in descending order.  \n \n \n \n \nExample of the output of the first six records: \n \nNOTE:  The format and order of the dates in the DateSubmitted field may \ndiffer from the example below. \n  \n \n \n  \nQuestID \nDateSubmitted \nCity \nNumMobileDevices \nInternetContract \nConnectionType \nStudentID \n30 \n2013/08/05 \nPretoria \n1 \nTrue \nADSL \n8 \n29 \n2013/08/05 \nPort Elizabeth \n2 \nTrue \nADSL \n6 \n28 \n2013/08/07 \nDurban \n1 \nTrue \nADSL \n5 \n27 \n2013/08/05 \nCape Town \n1 \nFalse \nWiMAX \n8 \n26 \n2013/08/03 \nJohannesburg \n3 \nTrue \n3G \n5 \n25 \n2013/08/08 \nEast London \n0 \nFalse \n \n6 \n: \n \n \n \n \n \n \n \n \n \n (3) \n \n1.2 \nMenu Option B \n  \n \n \nDisplay the QuestID, DateSubmitted and StudentID of all the questionnaires \nthat were submitted after 7 August 2013. \n \n \n \n \nExample of output of the first six records:  \n  \n \n \nNOTE: The format and order of the dates in the DateSubmitted field may \ndiffer from the example below. \n  \n \n \nQuestID \nDateSubmitted \nStudentID \n1 \n2013/08/11 \n7 \n3 \n2013/08/09 \n4 \n4 \n2013/08/09 \n5 \n5 \n2013/08/10 \n9 \n6 \n2013/08/10 \n6 \n12 \n2013/08/09 \n5 \n: \n \n \n \n \n(3) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            439.919677734375,
+            35.22023010253906,
+            536.6412353515625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "2013/08/05 ",
+          "bbox": [
+            115.55999755859375,
+            347.46600341796875,
+            163.06199645996094,
+            359.4449768066406
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/05 ",
+          "bbox": [
+            115.55999755859375,
+            358.385986328125,
+            163.06199645996094,
+            370.3649597167969
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/07 ",
+          "bbox": [
+            115.55999755859375,
+            369.18597412109375,
+            163.06199645996094,
+            381.16497802734375
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/05 ",
+          "bbox": [
+            115.55999755859375,
+            379.9859619140625,
+            163.06199645996094,
+            391.9649658203125
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/03 ",
+          "bbox": [
+            115.55999755859375,
+            390.906005859375,
+            163.06199645996094,
+            402.8849792480469
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/08 ",
+          "bbox": [
+            115.55999755859375,
+            401.70599365234375,
+            163.06199645996094,
+            413.6849670410156
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/11 ",
+          "bbox": [
+            267.3599853515625,
+            601.3801879882812,
+            320.16888427734375,
+            614.636962890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "2013/08/09 ",
+          "bbox": [
+            267.3599853515625,
+            613.3801879882812,
+            320.16888427734375,
+            626.636962890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "2013/08/09 ",
+          "bbox": [
+            267.3599853515625,
+            625.3801879882812,
+            320.16888427734375,
+            638.636962890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "2013/08/10 ",
+          "bbox": [
+            267.3599853515625,
+            637.3801879882812,
+            320.16888427734375,
+            650.636962890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "2013/08/10 ",
+          "bbox": [
+            267.3599853515625,
+            649.3801879882812,
+            320.16888427734375,
+            662.636962890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "2013/08/09 ",
+          "bbox": [
+            267.3599853515625,
+            661.3801879882812,
+            320.16888427734375,
+            674.636962890625
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Information Technology/P1 \n6 \nDBE/Feb.–Mar. 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n1.3 \nMenu Option C \n  \n \n \nAllow the user to enter the name or part of the name of a city. Display the \nCity, NumMobileDevices and ConnectionType fields of respondents from \nthe city that was entered who have an Internet contract and own two or more \nmobile devices.  \n \n \n \n \n \n \n \nExample of the output if the user entered the word 'town': \n \n \n \n \nCity \nNumMobileDevices ConnectionType \nCape Town \n4 WiMAX \nCape Town \n3 WiMAX \n \n \n(7) \n \n1.4 \nMenu Option D \n  \n \n \nDisplay a list of the cities and the average number of mobile devices owned \nby the respondents from each city in a calculated field named \nAvgMobilePerCity. Display the values in the calculated field with TWO \ndecimal places. \n \n \n \n \nExample of the output: \n \n \n \n \nCity \nAvgMobilePerCity \nBloemfontein \n1.00 \nCape Town \n2.40 \nDurban \n1.00 \nEast London \n0.75 \nGeorge \n1.50 \nJohannesburg \n1.80 \nPort Elizabeth \n2.00 \nPretoria \n2.33 \n \n \n(5) \n \n1.5 \nMenu Option E \n \n \n \n \nDisplay the name, surname and current year of study of each student and the \ntotal number of questionnaires he/she submitted. Use NumQuestionnaires \nas the heading of the calculated field.  \n \n \n \n \nExample of the output: \n  \n \n \nName \nSurname YearOfStudy \nNumQuestionnaires \nDylan \nMullan \n3 \n4 \nGert \nSmit \n1 \n3 \nJohn \nDecan \n1 \n5 \nKabelo \nMkosi \n1 \n6 \nMark \nSmith \n2 \n1 \nMichelle \nBotha \n4 \n2 \nPrincess Kweto \n3 \n1 \nSean \nMcCullan \n2 \n3 \nSipho \nModikaze \n3 \n1 \nThandi \nMpofu \n2 \n4 \n \n \n(6) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            439.919677734375,
+            35.22023010253906,
+            536.6412353515625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "total number of questionnaires he/she submitted. Use ",
+          "bbox": [
+            101.76000213623047,
+            554.447998046875,
+            400.5360412597656,
+            570.4200439453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Information Technology/P1 \n7 \nDBE/Feb.–Mar. 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n1.6 \nMenu Option F \n  \n \n \nIncrease the number of mobile devices for all the questionnaires submitted by \nKabelo Mkosi by one. Once the record(s) has/have been updated \nsuccessfully, a message stating that the record(s) was/were successfully \nprocessed will be displayed. The code for this message is given. \n \n \n \n \n  \n \nNOTE: Use Option A to verify the updating of the records for Kabelo. \n (5) \n \n1.7 \nMenu Option G \n  \n \n \nDelete records from the tblRespondents table that do not have an Internet \ncontract but for which a connection type is specified. Once the record(s) \nhas/have been deleted successfully, a message stating that the record(s) \nwas/were successfully processed will be displayed. The code for this \nmessage is given. \n \n \n \n \n  \n \nNOTE: Use Option A to verify the deletion of the records. \n (6) \n \n• Enter your examination number as a comment in the first line of the file containing \nthe SQL statements. \n• Save your program. \n• Make a printout of the code, if required. \n \n[35] \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            439.919677734375,
+            35.22023010253906,
+            536.6412353515625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Kabelo Mkosi by one. Once the record(s) has/have been updated ",
+          "bbox": [
+            101.76000213623047,
+            127.0079574584961,
+            519.5759887695312,
+            142.97994995117188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "successfully, a message stating that the record(s) was/were successfully ",
+          "bbox": [
+            101.75997924804688,
+            140.8079376220703,
+            519.5759887695312,
+            156.77999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "has/have been deleted successfully, a message stating that the record(s) ",
+          "bbox": [
+            101.75994873046875,
+            265.0079650878906,
+            519.5761108398438,
+            280.9799499511719
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "was/were successfully processed will be displayed. The code for this ",
+          "bbox": [
+            101.76000213623047,
+            278.6879577636719,
+            519.5760498046875,
+            294.6599426269531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Information Technology/P1 \n8 \nDBE/Feb.–Mar. 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \nQUESTION 2:  OBJECT-ORIENTED PROGRAMMING \n  \n \nTechnoSA needs to keep updated information on the students acting as field officers \nand monitor their productivity.   \n  \n \nThe files required for this question can be found in the folder named \nQuestion2_XXXX, where XXXX refers to the programming language you have \nstudied.  \n \nYou have been provided with a text file named DataQ2.txt and an incomplete program \nthat consists of:  \n  \n \nDelphi \nJava \n  \n \n \n  \n• A class unit named uStudent which \ndescribes the attributes of a student \nand contains some methods \n• An object class named Student which \ndescribes the attributes of a student \nand contains some methods \n  \n \n \n  \n• A main form unit named Question2U \n• A test class named TestQuestion2 \n  \n \nThe given uStudent/Student class contains the declaration and coding of: \n \n  \n• Four attributes describing a student \n• Four accessor methods \n• Two mutator methods \n  \n \nThe four attributes describing a student are: \n  \n \nDescription \nVariable names used \nDelphi \nJava \nName of student \nfName \nname \nGender of student \nfGender \ngender  \nNumber of questionnaires collected  \nfQuestionnaires \nquestionnaires \nHours spent on the survey \nfHours \nhours \n \nThe text file contains the data of an unknown number of students who assisted with the \nlatest survey. The details of each student regarding the survey appears over FOUR \nlines of text in the file in the following format:  \n  \n \n  \n<Name of student> \n<Gender of student> \n<Number of completed questionnaires collected> \n<Number of hours spent on distributing and collection questionnaires> \n  \n \nAn example of the data for the first three students in the DataQ2.txt text file is given on \nthe next page. \n  \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            439.919677734375,
+            35.22023010253906,
+            536.6412353515625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION 2:  OBJECT-ORIENTED PROGRAMMING ",
+          "bbox": [
+            53.880001068115234,
+            86.5439453125,
+            352.656005859375,
+            103.2719497680664
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "uStudent/Student",
+          "bbox": [
+            109.91999816894531,
+            371.6639709472656,
+            209.91603088378906,
+            388.3919677734375
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Information Technology/P1 \n9 \nDBE/Feb.–Mar. 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \nEliana \nF \n30 \n4.25 \nFairly \nM \n25 \n2.1 \nNeil \nM \n14 \n1.38 \n: \n  \n \nDo the following: \n  \n \n \n \n• \nRename the given folder for QUESTION 2 by replacing the name of the \nprogramming language you have studied with your examination number. \n  \n \nDelphi \nJava \n  \n \n \n  \n• Open the given incomplete program \nfile Question2P.dpr. \n• Open \nthe \ngiven \nincomplete \nTestQuestion2.java test class. \n  \n \n \n  \n• Open the incomplete uStudent.pas \nclass unit. \n• Open the incomplete object class \nStudent.java \n  \n \n \n  \n• Add your examination number as a \ncomment in the first line of both the \nuStudent.pas class unit and the \nQuestion2U.pas main form unit. \n• Add your examination number as a \ncomment in the first line of both the \nStudent.java object class and the \nTestQuestion2.java test class. \n  \n \n• \nCompile and execute the program. The interface displays four menu options: \nOption A to Option C and a Quit option. \n  \n \n2.1 \nDo the following to complete the code in the class unit (Delphi)/object class \n(Java): \n  \n \n \n2.1.1 \nWrite code for a constructor using parameter values to initialise \nthe following attributes of a student: \n \n• \nName  \n• \nGender \n• \nNumber of questionnaires collected \n• \nHours spent on the survey  \n \n(3) \n \n \n2.1.2 \nWrite code for a method named calcAvg to determine the \naverage number of questionnaires distributed and collected by a \nstudent per hour.  The method returns a decimal value.  \n \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            439.919677734375,
+            35.22023010253906,
+            536.6412353515625,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Do the following to complete the code in the class unit (Delphi)/object class ",
+          "bbox": [
+            101.76000213623047,
+            557.68798828125,
+            519.5759887695312,
+            573.6600341796875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Information Technology/P1 \n10 \nDBE/Feb.–Mar. 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \n2.1.3 \nWrite code for a toString method that will construct and return a \nstring which includes labels and information about a student object \nin the following format: \n \n \n \n \n \n  \n \n \nStudent: <Name> (<Gender>) \nCollected questionnaires: <Number of collected questionnaires> \nTotal number of hours: <Hours spent on the survey> \n<Blank line> \n \n \n \n \n \n  \n \n \nExample of the output of the first two student objects using the \ntoString method to display the data:  \n \n \n \n \n \nStudent: Eliana (F) \nCollected questionnaires: 30 \nTotal number of hours: 4.25 \n \nStudent: Fairly (M) \nCollected questionnaires: 25 \nTotal number of hours: 2.1 \n \n: \n \n(4) \n \n2.2 \nDo the following to complete the code in the main form unit (Delphi)/test class \n(Java): \n  \n \n \nNOTE: \nAn array that is capable of storing 20 student objects and a counter \nvariable to keep track of the number of objects in the array has \nbeen declared as part of the given code. \n \n \n \n \n \n2.2.1 \nWrite code to read lines of text from the text file, extract the data for \neach student object, create the object and assign it to the array.  \n \n \n \n \n \n  \n \n \nNOTE: The objects have to be assigned to the array before the \nmenu options are displayed. \n \n(14) \n \n \n2.2.2 \nWrite code to complete Menu Option A to do the following: \n  \n \n \n \nDisplay a list of all the information of all the students using the \ntoString method.  \n \n \n \n \n \n  \n \n \nExample of the output of the data for the first two students: \n  \n \n \n \nList of students \n \nStudent: Eliana (F) \nCollected questionnaires: 30 \nTotal number of hours: 4.25 \n \nStudent: Fairly (M) \nCollected questionnaires: 25 \nTotal number of hours: 2.1 \n \n: \n \n(3) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            439.90972900390625,
+            35.22023010253906,
+            536.6312866210938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Do the following to complete the code in the main form unit (Delphi)/test class ",
+          "bbox": [
+            101.76000213623047,
+            374.68798828125,
+            519.576171875,
+            390.65997314453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Information Technology/P1 \n11 \nDBE/Feb.–Mar. 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \n2.2.3 \nWrite code to complete Menu Option B to do the following: \n  \n \n \n \n  \n \n \nTechnoSA wants the name of the most productive male student \nand the name of the most productive female student. Their \nproductivity is measured by the average number of questionnaires \nthey distributed and collected in an hour.  \n \nUse the calcAvg method to determine the two students (male and \nfemale) with the highest average number of questionnaires \ndistributed and collected. Display the average values rounded to \nTWO decimal places. \n \n \n \n \n \nExample of the output: \n \n \n \n \n \nStudents with the highest average values: \n \nMale: Luca with an average of 28.46 \n \nFemale: Elsa with an average of 17.86 \n \n(11) \n \n \n2.2.4 \nWrite code to complete Menu Option C to do the following: \n  \n \n \n \n  \n \n \nEvery week the students are required to provide the following data: \n \n• \nThe number of completed questionnaires they have collected \n• \nThe number of hours they spent on the survey during the week \n \nThe new data must be added to the previously recorded data for \neach student. \n \n \n \n \n \nAllow the user to enter the following data from the keyboard: \n \n• \nThe name of the student \n• \nThe number of completed questionnaires the student collected \nduring the week \n• \nThe number of hours the student spent on the survey during \nthe week \n \n \n \n \n \nNOTE: \nYou do not have to validate the values entered by the \nuser. \n  \n \n \n \nUse a conditional loop to locate the student object whose \ninformation was entered by the user in the array. If the student \nobject is located, update the student's data in the array. If the \nstudent object is not located in the array, display a suitable \nmessage. \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            439.90972900390625,
+            35.22023010253906,
+            536.6312866210938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Information Technology/P1 \n12 \nDBE/Feb.–Mar. 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n \n \nTest your program with the following test data sets: \n  \n \n \n \nInformation for test data set 1: \n \nName: Eliana \nNumber of completed questionnaires collected: 17 \nNumber of hours: 1.5 \n \n \n \n \n \n \nHINT:  Use Menu Option A to display the data of all the students \nto see whether the student data has been updated with the \nrelevant information. \n \n \n \n \n \nExample of the output: \n  \n \n \n \n: \n \nStudent: Eliana (F) \nCollected questionnaires: 47 \nTotal number of hours: 5.75 \n \n: \n \n \n \n \n \n \nInformation for test data set 2: \n \nName: Frank \nNumber of completed questionnaires collected: 32 \nNumber of hours: 3.6 \n \n \n \n \n \n \nExample of the output: \n  \n \n \n \nThe student is not on the list. \n (12) \n \n• Make sure that your examination number is entered as a comment in the first line of \nthe class unit (Delphi)/object class (Java) as well as the main form unit (Delphi)/test \nclass (Java).   \n• Save all the files. \n• Make a printout of the code, if required. Print the class unit (Delphi)/object class \n(Java) and the main form unit (Delphi)/test class (Java). \n \n[49] \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            439.90972900390625,
+            35.22023010253906,
+            536.6312866210938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "the class unit (Delphi)/object class (Java) as well as the main form unit (Delphi)/test ",
+          "bbox": [
+            71.87999725341797,
+            538.367919921875,
+            519.5759887695312,
+            554.3399658203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": " Make a printout of the code, if required. Print the class unit (Delphi)/object class ",
+          "bbox": [
+            59.400001525878906,
+            581.4479370117188,
+            519.5759887695312,
+            597.4199829101562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "(Java) and the main form unit (Delphi)/test class (Java). ",
+          "bbox": [
+            71.87999725341797,
+            595.1279296875,
+            370.0559997558594,
+            611.0999755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Information Technology/P1 \n13 \nDBE/Feb.–Mar. 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \nQUESTION 3:  PROBLEM-SOLVING PROGRAMMING  \n  \n \nAs part of the survey, a sample of respondents was requested to provide the name of \ntheir favourite computer game and the device they use to play the game.  \n \nThe information supplied by each respondent is captured as a string using the \nfollowing format: \n \n<name of game>#<device used to play the game> \n \nThe device used to play the game can be a PS3 console, an Xbox or a PC. \n \nExamples of the strings of text that were captured:  \n \n• Civilisation#PS3: The game Civilisation is played on a PS3 console. \n• Command & Conquer#PC: The game Command & Conquer is played on a PC. \n  \n \nThe folder Question3_XXXX contains a text file named DataQ3_XXXX.txt, where \nXXXX refers to the programming language you have studied.  \n  \n \nThe given text file (DataQ3_Delphi.txt for Delphi or DataQ3_Java.txt for Java) \ncontains code for the declaration and initialisation of an array named arrData. The \narray contains 35 elements of type string representing the data that was captured.   \n  \n \nContent of the arrData array: \n \nCivilisation#PS3; Command & Conquer#PC; Solitaire#Xbox; Chess#PC; Tetris#PC; \nChess#PC; Command & Conquer#PC; Civilisation#PC; SimCity#PC; Tetris#PC; \nSimCity#PC; Civilisation#PS3; Tetris#PS3; Command & Conquer#PS3; SimCity#PC; \nSolitaire#PC; Sims#Xbox; SimCity#Xbox; Command & Conquer#PC; Chess#PS3; \nTetris#Xbox; Civilisation#Xbox; SimCity#PS3; Solitaire#PC; Sims#Xbox; Command \n& Conquer#PS3; Command & Conquer#PS3; Civilisation#PS3; Civilisation#PS3; \nCommand & Conquer#Xbox; SimCity#PS3; Solitaire#PS3; Civilisation#Xbox; \nCommand & Conquer#PC; SimCity#PC \n  \n \nDo the following: \n  \n \n  \n• \nRename the given folder for QUESTION 3 by replacing the name of the \nprogramming language you have studied with your examination number. \n  \n \n  \n• \nCreate a new program/project/application in the renamed folder for QUESTION 3. \n \n \n \n  \n• \nAdd your examination number as a comment in the first line of the program file(s) \nyou have created that will contain your code. \n  \n \n  \n• \nSave the program file(s) by using the question number as part of the filename in \nthe renamed folder for QUESTION 3. \n  \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            439.90972900390625,
+            35.22023010253906,
+            536.6312866210938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "QUESTION 3:  PROBLEM-SOLVING PROGRAMMING  ",
+          "bbox": [
+            53.880001068115234,
+            85.4639892578125,
+            359.3760070800781,
+            102.1919937133789
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "Create a new program/project/application in the renamed folder for QUESTION 3. ",
+          "bbox": [
+            75.23999786376953,
+            623.8079833984375,
+            511.5360107421875,
+            639.780029296875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Information Technology/P1 \n14 \nDBE/Feb.–Mar. 2014 \n \nNSC \nCopyright reserved  \nPlease turn over \n \n \n• \nDevelop an interface as follows: \n  \n \nDelphi  \nJava  \n  \n \n \n  \n• Use a MainMenu component and \ndevelop an interface with two menu \noptions: Option A and a Quit option. \n• Copy the given code for displaying a \nmenu from the MenuQ3.txt text file. \nThe interface needs to display two \nmenu options: Option A and a Quit \noption. \n  \n \n \n  \n• Add a RichEdit component named \nredQ3 \non \nthe \nform \nto \ndisplay \ninformation. Change the Align property \nof the RichEdit component to alClient. \n \n  \n \n \n  \n• Copy the text for the declaration and \ninitialisation of the arrData array which \nis supplied in the text file to your \nprogram file. \n• Copy the text for the declaration and \ninitialisation of the arrData array which \nis supplied in the text file to your \nprogram file. \n  \n \n \n  \n• Use the following code to complete the \nQuit menu option: \n \nApplication.Terminate; \n• Use the following code to complete the \nQuit menu option: \n \nSystem.exit(0); \n  \n \nWrite code to complete Menu Option A to do the following: \n  \n \n3.1 \nDisplay a numbered list of the different computer games played by the \nrespondents based on the content of the arrData array.  \n \nNOTE: \n \n• The data in the given array, arrData, must be used to compile the list of \ngames to display. If the content of the arrData array changes (for example, \nif another game is added), the displayed list of games must change \naccordingly.  \n \n• The number of different computer games in the arrData array is unknown. \n \n• None of the computer games is allowed to appear more than once in the \nlist when it is displayed. \n \n(18) \n \n3.2 \nAllow the user to select a game from the numbered list (created in  \nQUESTION 3.1) by entering the number of the game. The program must not \ncontinue unless a valid number has been entered from the list. \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            439.90972900390625,
+            35.22023010253906,
+            536.6312866210938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Information Technology/P1 \n15 \nDBE/Feb.–Mar. 2014 \n \nNSC \nCopyright reserved  \n \n \n \nUse the data in the arrData array to calculate the following information for the \nselected game: \n \n• The total number of times the game was mentioned by respondents as \ntheir favourite game \n• The percentage use of each device (PS3, Xbox and PC) to play the game, \nrounded to ONE decimal place \n \n \n \n \nDisplay the name of the selected game and the calculated information in the \nfollowing format: \n \n \n \n \n<name of selected game> was mentioned <number of times mentioned> times. \n \nPercentage use of devices: \n<device 1><tab><device 2><tab><device 3> \n<percentage \nuse \nfor \ndevice \n1><tab><percentage \nuse \nfor \ndevice \n2><tab><percentage use for device 3> \n \n \n \n \nExample 1:  An example of the output if the game Civilisation was selected \nfrom the list: \n \n \n \n \nCivilisation was mentioned 7 times. \n \nPercentage use of devices: \nPS3 \nXbox \nPC \n57.1% \n28.6% \n14.3% \n \n \n \n \nExample 2:  An example of the output if the game Chess was selected from \nthe list: \n \n \n \n \nChess was mentioned 3 times. \n \nPercentage use of devices: \nPS3 \nXbox \nPC \n33.3% \n0.0% \n66.7% \n \n(18) \n \n• Make sure your examination number is entered as a comment in the first line of any \nprogram files containing your code.   \n• Save your program. \n• A printout of the code will be required. \n \n[36] \n \nTOTAL:  120 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            439.90972900390625,
+            35.22023010253906,
+            536.6312866210938,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Information Technology/P1 \n \nDBE/Feb.–Mar. 2014 \n \nNSC \nCopyright reserved  \n \n \nANNEXURE A:  DATABASE STRUCTURE AND SAMPLE DATA \n(Page 1 of 2) \n \nThis annexure shows the database structure and sample data for the tables used in the \nQuestion1DB.mdb database in QUESTION 1. \n \n  \nTable: tblRespondents \n \nThis table contains data on a survey that was done on the use of technology in South \nAfrica. \n \nTable structure: \n \n \nField Name \nType \nSize \nDescription \nQuestID \nNumber \nLong Integer \nA unique code assigned to each completed questionnaire \nDateSubmitted \nDate/Time \nDate \nDate on which the student submitted the questionnaire \n(YYYY/MM/DD) \nCity \nText \n20 \nCity where the respondent lives \nNumMobileDevices \nNumber \nByte \nThe number of mobile devices owned by the respondent \nInternetContract \nYes/No \n \nWhether the respondent has an Internet contract, or not \nConnectionType \nText \n10 \nThe type of Internet connection the respondent uses \nStudentID \nNumber \nLong Integer \nThe ID code of the student who submitted the \nquestionnaire \n \nSample data: \n \nQuestID \nDateSubmitted \nCity \nNumMobileDevices \nInternetContract \nConnectionType \nStudentID \n1 \n2013/08/11 \nJohannesburg \n1 \n \n3G \n7 \n2 \n2013/08/01 \nDurban \n0 \n \n \n4 \n3 \n2013/08/09 \nEast London \n1 \n \nDial-up \n4 \n4 \n2013/08/09 \nDurban \n3 \n \n3G \n5 \n5 \n2013/08/10 \nBloemfontein \n1 \n \nADSL \n9 \n6 \n2013/08/10 \nJohannesburg \n1 \n \nDial-up \n6 \n7 \n2013/08/02 \nEast London \n1 \n \n3G \n6 \n8 \n2013/08/07 \nCape Town \n4 \n \nWiMAX \n8 \n9 \n2013/08/04 \nPort Elizabeth \n2 \n \nADSL \n9 \n10 \n2013/08/03 \nJohannesburg \n3 \n \nADSL \n2 \n11 \n2013/08/05 \nBloemfontein \n1 \n \nWiMAX \n8 \n12 \n2013/08/09 \nGeorge \n2 \n \nWiMAX \n5 \n: \n \n \n \n \n \n \n \nNOTE: \nSome of the data that was captured in the tblRespondents table is \nincorrect. Part of your task will be to rectify these mistakes. \n  \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            439.9196472167969,
+            35.22023010253906,
+            536.6411743164062,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Date/Time ",
+          "bbox": [
+            156.9600067138672,
+            276.90020751953125,
+            205.80886840820312,
+            290.156982421875
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "(YYYY/MM/DD) ",
+          "bbox": [
+            287.5199890136719,
+            288.42022705078125,
+            360.2489013671875,
+            301.677001953125
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Yes/No ",
+          "bbox": [
+            156.9600067138672,
+            324.42022705078125,
+            192.48887634277344,
+            337.6769714355469
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "2013/08/11 ",
+          "bbox": [
+            123.95999908447266,
+            426.78594970703125,
+            171.46200561523438,
+            438.76495361328125
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/01 ",
+          "bbox": [
+            123.95999908447266,
+            437.58599853515625,
+            171.46200561523438,
+            449.5649719238281
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/09 ",
+          "bbox": [
+            123.95999908447266,
+            448.5059814453125,
+            171.46200561523438,
+            460.4849548339844
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "Dial-up ",
+          "bbox": [
+            431.8800048828125,
+            448.5059814453125,
+            462.9420166015625,
+            460.4849548339844
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/09 ",
+          "bbox": [
+            123.95999908447266,
+            459.30596923828125,
+            171.46200561523438,
+            471.28497314453125
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/10 ",
+          "bbox": [
+            123.95999908447266,
+            470.10595703125,
+            171.46200561523438,
+            482.0849609375
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/10 ",
+          "bbox": [
+            123.95999908447266,
+            481.0260009765625,
+            171.46200561523438,
+            493.0049743652344
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "Dial-up ",
+          "bbox": [
+            431.8800048828125,
+            481.0260009765625,
+            462.9420166015625,
+            493.0049743652344
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/02 ",
+          "bbox": [
+            123.95999908447266,
+            491.82598876953125,
+            171.46200561523438,
+            503.8049621582031
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/07 ",
+          "bbox": [
+            123.95999908447266,
+            502.7459716796875,
+            171.46200561523438,
+            514.7249755859375
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/04 ",
+          "bbox": [
+            123.95999908447266,
+            513.5459594726562,
+            171.46200561523438,
+            525.5249633789062
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/03 ",
+          "bbox": [
+            123.95999908447266,
+            524.345947265625,
+            171.46200561523438,
+            536.324951171875
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/05 ",
+          "bbox": [
+            123.95999908447266,
+            535.2659301757812,
+            171.46200561523438,
+            547.2449340820312
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        },
+        {
+          "text": "2013/08/09 ",
+          "bbox": [
+            123.95999908447266,
+            546.0659790039062,
+            171.46200561523438,
+            558.0449829101562
+          ],
+          "font": "ArialMT",
+          "size": 9.0
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Information Technology/P1 \n \nDBE/Feb.–Mar. 2014 \n \nNSC \nCopyright reserved  \n \n \n \nANNEXURE A (continued) \n(Page 2 of 2) \n \nTable: tblStudents  \n \nThis table contains data on the students who conducted the survey.  \n \nTable structure: \n \nField Name \nType \nSize \nDescription \nStudentID \nNumber \nLong Integer \nA number to uniquely identify the student \nName \nText \n20 \nThe student's first name \nSurname \nText \n30 \nThe student's surname \nYearOfStudy \nNumber \nByte \nThe student's current year of study \n \nSample data: \n \n \nStudentID Name \nSurname \nYearOfStudy \n1 Sipho \nModikaze \n3 \n2 Mark \nSmith \n2 \n3 Gert \nSmit \n1 \n4 Thandi \nMpofu \n2 \n5 John \nDecan \n1 \n6 Dylan \nMullan \n3 \n7 Michelle \nBotha \n4 \n8 Kabelo \nMkosi \n1 \n9 Sean \nMcCullan \n2 \n10 Princess \nKweto \n3 \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            439.9196472167969,
+            35.22023010253906,
+            536.6411743164062,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "text": "Information Technology/P1 \n \nDBE/Feb.–Mar. 2014 \n \nNSC \nCopyright reserved  \n \n \nANNEXURE B:  DELPHI – TROUBLESHOOTING DATABASE PROBLEMS \n \nB.1 \nIf you cannot use the given database: \n \n  \n \n• \nCreate your own database with the name Question1DB that includes two \ntables, named tblRespondents and tblStudents in the same folder as \nyour program for QUESTION 1. \n• \nImport the two text files (tblRespondents.txt and tblStudents.txt) to use \nas data for the two required tables (tblRespondents and tblStudents). \n• \nThe first line in the text files contains the field names to be used. \n  \n \n \n  \nB.2 \nIf your program cannot establish connectivity with the database, make sure \nthat the database file Question1DB is in the same folder as your program for \nQUESTION 1. If this is not the case, copy the database file into the same \nfolder as your program. \n  \n \n \n  \nB.3 \nIf your program establishes connectivity but no data is displayed: \n \n  \n \n• \nClick on the ADOQuery component named qryQ1. \n• \nClick on the ellipsis button (three dots) to the right of the \n'ConnectionString' property in the Object Inspector. \n• \nClick on the 'Build' button, which takes you to the Data Link Properties \ndialogue window. \n• \nClick on the 'Provider' tab to open the 'Provider' tab sheet and select \n'Microsoft Jet 4.0 OLE DB Provider'. Click on the 'Next' button.  \n• \nThe 'Connection' tab sheet will be displayed. The first option on the \n'Connection' tab sheet provides an ellipsis button (three dots) that allows \nyou to browse and look for the Question1DB file. You will find this file in \nthe Question1 folder. Once you have found it, select the Question1DB \nfile and then click on the 'Open' button. \n• \nRemove the username 'Admin'. \n• \nClick on the 'Test Connection' button. \n• \nClick 'OK' on each of the open dialogue windows. \n  \n \n \n  \n \n \n  \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            439.9196472167969,
+            35.22023010253906,
+            536.6411743164062,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "text": "Information Technology/P1 \n \nDBE/Feb.–Mar. 2014 \n \nNSC \nCopyright reserved  \n \n \n \nANNEXURE C:  JAVA – TROUBLESHOOTING DATABASE PROBLEMS \n \nC.1 \nIf you cannot use the given database: \n \n  \n \n• \nCreate your own database with the name Question1DB that includes two \ntables named tblRespondents and tblStudents in the same folder as \nyour program for QUESTION 1. \n• \nImport the two text files (tblRespondents.txt and tblStudents.txt) to use \nas data for the two required tables (tblRespondents and tblStudents). \n• \nThe first line in the text files contains the field names to be used. \n  \n \n \n  \nC.2 \nIf your program cannot establish connectivity with the database, make sure \nthat the database file Question1DB is in the same folder as your program for \nQUESTION 1. If this is not the case, copy the database file into the same \nfolder as your program. \n  \n \n \n  \nC.3 \nIf you cannot establish connectivity with the database with the given program \nfiles, use the following source code to ensure database connectivity: \n  \n \ntry \n  { \n     Class.forName (\"sun.jdbc.odbc.JdbcOdbcDriver\"); \n     String filename = \"Question1DB.mdb\"; \n     String database = \"jdbc:odbc:Driver={Microsoft Access Driver (*.mdb)};DBQ=\"; \n            database += filename.trim () + \";DriverID=22;READONLY=true}\";  \n     Connection conn = DriverManager.getConnection (database, \"\", \"\"); \n  } \n  catch (Exception e) \n  { \n     System.out.println (\"Unable to connect with the database\"); \n  } \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P1 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2014 ",
+          "bbox": [
+            439.9196472167969,
+            35.22023010253906,
+            536.6411743164062,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "     String filename = \"Question1DB.mdb\"; ",
+          "bbox": [
+            53.8800048828125,
+            382.7681579589844,
+            305.68878173828125,
+            402.00091552734375
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "     String database = \"jdbc:odbc:Driver={Microsoft Access Driver (*.mdb)};DBQ=\"; ",
+          "bbox": [
+            53.8800048828125,
+            394.17236328125,
+            545.5252075195312,
+            413.4051208496094
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "            database += filename.trim () + \";DriverID=22;READONLY=true}\";  ",
+          "bbox": [
+            53.8800048828125,
+            405.45703125,
+            503.5538330078125,
+            424.6897888183594
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "     Connection conn = DriverManager.getConnection (database, \"\", \"\"); ",
+          "bbox": [
+            53.8800048828125,
+            416.8612365722656,
+            479.5701904296875,
+            436.093994140625
+          ],
+          "font": "CourierNewPS-BoldMT",
+          "size": 9.960000038146973
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

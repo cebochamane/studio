@@ -1,0 +1,839 @@
+{
+  "file": "information-technology\\grade-12\\2020\\2020_Feb-March_P2_QP_Eng_1.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": " \nCopyright reserved \n \nPlease turn over \n \n \nMARKS:  150 \n \nTIME:  3 hours \n \n \n \n \n \n \n \nThis question paper consists of 17 pages. \n \n \n \n \n \n \n \n \n \nINFORMATION TECHNOLOGY P2 \n \nFEBRUARY/MARCH 2015 \nNATIONAL \nSENIOR CERTIFICATE \nGRADE 12 \n",
+      "math_regions": [
+        {
+          "text": "FEBRUARY/MARCH 2015 ",
+          "bbox": [
+            213.713623046875,
+            443.7430725097656,
+            386.3354187011719,
+            463.3148498535156
+          ],
+          "font": "Arial-BoldMT",
+          "size": 14.039999961853027
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Information Technology/P2 \n2 \nDBE/Feb.–Mar. 2015 \n \nNSC \nCopyright reserved \n \nPlease turn over \n \n \nINSTRUCTIONS AND INFORMATION \n  \n \n1. \nThis question paper consists of SIX sections:  \n  \n \n \nSECTION A:   \nSECTION B:   \nSECTION C:   \nSECTION D:   \nSECTION E:   \nSECTION F: \nMultiple-choice Questions \n(10) \nSystem Technologies \n(25) \nCommunication and Network Technologies \n(27) \nData and Information Management \n(26) \nSolution Development \n(27) \nIntegrated Scenario \n(35) \n  \n \n2. \nAnswer ALL the questions. \n  \n \n3. \nRead ALL the questions carefully.   \n  \n \n4. \nThe mark allocation generally gives an indication of the number of facts \nrequired in your answer.  \n  \n \n5. \nNumber the answers correctly according to the numbering system used in \nthis question paper. \n  \n \n6. \nWrite neatly and legibly. \n  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2015 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Multiple-choice Questions ",
+          "bbox": [
+            186.83999633789062,
+            140.80799865722656,
+            327.57598876953125,
+            156.77999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Information Technology/P2 \n3 \nDBE/Feb.–Mar. 2015 \nNSC \nCopyright reserved \nPlease turn over \n \n \nSECTION A:  MULTIPLE-CHOICE QUESTIONS  \n  \n \nQUESTION 1  \n  \n \nVarious options are given as possible answers to the following questions. Choose the \nanswer and write only the letter (A–D) next to the question number (1.1–1.10) in the \nANSWER BOOK. \n  \n \n1.1 \nA ... is a collection of fields on a single entity. \n  \n \n \nA \ndatabase \n  \n \nB \ntable \n  \n \nC \nrecord \n  \n \nD \nbyte \n (1) \n \n1.2 \nWhich design tool would best suit a software developer who wants to \ndetermine the output of an algorithm? \n \n \n \n \nA \nUse case diagram \n \n \n \nB \nIPO diagram \n \n \n \nC \nTrace table \n \n \n \nD \nTOE chart \n \n(1) \n \n1.3 \n... is a collection of programs that is designed to infiltrate a computer and gain \nthe highest level of privileges to take control of the infected computer. \n  \n \n \nA \nA trojan horse \n  \n \nB \nA rootkit \n  \n \nC \nSpyware \n  \n \nD \nA worm \n (1) \n \n1.4 \n... was specifically developed to provide fast data transfer for a video camera \nand external data storage. \n  \n \n \nA \nFireWire \n  \n \nB \nAGP \n  \n \nC \nPCI \n  \n \nD \nSATA \n (1) \n \n1.5 \nWhich ONE of the following options regarding wireless networks is listed from \nthe smallest to the largest area of coverage? \n  \n \n \nA \nWiMAX, Wi-Fi, Bluetooth \n  \n \nB \nWi-Fi, WiMAX, Bluetooth \n  \n \nC \nWiMAX, Bluetooth, Wi-Fi        \n  \n \nD \nBluetooth, Wi-Fi, WiMAX \n (1) \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2015 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "SECTION A:  MULTIPLE-CHOICE QUESTIONS",
+          "bbox": [
+            53.880001068115234,
+            85.4639892578125,
+            314.60406494140625,
+            102.1919937133789
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "the smallest to the largest area of coverage? ",
+          "bbox": [
+            101.76000213623047,
+            635.2079467773438,
+            341.8559875488281,
+            651.1799926757812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "WiMAX, Wi-Fi, Bluetooth ",
+          "bbox": [
+            130.1999969482422,
+            660.5279541015625,
+            265.5360107421875,
+            676.5
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Wi-Fi, WiMAX, Bluetooth ",
+          "bbox": [
+            130.1999969482422,
+            674.3279418945312,
+            265.5360107421875,
+            690.2999877929688
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "WiMAX, Bluetooth, Wi-Fi        ",
+          "bbox": [
+            130.1999969482422,
+            688.1279296875,
+            288.9360046386719,
+            704.0999755859375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Bluetooth, Wi-Fi, WiMAX ",
+          "bbox": [
+            130.1999969482422,
+            701.927978515625,
+            265.5360107421875,
+            717.9000244140625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Information Technology/P2 \n4 \nDBE/Feb.–Mar. 2015 \nNSC \nCopyright reserved \nPlease turn over \n \n \n1.6 \nWhich type of data validation CANNOT be done by means of programming \ncode? \n  \n \n \nA \nPresence check \n  \n \nB \nCorrectness check \n  \n \nC \nRange check \n  \n \nD \nFormat check \n (1) \n \n1.7 \nA/An ... compiles and executes one line of programming code at a time. \n  \n \n \nA \ncompiler \n  \n \nB \ninterpreter \n  \n \nC \ntranslator \n  \n \nD \nassembler \n (1) \n \n1.8 \nWhich ONE of the following is an example of cloud storage? \n  \n \n \nA \nWeb 3.0 \n  \n \nB \nMobi  \n  \n \nC \nSkype \n  \n \nD \nGoogle Drive \n (1) \n \n1.9 \nData mining refers to the process of ... \n  \n \n \nA \nmaintaining the accuracy and consistency of data. \n  \n \nB \nensuring that data meets a specific set of requirements. \n  \n \nC \nanalysing large collections of data. \n  \n \nD \nprotecting data from loss or theft. \n (1) \n \n1.10 \nWhat will the output be when the following algorithm is executed? \n  \n \nnum  5 \nproduct   0 \nloop (repeat) num times \n \nproduct product * num \ndisplay product \n \n \n \n \nA \n0 \n  \n \nB \n25 \n  \n \nC \n5 \n  \n \nD \n625 \n (1) \n \nTOTAL SECTION A:  10 \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2015 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "A/An ... compiles and executes one line of programming code at a time. ",
+          "bbox": [
+            101.76000213623047,
+            196.00794982910156,
+            484.656005859375,
+            211.97994995117188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "product * num ",
+          "bbox": [
+            192.9600067138672,
+            551.5679321289062,
+            270.9360046386719,
+            567.5399780273438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Information Technology/P2 \n5 \nDBE/Feb.–Mar. 2015 \nNSC \nCopyright reserved \nPlease turn over \n \n \nSECTION B:  SYSTEM TECHNOLOGIES  \n  \n \nQUESTION 2 \n  \n \n \n2.1 \nMobile devices will be made available at the centre to access the Internet. \nThese mobile devices have a preloaded operating system. \n  \n \n \n2.1.1 \nDefine an operating system. \n (2) \n \n \n2.1.2 \nWhich mobile operating system is associated with the terms Ice \nCream Sandwich and Jelly Bean? \n \n(1) \n \n \n2.1.3 \nState ONE problem that can occur when upgrading the operating \nsystem on a mobile device. \n \n(1) \n \n \n2.1.4 \nImprovements in technology have made it possible for mobile \noperating systems to support multitasking.  \n \nExplain the concept of multitasking. \n \n(2) \n \n2.2 \nThe mobile devices that the community members will use in the resource \ncentre make use of solid-state drives (SSDs). \n \nGive TWO reasons why solid-state drives are used for storage on the mobile \ndevices instead of hard disk drives. \n \n(2) \n \n2.3 \nOld desktop computers were donated to the centre. These computers \nbecome very slow when a number of applications are open at the same time. \nCloser inspection shows that there is a high level of continuous hard drive \nactivity. \n \n \n \n \n2.3.1 \nWhich term is used for the problem described above? \n (1) \n \n \n2.3.2 \nDescribe how a computer manages to still open a number of \napplications despite having limited RAM. \n  \n(2) \n \n \n2.3.3 \nWhat possible problem(s) will be experienced if the centre tried to \nupgrade the RAM on these computers? \n \n(1) \n \n \n \n \n \n \n \nA local community centre is being equipped with a modern ICT resource centre. The \nresource centre will include access to digital resources, the Internet and mobile \ntechnologies. \n  \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2015 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "centre make use of solid-state drives (SSDs). ",
+          "bbox": [
+            101.76000213623047,
+            442.36798095703125,
+            345.81597900390625,
+            458.3399658203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Give TWO reasons why solid-state drives are used for storage on the mobile ",
+          "bbox": [
+            101.76000213623047,
+            469.9679870605469,
+            519.5761108398438,
+            485.9399719238281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Information Technology/P2 \n6 \nDBE/Feb.–Mar. 2015 \nNSC \nCopyright reserved \nPlease turn over \n \n \n2.4 \nA quotation for new computers for the ICT resource centre with the \nspecifications below has been received. \n  \n \n \nIntel Core i5 2.6 GHz CPU \n2 GB RAM \n3 TB HDD \n \n \n \n \n2.4.1 \nThe Intel Core i5 CPU contains multiple cores. \n \nBriefly explain why this feature improves the performance of the \nCPU. \n \n(2) \n \n \n2.4.2 \nThe quotation was rejected because it was too expensive. \n \nIdentify the single component in the quotation that could clearly be \nidentified as having an unnecessary high specification level. \n \n(1) \n \n \n2.4.3 \nThe processing speed of the CPU is directly influenced by the \nclock speed at which it runs. The clock speed of the CPU is \nnormally much higher than the speed of the system clock. \n \n \n \n \n \n(a) \nDescribe how the clock speed influences the processing \nspeed of the CPU. \n \n(2) \n \n \n \n(b) \nExplain how it is possible that the CPU works at a much \nhigher speed than the speed of the system clock. \n \n(2) \n \n \n2.4.4 \nThe computer motherboard uses both buses and point-to-point \nconnections to transfer data. \n \n \n \n \n \n(a) \nWhat is the purpose of the internal bus on a motherboard? \n (1) \n \n \n \n(b) \n \nExplain the difference between a point-to-point connection \nand a bus. \n \n(2) \n \n2.5 \nThe resource centre manager will be given a new laptop computer for office \nuse. The laptop computer is equipped with a fingerprint sensor. \n  \n \n \n2.5.1 \nState the advantage of the fingerprint sensor on the laptop. \n (2) \n \n \n2.5.2 \nGive another example of a biometric device/system that can be \nused to uniquely identify individuals. \n \n(1) \n \nTOTAL SECTION B:  25 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2015 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "The computer motherboard uses both buses and point-to-point ",
+          "bbox": [
+            158.52000427246094,
+            461.0879821777344,
+            519.5759887695312,
+            477.0599670410156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "point-to-point connection",
+          "bbox": [
+            381.4800109863281,
+            530.06396484375,
+            516.3120727539062,
+            545.9400024414062
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "Give another example of a biometric device/system that can be ",
+          "bbox": [
+            158.52000427246094,
+            640.4879760742188,
+            519.5761108398438,
+            656.4600219726562
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Information Technology/P2 \n7 \nDBE/Feb.–Mar. 2015 \nNSC \nCopyright reserved \nPlease turn over \n \n \nSECTION C:  COMMUNICATION AND NETWORK TECHNOLOGIES \n  \n \nQUESTION 3 \n  \n \nThe computers at the new resource centre need to share an Internet connection; \ntherefore the computers will be networked. \n  \n \n3.1 \nDifferent topologies may be used to set up a cabled Ethernet LAN in the \nresource centre. \n  \n \n \n3.1.1 \nDraw a labelled sketch to illustrate the layout of devices in a star \ntopology. \n \nNOTE:  Include labels for the devices in your sketch. \n \n(3) \n \n \n3.1.2 \nGive TWO reasons why a star topology is used in the majority of \nmodern LANs. \n \n(2) \n \n \n3.1.3 \nName ONE other type of topology that can be used in a LAN. \n (1) \n \n3.2 \nAn access point will also be installed in the resource centre to create a \nwireless network (WLAN). \n  \n \n \n3.2.1 \nWhat is the main advantage in using a WLAN over a cable-based \nLAN? \n \n(1) \n \n \n3.2.2 \nOne access point is not sufficient for the resource centre.  \n \nGive TWO reasons why more than one access point may be \nneeded. \n \n(2) \n \n \n3.2.3 \nA password is required in order to access the WLAN. \n \nWhy does having a password not guarantee the safety of the \nWLAN? \n \n(1) \n \n3.3 \nWhen community members access the Internet, they are exposed to online \nrisks such as spoofing and malware. \n \n \n \n \n3.3.1 \nBriefly explain the concept of spoofing. \n (2) \n \n \n3.3.2 \nName TWO measures that can be taken to prevent the computers \nfrom getting infected with malware. \n \n(2) \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2015 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "What is the main advantage in using a WLAN over a cable-based ",
+          "bbox": [
+            158.39999389648438,
+            401.8079833984375,
+            519.5759887695312,
+            417.77996826171875
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Information Technology/P2 \n8 \nDBE/Feb.–Mar. 2015 \nNSC \nCopyright reserved \nPlease turn over \n \n \n3.4 \nCommunity members sometimes use mobile devices to connect to the \nInternet. \n  \n \n \n3.4.1 \nGive TWO reasons why some websites do not display correctly \nwhen viewed on the mobile devices. \n \n(2) \n \n \n3.4.2 \nWhy is it possible for mobile devices, like tablets, to wirelessly \nconnect to a device like a keyboard, while at the same time using a \nwireless connection to the Internet on a WLAN? \n \n(2) \n \n3.5 \nThe staff members at the resource centre have been encouraged to network \nwith other community resource centres via video conferencing and instant \nmessaging. \n \n \n \n \n3.5.1 \nName the protocol used for video conferencing. \n (1) \n \n \n3.5.2  \nBriefly describe TWO challenges of video conferencing in South \nAfrica. \n \n(2) \n \n \n3.5.3 \nMost instant messaging programs are cross-platform.  \n \nWhat does cross platform mean? \n \n(1) \n \n3.6 \nThe resource centre manager needs to be able to connect remotely when not \nat the centre.  The manager has the choice of a remote desktop connection or \nVPN. \n \n \n    \n \n3.6.1 \nDescribe how the manager will be able to connect remotely by \nusing a VPN. \n \n(3) \n \n \n3.6.2 \nBriefly explain how the user of a remote desktop connection sees \nthe connection on his/her side (the user side) and what it offers. \n \n(2) \n \nTOTAL SECTION C:  27 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2015 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "Most instant messaging programs are cross-platform.  ",
+          "bbox": [
+            158.39999389648438,
+            347.68798828125,
+            448.5360107421875,
+            363.65997314453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "the connection on his/her side (the user side) and what it offers. ",
+          "bbox": [
+            158.52000427246094,
+            512.2079467773438,
+            499.4159851074219,
+            528.1799926757812
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Information Technology/P2 \n9 \nDBE/Feb.–Mar. 2015 \nNSC \nCopyright reserved \nPlease turn over \n \n \nSECTION D:  DATA AND INFORMATION MANAGEMENT  \n  \n \nQUESTION 4 \n  \n \nThe new resource centre needs a database to manage resources, such as books, \nDVDs, iPads.  \n  \n \n4.1 \nA server database will be used rather than a desktop database. Differentiate \nbetween a desktop database and a server database. \n \n(2) \n \n4.2 \nThe resource centre has mobile devices that can be borrowed by community \nmembers. Information about borrowing of resources is stored in a database \ncalled Resources.   \n \nThe table called DevicesTb stores information about the mobile devices and \nthe table called BorrowedTb stores information about when a device is \nborrowed. \n  \n \n \nThe table structures are as follows: \n  \n \n \n \nDevicesTb \nKey \nField name \nData type \nDescription \n \nDeviceID \nText \nUnique device ID \n \nMake \nText \nThe device manufacturer \n \nType \nText \nP-Phone/T-Tablet/L-Laptop \n \nValue \nCurrency \nValue of the device \n \nBorrowedTb \nKey \nField name \nData type \nDescription \n \nBorrowedID \nNumber \nUnique code for each borrow event \n \nDateBorrowed \nDate \nDate device is borrowed \n \nDateReturned \nDate \nDate device is return – left blank by \ndefault \n \nMemberID \nText \nID of the person borrowing the device \n \nDeviceID \nText \nID of borrowed device \n  \n \n \n4.2.1 \nWrite down the relationship between DevicesTb and BorrowedTb, \nclearly indicating the following: \n  \n \n \n(a) \nType of relationship formed – as from the DevicesTb side \n (1) \n \n \n(b) \nThe fields used in the relationship and from which tables  \n (2) \n \n \n(c) \nThe key type of both keys in the relationship – also indicate \nthe table names and field names of keys \n \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2015 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "P-Phone/T-Tablet/L-Laptop ",
+          "bbox": [
+            300.239990234375,
+            422.2079772949219,
+            449.0159912109375,
+            438.1799621582031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Information Technology/P2 \n10 \nDBE/Feb.–Mar. 2015 \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n4.2.2 \nUse the table structures in QUESTION 4.2.1 to write SQL \nstatements for each of the following queries: \n  \n \n \n \n(a) Display the make, type and value of all tablets in descending \norder of value. \n \n(4) \n \n \n \n(b) Delete the records of devices that are telephones. \n (3) \n \n \n \n(c) Decrease the value of each device by 10%. \n (3) \n \n \n \n(d) Display the following information about all the devices that \nhave not yet been returned:  \n• \nID of the person who borrowed the device \n• \nThe type of device borrowed  \n• \nThe date on which the device was borrowed \n  \n \n \n \n(5) \n \n4.3 \nThe table below, called MembersTb, was created and added to the \nResources database. The table keeps track of books being borrowed but \nwas not well designed.  \n \n \n \n \nMembersTb \nKey \nField name \nData type \nDescription \n \nMemberID \nText \nMember's ID \n \nFirstName \nText \nMember's first name \n \nSurname \nText \nMember's surname \n \nAddress \nText \nMember's address  \n \nFine \nText \nFine to be paid for overdue borrowed \nbooks \n \nDateOfBirth \nText \nMember's birth date \n \nBookTitle \nText \nTitle of first book that was borrowed \n \nBookAuthor \nText \nAuthor of the first book borrowed \n \nBookTitle \nText \nTitle of second book that was borrowed \n \nBookAuthor \nText \nAuthor of the second book borrowed \n \n \n \n \n4.3.1 \nSome field data types in the table above are not appropriate.  \n \nChoose TWO fields and recommend more appropriate data types. \n \n(2) \n \n \n4.3.2 \nGive TWO reasons to motivate why the part of the database that \ncontains the MembersTb table is not normalised. \n \n(2) \n \nTOTAL SECTION D:  26 \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2015 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Information Technology/P2 \n11 \nDBE/Feb.–Mar. 2015 \nNSC \nCopyright reserved \nPlease turn over \n \n \nSECTION E:  SOLUTION DEVELOPMENT  \n  \n \nQUESTION 5 \n  \n \nAn administration program has been developed for the resource centre. \n  \n \n5.1 \nThe GUI below is used to input member details. \n  \n \n \n \n \n \n  \n \n \n5.1.1 \nGive a possible motivation for the choice of each of the following \ncomponents: \n \n(a) Combo box for the selection of the age \n \n(b) Radio buttons for the selection of gender \n \nNOTE: The same motivation will NOT be accepted for both \nanswers. \n  \n \n \n(1) \n \n(1) \n \n \n \n \n5.1.2 \nWhy will a value entered into the Surname field rarely lead to a \nruntime error? \n \n(1) \n \n \n5.1.3 \nThe components used for date selection will not prevent an invalid \ndate from being selected. \n \nMotivate this statement and use an example to illustrate your \nanswer. \n \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2015 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Information Technology/P2 \n12 \nDBE/Feb.–Mar. 2015 \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n5.1.4 \nWhen the Save Details button is clicked without the name or \nsurname fields completed, the dialogue box below is displayed. \n \n \n \nCriticise the design of the dialog box. \n \n(2) \n \n5.2 \nThe administration program uses an object class called Member to store the \nmember's details.  \n \nThe Member class is declared with the following attributes and methods: \nMember \n- name: String \n- address: String \n- age: integer \n- validMembership: boolean  \n \n+ getName(): String \n+ setAddress(newAddress) \n+ mayBorrow(): boolean \n+ toString(): String \n \n  \n \n \n5.2.1 \nWhat is the purpose of a constructor in object-orientated \nprogramming? \n \n(1) \n \n \n5.2.2 \nWhy are methods used to change the values of the attributes of a \nMember object? \n \n(1) \n \n \n5.2.3 \nThe mayBorrow() method indicates whether a member may be \nallowed to borrow devices from the centre, or not. \n  \n \n \n \n(a) \n \nClassify the mayBorrow() method as a mutator, accessor or \nauxiliary method. \n \n(1) \n \n \n \n(b) \nA member may borrow devices if any ONE of the following \nconditions is met: \n• \nThe member is 21 years or older and have a known \naddress \n• \nThe member is older than 16 years and membership has \nbeen validated  \n \nWrite pseudocode for the mayBorrow() method to determine \nwhether a member may borrow devices, or not. \n \n(4) \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2015 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "- name: String ",
+          "bbox": [
+            226.8000030517578,
+            331.4937438964844,
+            299.0015869140625,
+            346.18798828125
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "- address: String ",
+          "bbox": [
+            226.81101989746094,
+            344.09039306640625,
+            310.6487731933594,
+            358.7846374511719
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "- age: integer ",
+          "bbox": [
+            226.82205200195312,
+            356.8084716796875,
+            294.6959533691406,
+            371.5027160644531
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "- validMembership: boolean  ",
+          "bbox": [
+            226.822021484375,
+            369.4051208496094,
+            368.0235900878906,
+            384.099365234375
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "+ getName(): String ",
+          "bbox": [
+            226.8000030517578,
+            402.1737365722656,
+            326.1158752441406,
+            416.86798095703125
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "+ setAddress(newAddress) ",
+          "bbox": [
+            226.81106567382812,
+            414.8918151855469,
+            362.2387390136719,
+            429.5860595703125
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "+ mayBorrow(): boolean ",
+          "bbox": [
+            226.81105041503906,
+            427.48846435546875,
+            347.6107482910156,
+            442.1827087402344
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "+ toString(): String",
+          "bbox": [
+            226.82211303710938,
+            440.20654296875,
+            316.3565368652344,
+            454.9007873535156
+          ],
+          "font": "ArialMT",
+          "size": 11.039999961853027
+        },
+        {
+          "text": "What is the purpose of a constructor in object-orientated ",
+          "bbox": [
+            158.52000427246094,
+            485.68798828125,
+            519.5759887695312,
+            501.65997314453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Information Technology/P2 \n13 \nDBE/Feb.–Mar. 2015 \nNSC \nCopyright reserved \nPlease turn over \n \n \n5.3 \nThe administration program offers the facility to do a survey in order to \ndetermine the number of days on which members return items late. For the \nsurvey, items are only considered if it is returned late from 1 up to a maximum \nof 100 days. \n \nThe pseudocode below was designed to calculate the average number of \ndays on which items are returned late, by recording the days late for a \nrandom sample of six late returns. The code contains some errors that need \nto be corrected. \n \nLine Pseudocode \n1 \nCount  1 \n2 \nTotal  0 \n3 \nWhile Count < 6 \n4 \n     Read Days  \n5 \n \nRepeat \n6 \n \n    If Days < 0 or Days > 100 Then \n7 \n \n \n     Display “Invalid days entered”  \n8 \n               ... missing code ...    \n9 \n \nUntil ... missing code ...    \n10 \n     Total  Total + Days  \n11 \n     Count  Count + 1 \n12 \nEnd While \n13 \nAvgDays  Total / Count \n \n \n \n \n \n5.3.1 \nThe purpose of the nested Repeat-Until loop is to ensure that only \ndays within the specified range will be entered. \n  \n \n \n \n(a) \nComplete the missing code in line 8. \n (1) \n \n \n \n(b) \n \nWrite down the missing condition in line 9, needed to \ncomplete the Repeat-Until loop. \n \n(2) \n \n \n5.3.2 \nWith the nested Repeat-Until loop now functioning as required, \ndebugging determines that the program is only allowing five values \nto be entered, instead of the required six values. \n  \n \n \n \n(a) \nUsing the following headings, draw and complete your own \ntrace table with two columns in your ANSWER BOOK: \n \nCount and Count < 6 (WHILE condition) \n \nUse the trace table to show why the error occurs. \n \n(3) \n \n \n \n(b) \n \nA suggestion has been made to change the condition of the \nWHILE loop in order to correct the error.  \n \nShow how the conditions for the WHILE loop should be \nchanged in order to ensure that six values may be entered. \n \n(1) \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2015 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": " Total + Days  ",
+          "bbox": [
+            242.75999450683594,
+            362.7479553222656,
+            350.760009765625,
+            383.15997314453125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": " Count + 1 ",
+          "bbox": [
+            242.75999450683594,
+            377.14794921875,
+            321.96002197265625,
+            397.5599670410156
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": " Total / Count ",
+          "bbox": [
+            221.16000366210938,
+            405.10797119140625,
+            329.1600036621094,
+            425.5199890136719
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "The purpose of the nested Repeat-Until loop is to ensure that only ",
+          "bbox": [
+            158.52000427246094,
+            435.0479736328125,
+            519.5759887695312,
+            451.01995849609375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "complete the Repeat-Until loop. ",
+          "bbox": [
+            186.83999633789062,
+            517.8479614257812,
+            358.2959899902344,
+            533.8200073242188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "With the nested Repeat-Until loop now functioning as required, ",
+          "bbox": [
+            158.52000427246094,
+            545.447998046875,
+            519.5761108398438,
+            561.4200439453125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Information Technology/P2 \n14 \nDBE/Feb.–Mar. 2015 \nNSC \nCopyright reserved \nPlease turn over \n \n \n \n \n(c) \n \nWhy will changing the condition for the WHILE loop not be the \ncorrect solution to the problem?  \n \n(1) \n \n \n \n(d) \n \nGive the line number and the correct instruction for the line \nthat should have been changed to correct the problem, rather \nthan changing the condition for the WHILE loop.  \n \n(1) \n \n5.4 \n• \nThe administration program tracks the number of books borrowed by the \nmembers each day. \n• \nAn array called NumBooks stores the number of books borrowed per \nday from Monday to Friday. \n \nExample of possible data:  NumBooks (16, 19, 21, 13, 17) \n \n• \nAn array called Weekdays stores the names of the days of the week. \n \nExample:  Weekdays(Monday, Tuesday, Wednesday, Thursday, Friday) \n \n \n \n \nWrite an algorithm using pseudocode to determine the day of the week on \nwhich the most books were borrowed. \n \n(4) \n \nTOTAL SECTION E:  27 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2015 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Information Technology/P2 \n15 \nDBE/Feb.–Mar. 2015 \nNSC \nCopyright reserved \nPlease turn over \n \n \nSECTION F:  INTEGRATED SCENARIO \n  \n \nQUESTION 6 \n  \n \nRead the scenario below and answer the questions that follow. \n  \n \nSCENARIO \n \nThe ICT resource centre has presented new opportunities and challenges. A resource \ncentre administrator has been appointed to manage the resource centre. \n  \n \n6.1 \nA draft Acceptable Use Policy (AUP) document which has been compiled for \nthe resource centre includes a section on green computing. \n  \n \n \n6.1.1 \nThe AUP states that, where possible, electronic documents should \nbe used instead of printed documents.  \n \nState TWO advantages of using electronic documents. \n \n(2) \n \n \n6.1.2 \nThe AUP states that the symbol below must appear on all \ncomputers that are bought for the resource centre.  \n \n \n \n \n \n \n \n \nWhat does this symbol indicate? \n \n(1) \n \n \n6.1.3 \nThe AUP does not address the disposal of old computers. \n \nSuggest TWO measures that could be included in the policy to \naddress the disposal of old computers. \n \n(2) \n \n6.2 \n4G technology is a possible alternative Internet connection option for the \nresource centre which is currently using WiMAX. \n \n \n \n \n6.2.1 \nIn which way is 4G technology different from WiMAX? \n \n(2) \n \n \n6.2.2 \nGive an important reason why 4G may not be the more appropriate \nchoice for Internet connection for the resource centre. \n \n(1) \n \n \n6.2.3 \nWhat is the similarity between the technology used for 4G and \nWiMAX connections? \n \n(1) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2015 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Information Technology/P2 \n16 \nDBE/Feb.–Mar. 2015 \nNSC \nCopyright reserved \nPlease turn over \n \n \n6.3 \nTwo of the challenges of the resource centre is to prevent the loss of data and \nto prevent unauthorised access to data.  \n \n \n \n \n6.3.1 \nGive ONE example of human actions which may cause data to be \nlost. \n \n(1) \n \n \n6.3.2 \nBriefly name and explain any TWO techniques that can be used to \nprotect the resource centre's data. \n \n(4) \n \n6.4 \nThe administrator wants to raise awareness of community members regarding \ntheir digital footprint and privacy when browsing the Internet. \n \n \n \n \n6.4.1 \nWhen one is browsing the Internet, the web browser stores cookies. \n \nWhat is a cookie? \n \n(2) \n \n \n6.4.2 \nModern web browsers offer a privacy mode for users when \nbrowsing the Internet.  \n \nGive TWO reasons why a user would want to use the privacy mode. \n \n(2) \n \n6.5 \nThe administrator has set up a wiki for the resource centre. The manager is \nconcerned about the quality of information being added to the wiki. \n  \n \n \n6.5.1 \nHow does a wiki differ from other reference resources? \n (2) \n \n \n6.5.2 \nDescribe TWO ways in which the administrator can ensure that the \ninformation placed on the wiki is of an appropriate standard. \n \n(2) \n \n6.6 \nThe resource centre also provides extra lessons for learners. Videos are \nproduced for these lessons and made sharable on the Internet using \nBitTorrent. \n \n \n \n \n6.6.1 \nExplain how the BitTorrent protocol works. \n \n(2) \n \n \n6.6.2 \nName an alternative way in which the videos could be shared. \n \n(1) \n \n6.7 \nThe resource centre has the option of buying resources online from \ndevelopers and media stores.  \n \n \n \n \n6.7.1 \nThe developers use an encryption key to secure their information \nthat is transmitted over the Internet. \n \nExplain how key encryption works. \n \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2015 ",
+          "bbox": [
+            434.7603759765625,
+            35.22023010253906,
+            531.48193359375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Information Technology/P2 \n17 \nDBE/Feb.–Mar. 2015 \n \nNSC \nCopyright reserved \n \n \n \n6.7.2 \nSome online media stores provide a facility of media repositories. \n  \n \n \n \n(a) \n \n(b) \nWhat is a media repository? \n \nIdentify TWO ways in which the resource centre could benefit \nfrom using a media repository service. \n (1) \n \n \n(2) \n \n6.8 \nThe resource centre is a development that has contributed to the use of \ntechnology regarding many aspects of community life. In this era of \nglobalisation, the resource centre is trying to address the digital divide still \nfound in many communities. \n  \n \n \n6.8.1 \nWhat does the term globalisation mean? \n (2) \n \n \n6.8.2 \nThe use of technology by large organisations, such as the \ngovernment, banks and hospitals, requires that everybody must be \nable to use a variety of new digital devices. Encouraging \nglobalisation at the centre has therefore impacted positively on the \ndaily lives of community members. \n \nGive THREE examples to support this statement. \n \n(3) \n \nTOTAL SECTION F:  \nGRAND TOTAL: \n 35 \n150 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            35.22023010253906,
+            176.16888427734375,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        },
+        {
+          "text": "DBE/Feb.–Mar. 2015 ",
+          "bbox": [
+            434.7604064941406,
+            35.22023010253906,
+            531.4819946289062,
+            48.47698974609375
+          ],
+          "font": "ArialMT",
+          "size": 9.960000038146973
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}

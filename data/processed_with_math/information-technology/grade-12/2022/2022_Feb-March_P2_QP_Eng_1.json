@@ -1,0 +1,1158 @@
+{
+  "file": "information-technology\\grade-12\\2022\\2022_Feb-March_P2_QP_Eng_1.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Thank You for Supporting SA Exam Papers\nYour Leading Past Year Exam Paper Resource Portal\nVisit us @ www.saexampapers.co.za\nYou have Downloaded, yet Another Great \nResource to assist you with your Studies \n",
+      "math_regions": []
+    },
+    {
+      "page": 2,
+      "text": "Copyright reserved \n \nPlease turn over \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nMARKS:  180 \n \nTIME:  3 hours \n \n \n \n \n \n \n \nThis question paper consists of 17 pages. \n \n \n \n \n \n \n \n \n \n \nINFORMATION TECHNOLOGY P2 \n \nFEBRUARY/MARCH 2011 \nNATIONAL \nSENIOR CERTIFICATE\nGRADE 12 \n",
+      "math_regions": [
+        {
+          "text": "FEBRUARY/MARCH 2011 ",
+          "bbox": [
+            214.4406280517578,
+            438.8481140136719,
+            387.0865478515625,
+            454.44976806640625
+          ],
+          "font": "Arial-BoldMT",
+          "size": 13.979999542236328
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Information Technology/P2 \n                       2 \nDBE/Feb. – Mar. 2011 \nNSC \nCopyright reserved \n \nPlease turn over \n \n \nINSTRUCTIONS AND INFORMATION \n \n \n1. \nThis question paper consists of FIVE sections subdivided as follows: \n   \nSECTION A:  Multiple-choice questions  \n \n \n \n (10) \nSECTION B:  Hardware and software \n(61) \nSECTION C:  Applications and implications \n(20) \nSECTION D:  Programming and development of software \n(48) \nSECTION E:  Integrated scenario  \n \n \n \n \n (41) \n \n \n2. \nAnswer ALL the questions. \n  \n \n3. \nRead ALL the questions carefully.   \n \n \n4. \nNumber the answers correctly according to the numbering system used in this \nquestion paper. \n \n \n5. \nWrite neatly and legibly. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.11500549316406,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            436.2080078125,
+            36.17158508300781,
+            538.4231567382812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "SECTION A:  Multiple-choice questions  ",
+          "bbox": [
+            101.81997680664062,
+            142.01951599121094,
+            321.28558349609375,
+            155.41151428222656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Information Technology/P2 \n                       3 \nDBE/Feb. – Mar. 2011 \nNSC \nCopyright reserved \n \nPlease turn over \n \n \nSECTION A:  MULTIPLE-CHOICE QUESTIONS  \n  \n \nQUESTION 1  \n  \n \nVarious options are given as possible answers to the following questions. Choose the \nanswer and write only the letter (A – D) next to the question number (1.1 – 1.10) in the \nANSWER BOOK. \n  \n \n1.1 \nAn approach to information technology in which departments and divisions of \na company maintain their own information systems can be referred to as a … \napproach. \n \n \n \nA \ncentralised \n \n \nB \ndecentralised \n \n \nC \ndepartment/division  \n \n \nD \nhead office \n(1) \n \n1.2 \nA popular file format that refers to a version of a readable word document that \nlooks exactly like the printed version, but is independent of the word \nprocessor that was used to create the document, is known as a … file. \n \n \n \nA \npdf \n \n \nB \npdl \n \n \nC \nexe \n \n \nD \nwav \n(1) \n \n1.3 \nA file with the extension .dll is ... \n \n \n \nA \na dynamic-link library file. \n \n \nB \nused to implement direct links to LAN servers. \n \n \nC \nthe source code for a database management system. \n \n \nD \nused to provide communication to peripheral devices. \n(1) \n \n1.4 \nA virtual office is one ... \n \n \n \nA \nthat uses a LAN and intelligent terminals. \n \n \nB \nwhere employees never enter a physical office, but rather conduct \ntheir business via the Internet. \n \n \nC \nthat implements virtual memory in a LAN using a suite of office \nsoftware. \n \n \nD \nthat can only be used in a metropolitan area network (MAN). \n(1) \n \n1.5 \n… are text files containing information about web pages you have visited. \n \n \n \nA \nWeb browsers \n \n \nB \nStyle sheets \n \n \nC \nCookies \n \n \nD \nRSS feeds \n(1) \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.11500549316406,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            436.2080078125,
+            36.17158508300781,
+            538.4231567382812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "SECTION A:  MULTIPLE-CHOICE QUESTIONS",
+          "bbox": [
+            53.880001068115234,
+            86.87968444824219,
+            314.6099548339844,
+            100.27168273925781
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "department/division  ",
+          "bbox": [
+            158.4849853515625,
+            280.0196533203125,
+            269.15496826171875,
+            293.4116516113281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "a dynamic-link library file. ",
+          "bbox": [
+            158.48516845703125,
+            473.2196960449219,
+            296.4983215332031,
+            486.6116943359375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "that can only be used in a metropolitan area network (MAN). ",
+          "bbox": [
+            158.48516845703125,
+            638.7596435546875,
+            482.1143493652344,
+            652.151611328125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Information Technology/P2 \n                       4 \nDBE/Feb. – Mar. 2011 \nNSC \nCopyright reserved \n \nPlease turn over \n \n \n1.6 \nA … is a computer attached to a network that has had its security \ncompromised and as a result is remotely controlled for a purpose other than \nwhat it was intended for. \n \n \n \nA \nbot \n \n \nB \npuppet \n \n \nC \nTrojan horse \n \n \nD \nzombie \n(1) \n \n1.7 \nSoftware that monitors each keystroke a user types on a specific computer's \nkeyboard, is referred to as … \n \n \n \nA \nspyware. \n  \n \nB \nadware. \n \n \nC \na keylogger. \n \n \nD \na popup. \n(1) \n \n1.8 \n… is a RAID storage technique that splits data, instructions and information \nacross multiple disk drives.  \n \n \n \nA \nStriping \n \n \nB \nStreaming \n \n \nC \nMirroring \n \n \nD \nPartitioning \n(1) \n \n1.9 \nA public wireless network that provides Internet access to mobile computers \nand handheld devices is referred to as a(n) … \n \n \n \nA \ncybercafé. \n \n \nB \nkiosk. \n \n \nC \nhot spot. \n \n \nD \nISP. \n(1) \n \n1.10 \n… is a method of processing where the processor is able to read new \ninstructions from memory before the instruction that is currently being \nprocessed has been completed. \n \n \n \nA \nCaching \n \n \nB \nPipelining  \n \n \nC \nHyperthreading \n \n \nD \nSwapping \n(1) \n \nTOTAL SECTION A:\n 10 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.11500549316406,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            436.2080078125,
+            36.17158508300781,
+            538.4231567382812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "text": "Information Technology/P2 \n                       5 \nDBE/Feb. – Mar. 2011 \nNSC \nCopyright reserved \n \nPlease turn over \n \n \nSCENARIO \n \nThe Department of Welfare has embarked on a project to establish youth centres \nthroughout the country. These centres will consist of facilities to support the \nimprovement of computer literacy skills, crisis management, health issues and careers. \nYou have been invited to be part of the planning committee to assist with the \ninformation technology part of establishing the youth centres. \n \nSECTION B:  HARDWARE AND SOFTWARE  \n  \n \nQUESTION 2 \n  \n \nAn essential part of the project will be to establish e-laboratories. These laboratories \nwill consist of work stations and other peripheral devices that will be connected in a \nnetwork. \n \n2.1 \nEach youth centre will require a minimum of ten work stations in order to \noperate effectively. The following two quotations were selected for \nconsideration by the planning committee. Most of the members of this \ncommittee are not familiar with computer terminology and require your \nassistance. \n                             \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nAnswer the following questions based on the given quotations. \n \n \n \n \n2.1.1 \nWhich computer would be most suitable for the youth centres? \nGive TWO reasons for your choice.  \n \n \n(2) \n                                           Computer A (R4 599) \n \nIntel Pentium Dual-Core 2.2 GHz \n \nThe following software will \n2 Gigabyte DDR2 memory   \n \nbe installed on each machine:           \n300 Gigabyte hard drive \n \n \n► Windows XP \n \n \nDVD writer   \n \n \n \n► Microsoft Office 2007 \nUSB optical mouse and keyboard  \n \n► Free Educational Software \nOn-board network card \nAGP 16x Bus \n                                            Computer B (R5 999) \n \nIntel Pentium Quad-Core 2.4 GHz (MMX) The following software will \n4 Gigabyte DDR2 memory \n \n \nbe installed on each machine:  \n320 Gigabyte hard drive \n \n \n► Windows Vista  \nDVD RW dual layer drive \n \n \n► Microsoft Office 2007 \nUSB optical mouse and keyboard \n \n► Free Educational software  \nOn-board network card \n \n \n► Free Gaming software \nPCI-Express Bus \nMMX instruction set \nAdditional graphics card \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.11500549316406,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            436.2080078125,
+            36.17158508300781,
+            538.4231567382812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "An essential part of the project will be to establish e-laboratories. These laboratories ",
+          "bbox": [
+            53.87994384765625,
+            256.919677734375,
+            519.6227416992188,
+            270.3116760253906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Intel Pentium Dual-Core 2.2 GHz ",
+          "bbox": [
+            113.94000244140625,
+            431.7477111816406,
+            279.28564453125,
+            445.0317077636719
+          ],
+          "font": "TimesNewRomanPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "On-board network card ",
+          "bbox": [
+            113.94000244140625,
+            500.7476501464844,
+            228.99119567871094,
+            514.0316162109375
+          ],
+          "font": "TimesNewRomanPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "Intel Pentium Quad-Core 2.4 GHz (MMX) The following software will ",
+          "bbox": [
+            112.73999786376953,
+            588.7677001953125,
+            466.2477722167969,
+            602.0516967773438
+          ],
+          "font": "TimesNewRomanPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "On-board network card ",
+          "bbox": [
+            112.739990234375,
+            657.7677001953125,
+            227.65447998046875,
+            671.0516967773438
+          ],
+          "font": "TimesNewRomanPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "PCI-Express Bus ",
+          "bbox": [
+            112.739990234375,
+            671.5676879882812,
+            198.0684051513672,
+            684.8516845703125
+          ],
+          "font": "TimesNewRomanPSMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "text": "Information Technology/P2 \n                       6 \nDBE/Feb. – Mar. 2011 \nNSC \nCopyright reserved \n \nPlease turn over \n \n \n \n2.1.2 \n(a) \n \n(b) \n \nWhat is the function of a PCI bus? \n \nExplain how the PCI-Express bus is an improvement on the \nnormal PCI bus. \n(2) \n \n \n(2) \n \n \n2.1.3 \nComputer A includes an AGP bus. What is the advantage of AGP \nover the PCI bus? \n \n(2) \n \n \n2.1.4 \n(a) \n \n \n \n(b) \n \n \n \n(c) \n \nDDR2 is an improved version of DRAM while MRAM is a \nnewer type of RAM. Differentiate between DRAM and MRAM \nin terms of the method that is used to store data. \n \nThe committee is confused about all the different types of \nmemory and does not understand what virtual memory is in \nparticular. Briefly explain what virtual memory is. \n \nExplain the following concepts related to virtual memory:  \n \n(i) \nPaging \n \n \n(ii) Thrashing\n \n \n(2) \n \n \n \n(2) \n \n \n \n(2) \n \n(2) \n \n \n2.1.5 \n(a) \n \n \n \n \n(b) \nElectronic communication between the computer and other \ndevices (internal and external) can either be serial or parallel. \nExplain \nthe \ndifference \nbetween \nserial \nand \nparallel \ncommunication. \n \nDevices can communicate with the CPU by means of IRQs. \nExplain what IRQs are. \n \n \n \n(2) \n \n \n(2) \n \n \n2.1.6 \nDifferentiate between a dual-core and a quad-core processor \nregarding their physical design.  \n \n(2) \n \n \n2.1.7 \nBoth the computers in the advertisement are equipped with a USB \noptical mouse. What does USB stand for? \n \n(1) \n \n \n2.1.8 \n \nAn instruction set is a specific group of instructions that a particular \nCPU can recognise and execute. Computer B has an MMX \ninstruction set.  \n \n \n \n \n \n \n \n \n \n(a) \n \n \n(b) \nWhat distinguishes the MMX instruction set from a standard \ninstruction set? \n \nThe committee wants to know if there are any other alternative \ntypes of instruction sets. You make them aware of the RISC \nand CISC types. Explain how a RISC instruction set is \ndifferent from a CISC instruction set. \n \n(2) \n \n \n \n \n(2) \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.11500549316406,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            436.2080078125,
+            36.17158508300781,
+            538.4231567382812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "Explain how the PCI-Express bus is an improvement on the ",
+          "bbox": [
+            183.36000061035156,
+            114.41960144042969,
+            519.7738037109375,
+            127.81159973144531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "devices (internal and external) can either be serial or parallel. ",
+          "bbox": [
+            183.3599395751953,
+            404.218994140625,
+            519.8184814453125,
+            417.6109924316406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "parallel",
+          "bbox": [
+            477.8399658203125,
+            418.01898193359375,
+            516.4907836914062,
+            431.4109802246094
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "dual-core",
+          "bbox": [
+            299.82000732421875,
+            500.81884765625,
+            349.8876647949219,
+            514.2108154296875
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "quad-core",
+          "bbox": [
+            401.22003173828125,
+            500.81884765625,
+            455.2440185546875,
+            514.2108154296875
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "text": "Information Technology/P2 \n                       7 \nDBE/Feb. – Mar. 2011 \nNSC \nCopyright reserved \n \nPlease turn over \n \n \n \n2.1.9 \nIn the quotation for Computer B it is indicated that Windows Vista is \ninstalled.  \n \nGive TWO reasons why the centres must have the original \ndisk/install files of the operating system. \n \n \n \n \n(2) \n \n \n2.1.10 \nOne of the functions of an operating system is to control and \nmaintain the operations of a computer.  \n \n \n \n \n \n \n \n \n(a) \n \n(b) \nState TWO other functions of the operating system. \n \nYou suggest that the centres consider using open-source \nsoftware.  \n \n(i)  \nGive TWO advantages of open-source software. \n \n(ii) \nGive TWO disadvantages of open-source software. \n(2) \n \n \n \n \n(2) \n \n(2) \n \n2.2 \nThe committee is concerned about the network that needs to be installed at \neach centre since it could be costly and difficult to maintain.  \n \n \n \n2.2.1 \n \nApart from sharing hardware, such as the printer, list THREE other \nadvantages of having a network in each centre. \n \n(3) \n \n \n2.2.2 \nThe committee members complain that having a single printer at \neach of the centres may cause printing jobs to be lost due to \ncongestion in communication channels to the printer. Address their \nconcern by explaining the following concepts. \n \n \n \n \n \n \n \n(a) \n \n(b) \nBuffer \n \nSpooler \n(2) \n \n(3) \n \n \n2.2.3 \n \n \n \nThe committee wants to know what hardware, apart from cables, \nwill be required to set up the network. Motivate why EACH of the \nfollowing items are required by briefly explaining the function of \neach item in a network: \n \n \n \n \n \n \n \n \n \n(a) \n \n(b) \nNetwork interface cards  \n \nSwitch or hub \n(3) \n \n(2) \n \n \n2.2.4 \nFibre-optic cables are mentioned by one of the committee \nmembers as an option to connect the computers in each centre. \nExplain why UTP cables, rather than fibre-optic cables, will be \nbetter suited to this application. \n \n \n \n(2) \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.11500549316406,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            436.2080078125,
+            36.17158508300781,
+            538.4231567382812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "disk/install files of the operating system. ",
+          "bbox": [
+            158.45999145507812,
+            142.01963806152344,
+            373.28875732421875,
+            155.41163635253906
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "You suggest that the centres consider using open-source ",
+          "bbox": [
+            183.05996704101562,
+            238.6194305419922,
+            519.8185424804688,
+            252.0114288330078
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Give TWO advantages of open-source software. ",
+          "bbox": [
+            216.97796630859375,
+            280.0194091796875,
+            477.1369323730469,
+            293.4114074707031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Give TWO disadvantages of open-source software. ",
+          "bbox": [
+            216.96237182617188,
+            307.619384765625,
+            492.504150390625,
+            321.0113830566406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Fibre-optic cables are mentioned by one of the committee ",
+          "bbox": [
+            158.4347381591797,
+            666.3590087890625,
+            519.5491333007812,
+            679.7509765625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Explain why UTP cables, rather than fibre-optic cables, will be ",
+          "bbox": [
+            158.45993041992188,
+            693.9590454101562,
+            519.5671997070312,
+            707.3510131835938
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "text": "Information Technology/P2 \n                       8 \nDBE/Feb. – Mar. 2011 \nNSC \nCopyright reserved \n \nPlease turn over \n \n \n \n2.2.5 \nYou suggest that the network to be used should be a client-server \nnetwork. \n \n \n \n \n \n \n \n \n(a) \n \n(b) \n \nName an alternative type of network to a client-server network.\n \nGive TWO reasons why a client-server network would be \nbetter suited for a centre than the other type of network that \nyou named in QUESTION 2.2.5.(a). \n(1) \n \n \n \n(2) \n \n \n2.2.6 \nSupport personnel should be appointed to assist with the \nmaintenance of the network. Explain how the problem of \nmaintenance can be solved by the following support personnel: \n \n \n \n \n(a)  \n \n(b) \nNetwork administrator \n \nNetwork technician \n(2) \n \n(2) \n \n2.3 \nThe committee is investigating the possibility of connecting all the youth \ncentres in the country into a wide-area network (WAN).  \n \n \n \n \n2.3.1  \nYou are recommending the use of routers to set up the WAN. \nMotivate your recommendation by naming TWO advantages of \nrouters. \n \n \n(2) \n \n \n2.3.2  \nCables or wireless communication channels can be used in a \nWAN. Name TWO advantages of using wireless media for this \nWAN.  \n \n \n(2) \n \nTOTAL SECTION B:\n 61 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.11500549316406,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            436.2080078125,
+            36.17158508300781,
+            538.4231567382812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "You suggest that the network to be used should be a client-server ",
+          "bbox": [
+            158.4588165283203,
+            86.81968688964844,
+            519.5161743164062,
+            100.21168518066406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Name an alternative type of network to a client-server network.",
+          "bbox": [
+            183.06002807617188,
+            128.2195281982422,
+            515.9659423828125,
+            141.6115264892578
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "reasons why a client-server network would be ",
+          "bbox": [
+            250.1999969482422,
+            154.67967224121094,
+            519.8082885742188,
+            168.07167053222656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "centres in the country into a wide-area network (WAN). ",
+          "bbox": [
+            101.82008361816406,
+            335.2196044921875,
+            396.5987854003906,
+            348.6116027832031
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "text": "Information Technology/P2 \n                       9 \nDBE/Feb. – Mar. 2011 \nNSC \nCopyright reserved \n \nPlease turn over \n \n \nSECTION C:  APPLICATIONS AND IMPLICATIONS  \n  \n \nQUESTION 3:  e-COMMUNICATION \n  \n \nA pilot youth centre is set up with ten computers linked into a client-server network.  \nYour task is to convince the committee to allow the centre to access the Internet. \n \n \n \n3.1 \nThe committee is concerned about some issues relating to the Internet. \n \n \n \n3.1.1 \n \nApart from using e-mail, indicate TWO other ways that the youth \ncan communicate over the Internet.  \n \n(2) \n \n \n3.1.2 \nApart from communicating, state TWO other useful activities that \nthe Internet provides that people can make effective use of to \nimprove their lives. \n \n \n(2) \n \n \n3.1.3 \n \nThe youth need to be informed about social networking websites \non the Internet.  \n \n \n \n \n \n \n \n \n(a)  \n \n \n(b) \nState ONE advantage of participating in activities on social \nnetworking websites. \n \nState TWO disadvantages of social networking websites. \n \n(1) \n \n(2) \n \n3.2 \nGive advice on how one can ensure that information found on the Internet is \nreliable.   \n \n(2) \n \n  \n  \n[9] \n \nQUESTION 4:  SOCIAL AND ETHICAL ISSUES  \n  \n \nThe members of the committee insist on a workshop to educate the youth about legal \nissues surrounding the use of the Internet. As the IT person on the team, you are \nresponsible to formulate relevant information to present at the workshop. \n  \n \n4.1 \nExplain the term computer ethics. \n(2) \n \n4.2 \nDefine each of the following concepts:  \n \n \n \n4.2.1 \nCopyright \n(1) \n \n \n4.2.2 \nPlagiarism \n(1) \n \n4.3 \nComputer crime using the Internet is on the increase. Explain the following \ntypes of computer crime: \n \n \n \n4.3.1 \n \n4.3.2 \nIdentity theft  \n \nPhishing \n(1) \n \n(1) \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.11500549316406,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            436.2080078125,
+            36.17158508300781,
+            538.4231567382812,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "QUESTION 3:  e-COMMUNICATION ",
+          "bbox": [
+            53.880001068115234,
+            115.61967468261719,
+            255.96719360351562,
+            129.0116729736328
+          ],
+          "font": "Arial-BoldMT",
+          "size": 12.0
+        },
+        {
+          "text": "A pilot youth centre is set up with ten computers linked into a client-server network. ",
+          "bbox": [
+            53.880001068115234,
+            145.85972595214844,
+            523.1809692382812,
+            159.25172424316406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Apart from using e-mail, indicate TWO other ways that the youth ",
+          "bbox": [
+            158.4600372314453,
+            217.4996795654297,
+            519.6669311523438,
+            230.8916778564453
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "text": "Information Technology/P2 \n                       10 \nDBE/Feb. – Mar. 2011 \nNSC \nCopyright reserved \n \nPlease turn over \n \n \n4.4 \nThe pilot centre has created a website to promote its activities and to \nencourage more public participation. \n  \n \n \n4.4.1 \nState ONE way that the centre can earn revenue from the website. \n(1) \n \n \n4.4.2 \nDo you think it is wise to have a blog on the website where the \npublic can enter comments? Motivate your answer. \n \n(2) \n \n4.5 \nThe youth centre must promote the concept of 'green computing'. Name TWO \ngood habits that computer users must practise to ensure that this concept is \nencouraged. \n \n \n(2) \n [11] \n \nTOTAL SECTION C:\n 20 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.11500549316406,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            436.1889343261719,
+            36.17158508300781,
+            538.4041137695312,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "text": "Information Technology/P2 \n                       11 \nDBE/Feb. – Mar. 2011 \nNSC \nCopyright reserved \n \nPlease turn over \n \n \nSECTION D:  PROGRAMMING AND SOFTWARE DEVELOPMENT  \n  \n \nQUESTION 5:  ALGORITHMS AND PLANNING \n  \n \nThe youth centre has a collection of resources with information and advice on careers. \nThey want to have a database of these resources so that young people can easily get \naccess to the information.  \n  \n \n5.1 \nA comma-separated file called resources.csv has been created which \ncontains a list of all the resources. In a comma-separated file the fields are \nseparated by means of commas. A sample of the contents of the file is as \nfollows: \n \n \n \n \nResourceID,Title,ResourceType,Publisher,Contact \n1,Engineering Careers,Book,Max McMillan,011 456 3212 \n2,Choosing a Degree,Website,SA University Council,033 456 3452 \n3,Becoming a Medical Practioner,Book,WHO,021 678 1244 \n4,Learning a Trade,Website,Artisans SA, 013 553 1123 \n5,Becoming a Teacher,Website,Education4All,012 948 4432 \n \n \n \n5.1.1 \nHow many different fields does each entry in the file have? \n(1) \n \n \n5.1.2 \nWhat is the purpose of the first line in the file? \n(2) \n \n \n5.1.3 \nName TWO types of application software that can use .csv files for \ninputting data. Do NOT give proprietary/brand names of the \nsoftware. \n \n \n(2) \n \n \n5.1.4 \nBesides a comma, give ONE other character that can be utilised to \nseparate the fields in a .csv file. Justify your choice of character. \n \n(1) \n \n5.2 \nYou are required to develop software to process the .csv file (referred to in \nQUESTION 5.1) and to store the resulting data. You develop a simple \nhigh-level algorithm that can be used to process the file: \n \n1. Enter the file name from the keyboard \n2. Open the file for input \n3. Read each line of data from the file \n4. Extract each piece of data from the line \n5. Store the data that has been extracted \n6. Close the file \n \n \n \n \n5.2.1 \nIn line 1 of the given algorithm the user has to enter the name of \nthe file. Give a hint on how to make sure that the user enters the \nfile name in the correct format.  \n \n \n(1) \n \n \n5.2.2 \nAssume that the user has entered the correct filename. Give ONE \npossible error that may still occur when line 2 of the algorithm is \nexecuted, that is when trying to open the file. \n \n \n(1) \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.11500549316406,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            436.1889343261719,
+            36.17158508300781,
+            538.4041137695312,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "A comma-separated file called ",
+          "bbox": [
+            101.80799865722656,
+            200.21971130371094,
+            281.06646728515625,
+            213.61170959472656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "contains a list of all the resources. In a comma-separated file the fields are ",
+          "bbox": [
+            101.81997680664062,
+            214.0196990966797,
+            519.5402221679688,
+            227.4116973876953
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "inputting data. Do NOT give proprietary/brand names of the ",
+          "bbox": [
+            157.55996704101562,
+            426.7796630859375,
+            519.8531494140625,
+            440.1716613769531
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "high-level algorithm that can be used to process the file: ",
+          "bbox": [
+            98.15997314453125,
+            537.239501953125,
+            398.4096984863281,
+            550.6314697265625
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "text": "Information Technology/P2 \n                       12 \nDBE/Feb. – Mar. 2011 \nNSC \nCopyright reserved \n \nPlease turn over \n \n \n \n5.2.3 \nAssume that the user has entered the wrong filename. Indicate \nany TWO appropriate actions that your software should perform in \norder to handle this error. \n \n \n(2) \n \n \n5.2.4 \nTo read the data from the file one line at a time you need to use a \nloop. You have to choose between a counting (for) loop or a \nconditional (while) loop. Explain why you would rather choose a \nconditional loop. \n \n \n \n(2) \n \n \n5.2.5 \nWhen extracting the contact number from each entry in the file, \nwhich data type would you use for the variable to store the contact \nnumber? Explain your choice. \n \n \n(2) \n \n \n5.2.6 \nGive TWO reasons why the final step (closing the file) is \nconsidered important. \n \n(2) \n \n5.3 \nOne of the requirements when writing programming code is that it should be \neasy for other programmers to maintain. Two techniques that can be used to \nwrite easily maintainable code are object-oriented programming and good \nprogramming conventions. \n \n \n \n5.3.1 \nGive TWO advantages of using object-oriented programming when \nthere are multiple developers involved in coding a piece of \nsoftware. \n(2) \n \n \n5.3.2 \nObject-oriented programming makes use of encapsulation. Give a \ndefinition of encapsulation. \n \n(2) \n \n \n5.3.3 \nIndicate whether the following statements about object-oriented \nprogramming are TRUE or FALSE: \n \n \n \n \n \n(a)  \n \n(b) \n \n \n(c) \nYou can have only one object for each class that you write. \n \nMethods in a class can have the same name as long as their \nparameters are different. \n \nIt is not possible to have an array as an attribute in a class. \n(1) \n \n \n(1)  \n \n(1) \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.11500549316406,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            436.1889343261719,
+            36.17158508300781,
+            538.4041137695312,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "write easily maintainable code are object-oriented programming and good ",
+          "bbox": [
+            101.81997680664062,
+            335.21942138671875,
+            519.5209350585938,
+            348.6114196777344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "advantages of using object-oriented programming when ",
+          "bbox": [
+            218.219970703125,
+            376.67938232421875,
+            518.8093872070312,
+            390.0713806152344
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Object-oriented programming makes use of encapsulation. Give a ",
+          "bbox": [
+            160.12667846679688,
+            431.8193359375,
+            519.580322265625,
+            445.2113342285156
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Indicate whether the following statements about object-oriented ",
+          "bbox": [
+            160.11465454101562,
+            473.21929931640625,
+            519.5484008789062,
+            486.6112976074219
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "text": "Information Technology/P2 \n                       13 \nDBE/Feb. – Mar. 2011 \nNSC \nCopyright reserved \n \nPlease turn over \n \n \n \n5.3.4 \nThe algorithm given below searches an array (called c) of ten \nstrings for all occurrences of the word Career and displays the \nword each time it is found. \n \nLINE \n1 \n \na Å 0 \n2 \nb Å ''Career'' \n3 \n \nLOOP WHILE a < 10 \n4 \n \nIF c[a] EQUALS b \n5 \nDISPLAY c[a] \n6 \n \n \nEND IF \n7 \n \n \n a Å a + 1  \n8 \n \nEND LOOP \n \nThe algorithm given is difficult to read because it does not follow \ngood coding conventions. Rewrite the entire algorithm and apply \ngood coding techniques so that it is easier to read and understand. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n(4) \n \n \n5.3.5 \nGive TWO reasons why programmers might make use of \ncomments in their code.  \n \n(2) \n \n5.4 \nThe youth centre wants to reward young people who use the centre's facilities \noften, with free air-time. Any person who has visited the centre 20 times or \nmore in a year or any Grade 12 learner who has visited the centre more than \nfive times will get free airtime. Study the following algorithm to determine \nwhether a person receives the free air-time or not: \n \nLINE \n1 \nIF grade = 12 AND visits > 5 OR visits >= 20  \n2 \n \nDISPLAY ''You get free air-time'' \n3 \nELSE \n4 \n \nDISPLAY ''No free air-time'' \n5 \nEND IF \n \n \n \n \n5.4.1 \nAssume that the value of 12 has been assigned to the variable \nnamed grade and the value of 7 has been assigned to the \nvariable named visits. For each of the following statements \nstate whether the conditions will evaluate to a result of TRUE or \nFALSE: \n \n \n \n \n \n \n \n(a)  \n \n(b) \n \n(c) \ngrade = 12 AND visits > 5 \n \nvisits >= 20 \n \ngrade = 12 AND visits > 5 OR visits >= 20 \n(1) \n \n(1) \n \n(2) \n \n \n \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.11500549316406,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            436.1889343261719,
+            36.17158508300781,
+            538.4041137695312,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": " a + 1  ",
+          "bbox": [
+            302.280029296875,
+            239.79566955566406,
+            359.87158203125,
+            253.37966918945312
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "often, with free air-time. Any person who has visited the centre 20 times or ",
+          "bbox": [
+            101.82003784179688,
+            391.43939208984375,
+            519.5326538085938,
+            404.8313903808594
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "whether a person receives the free air-time or not: ",
+          "bbox": [
+            101.82003784179688,
+            432.83935546875,
+            370.66424560546875,
+            446.2313537597656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "IF grade = 12 AND visits > 5 OR visits >= 20  ",
+          "bbox": [
+            186.90003967285156,
+            473.7353210449219,
+            518.0457763671875,
+            487.3193359375
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "You get free air-time",
+          "bbox": [
+            267.24005126953125,
+            488.6153259277344,
+            418.4158935546875,
+            502.1993408203125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "No free air-time",
+          "bbox": [
+            267.2400817871094,
+            517.0552978515625,
+            382.4219665527344,
+            530.6392822265625
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "grade = 12 AND visits > 5",
+          "bbox": [
+            183.3000946044922,
+            643.2352905273438,
+            363.2712707519531,
+            656.8192749023438
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "visits >= 20",
+          "bbox": [
+            183.3000030517578,
+            670.4757080078125,
+            269.6868896484375,
+            684.0596923828125
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "grade = 12 AND visits > 5 OR visits >= 20",
+          "bbox": [
+            183.30001831054688,
+            697.6557006835938,
+            478.45184326171875,
+            711.2396850585938
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "text": "Information Technology/P2 \n                       14 \nDBE/Feb. – Mar. 2011 \nNSC \nCopyright reserved \n \nPlease turn over \n \n \n \n5.4.2 \nThe algorithm given in QUESTION 5.4 can also be written as \nfollows: \n \nLINE \n1 \nIF _________________________________  \n2 \n \nDISPLAY ''No free air-time'' \n \n3 \nELSE \n \n4 \n \nDISPLAY ''You get free air-time'' \n \n5 \nEND IF  \n \nWrite down the Boolean expression that should appear in the \nunderlined part in LINE 1 of the algorithm above so that it produces \nthe same result as the given algorithm in the introduction of \nQUESTION 5.4. \n \n \n \n \n \n \n \n \n \n \n \n \n \n(2) \n \n5.5 \nA number of career counsellors work at the youth centre. When learners \nregister at the centre they are assigned to a particular career counsellor. A \ncounsellor can counsel any number of learners. Some counsellors are \navailable fulltime, others weekends only and others by appointment only. A \ndatabase has been designed to store information on learners and their \ncounsellors. Below are screenshots of certain aspects of the database. \n \nFIGURE A – DATA  \n \nFIGURE B – PROPERTIES OF THE Availability FIELD \n \n \n \n \n \n5.5.1 \nGive TWO advantages of storing data in a database as opposed to \ntext files. \n \n(2) \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.11500549316406,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            436.1889343261719,
+            36.17158508300781,
+            538.4041137695312,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "No free air-time",
+          "bbox": [
+            323.8800048828125,
+            156.39564514160156,
+            439.0618896484375,
+            169.97964477539062
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        },
+        {
+          "text": "You get free air-time",
+          "bbox": [
+            328.6200256347656,
+            184.89564514160156,
+            479.7958679199219,
+            198.47964477539062
+          ],
+          "font": "CourierNewPSMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "text": "Information Technology/P2 \n                       15 \nDBE/Feb. – Mar. 2011 \nNSC \nCopyright reserved \n \nPlease turn over \n \n \n \n5.5.2 \nWhy should the CounsellorID field not be used as a primary key? \n(1) \n \n \n5.5.3 \nThe Availability field has been specified as a text field with \nproperties as indicated in FIGURE B. \n \n \n \n \n \n(a)  \n \n \n \n(b) \n \nWhich property in FIGURE B will you need to change in order \nto ensure that the user can only type in the text Fulltime, \nWeekends or By Appointment?  \n \nGive ONE other solution to avoiding the possibility of entering \nincorrect information in the Availability field. \n \n \n(2) \n \n \n(1)  \n \n \n5.5.4 \nExplain what the value 255 in the field size property in FIGURE B \nspecifically means. \n \n(1) \n \n \n5.5.5 \nIn order to reduce data redundancy one usually normalises \ndatabase tables. Normalise the table shown in FIGURE A by \nsplitting it into two related tables and do the following: \n \n \n \n \n \n(a)  \n \n \n(b) \n \n \n \n(c) \nWrite down the TWO table names and the fields that will \nappear in each table.  \n \nIndicate the primary keys in each table by underlining the field \nin the answer to QUESTION 5.5.5(a) that you will choose as \nthe primary key. \n \nA foreign key is required to create a relationship between the \ntables. \n \n(i)  \nGive the field name that will be used as the foreign key. \n \n(ii) \nIn which one of the two tables will the field that you have \n \nidentified in QUESTION 5.5.5(c) (i) be the foreign key? \n \n(2) \n \n \n \n(2)  \n \n \n \n \n(1) \n \n \n(1) \n \nTOTAL SECTION D:\n 48 \n \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.11500549316406,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            436.1889343261719,
+            36.17158508300781,
+            538.4041137695312,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "text": "Information Technology/P2 \n                       16 \nDBE/Feb. – Mar. 2011 \nNSC \nCopyright reserved \n \nPlease turn over \n \n \nSECTION E:  INTEGRATED SCENARIO  \n  \n \nQUESTION  6 \n  \n \nThe youth centre has created its own website. The website of the youth centre \ncontains resources for selecting a career, informative videos for download and articles \nrelated to HIV/Aids, relationships and other topics related to young people.   \n  \n \n6.1 \nThe youth centre has hosted their website on one of their own servers at the \ncentre. This ensures that they are in control of the server hosting their site at \nall times.  \n \n \n \n6.1.1 \nWhat specialised software is required on the server thereby \nallowing it to host a website? \n \n(1) \n \n \n6.1.2 \nWhich protocol (give the full name) will be used to transmit the \nwebsite data when another computer on the Internet requests \ninformation from the website on the youth centre's server? \n \n \n(2) \n \n \n6.1.3 \nExplain why the youth centre would still require an account with an \nISP even though it is hosting its own website.  \n \n(1) \n \n \n6.1.4 \nThe youth centre currently has a 3GB cap on their ADSL account. \nOne of the advantages of DSL is that it transmits at fast speeds on \nexisting standard copper wiring. What is the specific advantage of \nADSL which makes it suitable for Internet access? \n \n \n \n(2) \n \n \n6.1.5 \nThe youth centre is concerned that providing videos on its website \nwill use too much of its bandwidth.  \n \n \n \n \n \n(a)  \n \n(b) \nExplain the meaning of the term bandwidth. \n \nSuggest a solution which will allow the centre to have videos \non its website without using its own bandwidth.  \n(2) \n \n \n(2)  \n \n6.2 \nThe youth centre manager has been told that if he has a URL for the website \nthen he does not need to use the numerical IP address anymore. The \nmanager chooses the URL http://www.youthlifecentre.org.za. \n \n \n \n6.2.1 \nWhen he visits the login page on the website, why does the \nmanager see 'https' at the beginning of the URL instead of 'http'?  \n \n(2) \n \n \n6.2.2 \nThe manager needs to know whether he can use the same domain \nname for both the website and his e-mail address. Explain whether \nor not he can use the same domain name for both.  \n \n \n(2) \n \n \n6.2.3 \nExplain why the youth centre's website needs both the numerical \nIP address as well as the URL. \n \n(2) \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.11500549316406,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            436.1889343261719,
+            36.17158508300781,
+            538.4041137695312,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "related to HIV/Aids, relationships and other topics related to young people.   ",
+          "bbox": [
+            53.8800048828125,
+            166.4996795654297,
+            458.8675842285156,
+            179.8916778564453
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "manager chooses the URL http://www.youthlifecentre.org.za. ",
+          "bbox": [
+            101.8201904296875,
+            586.6194458007812,
+            428.6341247558594,
+            600.0114135742188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "name for both the website and his e-mail address. Explain whether ",
+          "bbox": [
+            158.4601593017578,
+            669.3594970703125,
+            519.5476684570312,
+            682.75146484375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "text": "Information Technology/P2 \n                       17 \nDBE/Feb. – Mar. 2011 \nNSC \nCopyright reserved \n \n \n \n \n6.3 \nThe designers of the website want to use pop-ups on the website. \n \n \n \n6.3.1 \nWhat is a pop-up? \n(1) \n \n \n6.3.2 \nMost web-browsers block pop-ups by default. Explain why most \nweb browsers do this. \n \n(2) \n \n \n6.3.3 \nMotivate why you recommend that the website contain pop-ups. \n(2) \n \n6.4 \nThe youth centre wants to provide a user portal for young people who use the \nwebsite. This portal should allow young people to login to the site with a \nusername and password and contribute their own content to a wiki. They will \nalso be able to participate in online discussions on various topics including \nHIV/Aids and relationships. \n \n \n \n6.4.1 \nYou insist that the website content includes a privacy policy. What \ntype of information should be made clear to users in a website's \nprivacy policy?  \n \n \n(2) \n \n \n6.4.2 \nWhat is a wiki?  \n(2) \n \n \n6.4.3 \nWould you recommend using a wiki on the website to build a \nsource of information for teenagers on HIV/Aids and relationships? \nJustify your answer. \n \n \n(3) \n \n \n6.4.4 \nThe youth centre needs to make a decision on whether to publish a \nuser's full name or just its username when it contributes to an \nonline discussion on the website. State whether you think it should \nshow usernames or full names on the discussion forum. Justify \nyour answer. \n \n \n \n \n(2) \n \n6.5 \nThe committee members are curious about the way e-mails are sent and \nreceived. Explain the concept packet switching.  \n \n(4) \n \n6.6 \nLearners will be encouraged to use the Internet to do research for their \nprojects. They should be aware of the problem of information overloading. \nExplain how information overloading can have a negative impact on users.  \n \n \n(2) \n \n6.7 \nIt will be difficult to find sponsors for the youth centre. Some of the committee \nmembers want to investigate the possibility of using the centre for \ne-commerce in order to generate income.   \n \n \n \n6.7.1 \nExplain what e-commerce is. \n(1) \n \n \n6.7.2 \nName TWO advantages of e-commerce for the youth centre.  \n(2) \n \n \n6.7.3 \nName TWO of the negative aspects of e-commerce.  \n(2) \n \nTOTAL SECTION E:\n 41 \nGRAND TOTAL:\n 180 \n \n",
+      "math_regions": [
+        {
+          "text": "Information Technology/P2 ",
+          "bbox": [
+            53.880001068115234,
+            36.17158508300781,
+            176.11500549316406,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "DBE/Feb. – Mar. 2011 ",
+          "bbox": [
+            436.1889343261719,
+            36.17158508300781,
+            538.4041137695312,
+            47.353904724121094
+          ],
+          "font": "ArialMT",
+          "size": 10.020000457763672
+        },
+        {
+          "text": "The designers of the website want to use pop-ups on the website. ",
+          "bbox": [
+            101.81880187988281,
+            86.81968688964844,
+            454.0811462402344,
+            100.21168518066406
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "pop-up",
+          "bbox": [
+            211.86000061035156,
+            112.13969421386719,
+            249.1260223388672,
+            125.53169250488281
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "Most web-browsers block pop-ups by default. Explain why most ",
+          "bbox": [
+            158.44078063964844,
+            139.7396697998047,
+            519.600830078125,
+            153.1316680908203
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Motivate why you recommend that the website contain pop-ups. ",
+          "bbox": [
+            158.44078063964844,
+            181.13963317871094,
+            500.6827392578125,
+            194.53163146972656
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "HIV/Aids and relationships. ",
+          "bbox": [
+            101.82000732421875,
+            263.9395751953125,
+            249.2088623046875,
+            277.3315734863281
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "source of information for teenagers on HIV/Aids and relationships? ",
+          "bbox": [
+            158.4599609375,
+            388.13946533203125,
+            519.5281372070312,
+            401.5314636230469
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "The committee members are curious about the way e-mails are sent and ",
+          "bbox": [
+            101.81517791748047,
+            512.279296875,
+            519.5651245117188,
+            525.6712646484375
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "e-commerce in order to generate income.   ",
+          "bbox": [
+            101.81997680664062,
+            636.479248046875,
+            332.0520935058594,
+            649.8712158203125
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "e-commerce",
+          "bbox": [
+            229.85997009277344,
+            664.0792846679688,
+            296.5212097167969,
+            677.4712524414062
+          ],
+          "font": "Arial-ItalicMT",
+          "size": 12.0
+        },
+        {
+          "text": "Name TWO advantages of e-commerce for the youth centre.  ",
+          "bbox": [
+            158.45883178710938,
+            689.3997192382812,
+            487.2884216308594,
+            702.7916870117188
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        },
+        {
+          "text": "Name TWO of the negative aspects of e-commerce.  ",
+          "bbox": [
+            158.45278930664062,
+            714.6597290039062,
+            442.1039123535156,
+            728.0516967773438
+          ],
+          "font": "ArialMT",
+          "size": 12.0
+        }
+      ]
+    }
+  ],
+  "diagrams": []
+}
