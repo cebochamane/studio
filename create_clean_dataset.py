@@ -118,7 +118,7 @@ class CurriculumDatasetGenerator:
             difficulty="hard",
             cognitive_level="analysis"
         ))
-        
+         
         # Chemistry - Stoichiometry
         examples.append(CurriculumItem(
             subject="Physical Sciences",

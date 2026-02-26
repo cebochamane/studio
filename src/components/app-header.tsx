@@ -1,3 +1,5 @@
+'use client';
+
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -10,12 +12,15 @@ import { Button } from '@/components/ui/button';
 import { SidebarTrigger } from '@/components/ui/sidebar';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { user } from '@/lib/data';
 import Link from 'next/link';
 import { LifeBuoy, LogOut, User as UserIcon } from 'lucide-react';
+import { useAuth } from '@/contexts/AuthContext';
 
 export function AppHeader() {
-  const userAvatar = PlaceHolderImages.find((img) => img.id === user.avatar);
+  const { user, logout } = useAuth();
+  const userAvatar = PlaceHolderImages.find((img) => img.id === 'user-avatar-1');
+  const displayName = user?.displayName || user?.email || 'User';
+  const initials = displayName?.charAt(0)?.toUpperCase() || 'U';
 
   return (
     <header className="sticky top-0 z-10 flex h-16 items-center justify-between gap-4 border-b bg-background/80 px-4 backdrop-blur-sm md:px-6">
@@ -35,7 +40,7 @@ export function AppHeader() {
                     alt={userAvatar.description}
                   />
                 )}
-                <AvatarFallback>{user.name.charAt(0)}</AvatarFallback>
+                <AvatarFallback>{initials}</AvatarFallback>
               </Avatar>
             </Button>
           </DropdownMenuTrigger>
@@ -55,7 +60,15 @@ export function AppHeader() {
             <DropdownMenuSeparator />
             <DropdownMenuItem>
               <LogOut className="mr-2" />
-              Logout
+              <button
+                type="button"
+                className="w-full text-left"
+                onClick={async () => {
+                  await logout();
+                }}
+              >
+                Logout
+              </button>
             </DropdownMenuItem>
           </DropdownMenuContent>
         </DropdownMenu>
