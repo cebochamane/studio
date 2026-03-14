@@ -16,6 +16,39 @@ import { useUserFlashcardDecks } from '@/hooks/use-user-flashcard-decks';
 import type { UserNote } from '@/lib/firestore/notes';
 import type { UserFlashcardDeck } from '@/lib/firestore/flashcards';
 
+function fallbackFlashcardsFromText(text: string) {
+  const lines = text
+    .split(/\n+/)
+    .map((l) => l.trim())
+    .filter(Boolean);
+
+  const sentences = text
+    .replace(/\s+/g, ' ')
+    .split(/(?<=[.!?])\s+/)
+    .map((s) => s.trim())
+    .filter(Boolean);
+
+  const candidates = [...lines, ...sentences].slice(0, 10);
+  const cards = candidates.slice(0, 8).map((c, i) => ({
+    question: `Key point ${i + 1}?`,
+    answer: c,
+  }));
+
+  if (cards.length >= 5) return cards;
+
+  const words = text
+    .replace(/[^a-zA-Z0-9\s]/g, ' ')
+    .split(/\s+/)
+    .filter(Boolean);
+  const unique = Array.from(new Set(words)).slice(0, 8);
+  const wordCards = unique.map((w) => ({
+    question: `Define: ${w}`,
+    answer: `In your own words, explain what “${w}” means.`,
+  }));
+
+  return [...cards, ...wordCards].slice(0, 8);
+}
+
 function FlashcardPractice({ deck, onExit }: { deck: UserFlashcardDeck; onExit: () => void }) {
   const [cardIndex, setCardIndex] = useState(0);
   const [isFlipped, setIsFlipped] = useState(false);
@@ -158,11 +191,24 @@ export default function FlashcardsPage() {
       });
     } catch (error) {
       console.error(error);
-      toast({
-        title: 'Generation Failed',
-        description: 'Could not create flashcards from this note.',
-        variant: 'destructive',
-      });
+      try {
+        const flashcards = fallbackFlashcardsFromText(selectedNote.content);
+        await createDeck({
+          title: `${selectedNote.title} - Demo Deck`,
+          sourceNoteId: selectedNote.id,
+          cards: flashcards,
+        });
+        toast({
+          title: 'Demo Deck Created',
+          description: `Generated ${flashcards.length} flashcards locally.`,
+        });
+      } catch (e) {
+        toast({
+          title: 'Generation Failed',
+          description: 'Could not create flashcards from this note.',
+          variant: 'destructive',
+        });
+      }
     } finally {
       setIsGenerating(false);
     }

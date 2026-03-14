@@ -1,4 +1,8 @@
-import { user } from '@/lib/data';
+'use client';
+
+import { useEffect, useMemo, useState } from 'react';
+
+import { user as defaultUser } from '@/lib/data';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import {
   Card,
@@ -10,6 +14,8 @@ import {
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Progress } from '@/components/ui/progress';
 import { Award, Medal, Shield, Star } from 'lucide-react';
+import { Input } from '@/components/ui/input';
+import { Button } from '@/components/ui/button';
 
 const badges = [
   { icon: <Star className="text-yellow-400" />, title: 'Streak Starter', description: 'Maintain a 3-day streak' },
@@ -18,9 +24,55 @@ const badges = [
   { icon: <Award className="text-slate-400" />, title: 'Quick Learner', description: 'Master a flashcard deck' },
 ];
 
+type DemoProfile = {
+  name: string;
+  country: string;
+  province: string;
+};
+
+const DEMO_PROFILE_STORAGE_KEY = 'uhambo.demo.profile.v1';
+
+function loadDemoProfile(): DemoProfile | null {
+  if (typeof window === 'undefined') return null;
+  try {
+    const raw = window.localStorage.getItem(DEMO_PROFILE_STORAGE_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as Partial<DemoProfile>;
+    if (!parsed || typeof parsed !== 'object') return null;
+
+    return {
+      name: typeof parsed.name === 'string' ? parsed.name : defaultUser.name,
+      country: typeof parsed.country === 'string' ? parsed.country : defaultUser.country,
+      province: typeof parsed.province === 'string' ? parsed.province : defaultUser.province,
+    };
+  } catch {
+    return null;
+  }
+}
+
+function saveDemoProfile(profile: DemoProfile) {
+  if (typeof window === 'undefined') return;
+  window.localStorage.setItem(DEMO_PROFILE_STORAGE_KEY, JSON.stringify(profile));
+}
+
 export default function ProfilePage() {
-  const userAvatar = PlaceHolderImages.find((img) => img.id === user.avatar);
-  const xpPercentage = (user.xp / user.xpToNextLevel) * 100;
+  const [profile, setProfile] = useState<DemoProfile>(() => ({
+    name: defaultUser.name,
+    country: defaultUser.country,
+    province: defaultUser.province,
+  }));
+
+  useEffect(() => {
+    const loaded = loadDemoProfile();
+    if (loaded) setProfile(loaded);
+  }, []);
+
+  const userAvatar = useMemo(
+    () => PlaceHolderImages.find((img) => img.id === defaultUser.avatar),
+    []
+  );
+
+  const xpPercentage = (defaultUser.xp / defaultUser.xpToNextLevel) * 100;
 
   return (
     <div className="space-y-8">
@@ -36,28 +88,65 @@ export default function ProfilePage() {
       <Card>
         <CardHeader className="flex flex-col items-center gap-4 text-center sm:flex-row sm:text-left">
           <Avatar className="h-24 w-24">
-            {userAvatar && <AvatarImage src={userAvatar.imageUrl} alt={user.name} />}
+            {userAvatar && <AvatarImage src={userAvatar.imageUrl} alt={profile.name} />}
             <AvatarFallback className="text-3xl">
-              {user.name.charAt(0)}
+              {profile.name.charAt(0)}
             </AvatarFallback>
           </Avatar>
           <div className="flex-1">
-            <h2 className="font-headline text-2xl font-bold">{user.name}</h2>
-            <p className="text-muted-foreground">Joined in 2024</p>
+            <h2 className="font-headline text-2xl font-bold">{profile.name}</h2>
+            <p className="text-muted-foreground">
+              {profile.province}, {profile.country}
+            </p>
           </div>
         </CardHeader>
         <CardContent>
+          <div className="grid gap-4 sm:grid-cols-3">
+            <div className="space-y-2">
+              <p className="text-sm font-medium text-muted-foreground">Name</p>
+              <Input
+                value={profile.name}
+                onChange={(e) => setProfile((p) => ({ ...p, name: e.target.value }))}
+              />
+            </div>
+            <div className="space-y-2">
+              <p className="text-sm font-medium text-muted-foreground">Country</p>
+              <Input
+                value={profile.country}
+                onChange={(e) => setProfile((p) => ({ ...p, country: e.target.value }))}
+              />
+            </div>
+            <div className="space-y-2">
+              <p className="text-sm font-medium text-muted-foreground">Province</p>
+              <Input
+                value={profile.province}
+                onChange={(e) => setProfile((p) => ({ ...p, province: e.target.value }))}
+              />
+            </div>
+          </div>
+
+          <div className="mt-4 flex justify-end">
+            <Button
+              variant="outline"
+              onClick={() => {
+                saveDemoProfile(profile);
+              }}
+            >
+              Save
+            </Button>
+          </div>
+
           <div className="mt-4 grid gap-6 sm:grid-cols-2">
             <div className="space-y-1">
-              <h3 className="font-semibold">Level {user.level}</h3>
+              <h3 className="font-semibold">Level {defaultUser.level}</h3>
               <Progress value={xpPercentage} />
               <p className="text-sm text-muted-foreground">
-                {user.xpToNextLevel - user.xp} XP to next level
+                {defaultUser.xpToNextLevel - defaultUser.xp} XP to next level
               </p>
             </div>
             <div className="space-y-1">
               <h3 className="font-semibold">Study Streak</h3>
-              <p className="text-2xl font-bold">{user.streak} Days</p>
+              <p className="text-2xl font-bold">{defaultUser.streak} Days</p>
               <p className="text-sm text-muted-foreground">
                 Keep up the great work!
               </p>

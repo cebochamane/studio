@@ -6,9 +6,7 @@ import { Globe, Check } from 'lucide-react';
 import { useState } from 'react';
 
 const languages = [
-  { code: 'en', name: 'English', flag: '🇺🇸' },
-  { code: 'zu', name: 'isiZulu', flag: '🇿🇦' },
-  { code: 'xh', name: 'isiXhosa', flag: '🇿🇦' }
+  { code: 'en', name: 'English', flag: '🇺🇸' }
 ];
 
 export default function LanguageSelector() {
@@ -18,6 +16,10 @@ export default function LanguageSelector() {
   const [isOpen, setIsOpen] = useState(false);
 
   const switchLanguage = (newLocale: string) => {
+    if (newLocale === locale) {
+      setIsOpen(false);
+      return;
+    }
     const newPath = pathname.replace(`/${locale}`, `/${newLocale}`);
     router.push(newPath);
     setIsOpen(false);

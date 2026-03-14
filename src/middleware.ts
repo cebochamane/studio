@@ -1,14 +1,9 @@
-import createMiddleware from 'next-intl/middleware';
+import { NextRequest, NextResponse } from 'next/server';
 
-export default createMiddleware({
-  // A list of all locales that are supported
-  locales: ['en', 'zu', 'xh'],
-
-  // Used when no locale matches
-  defaultLocale: 'en'
-});
+export default function middleware(_request: NextRequest) {
+  return NextResponse.next();
+}
 
 export const config = {
-  // Match only internationalized pathnames
-  matcher: ['/', '/(zu|xh)/:path*']
+  matcher: ['/((?!_next|.*\\..*).*)']
 };

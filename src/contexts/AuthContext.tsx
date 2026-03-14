@@ -27,7 +27,15 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   const [user, setUser] = useState<User | null>(null);
   const [loading, setLoading] = useState(true);
 
+  const bypassAuth =
+    process.env.NEXT_PUBLIC_BYPASS_AUTH === '1' ||
+    (process.env.NODE_ENV !== 'production' && process.env.NEXT_PUBLIC_BYPASS_AUTH !== '0');
+
   useEffect(() => {
+    if (bypassAuth) {
+      setLoading(false);
+      return;
+    }
     // Skip Firebase initialization during build
     if (typeof window === 'undefined') {
       setLoading(false);
@@ -94,7 +102,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
 
   return (
     <AuthContext.Provider value={value}>
-      {!loading && children}
+      {(!loading || bypassAuth) && children}
     </AuthContext.Provider>
   );
 }

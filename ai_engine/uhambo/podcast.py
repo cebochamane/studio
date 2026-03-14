@@ -235,7 +235,8 @@ class PodcastGenerator:
         content: str,
         topic: str,
         duration_target: int = 300,  # 5 minutes
-        style: str = "educational"  # educational, casual, deep-dive
+        style: str = "educational",  # educational, casual, deep-dive
+        prompt_variant: str = "v1"
     ) -> PodcastScript:
         """
         Generate a NotebookLM-style podcast from content.
@@ -250,7 +251,7 @@ class PodcastGenerator:
             Complete podcast script
         """
         # Create prompt for LLM
-        prompt = self._create_podcast_prompt(content, topic, duration_target, style)
+        prompt = self._create_podcast_prompt(content, topic, duration_target, style, prompt_variant)
         
         # Generate script using LLM
         llm_response = self.llm.generate(prompt, temperature=0.8, max_tokens=3000)
@@ -277,12 +278,23 @@ class PodcastGenerator:
         content: str,
         topic: str,
         duration_target: int,
-        style: str
+        style: str,
+        prompt_variant: str
     ) -> str:
         """Create the prompt for LLM to generate podcast script."""
         
         word_count = int(duration_target / 2.5)  # ~150 words per minute / 2 speakers
-        
+
+        variant_instructions = ""
+        if prompt_variant == "v1":
+            variant_instructions = ""
+        elif prompt_variant == "concise":
+            variant_instructions = "\n- Keep answers tight: prefer short turns and avoid repeating points\n- Minimize filler and greetings; get into the topic quickly"
+        elif prompt_variant == "structured":
+            variant_instructions = "\n- Use a clear arc: setup, 3 key ideas, quick recap\n- Make sure each key idea includes one concrete example or analogy"
+        else:
+            raise ValueError(f"Unknown prompt_variant: {prompt_variant}")
+
         prompt = f"""You are creating a NotebookLM-style conversational podcast script about "{topic}".
 
 CONTENT TO DISCUSS:
@@ -297,6 +309,7 @@ INSTRUCTIONS:
 - Use natural speech patterns, contractions, and conversational language
 - Include moments of excitement, realization, and curiosity
 - Break down complex concepts with analogies and examples
+{variant_instructions}
 
 FORMAT YOUR RESPONSE EXACTLY LIKE THIS:
 [{self.host1}]: Opening statement or question

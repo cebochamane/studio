@@ -7,11 +7,13 @@ import MagneticButton from './MagneticButton';
 import GlitchText from './GlitchText';
 import LanguageSelector from './LanguageSelector';
 import { useTranslations } from 'next-intl';
+import { useRouter } from 'next/navigation';
 
 gsap.registerPlugin(ScrollTrigger);
 
 export default function Navigation() {
   const t = useTranslations('navigation');
+  const router = useRouter();
   const navRef = useRef<HTMLElement>(null);
   const logoRef = useRef<HTMLDivElement>(null);
   const linksRef = useRef<HTMLDivElement>(null);
@@ -200,7 +202,11 @@ export default function Navigation() {
         <div className="flex items-center gap-4">
           <LanguageSelector />
           <div ref={ctaRef} style={{ transformStyle: 'preserve-3d' }}>
-            <MagneticButton className="px-6 py-2.5 text-sm" strength={0.3}>
+            <MagneticButton
+              className="px-6 py-2.5 text-sm"
+              strength={0.3}
+              onClick={() => router.push('/dashboard')}
+            >
               {t('dashboard')}
             </MagneticButton>
           </div>

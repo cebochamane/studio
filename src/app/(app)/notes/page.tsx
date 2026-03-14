@@ -7,10 +7,67 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { NotesList } from '@/components/notes/NotesList';
 import { NoteEditor } from '@/components/notes/NoteEditor';
-import { Loader, Speaker, FileText } from 'lucide-react';
+import { Loader, Speaker, FileText, Plus, Trash2 } from 'lucide-react';
 import { useAuth } from '@/contexts/AuthContext';
 import { useUserNotes } from '@/hooks/use-user-notes';
 import type { UserNote } from '@/lib/firestore/notes';
+import { Input } from '@/components/ui/input';
+import { Checkbox } from '@/components/ui/checkbox';
+
+type DemoTask = {
+  id: string;
+  title: string;
+  dueDate?: string;
+  completed: boolean;
+  createdAt: string;
+};
+
+const DEMO_TASKS_STORAGE_KEY = 'uhambo.demo.tasks.v1';
+
+function loadDemoTasks(): DemoTask[] {
+  if (typeof window === 'undefined') return [];
+  try {
+    const raw = window.localStorage.getItem(DEMO_TASKS_STORAGE_KEY);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw) as DemoTask[];
+    if (!Array.isArray(parsed)) return [];
+    return parsed;
+  } catch {
+    return [];
+  }
+}
+
+function saveDemoTasks(tasks: DemoTask[]) {
+  if (typeof window === 'undefined') return;
+  window.localStorage.setItem(DEMO_TASKS_STORAGE_KEY, JSON.stringify(tasks));
+}
+
+function ensureSeededDemoTasks(): DemoTask[] {
+  const existing = loadDemoTasks();
+  if (existing.length > 0) return existing;
+
+  const now = new Date();
+  const today = now.toISOString().slice(0, 10);
+  const seed: DemoTask[] = [
+    {
+      id: `demo-task-${now.getTime()}`,
+      title: 'Finish a Pomodoro session',
+      dueDate: today,
+      completed: false,
+      createdAt: now.toISOString(),
+    },
+    {
+      id: `demo-task-${now.getTime() + 1}`,
+      title: 'Review demo Biology note',
+      dueDate: today,
+      completed: true,
+      createdAt: now.toISOString(),
+    },
+  ];
+
+  saveDemoTasks(seed);
+  return seed;
+}
 
 export default function NotesPage() {
   const { user } = useAuth();
@@ -20,6 +77,9 @@ export default function NotesPage() {
   const [draftNote, setDraftNote] = useState<UserNote | null>(null);
   const [audioDataUri, setAudioDataUri] = useState<string | null>(null);
   const [isGenerating, setIsGenerating] = useState(false);
+  const [tasks, setTasks] = useState<DemoTask[]>([]);
+  const [newTaskTitle, setNewTaskTitle] = useState('');
+  const [newTaskDueDate, setNewTaskDueDate] = useState('');
   const { toast } = useToast();
 
   const selectedNote: UserNote | null = draftNote ?? notes.find((n) => n.id === selectedNoteId) ?? null;
@@ -30,6 +90,51 @@ export default function NotesPage() {
     if (notes.length === 0) return;
     setSelectedNoteId(notes[0].id);
   }, [draftNote, notes, selectedNoteId]);
+
+  useEffect(() => {
+    const seeded = ensureSeededDemoTasks();
+    setTasks(seeded);
+
+    const onStorage = (e: StorageEvent) => {
+      if (e.key !== DEMO_TASKS_STORAGE_KEY) return;
+      setTasks(loadDemoTasks());
+    };
+
+    window.addEventListener('storage', onStorage);
+    return () => window.removeEventListener('storage', onStorage);
+  }, []);
+
+  const addTask = () => {
+    const title = newTaskTitle.trim();
+    if (!title) return;
+
+    const now = new Date();
+    const next: DemoTask = {
+      id: `demo-task-${now.getTime()}-${Math.random().toString(16).slice(2)}`,
+      title,
+      dueDate: newTaskDueDate || undefined,
+      completed: false,
+      createdAt: now.toISOString(),
+    };
+
+    const updated = [next, ...tasks];
+    setTasks(updated);
+    saveDemoTasks(updated);
+    setNewTaskTitle('');
+    setNewTaskDueDate('');
+  };
+
+  const toggleTask = (taskId: string) => {
+    const updated = tasks.map((t) => (t.id === taskId ? { ...t, completed: !t.completed } : t));
+    setTasks(updated);
+    saveDemoTasks(updated);
+  };
+
+  const deleteTaskLocal = (taskId: string) => {
+    const updated = tasks.filter((t) => t.id !== taskId);
+    setTasks(updated);
+    saveDemoTasks(updated);
+  };
 
   const handleGenerateAudio = async () => {
     if (!selectedNote || !selectedNote.content) {
@@ -53,6 +158,22 @@ export default function NotesPage() {
       });
     } catch (error) {
       console.error('Error generating audio:', error);
+      setAudioDataUri(null);
+      try {
+        if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+          const utterance = new SpeechSynthesisUtterance(selectedNote.content.slice(0, 5000));
+          window.speechSynthesis.cancel();
+          window.speechSynthesis.speak(utterance);
+          toast({
+            title: 'Playing (Demo Mode)',
+            description: 'Using your browser’s text-to-speech.',
+          });
+          return;
+        }
+      } catch (e) {
+        console.error('SpeechSynthesis fallback failed:', e);
+      }
+
       toast({
         title: 'Audio Generation Failed',
         description: 'Could not generate audio for this note. Please try again.',
@@ -203,6 +324,82 @@ export default function NotesPage() {
                   )}
                 </div>
               </div>
+
+              <div className="rounded-lg border p-4">
+                <div className="flex items-center justify-between gap-2 mb-3">
+                  <div className="flex items-center gap-2">
+                    <span className="font-medium">Tasks</span>
+                    <span className="text-xs text-muted-foreground">
+                      {tasks.filter((t) => t.completed).length}/{tasks.length} completed
+                    </span>
+                  </div>
+                </div>
+
+                <div className="grid gap-2 sm:grid-cols-[1fr_auto]">
+                  <Input
+                    placeholder="Add a task..."
+                    value={newTaskTitle}
+                    onChange={(e) => setNewTaskTitle(e.target.value)}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Enter') addTask();
+                    }}
+                  />
+                  <Button onClick={addTask} className="sm:w-auto" disabled={!newTaskTitle.trim()}>
+                    <Plus className="mr-2 h-4 w-4" />
+                    Add
+                  </Button>
+                </div>
+
+                <div className="mt-2">
+                  <Input
+                    type="date"
+                    value={newTaskDueDate}
+                    onChange={(e) => setNewTaskDueDate(e.target.value)}
+                  />
+                </div>
+
+                <div className="mt-4 space-y-2">
+                  {tasks.length === 0 ? (
+                    <div className="text-sm text-muted-foreground">No tasks yet.</div>
+                  ) : (
+                    tasks
+                      .slice()
+                      .sort((a, b) => Number(a.completed) - Number(b.completed))
+                      .map((task) => (
+                        <div
+                          key={task.id}
+                          className="flex items-center justify-between gap-3 rounded-lg bg-muted/50 p-3"
+                        >
+                          <div className="flex items-center gap-3 min-w-0">
+                            <Checkbox
+                              id={task.id}
+                              checked={task.completed}
+                              onCheckedChange={() => toggleTask(task.id)}
+                            />
+                            <label
+                              htmlFor={task.id}
+                              className={`font-medium truncate ${task.completed ? 'line-through text-muted-foreground' : ''}`}
+                            >
+                              {task.title}
+                            </label>
+                          </div>
+                          <div className="flex items-center gap-2">
+                            {task.dueDate ? (
+                              <span className="text-xs text-muted-foreground">Due {task.dueDate}</span>
+                            ) : null}
+                            <Button
+                              variant="ghost"
+                              size="icon"
+                              onClick={() => deleteTaskLocal(task.id)}
+                            >
+                              <Trash2 className="h-4 w-4" />
+                            </Button>
+                          </div>
+                        </div>
+                      ))
+                  )}
+                </div>
+              </div>
             </CardContent>
           </>
         ) : (
@@ -215,7 +412,7 @@ export default function NotesPage() {
             {loading && (
               <p className="mt-3 text-sm text-muted-foreground">Loading notes...</p>
             )}
-            {!loading && error && (
+            {!loading && Boolean(error) && (
               <p className="mt-3 text-sm text-destructive">Failed to load notes.</p>
             )}
           </div>

@@ -54,6 +54,23 @@ export default function PodcastPage() {
       });
     } catch (error) {
       console.error('Error generating podcast:', error);
+      setAudioDataUri(null);
+      try {
+        if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+          const text = `Here is a short podcast version of your notes. ${selectedNote.content}`.slice(0, 5000);
+          const utterance = new SpeechSynthesisUtterance(text);
+          window.speechSynthesis.cancel();
+          window.speechSynthesis.speak(utterance);
+          toast({
+            title: 'Playing (Demo Mode)',
+            description: 'Using your browser’s text-to-speech.',
+          });
+          return;
+        }
+      } catch (e) {
+        console.error('SpeechSynthesis fallback failed:', e);
+      }
+
       toast({
         title: 'Podcast Generation Failed',
         description: 'Could not generate podcast for this note. Please try again.',
