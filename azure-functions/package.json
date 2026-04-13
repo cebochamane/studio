@@ -1,0 +1,35 @@
+{
+  "name": "uhambo-azure-functions",
+  "version": "1.0.0",
+  "description": "Uhambo study platform Azure Functions backend",
+  "scripts": {
+    "start": "func start",
+    "test": "echo \"No tests yet\"",
+    "build": "tsc",
+    "prestart": "npm run build"
+  },
+  "dependencies": {
+    "@azure/functions": "^4.6.0",
+    "@azure/identity": "^4.4.1",
+    "@azure/keyvault-secrets": "^4.8.0",
+    "@azure/storage-blob": "^12.17.0",
+    "@azure/storage-queue": "^12.17.0",
+    "@azure/openai": "^1.0.0-beta.12",
+    "microsoft-cognitiveservices-speech-sdk": "^1.35.0",
+    "mssql": "^10.0.2",
+    "jsonwebtoken": "^9.0.2",
+    "bcryptjs": "^2.4.3",
+    "joi": "^17.12.4",
+    "uuid": "^9.0.1",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "@azure/functions-core-tools": "^4.0.5455",
+    "@types/node": "^20.x",
+    "@types/jsonwebtoken": "^9.0.6",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/uuid": "^9.0.8",
+    "@types/cors": "^2.8.17",
+    "typescript": "^4.9.5"
+  }
+}
