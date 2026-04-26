@@ -1,0 +1,11 @@
+# Certbot Dockerfile for Let's Encrypt SSL Certificate Management
+FROM certbot/certbot:latest
+
+# Install necessary tools
+RUN apk add --no-cache bash curl
+
+# Health check
+HEALTHCHECK --interval=30s --timeout=10s --start-period=5s --retries=3 \
+    CMD curl -f http://localhost:80 || exit 1
+
+ENTRYPOINT ["/usr/local/bin/certbot"]

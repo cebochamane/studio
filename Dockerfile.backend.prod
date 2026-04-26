@@ -1,0 +1,30 @@
+# Azure Functions Backend - Production
+FROM node:20.12-alpine3.18
+
+WORKDIR /app/azure-functions
+
+# Install dependencies
+COPY azure-functions/package*.json ./
+RUN npm ci --only=production
+
+# Copy source code and build
+COPY azure-functions/src ./src
+COPY azure-functions/tsconfig.json ./
+RUN npm run build
+
+# Create logs directory
+RUN mkdir -p logs
+
+# Expose port
+EXPOSE 7071
+
+# Environment
+ENV FUNCTIONS_WORKER_RUNTIME=node \
+    NODE_ENV=production
+
+# Health check
+HEALTHCHECK --interval=30s --timeout=10s --start-period=40s --retries=3 \
+    CMD node -e "require('http').get('http://localhost:7071/api/health', (r) => {if (r.statusCode !== 200) throw new Error(r.statusCode)})"
+
+# Start Azure Functions
+CMD ["npm", "start"]

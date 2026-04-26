@@ -1,0 +1,17 @@
+# Production Python Dependencies (ai-engine)
+# Extends requirements_no_surreal.txt with production-specific packages
+
+-r requirements_no_surreal.txt
+
+# Production WSGI Server
+gunicorn==21.2.0
+
+# Production Monitoring
+prometheus-client==0.19.0
+
+# Rate limiting and caching
+slowapi==0.1.9
+redis==5.0.1
+
+# Security
+python-dotenv==1.0.0

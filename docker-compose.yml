@@ -1,0 +1,152 @@
+services:
+  # Azure SQL Database (for local development)
+  mssql:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: uhambo-db
+    environment:
+      SA_PASSWORD: ${MSSQL_SA_PASSWORD:-Uhambo@2024Secure}
+      ACCEPT_EULA: Y
+      MSSQL_PID: Developer
+    ports:
+      - "1433:1433"
+    volumes:
+      - mssql_data:/var/opt/mssql
+      - ./azure-functions/src/database/schema.sql:/docker-entrypoint-initdb.d/schema.sql
+    healthcheck:
+      test: ["CMD", "/opt/mssql-tools/bin/sqlcmd", "-S", "localhost", "-U", "sa", "-P", "${MSSQL_SA_PASSWORD:-Uhambo@2024Secure}", "-Q", "SELECT 1"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 20s
+    networks:
+      - uhambo-network
+
+  # Azure Functions Backend
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    container_name: uhambo-backend
+    environment:
+      FUNCTIONS_WORKER_RUNTIME: node
+      AzureWebJobsScriptRoot: /app/azure-functions
+      AzureWebJobsStorage: ${AZURE_STORAGE_CONNECTION_STRING:-DefaultEndpointsProtocol=http;AccountName=devstoreaccount1;AccountKey=Eby8vdM02xNOcqFlqUwJPLlmEtlCDXOU+FH+5z7X7t4=;BlobEndpoint=http://azure-storage:10000/devstoreaccount1;}
+      AZURE_SQL_CONNECTION_STRING: Server=mssql,1433;Initial Catalog=Uhambo;User ID=sa;Password=${MSSQL_SA_PASSWORD:-Uhambo@2024Secure};Encrypt=false;Connection Timeout=30;
+      AZURE_STORAGE_CONNECTION_STRING: ${AZURE_STORAGE_CONNECTION_STRING:-DefaultEndpointsProtocol=http;AccountName=devstoreaccount1;AccountKey=Eby8vdM02xNOcqFlqUwJPLlmEtlCDXOU+FH+5z7X7t4=;BlobEndpoint=http://azure-storage:10000/devstoreaccount1;}
+      AZURE_STORAGE_QUEUE_NAME: process-lectures
+      BLOB_CONTAINER_NAME: lectures
+      AZURE_SPEECH_KEY: ${AZURE_SPEECH_KEY:-your-speech-service-key}
+      AZURE_SPEECH_REGION: ${AZURE_SPEECH_REGION:-eastus}
+      AZURE_OPENAI_API_KEY: ${AZURE_OPENAI_API_KEY:-your-openai-api-key}
+      AZURE_OPENAI_ENDPOINT: ${AZURE_OPENAI_ENDPOINT:-https://your-openai-resource.openai.azure.com/}
+      AZURE_OPENAI_DEPLOYMENT_NAME: ${AZURE_OPENAI_DEPLOYMENT_NAME:-gpt-4}
+      JWT_SECRET: ${JWT_SECRET:-your-super-secret-jwt-key-change-in-production}
+      NODE_ENV: development
+    ports:
+      - "7071:7071"
+    depends_on:
+      mssql:
+        condition: service_healthy
+    volumes:
+      - ./azure-functions/src:/app/azure-functions/src
+    networks:
+      - uhambo-network
+    command: func start --port 7071
+
+  # React Frontend
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    container_name: uhambo-frontend
+    ports:
+      - "80:80"
+      - "3000:3000"
+    environment:
+      VITE_API_URL: http://localhost:7071/api
+    depends_on:
+      - backend
+    networks:
+      - uhambo-network
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost/health"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 10s
+
+  # Azure Storage Emulator (Azurite) - for local blob/queue testing
+  azure-storage:
+    image: mcr.microsoft.com/azure-storage/azurite:latest
+    container_name: uhambo-storage
+    ports:
+      - "10000:10000"  # Blob
+      - "10001:10001"  # Queue
+      - "10002:10002"  # Table
+    volumes:
+      - azure_storage_data:/data
+    networks:
+      - uhambo-network
+    command: azurite --blobHost 0.0.0.0 --queueHost 0.0.0.0 --tableHost 0.0.0.0
+
+  # FastAPI AI Engine - Advanced features (Podcasts, Search, Chat, Transformations)
+  ai-engine:
+    build:
+      context: .
+      dockerfile: ai-engine/Dockerfile
+    container_name: uhambo-ai-engine
+    environment:
+      ENV: development
+      FASTAPI_PORT: 8000
+      AZURE_SQL_CONNECTION_STRING: Server=mssql,1433;Initial Catalog=Uhambo;User ID=sa;Password=${MSSQL_SA_PASSWORD:-Uhambo@2024Secure};Encrypt=false;Connection Timeout=30;
+      AZURE_STORAGE_CONNECTION_STRING: ${AZURE_STORAGE_CONNECTION_STRING:-DefaultEndpointsProtocol=http;AccountName=devstoreaccount1;AccountKey=Eby8vdM02xNOcqFlqUwJPLlmEtlCDXOU+FH+5z7X7t4=;BlobEndpoint=http://azure-storage:10000/devstoreaccount1;}
+      SURREALDB_URL: ws://surrealdb:8000
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-your-openai-api-key}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-your-anthropic-api-key}
+      GOOGLE_API_KEY: ${GOOGLE_API_KEY:-your-google-api-key}
+      GROQ_API_KEY: ${GROQ_API_KEY:-your-groq-api-key}
+      ELEVENLABS_API_KEY: ${ELEVENLABS_API_KEY:-your-elevenlabs-api-key}
+      AZURE_SPEECH_KEY: ${AZURE_SPEECH_KEY:-your-speech-service-key}
+      AZURE_SPEECH_REGION: ${AZURE_SPEECH_REGION:-eastus}
+      EMBEDDING_MODEL: sentence-transformers/all-MiniLM-L6-v2
+      LOG_LEVEL: INFO
+    ports:
+      - "8000:8000"
+    depends_on:
+      mssql:
+        condition: service_healthy
+      azure-storage:
+        condition: service_started
+    volumes:
+      - ./ai-engine:/app
+    networks:
+      - uhambo-network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  # SurrealDB - Vector database for semantic search
+  surrealdb:
+    image: surrealdb/surrealdb:latest
+    container_name: uhambo-surrealdb
+    environment:
+      SURREALDB_LOG: info
+    ports:
+      - "8001:8000"
+    volumes:
+      - surrealdb_data:/data
+    networks:
+      - uhambo-network
+    command: start --bind 0.0.0.0:8000 file:/data/database.db
+
+networks:
+  uhambo-network:
+    driver: bridge
+
+volumes:
+  mssql_data:
+  azure_storage_data:
+  surrealdb_data:

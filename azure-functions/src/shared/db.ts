@@ -1,0 +1,93 @@
+/**
+ * Database connection and utilities
+ */
+
+import sql from 'mssql';
+import { envConfig } from './env';
+
+let pool: sql.ConnectionPool | null = null;
+
+async function getPool(): Promise<sql.ConnectionPool> {
+  if (pool && pool.connected) {
+    return pool;
+  }
+
+  const config: sql.config = {
+    server: '',
+    database: '',
+    authentication: {
+      type: 'default',
+      options: {
+        userName: '',
+        password: ''
+      }
+    },
+    options: {
+      encrypt: true,
+      trustServerCertificate: true,
+      connectTimeout: 30000,
+      requestTimeout: 30000
+    }
+  };
+
+  // Parse connection string
+  const connStr = envConfig.get('sqlConnectionString');
+  if (!connStr) {
+    throw new Error('SQL_CONNECTION_STRING not configured');
+  }
+
+  // Simple connection string parser
+  const serverMatch = connStr.match(/Server=([^;]+)/i);
+  const databaseMatch = connStr.match(/Database=([^;]+)/i);
+  const userMatch = connStr.match(/User ID=([^;]+)/i);
+  const passwordMatch = connStr.match(/Password=([^;]+)/i);
+
+  if (serverMatch) config.server = serverMatch[1].replace('tcp:', '').replace(',1433', '');
+  if (databaseMatch) config.database = databaseMatch[1];
+  if (userMatch) config.authentication.options.userName = userMatch[1];
+  if (passwordMatch) config.authentication.options.password = passwordMatch[1];
+
+  pool = new sql.ConnectionPool(config);
+  await pool.connect();
+
+  return pool;
+}
+
+export async function queryDb<T>(query: string, replacements?: Record<string, any>): Promise<T[]> {
+  const p = await getPool();
+  const request = p.request();
+
+  if (replacements) {
+    for (const [key, value] of Object.entries(replacements)) {
+      request.input(key, value);
+    }
+  }
+
+  const result = await request.query(query);
+  return result.recordset as T[];
+}
+
+export async function queryOneDb<T>(query: string, replacements?: Record<string, any>): Promise<T | null> {
+  const results = await queryDb<T>(query, replacements);
+  return results.length > 0 ? results[0] : null;
+}
+
+export async function executeDb(query: string, replacements?: Record<string, any>): Promise<any> {
+  const p = await getPool();
+  const request = p.request();
+
+  if (replacements) {
+    for (const [key, value] of Object.entries(replacements)) {
+      request.input(key, value);
+    }
+  }
+
+  return await request.query(query);
+}
+
+export async function closeDb(): Promise<void> {
+  if (pool) {
+    await pool.close();
+    pool = null;
+  }
+}
