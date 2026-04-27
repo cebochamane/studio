@@ -3,7 +3,7 @@
  */
 
 export interface Lecture {
-  id: number;
+  id: string;
   title: string;
   course: string;
   userId: string;
@@ -13,6 +13,7 @@ export interface Lecture {
   keyConcepts?: string;
   flashcards?: string;
   createdAt: Date;
+  updatedAt?: Date;
 }
 
 export interface LectureInput {

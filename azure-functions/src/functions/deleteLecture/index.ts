@@ -3,10 +3,19 @@ import { deleteFile } from '@shared/blob';
 import { executeDb, queryOneDb } from '@shared/db';
 import { Logger, handleError, ValidationError, NotFoundError } from '@shared/errors';
 import { Lecture } from '@shared/types';
+import { authenticateRequest, authorizeResourceOwnership } from '@shared/auth';
+import { initializeSentry, captureMessage, addBreadcrumb } from '@shared/monitoring';
+import { withRetry } from '@shared/retry';
+
+interface DeleteLectureRequest {
+  lectureId: string;
+}
 
 /**
  * deleteLecture - DELETE /api/deleteLecture
  * Delete a lecture and its associated blob
+ * Requires: JWT authentication token in Authorization header
+ * Only the lecture owner can delete it
  */
 async function deleteLectureHandler(
   request: HttpRequest,
@@ -15,29 +24,68 @@ async function deleteLectureHandler(
   const startTime = Date.now();
   Logger.info(context, 'deleteLecture - Request started');
 
+  // Initialize Sentry (safe to call multiple times)
+  initializeSentry();
+
   try {
+    // Authenticate user
+    const auth = authenticateRequest(request);
+    const userId = auth.userId;
+
     // Parse request body
-    const body = (await request.json()) as any;
+    const body = (await request.json()) as DeleteLectureRequest;
     const { lectureId } = body;
 
     if (!lectureId) {
       throw new ValidationError('Missing required field: lectureId');
     }
 
-    Logger.info(context, `Deleting lecture: ${lectureId}`);
+    // Add breadcrumb for monitoring
+    addBreadcrumb(`Delete lecture: ${lectureId}`, { userId }, 'lecture');
 
-    // Get lecture from database
-    const query = `SELECT id, blobUrl FROM Lectures WHERE id = '${lectureId}'`;
-    const lecture = await queryOneDb<Lecture>(query);
+    Logger.info(context, `Deleting lecture: ${lectureId} for user: ${userId}`);
+
+    // Get lecture from database using parameterized query (with retry)
+    const query = 'SELECT id, blobUrl, userId FROM Lectures WHERE id = @lectureId';
+    let lecture: Lecture | null;
+    try {
+      lecture = await withRetry(
+        async () => queryOneDb<Lecture>(query, { lectureId }),
+        {
+          maxAttempts: 3,
+          initialDelayMs: 50,
+          shouldRetry: (error) => {
+            // Retry on transient errors
+            return error.message.includes('timeout') || error.message.includes('ECONNRESET');
+          }
+        }
+      );
+    } catch (error) {
+      Logger.error(context, 'Failed to query lecture', error);
+      throw error;
+    }
 
     if (!lecture) {
       throw new NotFoundError(`Lecture not found: ${lectureId}`);
     }
 
-    // Delete from blob storage
-    if (lecture.blobUrl) {
+    // Authorize: user can only delete their own lectures
+    authorizeResourceOwnership(userId, lecture.userId);
+
+    // Delete from blob storage (with retry)
+    if (lecture && lecture.blobUrl) {
       try {
-        await deleteFile(lecture.blobUrl);
+        const blobUrl = lecture.blobUrl;
+        await withRetry(
+          async () => deleteFile(blobUrl),
+          {
+            maxAttempts: 3,
+            initialDelayMs: 100,
+            shouldRetry: (error) => {
+              return error.message.includes('timeout') || error.message.includes('503');
+            }
+          }
+        );
         Logger.info(context, `Deleted blob: ${lecture.blobUrl}`);
       } catch (blobError) {
         Logger.warn(context, `Failed to delete blob: ${lecture.blobUrl}`, blobError);
@@ -45,11 +93,28 @@ async function deleteLectureHandler(
       }
     }
 
-    // Delete from database
-    const deleteQuery = `DELETE FROM Lectures WHERE id = '${lectureId}'`;
-    await executeDb(deleteQuery);
+    // Delete from database using parameterized query (with retry)
+    try {
+      await withRetry(
+        async () => executeDb('DELETE FROM Lectures WHERE id = @lectureId', { lectureId }),
+        {
+          maxAttempts: 3,
+          initialDelayMs: 50,
+          shouldRetry: (error) => {
+            // Retry on transient errors
+            return error.message.includes('timeout') || error.message.includes('ECONNRESET');
+          }
+        }
+      );
+    } catch (error) {
+      Logger.error(context, 'Failed to delete lecture from database', error);
+      throw error;
+    }
 
     Logger.info(context, `Lecture deleted: ${lectureId}`);
+
+    // Log successful deletion
+    captureMessage(`Lecture deleted: ${lectureId}`, 'info');
 
     const duration = Date.now() - startTime;
     Logger.info(context, `deleteLecture completed in ${duration}ms`);

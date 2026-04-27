@@ -36,6 +36,24 @@ CREATE TABLE Lectures (
 -- Create index for userId queries
 CREATE INDEX idx_lectures_userId ON Lectures(userId);
 
+-- Podcasts table for generated podcasts
+CREATE TABLE Podcasts (
+    id NVARCHAR(255) PRIMARY KEY,
+    lectureId NVARCHAR(255) NOT NULL REFERENCES Lectures(id) ON DELETE CASCADE,
+    userId NVARCHAR(255) NOT NULL,
+    title NVARCHAR(MAX) NOT NULL,
+    audioUrl NVARCHAR(MAX) NOT NULL,
+    script NVARCHAR(MAX),
+    durationMinutes INT DEFAULT 0,
+    status NVARCHAR(50) DEFAULT 'completed',
+    createdAt DATETIME2 DEFAULT GETDATE(),
+    updatedAt DATETIME2 DEFAULT GETDATE()
+);
+
+-- Create indexes for podcast queries
+CREATE INDEX idx_podcasts_lectureId ON Podcasts(lectureId);
+CREATE INDEX idx_podcasts_userId ON Podcasts(userId);
+
 -- Lessons table for educational content
 CREATE TABLE Lessons (
     id UNIQUEIDENTIFIER PRIMARY KEY,
@@ -106,3 +124,48 @@ CREATE TABLE StudyStreaks (
     createdAt DATETIME2 DEFAULT GETDATE(),
     updatedAt DATETIME2 DEFAULT GETDATE()
 );
+
+-- Embeddings for vector search
+CREATE TABLE LectureEmbeddings (
+    id UNIQUEIDENTIFIER PRIMARY KEY,
+    lectureId NVARCHAR(255) NOT NULL REFERENCES Lectures(id) ON DELETE CASCADE,
+    userId NVARCHAR(255) NOT NULL,
+    chunkIndex INT NOT NULL,
+    chunkText NVARCHAR(MAX),
+    embedding NVARCHAR(MAX),  -- Store as JSON array of floats
+    createdAt DATETIME2 DEFAULT GETDATE()
+);
+
+-- Create indexes for vector search
+CREATE INDEX idx_embeddings_lectureId ON LectureEmbeddings(lectureId);
+CREATE INDEX idx_embeddings_userId ON LectureEmbeddings(userId);
+
+-- Password reset tokens
+CREATE TABLE PasswordResets (
+    id UNIQUEIDENTIFIER PRIMARY KEY,
+    userId UNIQUEIDENTIFIER NOT NULL REFERENCES Users(id),
+    token NVARCHAR(MAX) NOT NULL,
+    tokenExpiry DATETIME2 NOT NULL,
+    isUsed BIT DEFAULT 0,
+    usedAt DATETIME2,
+    createdAt DATETIME2 DEFAULT GETDATE()
+);
+
+-- Create indexes for password resets
+CREATE INDEX idx_passwordResets_token ON PasswordResets(token);
+CREATE INDEX idx_passwordResets_userId ON PasswordResets(userId);
+
+-- Email verification tokens
+CREATE TABLE EmailVerifications (
+    id UNIQUEIDENTIFIER PRIMARY KEY,
+    userId UNIQUEIDENTIFIER NOT NULL REFERENCES Users(id),
+    token NVARCHAR(MAX) NOT NULL,
+    tokenExpiry DATETIME2 NOT NULL,
+    isVerified BIT DEFAULT 0,
+    verifiedAt DATETIME2,
+    createdAt DATETIME2 DEFAULT GETDATE()
+);
+
+-- Create indexes for email verifications
+CREATE INDEX idx_emailVerifications_token ON EmailVerifications(token);
+CREATE INDEX idx_emailVerifications_userId ON EmailVerifications(userId);

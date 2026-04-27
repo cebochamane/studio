@@ -1,5 +1,6 @@
 /**
  * Environment configuration and validation
+ * Ensures all required configuration is present on startup
  */
 
 interface EnvConfig {
@@ -13,12 +14,28 @@ interface EnvConfig {
   openaiEndpoint: string;
   openaiDeployment: string;
   jwtSecret: string;
+  nodeEnv: string;
 }
+
+const REQUIRED_VARS: (keyof EnvConfig)[] = [
+  'sqlConnectionString',
+  'storageConnectionString',
+  'speechKey',
+  'speechRegion',
+  'openaiKey',
+  'openaiEndpoint',
+  'jwtSecret'
+];
 
 export class EnvironmentConfig {
   private config: Partial<EnvConfig> = {};
 
   constructor() {
+    this.loadConfig();
+    this.validateCritical();
+  }
+
+  private loadConfig() {
     this.config = {
       sqlConnectionString: process.env.AZURE_SQL_CONNECTION_STRING,
       storageConnectionString: process.env.AZURE_STORAGE_CONNECTION_STRING,
@@ -29,35 +46,77 @@ export class EnvironmentConfig {
       openaiKey: process.env.AZURE_OPENAI_API_KEY,
       openaiEndpoint: process.env.AZURE_OPENAI_ENDPOINT,
       openaiDeployment: process.env.AZURE_OPENAI_DEPLOYMENT_NAME || 'gpt-4',
-      jwtSecret: process.env.JWT_SECRET
+      jwtSecret: process.env.JWT_SECRET,
+      nodeEnv: process.env.NODE_ENV || 'development'
     };
   }
 
+  /**
+   * Validate that all critical configuration is present
+   * Throws error if any required variables are missing
+   */
+  private validateCritical() {
+    const missing = REQUIRED_VARS.filter(key => !this.config[key]);
+
+    if (missing.length > 0) {
+      const missingEnvVars = missing
+        .map(key => {
+          const mapping: Record<string, string> = {
+            sqlConnectionString: 'AZURE_SQL_CONNECTION_STRING',
+            storageConnectionString: 'AZURE_STORAGE_CONNECTION_STRING',
+            speechKey: 'AZURE_SPEECH_KEY',
+            speechRegion: 'AZURE_SPEECH_REGION',
+            openaiKey: 'AZURE_OPENAI_API_KEY',
+            openaiEndpoint: 'AZURE_OPENAI_ENDPOINT',
+            jwtSecret: 'JWT_SECRET'
+          };
+          return mapping[key] || key;
+        })
+        .join(', ');
+
+      throw new Error(
+        `FATAL: Missing required environment variables: ${missingEnvVars}. ` +
+          'Please configure all variables before starting the application.'
+      );
+    }
+  }
+
+  /**
+   * Validate configuration at request time
+   * Returns validation result (may have non-critical warnings)
+   */
   validate(): { valid: boolean; missingVars: string[] } {
-    const required = [
-      'sqlConnection',
-      'storageConnection',
-      'speechKey',
-      'speechRegion',
-      'openaiKey',
-      'openaiEndpoint',
-      'jwtSecret'
-    ];
-
-    const missingVars = required.filter(key => !this.config[key as keyof EnvConfig]);
-
+    const missing = REQUIRED_VARS.filter(key => !this.config[key]);
     return {
-      valid: missingVars.length === 0,
-      missingVars
+      valid: missing.length === 0,
+      missingVars: missing
     };
   }
 
+  /**
+   * Get a specific configuration value
+   * Throws if not configured
+   */
   get(key: keyof EnvConfig): string {
-    return this.config[key] || '';
+    const value = this.config[key];
+    if (!value) {
+      throw new Error(`Configuration missing: ${key}`);
+    }
+    return value;
   }
 
-  getAll(): EnvConfig {
-    return this.config as EnvConfig;
+  /**
+   * Get all configuration (including optional values)
+   */
+  getAll(): Partial<EnvConfig> {
+    return { ...this.config };
+  }
+
+  /**
+   * Check if running in production
+   */
+  isProduction(): boolean {
+    return this.config.nodeEnv === 'production';
   }
 }
 

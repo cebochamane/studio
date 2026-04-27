@@ -1,0 +1,23 @@
+{
+  "name": "uhambo-backend-tests",
+  "version": "1.0.0",
+  "description": "Integration and unit tests for Uhambo backend",
+  "scripts": {
+    "test": "mocha --require ts-node/register 'tests/**/*.test.ts' --timeout 5000",
+    "test:unit": "mocha --require ts-node/register 'tests/unit.test.ts' --timeout 5000",
+    "test:integration": "mocha --require ts-node/register 'tests/integration.test.ts' --timeout 10000",
+    "test:watch": "mocha --require ts-node/register 'tests/**/*.test.ts' --watch",
+    "test:coverage": "nyc mocha --require ts-node/register 'tests/**/*.test.ts'"
+  },
+  "devDependencies": {
+    "@types/chai": "^4.3.11",
+    "@types/mocha": "^10.0.6",
+    "@types/node": "^20.10.0",
+    "chai": "^4.3.10",
+    "mocha": "^10.2.0",
+    "nyc": "^15.1.0",
+    "supertest": "^6.3.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}

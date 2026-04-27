@@ -7,7 +7,7 @@ import { envConfig } from './env';
 
 let pool: sql.ConnectionPool | null = null;
 
-async function getPool(): Promise<sql.ConnectionPool> {
+export async function getPool(): Promise<sql.ConnectionPool> {
   if (pool && pool.connected) {
     return pool;
   }

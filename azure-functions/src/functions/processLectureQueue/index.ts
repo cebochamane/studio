@@ -47,18 +47,27 @@ async function processLectureQueueHandler(
     const materials = await generateStudyMaterials(transcript);
     Logger.info(context, 'Study materials generated');
 
-    // Update database
+    // Update database with parameterized query (prevents SQL injection)
     const query = `
       UPDATE Lectures
       SET 
-        transcript = '${transcript.replace(/'/g, "''")}',
-        summary = '${materials.summary.replace(/'/g, "''")}',
-        keyConcepts = '${JSON.stringify(materials.keyConcepts).replace(/'/g, "''")}',
-        flashcards = '${JSON.stringify(materials.flashcards).replace(/'/g, "''")}'
-      WHERE id = '${lectureId}'
+        transcript = @transcript,
+        summary = @summary,
+        keyConcepts = @keyConcepts,
+        flashcards = @flashcards,
+        updatedAt = @updatedAt
+      WHERE id = @lectureId
     `;
 
-    await executeDb(query);
+    const now = new Date().toISOString();
+    await executeDb(query, {
+      lectureId,
+      transcript,
+      summary: materials.summary,
+      keyConcepts: JSON.stringify(materials.keyConcepts),
+      flashcards: JSON.stringify(materials.flashcards),
+      updatedAt: now
+    });
     Logger.info(context, `Lecture updated in database: ${lectureId}`);
 
     const duration = Date.now() - startTime;

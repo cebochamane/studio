@@ -1,11 +1,15 @@
 import { app, HttpRequest, HttpResponseInit, InvocationContext } from '@azure/functions';
 import { queryDb } from '@shared/db';
-import { Logger, handleError, NotFoundError } from '@shared/errors';
+import { Logger, handleError } from '@shared/errors';
 import { Lecture } from '@shared/types';
+import { authenticateRequest } from '@shared/auth';
+import { initializeSentry, addBreadcrumb } from '@shared/monitoring';
+import { withRetry } from '@shared/retry';
 
 /**
- * getLectures - GET /api/getLectures?userId={userId}
- * Retrieve all lectures for a user
+ * getLectures - GET /api/getLectures
+ * Retrieve all lectures for authenticated user
+ * Requires: JWT authentication token in Authorization header
  */
 async function getLecturesHandler(
   request: HttpRequest,
@@ -14,17 +18,20 @@ async function getLecturesHandler(
   const startTime = Date.now();
   Logger.info(context, 'getLectures - Request started');
 
-  try {
-    // Get userId from query parameters
-    const userId = request.query.get('userId');
+  // Initialize Sentry (safe to call multiple times)
+  initializeSentry();
 
-    if (!userId) {
-      throw new Error('Missing required query parameter: userId');
-    }
+  try {
+    // Authenticate user
+    const auth = authenticateRequest(request);
+    const userId = auth.userId;
+
+    // Add breadcrumb for monitoring
+    addBreadcrumb(`Get lectures for user`, { userId }, 'lecture');
 
     Logger.info(context, `Fetching lectures for user: ${userId}`);
 
-    // Query database
+    // Query database using parameterized query (with retry)
     const query = `
       SELECT 
         id, 
@@ -36,13 +43,30 @@ async function getLecturesHandler(
         summary, 
         keyConcepts, 
         flashcards, 
-        createdAt
+        createdAt,
+        updatedAt
       FROM Lectures
-      WHERE userId = '${userId}'
+      WHERE userId = @userId
       ORDER BY createdAt DESC
     `;
 
-    const lectures = await queryDb<Lecture>(query);
+    let lectures: Lecture[];
+    try {
+      lectures = await withRetry(
+        async () => queryDb<Lecture>(query, { userId }),
+        {
+          maxAttempts: 3,
+          initialDelayMs: 50,
+          shouldRetry: (error) => {
+            // Retry on transient errors
+            return error.message.includes('timeout') || error.message.includes('ECONNRESET');
+          }
+        }
+      );
+    } catch (error) {
+      Logger.error(context, 'Failed to query lectures', error);
+      throw error;
+    }
 
     const duration = Date.now() - startTime;
     Logger.info(context, `Retrieved ${lectures.length} lectures in ${duration}ms`);
