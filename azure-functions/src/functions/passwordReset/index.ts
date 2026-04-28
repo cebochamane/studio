@@ -49,7 +49,7 @@ async function forgotPasswordHandler(
     const user = await withDatabaseTimeout(
       async () => queryOneDb('SELECT id, email FROM Users WHERE email = @email', { email }),
       'Find user by email'
-    );
+    ) as { id: string; email: string } | undefined;
 
     if (!user) {
       // Don't reveal whether email exists (security best practice)
@@ -148,7 +148,7 @@ async function resetPasswordHandler(
           { token, userId }
         ),
       'Verify reset token'
-    );
+    ) as { userId: string; isUsed: number; tokenExpiry: string } | undefined;
 
     if (!resetRecord) {
       throw new UnauthorizedError('Invalid or expired reset token');
