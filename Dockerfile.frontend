@@ -10,8 +10,17 @@ COPY frontend/package*.json ./
 # Install dependencies
 RUN npm ci
 
-# Copy application code from frontend directory
-COPY frontend/ ./
+# Copy source files and configuration (excluding node_modules and dist)
+COPY frontend/src ./src
+COPY frontend/public ./public
+COPY frontend/index.html ./
+COPY frontend/vite.config.ts ./
+COPY frontend/tsconfig.json ./
+COPY frontend/tsconfig.app.json ./
+COPY frontend/tsconfig.node.json ./
+COPY frontend/postcss.config.js ./
+COPY frontend/tailwind.config.ts ./
+COPY frontend/eslint.config.js ./
 
 # Build the application
 RUN npm run build
