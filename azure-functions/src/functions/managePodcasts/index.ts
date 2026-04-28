@@ -64,7 +64,7 @@ async function createPodcastHandler(
           { lectureId }
         ),
       'Check lecture ownership'
-    );
+    ) as { userId: string } | undefined;
 
     if (!lecture || lecture.userId !== userId) {
       throw new NotFoundError(`Lecture not found or access denied`);
@@ -151,7 +151,7 @@ async function getPodcastsHandler(
           { lectureId }
         ),
       'Check lecture ownership'
-    );
+    ) as { userId: string } | undefined;
 
     if (!lecture || lecture.userId !== userId) {
       throw new NotFoundError(`Lecture not found`);
@@ -213,7 +213,7 @@ async function deletePodcastHandler(
           { podcastId }
         ),
       'Check podcast ownership'
-    );
+    ) as { userId: string } | undefined;
 
     if (!podcast || podcast.userId !== userId) {
       throw new NotFoundError(`Podcast not found`);
