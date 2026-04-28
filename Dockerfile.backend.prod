@@ -1,15 +1,15 @@
 # Azure Functions Backend - Production
 FROM node:20.12-alpine3.18
 
-WORKDIR /app/azure-functions
+WORKDIR /app
 
 # Install dependencies
-COPY azure-functions/package*.json ./
+COPY package*.json ./
 RUN npm ci --only=production
 
 # Copy source code and build
-COPY azure-functions/src ./src
-COPY azure-functions/tsconfig.json ./
+COPY src ./src
+COPY tsconfig.json ./
 RUN npm run build
 
 # Create logs directory
