@@ -9,11 +9,11 @@ RUN apt-get update && apt-get install -y \
     curl \
     && rm -rf /var/lib/apt/lists/*
 
-# Copy requirements
-COPY requirements_production.txt ./requirements.txt
+# Copy requirements (production includes references to other requirements files)
+COPY requirements_no_surreal.txt requirements_production.txt ./
 
 # Install Python dependencies
-RUN pip install --no-cache-dir -r requirements.txt
+RUN pip install --no-cache-dir -r requirements_production.txt
 
 # Copy application code
 COPY . ./
