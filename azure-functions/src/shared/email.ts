@@ -43,7 +43,7 @@ export async function sendVerificationEmail(
     if (!emailConfig) {
       // Email service not configured, log a message
       if (context) {
-        Logger.warning(context, 'Email service not configured, skipping verification email');
+        Logger.warn(context, 'Email service not configured, skipping verification email');
       } else {
         console.warn('Email service not configured, skipping verification email');
       }
@@ -102,7 +102,7 @@ export async function sendPasswordResetEmail(
     if (!emailConfig) {
       // Email service not configured, log a message
       if (context) {
-        Logger.warning(context, 'Email service not configured, skipping password reset email');
+        Logger.warn(context, 'Email service not configured, skipping password reset email');
       } else {
         console.warn('Email service not configured, skipping password reset email');
       }
