@@ -19,11 +19,11 @@ $WebAppName = "uhambo-web"
 
 # Color functions
 function Write-Success {
-    Write-Host "[✓] $args" -ForegroundColor Green
+    Write-Host "[OK] $args" -ForegroundColor Green
 }
 
-function Write-Error {
-    Write-Host "[✗] $args" -ForegroundColor Red
+function Write-Error-Custom {
+    Write-Host "[ERROR] $args" -ForegroundColor Red
     exit 1
 }
 
@@ -45,7 +45,7 @@ function Check-Prerequisites {
         Write-Success "Azure CLI version $($azVersion.'azure-cli') found"
     }
     catch {
-        Write-Error "Azure CLI not found. Install from: https://docs.microsoft.com/en-us/cli/azure/install-azure-cli"
+        Write-Error-Custom "Azure CLI not found. Install from: https://docs.microsoft.com/en-us/cli/azure/install-azure-cli"
     }
     
     # Check Docker
@@ -54,7 +54,7 @@ function Check-Prerequisites {
         Write-Success "$dockerVersion found"
     }
     catch {
-        Write-Error "Docker not found. Install from: https://docs.docker.com/desktop/install/windows-install/"
+        Write-Error-Custom "Docker not found. Install from: https://docs.docker.com/desktop/install/windows-install/"
     }
     
     # Check Git
@@ -63,7 +63,7 @@ function Check-Prerequisites {
         Write-Success "$gitVersion found"
     }
     catch {
-        Write-Error "Git not found. Install from: https://git-scm.com/download/win"
+        Write-Error-Custom "Git not found. Install from: https://git-scm.com/download/win"
     }
     
     # Check Azure login
@@ -104,12 +104,22 @@ function New-ContainerRegistry {
     Write-Info "Creating container registry: $RegistryName..."
     
     try {
-        $exists = az acr show --resource-group $ResourceGroup --name $RegistryName --query name -o tsv
-        Write-Warning "Container registry already exists"
+        $exists = az acr show --resource-group $ResourceGroup --name $RegistryName --query name -o tsv 2>$null
+        if ($exists) {
+            Write-Warning "Container registry already exists"
+        } else {
+            throw "Registry does not exist, creating..."
+        }
     }
     catch {
-        az acr create --resource-group $ResourceGroup --name $RegistryName --sku Basic | Out-Null
-        Write-Success "Container registry created"
+        Write-Info "Registry not found, creating new registry..."
+        az acr create --resource-group $ResourceGroup --name $RegistryName --sku Basic --location $Location 2>&1 | Out-Null
+        $created = az acr show --resource-group $ResourceGroup --name $RegistryName --query name -o tsv 2>$null
+        if ($created) {
+            Write-Success "Container registry created"
+        } else {
+            Write-Error-Custom "Failed to create container registry"
+        }
     }
 }
 
