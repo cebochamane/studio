@@ -40,6 +40,16 @@ export async function sendVerificationEmail(
       initializeEmailService();
     }
 
+    if (!emailConfig) {
+      // Email service not configured, log a message
+      if (context) {
+        Logger.warning(context, 'Email service not configured, skipping verification email');
+      } else {
+        console.warn('Email service not configured, skipping verification email');
+      }
+      return true;
+    }
+
     const verificationUrl = `${process.env.FRONTEND_URL || 'https://uhambo.io'}/verify-email?token=${token}&userId=${userId}`;
 
     const html = `
@@ -87,6 +97,16 @@ export async function sendPasswordResetEmail(
   try {
     if (!emailConfig) {
       initializeEmailService();
+    }
+
+    if (!emailConfig) {
+      // Email service not configured, log a message
+      if (context) {
+        Logger.warning(context, 'Email service not configured, skipping password reset email');
+      } else {
+        console.warn('Email service not configured, skipping password reset email');
+      }
+      return true;
     }
 
     const resetUrl = `${process.env.FRONTEND_URL || 'https://uhambo.io'}/reset-password?token=${token}&userId=${userId}`;
