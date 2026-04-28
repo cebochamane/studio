@@ -54,7 +54,7 @@ async function getStreakHandler(
           { userId }
         ),
       'Get study streak'
-    );
+    ) as { currentStreak: number; longestStreak: number; lastStudyDate: string } | undefined;
 
     // Get total XP
     const xpResult = await withDatabaseTimeout(
@@ -64,7 +64,7 @@ async function getStreakHandler(
           { userId }
         ),
       'Get total XP'
-    );
+    ) as { totalXP: number } | undefined;
 
     const totalXP = xpResult?.totalXP || 0;
     const level = getLevel(totalXP);
@@ -152,7 +152,7 @@ async function awardXPHandler(
           { userId }
         ),
       'Get streak info'
-    );
+    ) as { currentStreak: number; longestStreak: number; lastStudyDate: string } | undefined;
 
     if (existingStreak) {
       // Update existing streak
@@ -196,7 +196,7 @@ async function awardXPHandler(
     const xpResult = await queryOneDb(
       `SELECT SUM(points) as totalXP FROM UserPoints WHERE userId = @userId`,
       { userId }
-    );
+    ) as { totalXP: number } | undefined;
 
     const totalXP = xpResult?.totalXP || 0;
     const level = getLevel(totalXP);

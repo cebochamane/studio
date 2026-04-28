@@ -46,7 +46,7 @@ async function sendVerificationHandler(
     const user = await withDatabaseTimeout(
       async () => queryOneDb('SELECT emailVerified FROM Users WHERE id = @userId', { userId }),
       'Check user email status'
-    );
+    ) as { emailVerified: number } | undefined;
 
     if (!user) {
       throw new ValidationError('User not found');
@@ -126,7 +126,7 @@ async function verifyEmailHandler(
           { token, userId }
         ),
       'Verify email token'
-    );
+    ) as { isVerified: number; tokenExpiry: string } | undefined;
 
     if (!verification) {
       throw new UnauthorizedError('Invalid or expired verification token');
