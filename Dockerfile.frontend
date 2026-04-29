@@ -4,13 +4,13 @@ FROM node:20.12-alpine3.18 AS builder
 
 WORKDIR /app
 
-# Copy package files
+# Copy package files from frontend
 COPY frontend/package*.json ./
 
 # Install dependencies
-RUN npm ci --no-optional
+RUN npm ci
 
-# Copy all source files and configs
+# Copy source and essential config files
 COPY frontend/src ./src
 COPY frontend/public ./public
 COPY frontend/index.html ./
@@ -18,9 +18,6 @@ COPY frontend/vite.config.ts ./
 COPY frontend/tsconfig.json ./
 COPY frontend/tsconfig.app.json ./
 COPY frontend/tsconfig.node.json ./
-COPY frontend/postcss.config.js ./
-COPY frontend/tailwind.config.ts ./
-COPY frontend/eslint.config.js ./
 
 # Build the application
 RUN npm run build
