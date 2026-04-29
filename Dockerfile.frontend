@@ -23,7 +23,6 @@ COPY frontend/tailwind.config.ts ./
 COPY frontend/eslint.config.js ./
 
 # Build the application
-RUN npm run build && ls -la /app/dist
 RUN npm run build
 
 # Production stage - serve with nginx
