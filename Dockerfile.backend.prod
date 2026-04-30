@@ -1,30 +1,33 @@
-# Azure Functions Backend - Production
-FROM node:20.12-alpine3.18
+# ---------- Stage 1: Build ----------
+FROM mcr.microsoft.com/devcontainers/javascript-node:0-20 AS builder
 
 WORKDIR /app
 
-# Install dependencies (need dev deps for building TypeScript)
+# Copy only dependency files first (for caching)
 COPY package*.json ./
+
+# Install dependencies
 RUN npm ci
 
-# Copy source code and build
-COPY src ./src
-COPY tsconfig.json ./
+# Copy source code
+COPY . .
+
+# Build TypeScript
 RUN npm run build
 
-# Create logs directory
-RUN mkdir -p logs
 
-# Expose port
-EXPOSE 7071
+# ---------- Stage 2: Runtime ----------
+FROM mcr.microsoft.com/azure-functions/node:4-node20
 
-# Environment
-ENV FUNCTIONS_WORKER_RUNTIME=node \
-    NODE_ENV=production
+WORKDIR /home/site/wwwroot
 
-# Health check
-HEALTHCHECK --interval=30s --timeout=10s --start-period=40s --retries=3 \
-    CMD node -e "require('http').get('http://localhost:7071/api/health', (r) => {if (r.statusCode !== 200) throw new Error(r.statusCode)})"
+# Copy only built output + production deps
+COPY --from=builder /app/package*.json ./
+RUN npm ci --only=production
 
-# Start Azure Functions
-CMD ["npm", "start"]
+COPY --from=builder /app/dist ./dist
+
+# Azure Functions expects this
+ENV AzureWebJobsScriptRoot=/home/site/wwwroot
+ENV AzureFunctionsJobHost__Logging__Console__IsEnabled=true
+
