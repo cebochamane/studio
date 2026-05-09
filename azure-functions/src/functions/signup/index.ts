@@ -143,14 +143,17 @@ async function signupHandler(
       await withRetry(
         async () =>
           executeDb(
-            `INSERT INTO Users (id, email, passwordHash, firstName, lastName, school, gradeLevel, isActive, createdAt, updatedAt)
-             VALUES (@id, @email, @passwordHash, @firstName, @lastName, @school, @gradeLevel, 1, @createdAt, @updatedAt)`,
+            `INSERT INTO Users (id, email, passwordHash, firstName, lastName, studyField, studyYear, studyChallenge, school, gradeLevel, isActive, createdAt, updatedAt)
+             VALUES (@id, @email, @passwordHash, @firstName, @lastName, @studyField, @studyYear, @studyChallenge, @school, @gradeLevel, 1, @createdAt, @updatedAt)`,
             {
               id: userId,
               email,
               passwordHash,
               firstName,
               lastName,
+              studyField: studyField || null,
+              studyYear: studyYear || null,
+              studyChallenge: null,
               school: school || null,
               gradeLevel: gradeLevel || null,
               createdAt: now,

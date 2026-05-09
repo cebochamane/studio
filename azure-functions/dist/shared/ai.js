@@ -3,7 +3,7 @@
  * AI utilities for generating study materials
  */
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.generateFlashcards = exports.generateKeyConcepts = exports.generateSummary = exports.generateStudyMaterials = void 0;
+exports.generateChatResponse = exports.generateFlashcards = exports.generateKeyConcepts = exports.generateSummary = exports.generateStudyMaterials = void 0;
 const openai_1 = require("@azure/openai");
 const env_1 = require("./env");
 let openaiClient = null;
@@ -138,4 +138,16 @@ async function generateFlashcards(transcript) {
     }
 }
 exports.generateFlashcards = generateFlashcards;
+async function generateChatResponse(params) {
+    const client = getOpenAIClient();
+    const deployment = env_1.envConfig.get('openaiDeployment') || 'gpt-4';
+    const temperature = params.temperature ?? 0.6;
+    const response = await client.getChatCompletions(deployment, params.messages, {
+        temperature,
+        maxTokens: 1200
+    });
+    const content = response.choices[0]?.message?.content;
+    return content || '';
+}
+exports.generateChatResponse = generateChatResponse;
 //# sourceMappingURL=ai.js.map

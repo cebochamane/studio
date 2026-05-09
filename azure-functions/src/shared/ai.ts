@@ -154,3 +154,20 @@ export async function generateFlashcards(
     return [];
   }
 }
+
+export async function generateChatResponse(params: {
+  messages: Array<{ role: 'system' | 'user' | 'assistant'; content: string }>;
+  temperature?: number;
+}): Promise<string> {
+  const client = getOpenAIClient();
+  const deployment = envConfig.get('openaiDeployment') || 'gpt-4';
+  const temperature = params.temperature ?? 0.6;
+
+  const response = await client.getChatCompletions(deployment, params.messages as any, {
+    temperature,
+    maxTokens: 1200
+  } as any);
+
+  const content = (response.choices[0] as any)?.message?.content;
+  return content || '';
+}

@@ -31,23 +31,18 @@ const LectureRecorder = () => {
 
     setSaving(true);
 
-    // Generate a mock transcript (placeholder for Azure Speech-to-Text)
-    const transcript = `[Transcript placeholder] This lecture "${title.trim()}" was recorded on ${new Date().toLocaleDateString()}. Connect Azure Speech-to-Text to generate real transcripts.`;
-
-    // Store audio as base64 in localStorage (prototype — replace with Azure Blob Storage)
     const reader = new FileReader();
     reader.onloadend = () => {
-      const base64 = reader.result as string;
-      addLecture({
+      const base64 = (reader.result as string).split(',')[1] || '';
+      void addLecture({
         title: title.trim(),
         course: course.trim() || 'Uncategorized',
-        dateRecorded: new Date().toISOString(),
-        audioBlobUrl: base64,
-        transcript,
-        duration: recordingTime,
+        fileBase64: base64
+      }).catch(() => {
+        toast({ title: 'Upload failed. Please try again.', variant: 'destructive' });
       });
 
-      toast({ title: 'Lecture saved successfully' });
+      toast({ title: 'Lecture uploaded. Processing started.' });
       setTitle('');
       setCourse('');
       discardRecording();

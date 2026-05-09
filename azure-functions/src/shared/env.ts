@@ -13,6 +13,9 @@ interface EnvConfig {
   openaiKey: string;
   openaiEndpoint: string;
   openaiDeployment: string;
+  searchEndpoint?: string;
+  searchApiKey?: string;
+  searchIndexName?: string;
   jwtSecret: string;
   nodeEnv: string;
 }
@@ -46,6 +49,9 @@ export class EnvironmentConfig {
       openaiKey: process.env.AZURE_OPENAI_API_KEY,
       openaiEndpoint: process.env.AZURE_OPENAI_ENDPOINT,
       openaiDeployment: process.env.AZURE_OPENAI_DEPLOYMENT_NAME || 'gpt-4',
+      searchEndpoint: process.env.AZURE_SEARCH_ENDPOINT,
+      searchApiKey: process.env.AZURE_SEARCH_API_KEY,
+      searchIndexName: process.env.AZURE_SEARCH_INDEX_NAME || 'lecture-chunks',
       jwtSecret: process.env.JWT_SECRET,
       nodeEnv: process.env.NODE_ENV || 'development'
     };
@@ -103,6 +109,14 @@ export class EnvironmentConfig {
       throw new Error(`Configuration missing: ${key}`);
     }
     return value;
+  }
+
+  /**
+   * Get a configuration value that may be optional
+   */
+  getOptional(key: keyof EnvConfig): string | undefined {
+    const value = this.config[key];
+    return value || undefined;
   }
 
   /**

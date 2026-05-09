@@ -5,6 +5,7 @@ const speech_1 = require("@shared/speech");
 const ai_1 = require("@shared/ai");
 const db_1 = require("@shared/db");
 const errors_1 = require("@shared/errors");
+const search_1 = require("@shared/search");
 /**
  * processLectureQueue - Queue Trigger Function
  * Process lectures: transcribe audio and generate study materials
@@ -36,18 +37,47 @@ async function processLectureQueueHandler(queueItem, context) {
         errors_1.Logger.info(context, 'Generating study materials...');
         const materials = await (0, ai_1.generateStudyMaterials)(transcript);
         errors_1.Logger.info(context, 'Study materials generated');
-        // Update database
+        // Update database with parameterized query (prevents SQL injection)
         const query = `
       UPDATE Lectures
       SET 
-        transcript = '${transcript.replace(/'/g, "''")}',
-        summary = '${materials.summary.replace(/'/g, "''")}',
-        keyConcepts = '${JSON.stringify(materials.keyConcepts).replace(/'/g, "''")}',
-        flashcards = '${JSON.stringify(materials.flashcards).replace(/'/g, "''")}'
-      WHERE id = '${lectureId}'
+        transcript = @transcript,
+        summary = @summary,
+        keyConcepts = @keyConcepts,
+        flashcards = @flashcards,
+        updatedAt = @updatedAt
+      WHERE id = @lectureId
     `;
-        await (0, db_1.executeDb)(query);
+        const now = new Date().toISOString();
+        await (0, db_1.executeDb)(query, {
+            lectureId,
+            transcript,
+            summary: materials.summary,
+            keyConcepts: JSON.stringify(materials.keyConcepts),
+            flashcards: JSON.stringify(materials.flashcards),
+            updatedAt: now
+        });
         errors_1.Logger.info(context, `Lecture updated in database: ${lectureId}`);
+        // Fetch lecture metadata for indexing
+        const lectureMeta = await (0, db_1.queryOneDb)('SELECT title, userId FROM Lectures WHERE id = @lectureId', { lectureId });
+        if (lectureMeta) {
+            try {
+                const indexed = await (0, search_1.indexLectureTranscript)({
+                    lectureId: String(lectureId),
+                    userId: String(lectureMeta.userId),
+                    title: lectureMeta.title,
+                    transcript,
+                    sourceType: 'lecture'
+                });
+                errors_1.Logger.info(context, `Indexed ${indexed} lecture chunks for ${lectureId}`);
+            }
+            catch (indexError) {
+                errors_1.Logger.warn(context, `Lecture indexing failed for ${lectureId}`, indexError);
+            }
+        }
+        else {
+            errors_1.Logger.warn(context, `Lecture metadata not found for indexing: ${lectureId}`);
+        }
         const duration = Date.now() - startTime;
         errors_1.Logger.info(context, `processLectureQueue completed in ${duration}ms`);
     }

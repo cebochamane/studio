@@ -3,6 +3,7 @@ import { useLectures, Lecture } from '@/hooks/useLectures';
 import TranscriptViewer from '@/components/TranscriptViewer';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Play, Trash2, FileText, BookOpen } from 'lucide-react';
+import { toast } from '@/hooks/use-toast';
 
 const formatDuration = (s: number) => {
   const m = Math.floor(s / 60);
@@ -19,7 +20,10 @@ const LectureList = () => {
     setPlaying(lecture.id);
     const audio = new Audio(lecture.audioBlobUrl);
     audio.onended = () => setPlaying(null);
-    audio.play();
+    audio.play().catch(() => {
+      toast({ title: 'Audio could not be played', variant: 'destructive' });
+      setPlaying(null);
+    });
   };
 
   if (lectures.length === 0) {

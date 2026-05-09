@@ -26,6 +26,8 @@
   "exclude": [
     "node_modules",
     "dist",
+    "vitest.config.ts",
+    "vitest.config.js",
     "test-lectures.ts",
     "tests/**/*"
   ]

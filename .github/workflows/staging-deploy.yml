@@ -1,0 +1,56 @@
+name: Staging CI — Tests, Build, Migrations
+
+on:
+  push:
+    branches: [ 'staging' ]
+
+jobs:
+  test-build-migrate:
+    name: Test, build, and run migrations (staging)
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+
+      - name: Install deps
+        run: npm ci
+
+      - name: Run tests
+        run: npm run test --if-present
+
+      - name: Build
+        run: npm run build --if-present
+
+      - name: Run staging migrations (PowerShell)
+        env:
+          DB_SERVER: ${{ secrets.AZURE_SQL_SERVER }}
+          DB_NAME: ${{ secrets.AZURE_SQL_DB }}
+          DB_USER: ${{ secrets.AZURE_SQL_USER }}
+        run: |
+          pwsh -NoProfile -NonInteractive -Command "./scripts/run_staging_migrations.ps1 -Server $env:DB_SERVER -Database $env:DB_NAME -User $env:DB_USER -Password (ConvertTo-SecureString '${{ secrets.AZURE_SQL_PASSWORD }}' -AsPlainText -Force)"
+
+      - name: Azure login (optional)
+        if: ${{ secrets.AZURE_CREDENTIALS != '' }}
+        uses: azure/login@v1
+        with:
+          creds: ${{ secrets.AZURE_CREDENTIALS }}
+      - name: Deploy to Azure Web App (via publish profile)
+        if: ${{ secrets.AZURE_PUBLISH_PROFILE != '' }}
+        uses: azure/webapps-deploy@v2
+        with:
+          app-name: ${{ secrets.AZURE_WEBAPP_NAME }}
+          publish-profile: ${{ secrets.AZURE_PUBLISH_PROFILE }}
+          package: '.'
+
+      - name: Deploy to Azure Web App (service principal fallback)
+        if: ${{ secrets.AZURE_CREDENTIALS != '' && secrets.AZURE_PUBLISH_PROFILE == '' }}
+        run: |
+          echo "Using service principal to deploy via az CLI"
+          pwsh -NoProfile -NonInteractive -Command "az webapp deploy --resource-group $env:AZURE_RESOURCE_GROUP --name $env:AZURE_WEBAPP_NAME --src-path ./" \
+            -env AZURE_RESOURCE_GROUP=${{ secrets.AZURE_RESOURCE_GROUP }} AZURE_WEBAPP_NAME=${{ secrets.AZURE_WEBAPP_NAME }}

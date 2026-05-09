@@ -1,0 +1,186 @@
+import { useState } from 'react';
+import { Link, useNavigate } from 'react-router-dom';
+import { useAuth } from '@/contexts/AuthContext';
+import { motion } from 'framer-motion';
+import { Logo } from '@/components/ui/Logo';
+
+const SUPPORTED_UNIVERSITIES = [
+  { domain: 'student.wits.ac.za', name: 'University of the Witwatersrand', shortName: 'Wits' },
+  { domain: 'student.uct.ac.za', name: 'University of Cape Town', shortName: 'UCT' },
+  { domain: 'student.sun.ac.za', name: 'Stellenbosch University', shortName: 'Stellenbosch' },
+  { domain: 'student.up.ac.za', name: 'University of Pretoria', shortName: 'UP' },
+  { domain: 'student.ru.ac.za', name: 'Rhodes University', shortName: 'Rhodes' },
+  { domain: 'student.ukzn.ac.za', name: 'University of KwaZulu-Natal', shortName: 'UKZN' },
+  { domain: 'student.mandela.ac.za', name: 'Nelson Mandela University', shortName: 'Mandela' },
+  { domain: 'student.nmmu.ac.za', name: 'Nelson Mandela Metropolitan University', shortName: 'NMMU' },
+  { domain: 'student.uj.ac.za', name: 'University of Johannesburg', shortName: 'UJ' },
+  { domain: 'student.unizulu.ac.za', name: 'University of Zululand', shortName: 'UniZulu' },
+  { domain: 'student.univen.ac.za', name: 'University of Venda', shortName: 'UNIVEN' },
+  { domain: 'student.nwu.ac.za', name: 'North-West University', shortName: 'NWU' },
+];
+
+const UniversityEmailLogin = () => {
+  const [email, setEmail] = useState('');
+  const [error, setError] = useState('');
+  const [step, setStep] = useState<'email' | 'university'>('email');
+  const [selectedUni, setSelectedUni] = useState<typeof SUPPORTED_UNIVERSITIES[0] | null>(null);
+  const [verificationSent, setVerificationSent] = useState(false);
+  const { loginWithUniversityEmail } = useAuth();
+  const navigate = useNavigate();
+
+  const detectUniversity = (emailAddress: string) => {
+    const domain = emailAddress.split('@')[1];
+    const uni = SUPPORTED_UNIVERSITIES.find(u => u.domain === domain);
+    return uni;
+  };
+
+  const handleEmailSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setError('');
+
+    if (!email.includes('@')) {
+      setError('Please enter a valid email address');
+      return;
+    }
+
+    const uni = detectUniversity(email);
+    if (uni) {
+      setSelectedUni(uni);
+      setStep('university');
+    } else {
+      setError('This email domain is not supported. Currently supporting South African universities.');
+    }
+  };
+
+  const handleVerificationSubmit = async () => {
+    setError('');
+    try {
+      await loginWithUniversityEmail(email, selectedUni!.domain);
+      setVerificationSent(true);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Failed to send verification email.');
+    }
+  };
+
+  return (
+    <div className="min-h-screen bg-background flex items-center justify-center px-6">
+      <motion.div
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
+        className="w-full max-w-sm"
+      >
+        <div className="flex justify-center mb-8">
+          <Link to="/"><Logo size="md" className="h-8" /></Link>
+        </div>
+
+        {verificationSent ? (
+          <div className="space-y-4 text-center">
+            <div className="text-5xl">🎓</div>
+            <h1 className="text-foreground" style={{ fontFamily: "'Lora', serif", fontSize: '28px', fontWeight: 500 }}>
+              Verify your email
+            </h1>
+            <p className="text-muted-foreground" style={{ fontSize: '14px' }}>
+              We've sent a 6-digit code to <strong>{email}</strong>. Enter it below to verify your university email and get started.
+            </p>
+            <div className="mt-6">
+              <Link to={`/verify-email?email=${encodeURIComponent(email)}&type=university`} className="text-primary hover:underline" style={{ fontSize: '14px' }}>
+                Enter verification code
+              </Link>
+            </div>
+          </div>
+        ) : step === 'email' ? (
+          <>
+            <h1 className="text-foreground text-center mb-2" style={{ fontFamily: "'Lora', serif", fontSize: '28px', fontWeight: 500 }}>
+              Sign in with University Email
+            </h1>
+            <p className="text-muted-foreground text-center mb-6" style={{ fontSize: '14px' }}>
+              Enter your student email to get started
+            </p>
+
+            <form onSubmit={handleEmailSubmit} className="space-y-4">
+              <div>
+                <input
+                  type="email"
+                  placeholder="student@university.ac.za"
+                  value={email}
+                  onChange={e => setEmail(e.target.value)}
+                  className="w-full border border-border rounded-xl px-4 py-3 bg-background text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-1 focus:ring-foreground"
+                  required
+                />
+                <p className="text-muted-foreground mt-2" style={{ fontSize: '12px' }}>
+                  💡 We support student emails from major South African universities
+                </p>
+              </div>
+              {error && <p className="text-destructive" style={{ fontSize: '14px' }}>{error}</p>}
+              <button type="submit" className="w-full bg-primary text-primary-foreground py-3 rounded-full hover:opacity-80 transition-opacity" style={{ fontWeight: 500 }}>
+                Continue
+              </button>
+            </form>
+
+            <div className="flex items-center gap-3 my-6">
+              <div className="flex-1 h-px bg-border" />
+              <span className="text-muted-foreground" style={{ fontSize: '13px' }}>or</span>
+              <div className="flex-1 h-px bg-border" />
+            </div>
+
+            <div className="space-y-2">
+              <Link to="/login" className="w-full border border-border rounded-full py-3 text-foreground hover:bg-secondary transition-colors flex items-center justify-center" style={{ fontSize: '14px', fontWeight: 500 }}>
+                Sign in with password
+              </Link>
+              <Link to="/signup" className="w-full border border-border rounded-full py-3 text-foreground hover:bg-secondary transition-colors flex items-center justify-center" style={{ fontSize: '14px', fontWeight: 500 }}>
+                Create new account
+              </Link>
+            </div>
+          </>
+        ) : (
+          <>
+            <h1 className="text-foreground text-center mb-2" style={{ fontFamily: "'Lora', serif", fontSize: '28px', fontWeight: 500 }}>
+              Verify your university
+            </h1>
+            <p className="text-muted-foreground text-center mb-6" style={{ fontSize: '14px' }}>
+              We detected your email is from <strong>{selectedUni?.name}</strong>
+            </p>
+
+            <div className="bg-secondary rounded-lg p-4 mb-6 border border-border">
+              <div className="flex items-center gap-3">
+                <span className="text-2xl">🎓</span>
+                <div>
+                  <p className="text-foreground font-medium">{selectedUni?.shortName}</p>
+                  <p className="text-muted-foreground" style={{ fontSize: '12px' }}>{email}</p>
+                </div>
+              </div>
+            </div>
+
+            <div className="space-y-3">
+              <button
+                onClick={handleVerificationSubmit}
+                className="w-full bg-primary text-primary-foreground py-3 rounded-full hover:opacity-80 transition-opacity"
+                style={{ fontWeight: 500 }}
+              >
+                Send verification code
+              </button>
+              <button
+                onClick={() => {
+                  setStep('email');
+                  setError('');
+                }}
+                className="w-full border border-border rounded-full py-3 text-foreground hover:bg-secondary transition-colors"
+                style={{ fontWeight: 500 }}
+              >
+                Change email
+              </button>
+            </div>
+
+            {error && <p className="text-destructive mt-4 text-center" style={{ fontSize: '14px' }}>{error}</p>}
+
+            <p className="text-center text-muted-foreground mt-6" style={{ fontSize: '13px' }}>
+              <Link to="/login" className="text-foreground hover:underline">Back to login</Link>
+            </p>
+          </>
+        )}
+      </motion.div>
+    </div>
+  );
+};
+
+export default UniversityEmailLogin;

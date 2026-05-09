@@ -5,7 +5,8 @@ import { queryOneDb } from '@shared/db';
 import { Logger, handleError, ValidationError, UnauthorizedError } from '@shared/errors';
 import { envConfig } from '@shared/env';
 import { initializeSentry, captureMessage, addBreadcrumb, setUserContext } from '@shared/monitoring';
-import { withRetry } from '@shared/retry';import { rateLimitMiddleware } from '@shared/rateLimiter';
+import { withRetry } from '@shared/retry';
+import { rateLimitMiddleware } from '@shared/rateLimiter';
 import { withDatabaseTimeout } from '@shared/timeout';
 interface LoginRequest {
   email: string;
@@ -15,12 +16,14 @@ interface LoginRequest {
 interface LoginResponse {
   success: boolean;
   data?: {
-    userId: string;
+    userId?: string;
     email: string;
-    firstName: string;
-    lastName: string;
-    token: string;
-    expiresIn: number;
+    firstName?: string;
+    lastName?: string;
+    token?: string;
+    expiresIn?: number;
+    requires2FA?: boolean;
+    tempToken?: string;
   };
   error?: string;
 }
@@ -31,6 +34,10 @@ interface UserRecord {
   passwordHash: string;
   firstName: string;
   lastName: string;
+}
+
+interface TwoFARow {
+  enabled: boolean;
 }
 
 /**
@@ -131,6 +138,45 @@ async function loginHandler(
 
     // Set user context for monitoring
     setUserContext(user.id, user.email);
+
+    // If 2FA is enabled, return a short-lived challenge token first.
+    let twoFA: TwoFARow | null = null;
+    try {
+      twoFA = await queryOneDb<TwoFARow>(
+        'SELECT enabled FROM TwoFASettings WHERE userId = @userId',
+        { userId: user.id }
+      );
+    } catch {
+      // If migration isn't applied yet, continue with normal login.
+      twoFA = null;
+    }
+
+    if (twoFA?.enabled) {
+      const tempToken = jwt.sign(
+        {
+          userId: user.id,
+          email: user.email,
+          purpose: '2fa-login',
+          iat: Math.floor(Date.now() / 1000)
+        },
+        envConfig.get('jwtSecret'),
+        { expiresIn: 300 }
+      );
+
+      const challengeResponse: LoginResponse = {
+        success: true,
+        data: {
+          email: user.email,
+          requires2FA: true,
+          tempToken
+        }
+      };
+
+      return {
+        status: 200,
+        jsonBody: challengeResponse
+      };
+    }
 
     // Generate JWT token
     const jwtSecret = envConfig.get('jwtSecret');

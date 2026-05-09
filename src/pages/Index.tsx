@@ -191,9 +191,9 @@ const Index = () => {
       <footer className="border-t border-border px-6 py-8 flex items-center justify-between flex-wrap gap-4">
         <span className="text-muted-foreground" style={{ fontSize: '13px' }}>© 2026 Uhambo. Made in South Africa.</span>
         <div className="flex gap-6">
-          <a href="#" className="text-muted-foreground hover:text-foreground transition-colors" style={{ fontSize: '13px' }}>Privacy</a>
-          <a href="#" className="text-muted-foreground hover:text-foreground transition-colors" style={{ fontSize: '13px' }}>Terms</a>
-          <a href="#" className="text-muted-foreground hover:text-foreground transition-colors" style={{ fontSize: '13px' }}>Contact</a>
+          <Link to="/privacy" className="text-muted-foreground hover:text-foreground transition-colors" style={{ fontSize: '13px' }}>Privacy</Link>
+          <Link to="/terms" className="text-muted-foreground hover:text-foreground transition-colors" style={{ fontSize: '13px' }}>Terms</Link>
+          <Link to="/contact" className="text-muted-foreground hover:text-foreground transition-colors" style={{ fontSize: '13px' }}>Contact</Link>
         </div>
       </footer>
     </div>

@@ -114,8 +114,8 @@ async function uploadLectureHandler(
       await withRetry(
         async () =>
           executeDb(
-            `INSERT INTO Lectures (id, title, course, userId, blobUrl, createdAt, updatedAt)
-             VALUES (@id, @title, @course, @userId, @blobUrl, @createdAt, @updatedAt)`,
+            `INSERT INTO Lectures (id, title, course, userId, blobUrl, processingStatus, createdAt, updatedAt)
+             VALUES (@id, @title, @course, @userId, @blobUrl, 'pending', @createdAt, @updatedAt)`,
             {
               id: lectureId,
               title,
@@ -151,7 +151,7 @@ async function uploadLectureHandler(
       await withRetry(
         async () =>
           sendQueueMessage({
-            lectureId: parseInt(lectureId.substring(0, 8), 16) % 2147483647,
+            lectureId,
             blobUrl
           }),
         {

@@ -20,6 +20,9 @@ BEGIN
         passwordHash NVARCHAR(255) NOT NULL,
         firstName NVARCHAR(100) NOT NULL,
         lastName NVARCHAR(100) NOT NULL,
+        studyField NVARCHAR(200),
+        studyYear NVARCHAR(50),
+        studyChallenge NVARCHAR(200),
         school NVARCHAR(200),
         gradeLevel INT,
         dateOfBirth DATE,
@@ -31,6 +34,26 @@ BEGIN
     );
     CREATE INDEX idx_users_email ON Users(email);
     PRINT 'Created Users table';
+END;
+
+-- Create Sources table
+IF NOT EXISTS (SELECT * FROM sys.tables WHERE name = 'Sources')
+BEGIN
+    CREATE TABLE Sources (
+        id NVARCHAR(36) PRIMARY KEY,
+        userId NVARCHAR(36) NOT NULL REFERENCES Users(id),
+        title NVARCHAR(MAX) NOT NULL,
+        sourceType NVARCHAR(50) NOT NULL,
+        content NVARCHAR(MAX),
+        url NVARCHAR(MAX),
+        originalName NVARCHAR(MAX),
+        mimeType NVARCHAR(255),
+        transcript NVARCHAR(MAX),
+        createdAt DATETIME2 DEFAULT GETDATE(),
+        updatedAt DATETIME2 DEFAULT GETDATE()
+    );
+    CREATE INDEX idx_sources_userId ON Sources(userId);
+    PRINT 'Created Sources table';
 END;
 
 -- Create Lectures table (uploaded recordings)
@@ -51,6 +74,23 @@ BEGIN
     );
     CREATE INDEX idx_lectures_userId ON Lectures(userId);
     PRINT 'Created Lectures table';
+END;
+
+-- Create Notes table
+IF NOT EXISTS (SELECT * FROM sys.tables WHERE name = 'Notes')
+BEGIN
+    CREATE TABLE Notes (
+        id NVARCHAR(36) PRIMARY KEY,
+        userId NVARCHAR(36) NOT NULL REFERENCES Users(id),
+        subject NVARCHAR(MAX) NOT NULL,
+        title NVARCHAR(MAX) NOT NULL,
+        content NVARCHAR(MAX) NOT NULL,
+        tags NVARCHAR(MAX),
+        createdAt DATETIME2 DEFAULT GETDATE(),
+        updatedAt DATETIME2 DEFAULT GETDATE()
+    );
+    CREATE INDEX idx_notes_userId ON Notes(userId);
+    PRINT 'Created Notes table';
 END;
 
 -- Create Lessons table (curated educational content)
@@ -157,12 +197,84 @@ BEGIN
     PRINT 'Created StudyStreaks table';
 END;
 
+-- Create Conversations table
+IF NOT EXISTS (SELECT * FROM sys.tables WHERE name = 'Conversations')
+BEGIN
+    CREATE TABLE Conversations (
+        id NVARCHAR(36) PRIMARY KEY,
+        userId NVARCHAR(36) NOT NULL REFERENCES Users(id),
+        title NVARCHAR(MAX) NOT NULL,
+        createdAt DATETIME2 DEFAULT GETDATE(),
+        updatedAt DATETIME2 DEFAULT GETDATE()
+    );
+    CREATE INDEX idx_conversations_userId ON Conversations(userId);
+    PRINT 'Created Conversations table';
+END;
+
+-- Create Messages table
+IF NOT EXISTS (SELECT * FROM sys.tables WHERE name = 'Messages')
+BEGIN
+    CREATE TABLE Messages (
+        id NVARCHAR(36) PRIMARY KEY,
+        conversationId NVARCHAR(36) NOT NULL REFERENCES Conversations(id),
+        role NVARCHAR(20) NOT NULL,
+        content NVARCHAR(MAX) NOT NULL,
+        sources NVARCHAR(MAX),
+        createdAt DATETIME2 DEFAULT GETDATE()
+    );
+    CREATE INDEX idx_messages_conversationId ON Messages(conversationId);
+    PRINT 'Created Messages table';
+END;
+
+-- Create Flashcards table
+IF NOT EXISTS (SELECT * FROM sys.tables WHERE name = 'Flashcards')
+BEGIN
+    CREATE TABLE Flashcards (
+        id NVARCHAR(36) PRIMARY KEY,
+        userId NVARCHAR(36) NOT NULL REFERENCES Users(id),
+        front NVARCHAR(MAX) NOT NULL,
+        back NVARCHAR(MAX) NOT NULL,
+        subject NVARCHAR(255),
+        sourceId NVARCHAR(36),
+        interval INT DEFAULT 1,
+        easeFactor DECIMAL(4, 2) DEFAULT 2.5,
+        nextReviewDate DATETIME2 DEFAULT GETDATE(),
+        reviewCount INT DEFAULT 0,
+        lastReviewDate DATETIME2,
+        createdAt DATETIME2 DEFAULT GETDATE(),
+        updatedAt DATETIME2 DEFAULT GETDATE()
+    );
+    CREATE INDEX idx_flashcards_userId ON Flashcards(userId);
+    CREATE INDEX idx_flashcards_nextReviewDate ON Flashcards(nextReviewDate);
+    PRINT 'Created Flashcards table';
+END;
+
+-- Create Podcasts table
+IF NOT EXISTS (SELECT * FROM sys.tables WHERE name = 'Podcasts')
+BEGIN
+    CREATE TABLE Podcasts (
+        id NVARCHAR(36) PRIMARY KEY,
+        userId NVARCHAR(36) NOT NULL REFERENCES Users(id),
+        lectureId NVARCHAR(36),
+        title NVARCHAR(MAX) NOT NULL,
+        script NVARCHAR(MAX),
+        audioUrl NVARCHAR(MAX),
+        voiceName NVARCHAR(255) DEFAULT 'en-US-AriaNeural',
+        estimatedDuration INT DEFAULT 0,
+        createdAt DATETIME2 DEFAULT GETDATE(),
+        updatedAt DATETIME2 DEFAULT GETDATE()
+    );
+    CREATE INDEX idx_podcasts_userId ON Podcasts(userId);
+    CREATE INDEX idx_podcasts_lectureId ON Podcasts(lectureId);
+    PRINT 'Created Podcasts table';
+END;
+
 -- Verify all tables created
 SELECT 
     name AS TableName,
     create_date AS CreatedDate
 FROM sys.tables
-WHERE name IN ('Users', 'Lectures', 'Lessons', 'UserProgress', 'UserPoints', 'Badges', 'UserBadges', 'StudyStreaks')
+WHERE name IN ('Users', 'Lectures', 'Lessons', 'UserProgress', 'UserPoints', 'Badges', 'UserBadges', 'StudyStreaks', 'Podcasts')
 ORDER BY create_date;
 
 PRINT 'Database initialization complete!';

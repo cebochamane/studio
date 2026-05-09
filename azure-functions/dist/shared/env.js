@@ -31,6 +31,9 @@ class EnvironmentConfig {
             openaiKey: process.env.AZURE_OPENAI_API_KEY,
             openaiEndpoint: process.env.AZURE_OPENAI_ENDPOINT,
             openaiDeployment: process.env.AZURE_OPENAI_DEPLOYMENT_NAME || 'gpt-4',
+            searchEndpoint: process.env.AZURE_SEARCH_ENDPOINT,
+            searchApiKey: process.env.AZURE_SEARCH_API_KEY,
+            searchIndexName: process.env.AZURE_SEARCH_INDEX_NAME || 'lecture-chunks',
             jwtSecret: process.env.JWT_SECRET,
             nodeEnv: process.env.NODE_ENV || 'development'
         };
@@ -81,6 +84,13 @@ class EnvironmentConfig {
             throw new Error(`Configuration missing: ${key}`);
         }
         return value;
+    }
+    /**
+     * Get a configuration value that may be optional
+     */
+    getOptional(key) {
+        const value = this.config[key];
+        return value || undefined;
     }
     /**
      * Get all configuration (including optional values)

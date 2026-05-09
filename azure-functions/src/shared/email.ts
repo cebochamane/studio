@@ -1,11 +1,30 @@
 /**
  * Email service for sending verification and password reset emails
- * Uses SendGrid or similar service for production
+ * Uses SendGrid for production
  */
 
 import { Logger } from './errors';
 import { InvocationContext } from '@azure/functions';
 import { envConfig } from './env';
+
+let sgMail: any = null;
+
+/**
+ * Lazy-load SendGrid client only if API key is present
+ */
+function getSendGridClient() {
+  if (sgMail) return sgMail;
+  const apiKey = process.env.SENDGRID_API_KEY;
+  if (!apiKey) return null;
+  try {
+    sgMail = require('@sendgrid/mail');
+    sgMail.setApiKey(apiKey);
+    return sgMail;
+  } catch (err) {
+    console.error('Failed to load SendGrid:', err);
+    return null;
+  }
+}
 
 export interface EmailConfig {
   fromEmail: string;
@@ -153,12 +172,15 @@ async function sendWithSendGrid(
   html: string
 ): Promise<boolean> {
   try {
-    if (!emailConfig?.sendGridKey) {
+    const client = getSendGridClient();
+    if (!client) {
+      console.warn('SendGrid not configured, skipping email send');
       return false;
     }
 
-    const sgMail = require('@sendgrid/mail');
-    sgMail.setApiKey(emailConfig.sendGridKey);
+    if (!emailConfig) {
+      return false;
+    }
 
     const msg = {
       to: toEmail,
@@ -167,10 +189,15 @@ async function sendWithSendGrid(
         name: emailConfig.fromName
       },
       subject,
-      html
+      html,
+      trackingSettings: {
+        clickTracking: { enabled: true },
+        openTracking: { enabled: true }
+      }
     };
 
-    await sgMail.send(msg);
+    await client.send(msg);
+    console.log(`✅ Email sent to ${toEmail}`);
     return true;
   } catch (error) {
     console.error('SendGrid error:', error);

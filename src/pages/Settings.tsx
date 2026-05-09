@@ -1,7 +1,7 @@
 import Navbar from '@/components/Navbar';
 import { useAuth } from '@/contexts/AuthContext';
 import { useGame } from '@/contexts/GameContext';
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 
 const Settings = () => {
@@ -10,8 +10,16 @@ const Settings = () => {
   const [name, setName] = useState(user?.name || '');
   const [saved, setSaved] = useState(false);
 
-  const handleSave = () => {
-    updateProfile({ name });
+  useEffect(() => {
+    setName(user?.name || '');
+  }, [user]);
+
+  const handleSave = async () => {
+    const [firstName, ...rest] = name.trim().split(' ');
+    await updateProfile({
+      firstName: firstName || 'Student',
+      lastName: rest.join(' ') || 'Student'
+    });
     setSaved(true);
     setTimeout(() => setSaved(false), 2000);
   };
@@ -26,6 +34,14 @@ const Settings = () => {
           </h1>
 
           <div className="space-y-6">
+            <div className="rounded-2xl border border-border bg-secondary p-5">
+              <p className="text-foreground" style={{ fontSize: '14px', fontWeight: 500 }}>Data & devices</p>
+              <p className="text-muted-foreground mt-1" style={{ fontSize: '13px', lineHeight: 1.6 }}>
+                Your account and notes are stored in Uhambo’s cloud database. Some study tools (flashcards and mock tests)
+                may still be stored locally until syncing is fully enabled.
+              </p>
+            </div>
+
             <div>
               <label className="text-muted-foreground block mb-2" style={{ fontSize: '14px' }}>Display name</label>
               <input
