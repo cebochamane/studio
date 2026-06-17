@@ -20,6 +20,17 @@ export async function listFlashcards(dueOnly = false): Promise<Flashcard[]> {
   return res.success && res.data ? res.data : [];
 }
 
+export async function getLeitnerAnalytics(deckId?: string): Promise<any> {
+  const params = deckId ? `?deckId=${deckId}` : '';
+  const res = await apiGet<any>(`flashcards/analytics${params}`);
+  return res.success && res.data ? res.data : null;
+}
+
+export async function getDueCardsByBox(): Promise<{ [box: number]: Flashcard[] }> {
+  const res = await apiGet<{ [box: number]: Flashcard[] }>('flashcards/due-by-box');
+  return res.success && res.data ? res.data : {};
+}
+
 export async function createFlashcard(card: {
   front: string;
   back: string;
@@ -31,8 +42,8 @@ export async function createFlashcard(card: {
   return res.data;
 }
 
-export async function reviewFlashcard(cardId: string, quality: number): Promise<Flashcard> {
-  const res = await apiPost<Flashcard>('flashcards', { cardId, quality });
+export async function reviewFlashcard(cardId: string, confidence: number): Promise<Flashcard> {
+  const res = await apiPost<Flashcard>('flashcards', { cardId, confidence });
   if (!res.success || !res.data) throw new Error(res.error || 'Failed to review flashcard');
   return res.data;
 }

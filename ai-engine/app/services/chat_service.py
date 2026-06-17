@@ -1,29 +1,168 @@
-"""Multi-model chat service with context awareness"""
+"""Multi-model chat service with context awareness and database persistence"""
 
 import logging
 from typing import Dict, List, Optional
 from datetime import datetime
 from app.utils import AIProviderFactory, get_ai_response
-from app.models_db import ConversationModel, MessageModel
 import uuid
+import json
 
 logger = logging.getLogger(__name__)
 
+# Maximum number of messages to keep in a conversation history for context
+MAX_CONTEXT_MESSAGES = 20
+
+
 class ChatService:
-    """Handle multi-model AI chat with context awareness"""
-    
+    """Handle multi-model AI chat with context awareness.
+
+    Conversations and messages are persisted to Azure SQL via the
+    shared database module. In-memory caching is used only for the
+    current request's AI client instances.
+    """
+
     def __init__(self):
-        # Storage for conversations and messages
-        self.conversations = {}  # conversation_id -> ConversationModel
-        self.messages = {}  # conversation_id -> [MessageModel]
-        
-        # Initialize AI clients
+        # Initialize AI clients (stateless across requests)
         self.openai_client = AIProviderFactory.get_openai_client()
         self.anthropic_client = AIProviderFactory.get_anthropic_client()
         self.google_client = AIProviderFactory.get_google_client()
         self.groq_client = AIProviderFactory.get_groq_client()
-        
+
         logger.info("ChatService initialized with multi-provider support")
+
+    # ------------------------------------------------------------------
+    # Database helpers
+    # ------------------------------------------------------------------
+
+    async def _get_db(self):
+        """Get a database connection from the pool."""
+        from app.database import get_sql_session
+        return get_sql_session()
+
+    async def _execute_sql(self, query: str, params: dict = None) -> list:
+        """Execute a SQL query via pyodbc (synchronous driver used for simplicity)."""
+        import os
+        import pyodbc
+        conn_str = os.getenv("AZURE_SQL_CONNECTION_STRING")
+        if not conn_str:
+            return []
+        try:
+            conn = pyodbc.connect(conn_str)
+            cursor = conn.cursor()
+            if params:
+                # Build parameterized query for pyodbc
+                ordered_values = []
+                for key, val in params.items():
+                    ordered_values.append(val)
+                    query = query.replace(f"@{key}", "?")
+                cursor.execute(query, ordered_values)
+            else:
+                cursor.execute(query)
+            if cursor.description:
+                columns = [desc[0] for desc in cursor.description]
+                rows = [dict(zip(columns, row)) for row in cursor.fetchall()]
+                cursor.close()
+                conn.close()
+                return rows
+            conn.commit()
+            cursor.close()
+            conn.close()
+            return []
+        except Exception as e:
+            logger.error(f"SQL execution error: {e}")
+            return []
+
+    # ------------------------------------------------------------------
+    # Conversation / Message persistence
+    # ------------------------------------------------------------------
+
+    async def get_user_conversations(self, user_id: str) -> List[Dict]:
+        """Get all conversations for a user, scoped by user_id."""
+        try:
+            logger.info(f"Retrieving conversations for user: {user_id}")
+            rows = await self._execute_sql(
+                "SELECT id, userId, title, createdAt, updatedAt FROM Conversations WHERE userId = ? ORDER BY updatedAt DESC",
+                {"userId": user_id}
+            )
+            return [
+                {
+                    "conversation_id": str(row["id"]),
+                    "user_id": str(row["userId"]),
+                    "title": row["title"],
+                    "created_at": row["createdAt"].isoformat() if row.get("createdAt") else None,
+                    "updated_at": row["updatedAt"].isoformat() if row.get("updatedAt") else None,
+                }
+                for row in rows
+            ]
+        except Exception as e:
+            logger.error(f"Error retrieving conversations: {e}")
+            return []
+
+    async def get_conversation_messages(self, conversation_id: str) -> List[Dict]:
+        """Get message history for a conversation."""
+        try:
+            logger.info(f"Retrieving messages for conversation: {conversation_id}")
+            rows = await self._execute_sql(
+                "SELECT id, role, content, sources, createdAt FROM Messages WHERE conversationId = ? ORDER BY createdAt ASC",
+                {"conversationId": conversation_id}
+            )
+            return [
+                {
+                    "message_id": str(row["id"]),
+                    "role": row["role"],
+                    "content": row["content"],
+                    "sources": json.loads(row["sources"]) if row.get("sources") else [],
+                    "timestamp": row["createdAt"].isoformat() if row.get("createdAt") else None,
+                }
+                for row in rows
+            ]
+        except Exception as e:
+            logger.error(f"Error retrieving messages: {e}")
+            return []
+
+    async def save_message(
+        self,
+        conversation_id: str,
+        user_id: str,
+        role: str,
+        content: str,
+        sources: List[Dict] = None
+    ) -> str:
+        """Save message to database, creating conversation if needed."""
+        try:
+            message_id = str(uuid.uuid4())
+            now = datetime.utcnow().isoformat()
+
+            # Ensure conversation exists
+            existing = await self._execute_sql(
+                "SELECT id FROM Conversations WHERE id = ?",
+                {"id": conversation_id}
+            )
+            if not existing:
+                title = content[:50] if role == "user" else "Assistant Response"
+                await self._execute_sql(
+                    "INSERT INTO Conversations (id, userId, title, createdAt, updatedAt) VALUES (?, ?, ?, ?, ?)",
+                    {"id": conversation_id, "userId": user_id, "title": title, "createdAt": now, "updatedAt": now}
+                )
+
+            # Insert message
+            sources_json = json.dumps(sources or [])
+            await self._execute_sql(
+                "INSERT INTO Messages (id, conversationId, role, content, sources, createdAt) VALUES (?, ?, ?, ?, ?, ?)",
+                {"id": message_id, "conversationId": conversation_id, "role": role, "content": content, "sources": sources_json, "createdAt": now}
+            )
+
+            # Update conversation timestamp
+            await self._execute_sql(
+                "UPDATE Conversations SET updatedAt = ? WHERE id = ?",
+                {"updatedAt": now, "id": conversation_id}
+            )
+
+            logger.info(f"Saved message {message_id} to conversation {conversation_id}")
+            return message_id
+        except Exception as e:
+            logger.error(f"Error saving message: {e}")
+            return ""
     
     async def get_context(
         self,
@@ -218,92 +357,4 @@ Provide a clear, educational response with citations to the source materials."""
         except Exception as e:
             logger.error(f"Groq error: {e}")
             return None
-    
-    async def get_user_conversations(self, user_id: str) -> List[Dict]:
-        """Get all conversations for a user"""
-        try:
-            logger.info(f"📋 Retrieving conversations for user: {user_id}")
-            
-            conversations = [
-                conv.to_dict()
-                for conv in self.conversations.values()
-            ]
-            
-            return conversations if conversations else [
-                {
-                    "conversation_id": "conv_demo_1",
-                    "user_id": user_id,
-                    "title": "Sample Conversation",
-                    "created_at": datetime.utcnow().isoformat(),
-                    "updated_at": datetime.utcnow().isoformat()
-                }
-            ]
-        except Exception as e:
-            logger.error(f"Error retrieving conversations: {e}")
-            return []
-    
-    async def get_conversation_messages(self, conversation_id: str) -> List[Dict]:
-        """Get message history for a conversation"""
-        try:
-            logger.info(f"💬 Retrieving messages for conversation: {conversation_id}")
-            
-            if conversation_id in self.messages:
-                return [msg.to_dict() for msg in self.messages[conversation_id]]
-            
-            # Return demo messages
-            return [
-                {
-                    "message_id": "msg1",
-                    "role": "user",
-                    "content": "What is machine learning?",
-                    "timestamp": datetime.utcnow().isoformat()
-                },
-                {
-                    "message_id": "msg2",
-                    "role": "assistant",
-                    "content": "Machine learning is a subset of AI that enables systems to learn from data...",
-                    "sources": ["lecture_1"],
-                    "timestamp": datetime.utcnow().isoformat()
-                }
-            ]
-        except Exception as e:
-            logger.error(f"Error retrieving messages: {e}")
-            return []
-    
-    async def save_message(
-        self,
-        conversation_id: str,
-        user_id: str,
-        role: str,
-        content: str,
-        sources: List[Dict] = None
-    ) -> str:
-        """Save message to conversation"""
-        try:
-            message_id = str(uuid.uuid4())
-            
-            # Create conversation if it doesn't exist
-            if conversation_id not in self.conversations:
-                conv = ConversationModel(
-                    conversation_id=conversation_id,
-                    user_id=user_id,
-                    title=content[:50] if role == "user" else "Assistant Response"
-                )
-                self.conversations[conversation_id] = conv
-                self.messages[conversation_id] = []
-            
-            # Create and save message
-            message = MessageModel(
-                message_id=message_id,
-                conversation_id=conversation_id,
-                role=role,
-                content=content,
-                sources=sources or []
-            )
-            self.messages[conversation_id].append(message)
-            
-            logger.info(f"✅ Saved message {message_id} to conversation {conversation_id}")
-            return message_id
-        except Exception as e:
-            logger.error(f"Error saving message: {e}")
-            return ""
+

@@ -1,19 +1,27 @@
+# ==============================================================================
+# Uhambo Local Development Docker Compose
+# All secrets MUST be provided via a .env file (see .env.example).
+# No hardcoded fallback credentials are provided.
+# ==============================================================================
+
 services:
   # Azure SQL Database (for local development)
   mssql:
     image: mcr.microsoft.com/mssql/server:2022-latest
     container_name: uhambo-db
     environment:
-      SA_PASSWORD: ${MSSQL_SA_PASSWORD:-Uhambo@2024Secure}
+      SA_PASSWORD: ${MSSQL_SA_PASSWORD:?MSSQL_SA_PASSWORD must be set in .env}
       ACCEPT_EULA: Y
       MSSQL_PID: Developer
+    # Only expose DB port in development; do NOT expose in production.
+    # Services on uhambo-network connect via "mssql:1433" internally.
     ports:
-      - "1433:1433"
+      - "127.0.0.1:1433:1433"
     volumes:
       - mssql_data:/var/opt/mssql
       - ./azure-functions/src/database/schema.sql:/docker-entrypoint-initdb.d/schema.sql
     healthcheck:
-      test: ["CMD", "/opt/mssql-tools/bin/sqlcmd", "-S", "localhost", "-U", "sa", "-P", "${MSSQL_SA_PASSWORD:-Uhambo@2024Secure}", "-Q", "SELECT 1"]
+      test: ["CMD", "/opt/mssql-tools/bin/sqlcmd", "-S", "localhost", "-U", "sa", "-P", "${MSSQL_SA_PASSWORD}", "-Q", "SELECT 1"]
       interval: 10s
       timeout: 3s
       retries: 5
@@ -27,20 +35,21 @@ services:
       context: .
       dockerfile: Dockerfile.backend
     container_name: uhambo-backend
+    restart: unless-stopped
     environment:
       FUNCTIONS_WORKER_RUNTIME: node
       AzureWebJobsScriptRoot: /app/azure-functions
-      AzureWebJobsStorage: ${AZURE_STORAGE_CONNECTION_STRING:-DefaultEndpointsProtocol=http;AccountName=devstoreaccount1;AccountKey=Eby8vdM02xNOcqFlqUwJPLlmEtlCDXOU+FH+5z7X7t4=;BlobEndpoint=http://azure-storage:10000/devstoreaccount1;}
-      AZURE_SQL_CONNECTION_STRING: Server=mssql,1433;Initial Catalog=Uhambo;User ID=sa;Password=${MSSQL_SA_PASSWORD:-Uhambo@2024Secure};Encrypt=false;Connection Timeout=30;
-      AZURE_STORAGE_CONNECTION_STRING: ${AZURE_STORAGE_CONNECTION_STRING:-DefaultEndpointsProtocol=http;AccountName=devstoreaccount1;AccountKey=Eby8vdM02xNOcqFlqUwJPLlmEtlCDXOU+FH+5z7X7t4=;BlobEndpoint=http://azure-storage:10000/devstoreaccount1;}
+      AzureWebJobsStorage: ${AZURE_STORAGE_CONNECTION_STRING:?AZURE_STORAGE_CONNECTION_STRING must be set in .env}
+      AZURE_SQL_CONNECTION_STRING: Server=mssql,1433;Initial Catalog=Uhambo;User ID=sa;Password=${MSSQL_SA_PASSWORD};Encrypt=false;Connection Timeout=30;
+      AZURE_STORAGE_CONNECTION_STRING: ${AZURE_STORAGE_CONNECTION_STRING}
       AZURE_STORAGE_QUEUE_NAME: process-lectures
       BLOB_CONTAINER_NAME: lectures
-      AZURE_SPEECH_KEY: ${AZURE_SPEECH_KEY:-your-speech-service-key}
+      AZURE_SPEECH_KEY: ${AZURE_SPEECH_KEY:?AZURE_SPEECH_KEY must be set in .env}
       AZURE_SPEECH_REGION: ${AZURE_SPEECH_REGION:-eastus}
-      AZURE_OPENAI_API_KEY: ${AZURE_OPENAI_API_KEY:-your-openai-api-key}
-      AZURE_OPENAI_ENDPOINT: ${AZURE_OPENAI_ENDPOINT:-https://your-openai-resource.openai.azure.com/}
+      AZURE_OPENAI_API_KEY: ${AZURE_OPENAI_API_KEY:?AZURE_OPENAI_API_KEY must be set in .env}
+      AZURE_OPENAI_ENDPOINT: ${AZURE_OPENAI_ENDPOINT:?AZURE_OPENAI_ENDPOINT must be set in .env}
       AZURE_OPENAI_DEPLOYMENT_NAME: ${AZURE_OPENAI_DEPLOYMENT_NAME:-gpt-4}
-      JWT_SECRET: ${JWT_SECRET:-your-super-secret-jwt-key-change-in-production}
+      JWT_SECRET: ${JWT_SECRET:?JWT_SECRET must be set in .env}
       NODE_ENV: development
     ports:
       - "7071:7071"
@@ -59,6 +68,7 @@ services:
       context: .
       dockerfile: Dockerfile.frontend
     container_name: uhambo-frontend
+    restart: unless-stopped
     ports:
       - "80:80"
       - "3000:3000"
@@ -79,10 +89,11 @@ services:
   azure-storage:
     image: mcr.microsoft.com/azure-storage/azurite:latest
     container_name: uhambo-storage
+    # Bind to localhost only; not needed outside the host machine.
     ports:
-      - "10000:10000"  # Blob
-      - "10001:10001"  # Queue
-      - "10002:10002"  # Table
+      - "127.0.0.1:10000:10000"  # Blob
+      - "127.0.0.1:10001:10001"  # Queue
+      - "127.0.0.1:10002:10002"  # Table
     volumes:
       - azure_storage_data:/data
     networks:
@@ -95,18 +106,21 @@ services:
       context: .
       dockerfile: ai-engine/Dockerfile
     container_name: uhambo-ai-engine
+    restart: unless-stopped
     environment:
       ENV: development
       FASTAPI_PORT: 8000
-      AZURE_SQL_CONNECTION_STRING: Server=mssql,1433;Initial Catalog=Uhambo;User ID=sa;Password=${MSSQL_SA_PASSWORD:-Uhambo@2024Secure};Encrypt=false;Connection Timeout=30;
-      AZURE_STORAGE_CONNECTION_STRING: ${AZURE_STORAGE_CONNECTION_STRING:-DefaultEndpointsProtocol=http;AccountName=devstoreaccount1;AccountKey=Eby8vdM02xNOcqFlqUwJPLlmEtlCDXOU+FH+5z7X7t4=;BlobEndpoint=http://azure-storage:10000/devstoreaccount1;}
+      AZURE_SQL_CONNECTION_STRING: Server=mssql,1433;Initial Catalog=Uhambo;User ID=sa;Password=${MSSQL_SA_PASSWORD};Encrypt=false;Connection Timeout=30;
+      AZURE_STORAGE_CONNECTION_STRING: ${AZURE_STORAGE_CONNECTION_STRING}
       SURREALDB_URL: ws://surrealdb:8000
-      OPENAI_API_KEY: ${OPENAI_API_KEY:-your-openai-api-key}
-      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-your-anthropic-api-key}
-      GOOGLE_API_KEY: ${GOOGLE_API_KEY:-your-google-api-key}
-      GROQ_API_KEY: ${GROQ_API_KEY:-your-groq-api-key}
-      ELEVENLABS_API_KEY: ${ELEVENLABS_API_KEY:-your-elevenlabs-api-key}
-      AZURE_SPEECH_KEY: ${AZURE_SPEECH_KEY:-your-speech-service-key}
+      SURREALDB_USER: ${SURREALDB_USER:-}
+      SURREALDB_PASS: ${SURREALDB_PASS:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      GOOGLE_API_KEY: ${GOOGLE_API_KEY:-}
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      ELEVENLABS_API_KEY: ${ELEVENLABS_API_KEY:-}
+      AZURE_SPEECH_KEY: ${AZURE_SPEECH_KEY:-}
       AZURE_SPEECH_REGION: ${AZURE_SPEECH_REGION:-eastus}
       EMBEDDING_MODEL: sentence-transformers/all-MiniLM-L6-v2
       LOG_LEVEL: INFO
@@ -134,13 +148,14 @@ services:
     container_name: uhambo-surrealdb
     environment:
       SURREALDB_LOG: info
+    # Bind to localhost only; services connect via "surrealdb:8000" internally.
     ports:
-      - "8001:8000"
+      - "127.0.0.1:8001:8000"
     volumes:
       - surrealdb_data:/data
     networks:
       - uhambo-network
-    command: start --bind 0.0.0.0:8000 file:/data/database.db
+    command: start --bind 0.0.0.0:8000 --user ${SURREALDB_USER:-root} --pass ${SURREALDB_PASS:-root} file:/data/database.db
 
 networks:
   uhambo-network:

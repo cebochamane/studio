@@ -6,6 +6,7 @@ import StreakHeatmap from '@/components/StreakHeatmap';
 import { motion } from 'framer-motion';
 import { User, Edit2, Lock, Unlink2, Check, X } from 'lucide-react';
 import { apiGet, apiPost } from '@/lib/api';
+import { validatePassword, PASSWORD_RULES_MESSAGE } from '@/lib/validation';
 
 const Profile = () => {
   const { user, updateProfile, changePassword, getLinkedAccounts, unlinkAccount } = useAuth();
@@ -20,7 +21,11 @@ const Profile = () => {
     studyYear: user?.studyYear || '',
     university: user?.university || '',
     preferredStudyTime: user?.preferredStudyTime || '',
-    studyChallenge: user?.studyChallenge || ''
+    studyChallenge: user?.studyChallenge || '',
+    educationLevel: user?.educationLevel || '',
+    institutionName: user?.institutionName || '',
+    gradeLevel: user?.gradeLevel || '',
+    degreeProgramme: user?.degreeProgramme || ''
   });
   
   // Password change state
@@ -53,7 +58,11 @@ const Profile = () => {
       studyYear: user?.studyYear || '',
       university: user?.university || '',
       preferredStudyTime: user?.preferredStudyTime || '',
-      studyChallenge: user?.studyChallenge || ''
+      studyChallenge: user?.studyChallenge || '',
+      educationLevel: user?.educationLevel || '',
+      institutionName: user?.institutionName || '',
+      gradeLevel: user?.gradeLevel || '',
+      degreeProgramme: user?.degreeProgramme || ''
     });
   }, [user]);
 
@@ -78,7 +87,10 @@ const Profile = () => {
     setError('');
     setLoading(true);
     try {
-      await updateProfile(editData);
+      await updateProfile({
+        ...editData,
+        gradeLevel: editData.gradeLevel ? Number(editData.gradeLevel) : undefined,
+      });
       setIsEditing(false);
       setStatusMessage('Profile updated successfully');
       setTimeout(() => setStatusMessage(''), 3000);
@@ -95,8 +107,8 @@ const Profile = () => {
       setPasswordMessage('Passwords do not match');
       return;
     }
-    if (passwordData.newPassword.length < 8) {
-      setPasswordMessage('Password must be at least 8 characters');
+    if (!validatePassword(passwordData.newPassword)) {
+      setPasswordMessage(PASSWORD_RULES_MESSAGE);
       return;
     }
     
@@ -293,20 +305,49 @@ const Profile = () => {
                     className="w-full border border-border rounded-xl px-4 py-2 bg-background text-foreground"
                   />
                 </div>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                  <input
-                    value={editData.studyField}
-                    onChange={(e) => setEditData({ ...editData, studyField: e.target.value })}
-                    placeholder="Study field"
-                    className="w-full border border-border rounded-xl px-4 py-2 bg-background text-foreground"
-                  />
-                  <input
-                    value={editData.studyYear}
-                    onChange={(e) => setEditData({ ...editData, studyYear: e.target.value })}
-                    placeholder="Study year"
-                    className="w-full border border-border rounded-xl px-4 py-2 bg-background text-foreground"
-                  />
-                </div>
+                <select
+                  value={editData.educationLevel}
+                  onChange={(e) => setEditData({ ...editData, educationLevel: e.target.value })}
+                  className="w-full border border-border rounded-xl px-4 py-2 bg-background text-foreground"
+                >
+                  <option value="">Select education level</option>
+                  <option value="high_school">High School</option>
+                  <option value="university">University</option>
+                </select>
+                {editData.educationLevel === 'high_school' ? (
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                    <input
+                      value={editData.gradeLevel}
+                      onChange={(e) => setEditData({ ...editData, gradeLevel: e.target.value })}
+                      placeholder="Grade level (10, 11, 12)"
+                      type="number"
+                      min="8"
+                      max="12"
+                      className="w-full border border-border rounded-xl px-4 py-2 bg-background text-foreground"
+                    />
+                    <input
+                      value={editData.institutionName}
+                      onChange={(e) => setEditData({ ...editData, institutionName: e.target.value })}
+                      placeholder="School name"
+                      className="w-full border border-border rounded-xl px-4 py-2 bg-background text-foreground"
+                    />
+                  </div>
+                ) : (
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                    <input
+                      value={editData.studyField}
+                      onChange={(e) => setEditData({ ...editData, studyField: e.target.value })}
+                      placeholder="Study field"
+                      className="w-full border border-border rounded-xl px-4 py-2 bg-background text-foreground"
+                    />
+                    <input
+                      value={editData.studyYear}
+                      onChange={(e) => setEditData({ ...editData, studyYear: e.target.value })}
+                      placeholder="Study year"
+                      className="w-full border border-border rounded-xl px-4 py-2 bg-background text-foreground"
+                    />
+                  </div>
+                )}
                 <input
                   value={editData.studyChallenge}
                   onChange={(e) => setEditData({ ...editData, studyChallenge: e.target.value })}
@@ -327,7 +368,11 @@ const Profile = () => {
                         studyYear: user?.studyYear || '',
                         university: user?.university || '',
                         preferredStudyTime: user?.preferredStudyTime || '',
-                        studyChallenge: user?.studyChallenge || ''
+                        studyChallenge: user?.studyChallenge || '',
+                        educationLevel: user?.educationLevel || '',
+                        institutionName: user?.institutionName || '',
+                        gradeLevel: user?.gradeLevel || '',
+                        degreeProgramme: user?.degreeProgramme || ''
                       });
                       setIsEditing(false);
                     }}

@@ -5,6 +5,7 @@ import { Logger, handleError } from '@shared/errors';
 import { envConfig } from '@shared/env';
 import { initializeSentry } from '@shared/monitoring';
 import { authenticateRequest } from '@shared/auth';
+import { encryptField, isFieldEncryptionConfigured } from '@shared/fieldEncryption';
 
 interface Enable2FAResponse {
   success: boolean;
@@ -66,6 +67,11 @@ async function enable2FAHandler(
     }
 
     Logger.info(context, `Generated TOTP secret for user ${userId}`);
+
+    // Warn if field encryption is not configured
+    if (!isFieldEncryptionConfigured()) {
+      Logger.warn(context, 'FIELD_ENCRYPTION_KEY not set - 2FA secret will be stored unencrypted. Configure for production.');
+    }
 
     const response: Enable2FAResponse = {
       success: true,

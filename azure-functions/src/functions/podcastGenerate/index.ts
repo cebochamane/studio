@@ -4,20 +4,27 @@ import { authenticateRequest } from '@shared/auth';
 import { Logger, handleError, ValidationError } from '@shared/errors';
 import { executeDb, queryOneDb } from '@shared/db';
 import { synthesizeToAudio, estimateSynthesisTime } from '@shared/tts';
+import { generatePodcastScript } from '@shared/ai';
 import { BlobServiceClient } from '@azure/storage-blob';
 import { envConfig } from '@shared/env';
+import { CourseKnowledgeService } from '../../services/courseKnowledgeService';
 
 interface PodcastGenerateRequest {
-  script: string;
+  script?: string;
   title: string;
   voiceName?: string;
   lectureId?: string;
+  courseId?: string;
+  podcastType?: 'topic' | 'revision' | 'weekly';
+  topic?: string;
 }
 
 interface PodcastRecord {
   id: string;
   userId: string;
   lectureId?: string;
+  courseId?: string;
+  podcastType?: string;
   title: string;
   script: string;
   audioUrl?: string;
@@ -62,19 +69,47 @@ async function podcastGenerateHandler(
     const userId = auth.userId;
     const body = (await request.json()) as PodcastGenerateRequest;
 
-    if (!body.script?.trim()) throw new ValidationError('Script is required');
     if (!body.title?.trim()) throw new ValidationError('Title is required');
+
+    // If courseId provided without script, auto-generate script from course knowledge
+    let script = body.script?.trim() || '';
+    if (!script && body.courseId) {
+      Logger.info(context, `Generating podcast script from course ${body.courseId} (type: ${body.podcastType || 'revision'})`);
+
+      // Ensure knowledge base is built
+      const hasKB = await CourseKnowledgeService.hasKnowledgeBase(userId, body.courseId);
+      if (!hasKB) {
+        await CourseKnowledgeService.buildKnowledgeBase(userId, body.courseId);
+      }
+
+      const content = await CourseKnowledgeService.getKnowledgeForCourse(userId, body.courseId);
+      if (!content || content.length < 100) {
+        throw new ValidationError('Insufficient course content for podcast generation.');
+      }
+
+      script = await generatePodcastScript(
+        content,
+        body.podcastType || 'revision',
+        body.topic
+      );
+
+      if (!script) {
+        throw new ValidationError('Failed to generate podcast script. Try again.');
+      }
+    }
+
+    if (!script) throw new ValidationError('Script is required (provide script text or courseId for auto-generation)');
 
     const podcastId = uuidv4();
     const voiceName = body.voiceName || 'en-US-AriaNeural';
-    const estimatedDuration = await estimateSynthesisTime(body.script);
+    const estimatedDuration = await estimateSynthesisTime(script);
 
     Logger.info(context, `Generating audio for podcast ${podcastId} (est. ${estimatedDuration}s)`);
 
     let audioUrl: string | undefined;
     try {
       const result = await synthesizeToAudio({
-        text: body.script,
+        text: script,
         voiceName,
         rate: 1.0
       });
@@ -88,14 +123,16 @@ async function podcastGenerateHandler(
 
     const now = new Date().toISOString();
     await executeDb(
-      `INSERT INTO Podcasts (id, userId, lectureId, title, script, audioUrl, voiceName, estimatedDuration, createdAt, updatedAt)
-       VALUES (@id, @userId, @lectureId, @title, @script, @audioUrl, @voiceName, @estimatedDuration, @createdAt, @updatedAt)`,
+      `INSERT INTO Podcasts (id, userId, lectureId, courseId, podcastType, title, script, audioUrl, voiceName, estimatedDuration, createdAt, updatedAt)
+       VALUES (@id, @userId, @lectureId, @courseId, @podcastType, @title, @script, @audioUrl, @voiceName, @estimatedDuration, @createdAt, @updatedAt)`,
       {
         id: podcastId,
         userId,
         lectureId: body.lectureId || null,
+        courseId: body.courseId || null,
+        podcastType: body.podcastType || null,
         title: body.title.trim(),
-        script: body.script.trim(),
+        script: script.trim(),
         audioUrl: audioUrl || null,
         voiceName,
         estimatedDuration,
@@ -105,7 +142,7 @@ async function podcastGenerateHandler(
     );
 
     const podcast = await queryOneDb<PodcastRecord>(
-      'SELECT id, userId, lectureId, title, script, audioUrl, voiceName, estimatedDuration, createdAt FROM Podcasts WHERE id = @id',
+      'SELECT id, userId, lectureId, courseId, podcastType, title, script, audioUrl, voiceName, estimatedDuration, createdAt FROM Podcasts WHERE id = @id',
       { id: podcastId }
     );
 

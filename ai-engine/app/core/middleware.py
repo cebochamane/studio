@@ -140,52 +140,102 @@ class SecurityHeadersMiddleware(BaseHTTPMiddleware):
 
 
 class RateLimitMiddleware(BaseHTTPMiddleware):
-    """Simple in-memory rate limiting (use Redis in production)"""
-    
+    """Sliding-window rate limiter with bounded memory.
+
+    Uses a fixed-size sliding window counter per client IP.
+    - Bounded memory: caps the number of tracked IPs (oldest evicted first).
+    - Periodic full cleanup to prevent stale entries.
+    - For multi-worker/multi-instance production deployments, replace with
+      a Redis-backed store (see REDIS_RATE_LIMITER_TODO).
+    """
+
+    MAX_TRACKED_IPS = 10_000  # Cap to prevent unbounded memory growth
+    CLEANUP_INTERVAL_SECONDS = 120  # Full cleanup every 2 minutes
+    WINDOW_SECONDS = 60
+
     def __init__(self, app: ASGIApp, requests_per_minute: int = 60):
         super().__init__(app)
         self.requests_per_minute = requests_per_minute
-        self.request_history = {}  # client_ip -> [timestamps]
-    
+        # client_ip -> list of timestamps within the window
+        self._windows: dict[str, list[float]] = {}
+        self._last_cleanup = time.time()
+
+    def _cleanup_expired(self, now: float) -> None:
+        """Remove all expired entries across all IPs."""
+        cutoff = now - self.WINDOW_SECONDS
+        expired_ips = []
+        for ip, timestamps in self._windows.items():
+            # Prune old timestamps
+            self._windows[ip] = [t for t in timestamps if t > cutoff]
+            if not self._windows[ip]:
+                expired_ips.append(ip)
+        for ip in expired_ips:
+            del self._windows[ip]
+
+    def _enforce_max_ips(self) -> None:
+        """Evict oldest IPs if we exceed the cap."""
+        if len(self._windows) > self.MAX_TRACKED_IPS:
+            # Remove the IPs with the oldest last-request time
+            sorted_ips = sorted(
+                self._windows.items(),
+                key=lambda item: item[1][-1] if item[1] else 0,
+            )
+            # Keep only the most recent MAX_TRACKED_IPS
+            to_remove = sorted_ips[: len(sorted_ips) - self.MAX_TRACKED_IPS]
+            for ip, _ in to_remove:
+                del self._windows[ip]
+
     async def dispatch(self, request: Request, call_next: Callable) -> Response:
         client_ip = request.client.host if request.client else "unknown"
-        current_time = time.time()
-        
-        # Initialize client history
-        if client_ip not in self.request_history:
-            self.request_history[client_ip] = []
-        
-        # Remove old requests (older than 1 minute)
-        self.request_history[client_ip] = [
-            req_time for req_time in self.request_history[client_ip]
-            if current_time - req_time < 60
-        ]
-        
+        now = time.time()
+
+        # Periodic full cleanup
+        if now - self._last_cleanup > self.CLEANUP_INTERVAL_SECONDS:
+            self._cleanup_expired(now)
+            self._last_cleanup = now
+
+        # Get or create window for this IP
+        if client_ip not in self._windows:
+            self._windows[client_ip] = []
+
+        window = self._windows[client_ip]
+
+        # Prune timestamps outside the sliding window
+        cutoff = now - self.WINDOW_SECONDS
+        self._windows[client_ip] = [t for t in window if t > cutoff]
+        window = self._windows[client_ip]
+
         # Check rate limit
-        if len(self.request_history[client_ip]) >= self.requests_per_minute:
+        if len(window) >= self.requests_per_minute:
             logger.warning(
                 "Rate limit exceeded",
                 extra={
                     "client_ip": client_ip,
                     "path": request.url.path,
-                    "requests_count": len(self.request_history[client_ip])
-                }
+                    "requests_count": len(window),
+                },
             )
-            
+            # Compute approximate reset time
+            oldest_in_window = window[0] if window else now
+            reset_after = int(self.WINDOW_SECONDS - (now - oldest_in_window))
+
             return JSONResponse(
                 status_code=429,
                 content={
                     "error": {
                         "message": "Rate limit exceeded",
                         "code": "RATE_LIMIT_EXCEEDED",
-                        "details": {"reset_after": 60}
+                        "details": {"reset_after": max(1, reset_after)},
                     }
-                }
+                },
             )
-        
-        # Add current request to history
-        self.request_history[client_ip].append(current_time)
-        
+
+        # Record this request
+        self._windows[client_ip].append(now)
+
+        # Enforce memory cap
+        self._enforce_max_ips()
+
         return await call_next(request)
 
 

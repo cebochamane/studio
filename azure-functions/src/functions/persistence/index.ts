@@ -309,6 +309,41 @@ async function ensureProvinceLeague(province: string): Promise<string> {
   return id;
 }
 
+async function ensureGradeLeague(gradeLevel: number, educationLevel: string): Promise<string> {
+  const name = `Grade ${gradeLevel}`;
+  const row = await queryOneDb<{ id: string }>(
+    'SELECT id FROM Leagues WHERE leagueType = @leagueType AND gradeLevel = @gradeLevel AND educationLevel = @educationLevel',
+    { leagueType: 'grade', gradeLevel, educationLevel }
+  );
+  if (row) return row.id;
+
+  const id = uuidv4();
+  const now = new Date().toISOString();
+  await executeDb(
+    `INSERT INTO Leagues (id, leagueType, name, province, studyGroupId, educationLevel, gradeLevel, isActive, createdAt, updatedAt)
+     VALUES (@id, @leagueType, @name, @province, @studyGroupId, @educationLevel, @gradeLevel, 1, @createdAt, @updatedAt)`,
+    { id, leagueType: 'grade', name, province: null, studyGroupId: null, educationLevel, gradeLevel, createdAt: now, updatedAt: now }
+  );
+  return id;
+}
+
+async function ensureSubjectLeague(subjectName: string, gradeLevel: number, educationLevel: string): Promise<string> {
+  const row = await queryOneDb<{ id: string }>(
+    'SELECT id FROM Leagues WHERE leagueType = @leagueType AND subjectName = @subjectName AND gradeLevel = @gradeLevel AND educationLevel = @educationLevel',
+    { leagueType: 'subject', subjectName, gradeLevel, educationLevel }
+  );
+  if (row) return row.id;
+
+  const id = uuidv4();
+  const now = new Date().toISOString();
+  await executeDb(
+    `INSERT INTO Leagues (id, leagueType, name, province, studyGroupId, educationLevel, gradeLevel, subjectName, isActive, createdAt, updatedAt)
+     VALUES (@id, @leagueType, @name, @province, @studyGroupId, @educationLevel, @gradeLevel, @subjectName, 1, @createdAt, @updatedAt)`,
+    { id, leagueType: 'subject', name: subjectName, province: null, studyGroupId: null, educationLevel, gradeLevel, subjectName, createdAt: now, updatedAt: now }
+  );
+  return id;
+}
+
 async function upsertLeaderboard(leagueId: string, entries: Array<{ userId: string; xp: number; streak: number }>): Promise<void> {
   const now = new Date().toISOString();
   await executeDb('DELETE FROM Leaderboards WHERE leagueId = @leagueId', { leagueId });
@@ -351,6 +386,12 @@ async function getLeagueSnapshot(currentUserId: string): Promise<any> {
   const profile = await loadLeagueProfile(currentUserId);
   const allPlayers = await listAllPlayers();
 
+  // Get current user's education info for high school leagues
+  const currentUserInfo = await queryOneDb<{ educationLevel: string | null; gradeLevel: number | null }>(
+    'SELECT educationLevel, gradeLevel FROM Users WHERE id = @userId',
+    { userId: currentUserId }
+  );
+
   const globalLeagueId = await ensureGlobalLeague();
   const globalRows = [...allPlayers]
     .sort((a, b) => (b.xp !== a.xp ? b.xp - a.xp : b.streak - a.streak))
@@ -382,6 +423,23 @@ async function getLeagueSnapshot(currentUserId: string): Promise<any> {
         rank: index + 1
       }));
     await upsertLeaderboard(provincialLeagueId, provincialRows);
+  }
+
+  // High school grade-level league
+  let gradeRows: Array<{ userId: string; username: string; xp: number; streak: number; rank: number }> = [];
+  if (currentUserInfo?.educationLevel === 'high_school' && currentUserInfo.gradeLevel) {
+    const gradeLeagueId = await ensureGradeLeague(currentUserInfo.gradeLevel, 'high_school');
+    // For now, include all players (filtering by education level is a future enhancement)
+    gradeRows = [...allPlayers]
+      .sort((a, b) => (b.xp !== a.xp ? b.xp - a.xp : b.streak - a.streak))
+      .map((player, index) => ({
+        userId: player.id,
+        username: player.name || player.email,
+        xp: player.xp,
+        streak: player.streak,
+        rank: index + 1
+      }));
+    await upsertLeaderboard(gradeLeagueId, gradeRows);
   }
 
   const groups = await queryDb<{ id: string; name: string; ownerUserId: string; province: string | null; inviteCode: string; leagueId: string | null }>(
@@ -419,6 +477,7 @@ async function getLeagueSnapshot(currentUserId: string): Promise<any> {
     currentUser: currentUser || { id: currentUserId, name: 'Student', email: '', xp: 0, streak: 0 },
     globalRows,
     provincialRows,
+    gradeRows,
     groupLeaderboards,
     provinces: PROVINCES,
     leaderboardSeeded: true
@@ -892,7 +951,7 @@ async function mockTestsHandler(request: HttpRequest, context: InvocationContext
     }
 
     if (request.method === 'POST') {
-      const body = (await request.json()) as Partial<MockTestSource> & { folder: string; title: string; notes: string; difficulty: 'easy' | 'medium' | 'hard'; mode: 'mixed' | 'mcq' | 'short' };
+      const body = (await request.json()) as any;
       if (body.marked !== undefined) {
         const completion = await markMockTestComplete(userId, body.id || '', body.generatedJson || null, Boolean(body.marked));
         return { status: 200, jsonBody: { success: true, data: completion } };

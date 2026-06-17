@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import { apiPost } from '@/lib/api';
 import { Logo } from '@/components/ui/Logo';
+import { validatePassword, PASSWORD_RULES_MESSAGE } from '@/lib/validation';
 
 const ResetPassword = () => {
   const [searchParams] = useSearchParams();
@@ -13,8 +14,6 @@ const ResetPassword = () => {
 
   const token = searchParams.get('token');
   const userId = searchParams.get('userId');
-
-  const validatePassword = (p: string) => /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)[a-zA-Z\d@$!%*?&]{8,}$/.test(p);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -34,7 +33,7 @@ const ResetPassword = () => {
 
     if (!validatePassword(newPassword)) {
       setStatus('error');
-      setMessage('Password must be at least 8 chars with upper, lower and number');
+      setMessage(PASSWORD_RULES_MESSAGE);
       return;
     }
 

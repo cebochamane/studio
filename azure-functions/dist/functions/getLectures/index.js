@@ -31,10 +31,13 @@ async function getLecturesHandler(request, context) {
         course, 
         userId, 
         blobUrl, 
+        processingStatus,
+        processingError,
         transcript, 
         summary, 
         keyConcepts, 
         flashcards, 
+        processedAt,
         createdAt,
         updatedAt
       FROM Lectures

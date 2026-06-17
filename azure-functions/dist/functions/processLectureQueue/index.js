@@ -29,6 +29,9 @@ async function processLectureQueueHandler(queueItem, context) {
             throw new Error('Invalid queue message: missing lectureId or blobUrl');
         }
         errors_1.Logger.info(context, `Processing lecture: ${lectureId}`);
+        await (0, db_1.executeDb)(`UPDATE Lectures
+       SET processingStatus = 'processing', processingError = NULL, updatedAt = @updatedAt
+       WHERE id = @lectureId`, { lectureId, updatedAt: new Date().toISOString() });
         // Transcribe audio
         errors_1.Logger.info(context, 'Starting transcription...');
         const transcript = await (0, speech_1.transcribeAudio)(blobUrl);
@@ -45,6 +48,9 @@ async function processLectureQueueHandler(queueItem, context) {
         summary = @summary,
         keyConcepts = @keyConcepts,
         flashcards = @flashcards,
+        processingStatus = 'completed',
+        processingError = NULL,
+        processedAt = @processedAt,
         updatedAt = @updatedAt
       WHERE id = @lectureId
     `;
@@ -55,6 +61,7 @@ async function processLectureQueueHandler(queueItem, context) {
             summary: materials.summary,
             keyConcepts: JSON.stringify(materials.keyConcepts),
             flashcards: JSON.stringify(materials.flashcards),
+            processedAt: now,
             updatedAt: now
         });
         errors_1.Logger.info(context, `Lecture updated in database: ${lectureId}`);
@@ -83,6 +90,21 @@ async function processLectureQueueHandler(queueItem, context) {
     }
     catch (error) {
         errors_1.Logger.error(context, 'processLectureQueue failed', error);
+        try {
+            const message = queueItem;
+            if (message?.lectureId) {
+                await (0, db_1.executeDb)(`UPDATE Lectures
+           SET processingStatus = 'failed', processingError = @processingError, updatedAt = @updatedAt
+           WHERE id = @lectureId`, {
+                    lectureId: message.lectureId,
+                    processingError: error instanceof Error ? error.message : String(error),
+                    updatedAt: new Date().toISOString()
+                });
+            }
+        }
+        catch {
+            // Best-effort failure status update
+        }
         throw error; // Re-throw to allow Azure to handle queue poison messages
     }
 }

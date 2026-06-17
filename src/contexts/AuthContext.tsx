@@ -13,6 +13,11 @@ interface User {
   studyChallenge?: string;
   university?: string;
   preferredStudyTime?: string;
+  educationLevel?: string;
+  institutionName?: string;
+  gradeLevel?: number;
+  degreeProgramme?: string;
+  school?: string;
   onboarded: boolean;
 }
 
@@ -27,7 +32,7 @@ interface AuthContextType {
   loginWithUniversityEmail: (email: string, domain: string) => Promise<void>;
   logout: () => void;
   updateProfile: (updates: Partial<User>) => Promise<void>;
-  completeOnboarding: (data: { studyField: string; studyYear: string; studyChallenge: string; university?: string; preferredStudyTime?: string }) => void;
+  completeOnboarding: (data: { studyField?: string; studyYear?: string; studyChallenge: string; university?: string; preferredStudyTime?: string; educationLevel?: string; institutionName?: string; gradeLevel?: number; degreeProgramme?: string }) => void;
   changePassword: (currentPassword: string, newPassword: string) => Promise<void>;
   getLinkedAccounts: () => Promise<Array<{ provider: string; linkedAt: string }>>;
   unlinkAccount: (provider: string) => Promise<void>;
@@ -49,7 +54,7 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
         return;
       }
       try {
-        const profile = await apiGet<{ id: string; email: string; firstName: string; lastName: string; studyField?: string; studyYear?: string; studyChallenge?: string; university?: string; preferredStudyTime?: string }>('profile');
+        const profile = await apiGet<{ id: string; email: string; firstName: string; lastName: string; studyField?: string; studyYear?: string; studyChallenge?: string; university?: string; preferredStudyTime?: string; educationLevel?: string; school?: string; gradeLevel?: number; institutionName?: string; degreeProgramme?: string }>('profile');
         if (profile.success && profile.data) {
           const updated: User = {
             id: profile.data.id,
@@ -62,7 +67,16 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
             studyChallenge: profile.data.studyChallenge,
             university: profile.data.university,
             preferredStudyTime: profile.data.preferredStudyTime,
-            onboarded: Boolean(profile.data.studyField && profile.data.studyYear && profile.data.studyChallenge)
+            educationLevel: profile.data.educationLevel,
+            institutionName: profile.data.institutionName,
+            gradeLevel: profile.data.gradeLevel,
+            degreeProgramme: profile.data.degreeProgramme,
+            school: profile.data.school,
+            onboarded: Boolean(
+              profile.data.educationLevel
+                ? (profile.data.educationLevel === 'high_school' ? profile.data.gradeLevel : profile.data.studyField)
+                : (profile.data.studyField && profile.data.studyYear)
+            )
           };
           saveUser(updated);
         }
@@ -81,6 +95,10 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
     localStorage.setItem('uhambo_user', JSON.stringify(u));
   };
 
+  const getOauthRedirectUrl = () => {
+    return import.meta.env.VITE_OAUTH_REDIRECT_URL || `${window.location.origin}/oauth/callback`;
+  };
+
   const finalizeLoggedInUser = async (payload: { userId: string; email: string; firstName: string; lastName: string; token: string }) => {
     setAuthToken(payload.token);
     const baseUser: User = {
@@ -93,7 +111,7 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
     };
     saveUser(baseUser);
 
-    const profile = await apiGet<{ id: string; email: string; firstName: string; lastName: string; studyField?: string; studyYear?: string; studyChallenge?: string; university?: string; preferredStudyTime?: string }>('profile');
+    const profile = await apiGet<{ id: string; email: string; firstName: string; lastName: string; studyField?: string; studyYear?: string; studyChallenge?: string; university?: string; preferredStudyTime?: string; educationLevel?: string; school?: string; gradeLevel?: number; institutionName?: string; degreeProgramme?: string }>('profile');
     if (profile.success && profile.data) {
       const updated: User = {
         ...baseUser,
@@ -105,7 +123,16 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
         studyChallenge: profile.data.studyChallenge,
         university: profile.data.university,
         preferredStudyTime: profile.data.preferredStudyTime,
-        onboarded: Boolean(profile.data.studyField && profile.data.studyYear && profile.data.studyChallenge)
+        educationLevel: profile.data.educationLevel,
+        institutionName: profile.data.institutionName,
+        gradeLevel: profile.data.gradeLevel,
+        degreeProgramme: profile.data.degreeProgramme,
+        school: profile.data.school,
+        onboarded: Boolean(
+          profile.data.educationLevel
+            ? (profile.data.educationLevel === 'high_school' ? profile.data.gradeLevel : profile.data.studyField)
+            : (profile.data.studyField && profile.data.studyYear)
+        )
       };
       saveUser(updated);
     }
@@ -201,13 +228,13 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
   const loginWithGoogle = async () => {
     // Redirect the browser to backend OAuth start endpoint for Google
     const base = import.meta.env.VITE_API_BASE_URL || '';
-    const redirectTo = `${window.location.origin}/oauth/callback`;
+    const redirectTo = getOauthRedirectUrl();
     window.location.href = `${base}/api/oauth/google/start?redirectTo=${encodeURIComponent(redirectTo)}`;
   };
 
   const loginWithProvider = (provider: string) => {
     const base = import.meta.env.VITE_API_BASE_URL || '';
-    const redirectTo = `${window.location.origin}/oauth/callback`;
+    const redirectTo = getOauthRedirectUrl();
     window.location.href = `${base}/api/oauth/${provider}/start?redirectTo=${encodeURIComponent(redirectTo)}`;
   };
 
@@ -237,8 +264,12 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
     if (updates.studyChallenge) payload.studyChallenge = updates.studyChallenge;
     if (updates.university) payload.university = updates.university;
     if (updates.preferredStudyTime) payload.preferredStudyTime = updates.preferredStudyTime;
+    if (updates.educationLevel) payload.educationLevel = updates.educationLevel;
+    if (updates.institutionName) payload.institutionName = updates.institutionName;
+    if (updates.gradeLevel !== undefined) payload.gradeLevel = String(updates.gradeLevel);
+    if (updates.degreeProgramme) payload.degreeProgramme = updates.degreeProgramme;
 
-    const res = await apiPut<{ id: string; email: string; firstName: string; lastName: string; studyField?: string; studyYear?: string; studyChallenge?: string; university?: string; preferredStudyTime?: string }>('profile', payload);
+    const res = await apiPut<{ id: string; email: string; firstName: string; lastName: string; studyField?: string; studyYear?: string; studyChallenge?: string; university?: string; preferredStudyTime?: string; educationLevel?: string; school?: string; gradeLevel?: number; institutionName?: string; degreeProgramme?: string }>('profile', payload);
     if (!res.success || !res.data) return;
 
     const updated: User = {
@@ -251,19 +282,32 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
       studyChallenge: res.data.studyChallenge,
       university: res.data.university,
       preferredStudyTime: res.data.preferredStudyTime,
-      onboarded: Boolean(res.data.studyField && res.data.studyYear && res.data.studyChallenge)
+      educationLevel: res.data.educationLevel,
+      institutionName: res.data.institutionName,
+      gradeLevel: res.data.gradeLevel,
+      degreeProgramme: res.data.degreeProgramme,
+      school: res.data.school,
+      onboarded: Boolean(
+        res.data.educationLevel
+          ? (res.data.educationLevel === 'high_school' ? res.data.gradeLevel : res.data.studyField)
+          : (res.data.studyField && res.data.studyYear)
+      )
     };
     saveUser(updated);
   };
 
-  const completeOnboarding = (data: { studyField: string; studyYear: string; studyChallenge: string; university?: string; preferredStudyTime?: string }) => {
+  const completeOnboarding = (data: { studyField?: string; studyYear?: string; studyChallenge: string; university?: string; preferredStudyTime?: string; educationLevel?: string; institutionName?: string; gradeLevel?: number; degreeProgramme?: string }) => {
     if (!user) return;
     const updated = { ...user, ...data, onboarded: true };
     saveUser(updated);
     void updateProfile({
       studyField: data.studyField,
       studyYear: data.studyYear,
-      studyChallenge: data.studyChallenge
+      studyChallenge: data.studyChallenge,
+      educationLevel: data.educationLevel,
+      institutionName: data.institutionName,
+      gradeLevel: data.gradeLevel,
+      degreeProgramme: data.degreeProgramme,
     });
   };
 

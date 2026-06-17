@@ -35,7 +35,9 @@ class EnvironmentConfig {
             searchApiKey: process.env.AZURE_SEARCH_API_KEY,
             searchIndexName: process.env.AZURE_SEARCH_INDEX_NAME || 'lecture-chunks',
             jwtSecret: process.env.JWT_SECRET,
-            nodeEnv: process.env.NODE_ENV || 'development'
+            nodeEnv: process.env.NODE_ENV || 'development',
+            aiEngineBaseUrl: process.env.AI_ENGINE_BASE_URL,
+            aiEngineServiceToken: process.env.AI_ENGINE_SERVICE_TOKEN
         };
     }
     /**

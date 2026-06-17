@@ -10,6 +10,8 @@ const BADGE_LABELS: Record<string, string> = {
   first_win: 'First Win',
   consistent_learner: 'Consistent Learner',
   test_starter: 'Test Starter',
+  grade_climber: 'Grade Climber',
+  target_crusher: 'Target Crusher',
 };
 
 const PROVINCES = [

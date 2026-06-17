@@ -11,6 +11,10 @@ import StudyStreak from '@/components/StudyStreak';
 import DailyQuests from '@/components/DailyQuests';
 import FocusTimer from '@/components/FocusTimer';
 import StudyPlanner from '@/components/StudyPlanner';
+import DailyReturnFeed from '@/features/dashboard/DailyReturnFeed';
+import PerceptionWidget from '@/features/grades/PerceptionWidget';
+import RivalryCard from '@/features/leagues/RivalryCard';
+import APSTracker from '@/features/aps/APSTracker';
 import { getDashboardLayout, saveDashboardLayout } from '@/features/persistence/persistenceApi';
 
 export type DashboardWidgetId =
@@ -20,7 +24,11 @@ export type DashboardWidgetId =
   | 'streak'
   | 'quests'
   | 'focus'
-  | 'planner';
+  | 'planner'
+  | 'daily_feed'
+  | 'perception'
+  | 'rivalry'
+  | 'aps_tracker';
 
 export interface DashboardWidgetDefinition {
   id: DashboardWidgetId;
@@ -30,8 +38,11 @@ export interface DashboardWidgetDefinition {
 }
 
 export const DEFAULT_DASHBOARD_LAYOUT: DashboardWidgetId[] = [
+  'daily_feed',
   'overview',
+  'perception',
   'xp',
+  'rivalry',
   'workspace',
   'streak',
   'quests',
@@ -40,8 +51,12 @@ export const DEFAULT_DASHBOARD_LAYOUT: DashboardWidgetId[] = [
 export const DASHBOARD_LAYOUT_STORAGE_KEY = 'uhambo_dashboard_layout_v2';
 
 const widgetOrder: DashboardWidgetId[] = [
+  'daily_feed',
   'overview',
+  'perception',
+  'aps_tracker',
   'xp',
+  'rivalry',
   'workspace',
   'streak',
   'quests',
@@ -178,7 +193,10 @@ const DashboardBuilder = () => {
                 Welcome back{user?.name ? `, ${user.name.split(' ')[0]}` : ''}
               </h2>
               <p className="text-muted-foreground mt-2" style={{ fontSize: '15px' }}>
-                {user?.studyField ? `Studying ${user.studyField}` : 'Ready to study?'} · Keep the momentum going.
+                {user?.educationLevel === 'high_school'
+                  ? (user.gradeLevel ? `Grade ${user.gradeLevel}${user.institutionName ? ` at ${user.institutionName}` : ''}` : 'Ready to study?')
+                  : (user?.studyField ? `Studying ${user.studyField}` : 'Ready to study?')}
+                {' · '}Keep the momentum going.
               </p>
             </div>
             <Sparkles className="w-5 h-5 text-muted-foreground" />
@@ -242,7 +260,31 @@ const DashboardBuilder = () => {
       description: 'Track your own study goals and progress.',
       render: () => <StudyPlanner />,
     },
-  }), [navigate, user?.name, user?.studyField]);
+    daily_feed: {
+      id: 'daily_feed',
+      title: 'Academic Pulse',
+      description: 'See what changed since your last visit.',
+      render: () => <DailyReturnFeed />,
+    },
+    perception: {
+      id: 'perception',
+      title: 'Grade Intelligence',
+      description: '3-layer insight: what is happening, what it means, what to do.',
+      render: () => <PerceptionWidget />,
+    },
+    rivalry: {
+      id: 'rivalry',
+      title: 'League Rivals',
+      description: 'See who is chasing you and who you can overtake.',
+      render: () => <RivalryCard currentUserId={user?.id || ''} />,
+    },
+    aps_tracker: {
+      id: 'aps_tracker',
+      title: 'APS Tracker',
+      description: 'Track your Admission Point Score for university applications.',
+      render: () => <APSTracker />,
+    },
+  }), [navigate, user?.name, user?.studyField, user?.id, user?.educationLevel, user?.gradeLevel, user?.institutionName]);
 
   const availableWidgets = widgetOrder.filter(widgetId => !layout.includes(widgetId));
 

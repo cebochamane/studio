@@ -9,12 +9,12 @@
     }
   },
   "extensionBundle": {
-    "id": "Microsoft.Azure.WebJobs.Extensions.Http",
-    "version": "[3.*,4.0.0)"
+    "id": "Microsoft.Azure.Functions.ExtensionBundle",
+    "version": "[4.*, 5.0.0)"
   },
   "functionTimeout": "00:05:00",
   "healthMonitor": {
-    "enabled": true,
+    "enabled": false,
     "healthCheckInterval": "00:00:10",
     "healthCheckWindow": "00:02:00",
     "healthCheckThreshold": 6,

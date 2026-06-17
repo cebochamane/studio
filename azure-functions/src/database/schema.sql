@@ -222,11 +222,11 @@ CREATE TABLE LectureEmbeddings (
 CREATE INDEX idx_embeddings_lectureId ON LectureEmbeddings(lectureId);
 CREATE INDEX idx_embeddings_userId ON LectureEmbeddings(userId);
 
--- Password reset tokens
+-- Password reset tokens (token stored as SHA-256 hash, NOT plaintext)
 CREATE TABLE PasswordResets (
     id UNIQUEIDENTIFIER PRIMARY KEY,
     userId UNIQUEIDENTIFIER NOT NULL REFERENCES Users(id),
-    token NVARCHAR(MAX) NOT NULL,
+    tokenHash NVARCHAR(64) NOT NULL,  -- SHA-256 hex hash of the reset token
     tokenExpiry DATETIME2 NOT NULL,
     isUsed BIT DEFAULT 0,
     usedAt DATETIME2,
@@ -234,7 +234,7 @@ CREATE TABLE PasswordResets (
 );
 
 -- Create indexes for password resets
-CREATE INDEX idx_passwordResets_token ON PasswordResets(token);
+CREATE INDEX idx_passwordResets_tokenHash ON PasswordResets(tokenHash);
 CREATE INDEX idx_passwordResets_userId ON PasswordResets(userId);
 
 -- Email verification tokens
@@ -417,3 +417,33 @@ CREATE TABLE MockTestCompletions (
 CREATE INDEX idx_mockTests_userId ON MockTests(userId);
 CREATE INDEX idx_mockTests_folder ON MockTests(folder);
 CREATE INDEX idx_mockTestCompletions_userId ON MockTestCompletions(userId);
+
+-- ==================== Token Management ====================
+
+-- Refresh tokens for JWT rotation
+CREATE TABLE RefreshTokens (
+    id UNIQUEIDENTIFIER PRIMARY KEY,
+    userId UNIQUEIDENTIFIER NOT NULL REFERENCES Users(id) ON DELETE CASCADE,
+    tokenHash NVARCHAR(64) NOT NULL,  -- SHA-256 hash of the refresh token
+    expiresAt DATETIME2 NOT NULL,
+    isRevoked BIT NOT NULL DEFAULT 0,
+    revokedAt DATETIME2,
+    deviceInfo NVARCHAR(500),
+    createdAt DATETIME2 DEFAULT GETDATE()
+);
+
+CREATE INDEX idx_refreshTokens_userId ON RefreshTokens(userId);
+CREATE INDEX idx_refreshTokens_tokenHash ON RefreshTokens(tokenHash);
+CREATE INDEX idx_refreshTokens_expiresAt ON RefreshTokens(expiresAt);
+
+-- JWT blacklist for logout/token revocation
+CREATE TABLE TokenBlacklist (
+    id UNIQUEIDENTIFIER PRIMARY KEY,
+    jti NVARCHAR(64) NOT NULL,  -- JWT ID claim
+    userId UNIQUEIDENTIFIER NOT NULL REFERENCES Users(id) ON DELETE CASCADE,
+    expiresAt DATETIME2 NOT NULL,  -- When the blacklisted JWT expires (for cleanup)
+    createdAt DATETIME2 DEFAULT GETDATE()
+);
+
+CREATE INDEX idx_tokenBlacklist_jti ON TokenBlacklist(jti);
+CREATE INDEX idx_tokenBlacklist_expiresAt ON TokenBlacklist(expiresAt);

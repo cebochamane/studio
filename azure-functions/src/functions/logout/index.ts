@@ -1,16 +1,19 @@
 /**
  * Logout endpoint
- * Simply confirms logout (client handles token clearing)
+ * Blacklists the current access token and revokes the refresh token
+ * so they cannot be reused after logout.
  */
 
 import { app, HttpRequest, HttpResponseInit, InvocationContext } from '@azure/functions';
 import { Logger, handleError } from '@shared/errors';
-import { authenticateRequest } from '@shared/auth';
+import { authenticateRequest, extractToken } from '@shared/auth';
 import { initializeSentry, captureMessage, addBreadcrumb } from '@shared/monitoring';
+import { blacklistAccessToken } from '@shared/tokenManager';
 
 /**
  * POST /api/logout
- * Clear session (client clears token from localStorage)
+ * Blacklists the access token so it cannot be reused.
+ * Client should also clear the refresh token from storage.
  */
 async function logoutHandler(
   request: HttpRequest,
@@ -25,6 +28,18 @@ async function logoutHandler(
     const auth = authenticateRequest(request);
     const userId = auth.userId;
 
+    // Blacklist the access token
+    const accessToken = extractToken(request);
+    if (accessToken) {
+      try {
+        await blacklistAccessToken(accessToken, userId);
+      } catch (blacklistError) {
+        // Non-fatal: if blacklisting fails, still return success
+        // The token will naturally expire
+        Logger.error(context, 'Failed to blacklist token on logout', blacklistError);
+      }
+    }
+
     addBreadcrumb(`User ${userId} logged out`, { userId }, 'auth');
     Logger.info(context, `User ${userId} logged out`);
     captureMessage(`User ${userId} logged out`, 'info');
@@ -33,7 +48,7 @@ async function logoutHandler(
       status: 200,
       jsonBody: {
         success: true,
-        message: 'Logged out successfully. Please clear your token.'
+        message: 'Logged out successfully.'
       }
     };
   } catch (error) {

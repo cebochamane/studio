@@ -13,7 +13,7 @@ BLUE='\033[0;34m'
 NC='\033[0m' # No Color
 
 # Configuration
-RESOURCE_GROUP="uhambo-prod"
+RESOURCE_GROUP="uhambo-mvp-rg"
 LOCATION="eastus"
 REGISTRY_NAME="uhamboregistry"
 SQL_SERVER="uhambo-db"
@@ -141,7 +141,7 @@ build_and_push_images() {
         --registry "$REGISTRY_NAME" \
         --image frontend:latest \
         --file Dockerfile.frontend \
-        ./frontend
+        .
     log_success "Frontend image pushed"
 }
 

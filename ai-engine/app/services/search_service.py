@@ -9,37 +9,40 @@ import os
 logger = logging.getLogger(__name__)
 
 class SearchService:
-    """Handle lecture search using vector and full-text methods"""
-    
+    """Handle lecture search using vector and full-text methods.
+
+    Uses the shared SurrealDB client from app.database instead of
+    creating a new connection per request.
+    """
+
     def __init__(self):
         self.model = None
-        self.surrealdb_url = os.getenv("SURREALDB_URL", "ws://localhost:8000")
         self.db_namespace = "uhambo"
         self.db_database = "studio"
         self._initialize_embeddings()
-    
+
     def _initialize_embeddings(self):
         """Initialize sentence-transformers model"""
         try:
             from sentence_transformers import SentenceTransformer
-            
+
             model_name = os.getenv("EMBEDDING_MODEL", "sentence-transformers/all-MiniLM-L6-v2")
             logger.info(f"Loading embedding model: {model_name}")
             self.model = SentenceTransformer(model_name)
-            logger.info("✅ Embedding model loaded successfully")
+            logger.info("Embedding model loaded successfully")
         except ImportError:
             logger.warning("sentence-transformers not installed, vector search will be disabled")
             self.model = None
         except Exception as e:
             logger.error(f"Error loading embedding model: {e}")
             self.model = None
-    
+
     def _get_embedding(self, text: str) -> Optional[List[float]]:
         """Get embedding for text"""
         try:
             if not self.model:
                 return None
-            
+
             # Truncate long texts
             text = text[:512]
             embedding = self.model.encode(text, convert_to_numpy=True)
@@ -47,21 +50,20 @@ class SearchService:
         except Exception as e:
             logger.error(f"Error generating embedding: {e}")
             return None
-    
-    async def _surrealdb_connect(self):
-        """Connect to SurrealDB"""
+
+    async def _get_surrealdb_client(self):
+        """Get the shared SurrealDB client from the database module.
+
+        Returns None if SurrealDB is not configured or not available.
+        """
         try:
-            from surrealdb import Surreal
-            
-            db = Surreal()
-            await db.connect(self.surrealdb_url)
-            await db.use(self.db_namespace, self.db_database)
-            return db
-        except ImportError:
-            logger.warning("SurrealDB SDK not installed")
-            return None
+            from app.database import get_surreal_client
+            client = get_surreal_client()
+            if not client:
+                logger.warning("SurrealDB client not available - vector search disabled")
+            return client
         except Exception as e:
-            logger.error(f"SurrealDB connection error: {e}")
+            logger.error(f"Error getting SurrealDB client: {e}")
             return None
     
     async def vector_search(
@@ -89,8 +91,8 @@ class SearchService:
             if not query_embedding:
                 return await self._fallback_vector_search(query, user_id, top_k)
             
-            # Connect to SurrealDB
-            db = await self._surrealdb_connect()
+            # Connect to SurrealDB via shared client
+            db = await self._get_surrealdb_client()
             if not db:
                 return await self._fallback_vector_search(query, user_id, top_k)
             

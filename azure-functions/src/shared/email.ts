@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-require-imports */
 /**
  * Email service for sending verification and password reset emails
  * Uses SendGrid for production
@@ -7,17 +8,25 @@ import { Logger } from './errors';
 import { InvocationContext } from '@azure/functions';
 import { envConfig } from './env';
 
-let sgMail: any = null;
+// Minimal interface for the SendGrid mail client we use
+interface SendGridClient {
+  setApiKey(apiKey: string): void;
+  send(msg: Record<string, unknown>): Promise<unknown>;
+}
+
+// SendGrid is loaded dynamically at runtime via require().
+// We store it as SendGridClient | null and cast when loading.
+let sgMail: SendGridClient | null = null;
 
 /**
  * Lazy-load SendGrid client only if API key is present
  */
-function getSendGridClient() {
+function getSendGridClient(): SendGridClient | null {
   if (sgMail) return sgMail;
   const apiKey = process.env.SENDGRID_API_KEY;
   if (!apiKey) return null;
   try {
-    sgMail = require('@sendgrid/mail');
+    sgMail = require('@sendgrid/mail') as SendGridClient;
     sgMail.setApiKey(apiKey);
     return sgMail;
   } catch (err) {
@@ -206,13 +215,10 @@ async function sendWithSendGrid(
 }
 
 /**
- * Generate secure token for email verification or password reset
+ * Generate cryptographically secure token for email verification or password reset.
+ * Uses crypto.randomBytes instead of Math.random for security.
  */
 export function generateSecureToken(length: number = 32): string {
-  const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789';
-  let token = '';
-  for (let i = 0; i < length; i++) {
-    token += chars.charAt(Math.floor(Math.random() * chars.length));
-  }
-  return token;
+  const crypto = require('crypto');
+  return crypto.randomBytes(length).toString('hex').slice(0, length);
 }

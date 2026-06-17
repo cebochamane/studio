@@ -46,6 +46,7 @@ from app.api.podcasts import router as podcasts_router
 from app.api.search import router as search_router
 from app.api.chat import router as chat_router
 from app.api.transformations import router as transformations_router
+from app.api.grades import router as grades_router
 from app.api.health import router as health_router
 
 
@@ -136,6 +137,8 @@ app.add_middleware(
         "Authorization",
         "X-Request-ID",
         "X-API-Key",
+        "X-Service-Token",
+        "X-Delegated-User-Token",
         "API-Version"
     ],
     expose_headers=["X-Request-ID", "X-RateLimit-Remaining"],
@@ -185,6 +188,7 @@ app.include_router(podcasts_router, prefix="/api/podcasts", tags=["podcasts"])
 app.include_router(search_router, prefix="/api/search", tags=["search"])
 app.include_router(chat_router, prefix="/api/chat", tags=["chat"])
 app.include_router(transformations_router, prefix="/api/transform", tags=["transformations"])
+app.include_router(grades_router, prefix="/api", tags=["grades"])
 
 
 # ==================== Root Endpoints ====================

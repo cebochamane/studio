@@ -3,6 +3,7 @@ import { v4 as uuidv4 } from 'uuid';
 import { authenticateRequest } from '@shared/auth';
 import { Logger, handleError, ValidationError } from '@shared/errors';
 import { executeDb, queryDb, queryOneDb } from '@shared/db';
+import { processLeitnerReview, getDueCards, getLeitnerAnalytics, initializeLeitnerState, getDueCardsByBox } from './leitner';
 
 interface FlashcardRequest {
   id?: string;
@@ -41,7 +42,7 @@ interface ReviewStats {
   reviewCount: number;
 }
 
-// SM-2 Spaced Repetition Algorithm
+// SM-2 Spaced Repetition Algorithm (deprecated - keeping for migration compatibility)
 export function calculateNextReview(current: {
   interval: number;
   easeFactor: number;
@@ -82,8 +83,8 @@ async function createFlashcard(userId: string, body: FlashcardRequest): Promise<
   const now = new Date().toISOString();
 
   await executeDb(
-    `INSERT INTO Flashcards (id, userId, front, back, subject, sourceId, interval, easeFactor, nextReviewDate, reviewCount, createdAt, updatedAt)
-     VALUES (@id, @userId, @front, @back, @subject, @sourceId, @interval, @easeFactor, @nextReviewDate, @reviewCount, @createdAt, @updatedAt)`,
+    `INSERT INTO Flashcards (id, userId, front, back, subject, sourceId, difficulty, tags, createdAt, updatedAt)
+     VALUES (@id, @userId, @front, @back, @subject, @sourceId, @difficulty, @tags, @createdAt, @updatedAt)`,
     {
       id,
       userId,
@@ -91,14 +92,15 @@ async function createFlashcard(userId: string, body: FlashcardRequest): Promise<
       back: body.back.trim(),
       subject: body.subject || null,
       sourceId: body.sourceId || null,
-      interval: 1,
-      easeFactor: 2.5,
-      nextReviewDate: now,
-      reviewCount: 0,
+      difficulty: 'medium',
+      tags: null,
       createdAt: now,
       updatedAt: now
     }
   );
+
+  // Initialize Leitner state
+  await initializeLeitnerState(userId, id, 2.5);
 
   const card = await queryOneDb<FlashcardRecord>(
     'SELECT * FROM Flashcards WHERE id = @id AND userId = @userId',
@@ -109,27 +111,24 @@ async function createFlashcard(userId: string, body: FlashcardRequest): Promise<
   return card;
 }
 
-async function listDueCards(userId: string): Promise<FlashcardRecord[]> {
-  const now = new Date().toISOString();
-  return queryDb<FlashcardRecord>(
-    `SELECT * FROM Flashcards
-     WHERE userId = @userId AND nextReviewDate <= @now
-     ORDER BY nextReviewDate ASC`,
-    { userId, now }
-  );
+async function listDueCards(userId: string): Promise<any[]> {
+  const dueCards = await getDueCards(userId);
+  return dueCards;
 }
 
 async function listAllCards(userId: string): Promise<FlashcardRecord[]> {
   return queryDb<FlashcardRecord>(
-    `SELECT * FROM Flashcards
-     WHERE userId = @userId
-     ORDER BY updatedAt DESC`,
+    `SELECT f.*, ls.currentBox, ls.confidenceScore, ls.nextReviewDate, ls.reviewCount, ls.masteryLevel
+     FROM Flashcards f
+     LEFT JOIN LeitnerState ls ON f.id = ls.flashcardId
+     WHERE f.userId = @userId
+     ORDER BY f.updatedAt DESC`,
     { userId }
   );
 }
 
-async function reviewCard(userId: string, cardId: string, quality: number): Promise<FlashcardRecord> {
-  if (quality < 0 || quality > 5) throw new ValidationError('Quality must be 0-5');
+async function reviewCard(userId: string, cardId: string, quality: number): Promise<any> {
+  if (quality < 1 || quality > 5) throw new ValidationError('Quality must be 1-5 (Leitner scale)');
 
   const card = await queryOneDb<FlashcardRecord>(
     'SELECT * FROM Flashcards WHERE id = @id AND userId = @userId',
@@ -138,34 +137,15 @@ async function reviewCard(userId: string, cardId: string, quality: number): Prom
 
   if (!card) throw new ValidationError('Flashcard not found');
 
-  const stats = calculateNextReview(
-    {
-      interval: card.interval,
-      easeFactor: card.easeFactor,
-      lastReviewDate: card.lastReviewDate || new Date().toISOString()
-    },
-    quality
-  );
+  // Process using Leitner algorithm
+  const result = await processLeitnerReview(userId, cardId, quality);
 
-  const now = new Date().toISOString();
-  await executeDb(
-    `UPDATE Flashcards
-     SET interval = @interval, easeFactor = @easeFactor, nextReviewDate = @nextReviewDate,
-         reviewCount = reviewCount + 1, lastReviewDate = @lastReviewDate, updatedAt = @updatedAt
-     WHERE id = @id AND userId = @userId`,
-    {
-      id: cardId,
-      userId,
-      interval: stats.interval,
-      easeFactor: stats.easeFactor,
-      nextReviewDate: stats.nextReviewDate,
-      lastReviewDate: now,
-      updatedAt: now
-    }
-  );
-
-  const updated = await queryOneDb<FlashcardRecord>(
-    'SELECT * FROM Flashcards WHERE id = @id AND userId = @userId',
+  // Return updated card with Leitner state
+  const updated = await queryOneDb<any>(
+    `SELECT f.*, ls.currentBox, ls.confidenceScore, ls.nextReviewDate, ls.reviewCount, ls.masteryLevel, ls.streak
+     FROM Flashcards f
+     JOIN LeitnerState ls ON f.id = ls.flashcardId
+     WHERE f.id = @id AND f.userId = @userId`,
     { id: cardId, userId }
   );
 

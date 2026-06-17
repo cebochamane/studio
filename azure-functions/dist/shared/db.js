@@ -6,7 +6,7 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
     return (mod && mod.__esModule) ? mod : { "default": mod };
 };
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.closeDb = exports.executeDb = exports.queryOneDb = exports.queryDb = exports.getPool = void 0;
+exports.closeDb = exports.executeDb = exports.queryOneDb = exports.queryDb = exports.getDatabase = exports.getPool = void 0;
 const mssql_1 = __importDefault(require("mssql"));
 const env_1 = require("./env");
 let pool = null;
@@ -54,6 +54,17 @@ async function getPool() {
     return pool;
 }
 exports.getPool = getPool;
+/**
+ * Backwards-compatible helper used by some modules that expect `getDatabase()`
+ * returning an object with a `request()` factory that matches the old API.
+ */
+async function getDatabase() {
+    const p = await getPool();
+    return {
+        request: () => p.request()
+    };
+}
+exports.getDatabase = getDatabase;
 async function queryDb(query, replacements) {
     const p = await getPool();
     const request = p.request();

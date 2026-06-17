@@ -53,6 +53,17 @@ export async function getPool(): Promise<sql.ConnectionPool> {
   return pool;
 }
 
+/**
+ * Backwards-compatible helper used by some modules that expect `getDatabase()`
+ * returning an object with a `request()` factory that matches the old API.
+ */
+export async function getDatabase(): Promise<{ request: () => sql.Request }> {
+  const p = await getPool();
+  return {
+    request: () => p.request()
+  };
+}
+
 export async function queryDb<T>(query: string, replacements?: Record<string, any>): Promise<T[]> {
   const p = await getPool();
   const request = p.request();

@@ -1,0 +1,197 @@
+// Perception Widget — 3-layer grade intelligence for dashboard
+// Shows descriptive metrics, interpretive narrative, and prescriptive actions
+
+import { useEffect, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
+import { Card } from '@/components/ui/card';
+import { Badge } from '@/components/ui/badge';
+import { Button } from '@/components/ui/button';
+import { Brain, TrendingUp, TrendingDown, Minus, AlertCircle, Zap } from 'lucide-react';
+import { apiGet } from '@/lib/api';
+
+interface PerceptionAction {
+  type: 'quiz' | 'revise_topic' | 'mock_exam' | 'study_session';
+  narrative: string;
+  impactEstimate: number;
+  route: string;
+}
+
+interface PerceptionData {
+  descriptive: {
+    currentAverage: number;
+    accountedWeight: number;
+    projectedFinal: number;
+    passProbability: number;
+    requiredForTarget: number | null;
+  };
+  interpretive: {
+    trajectory: 'improving' | 'stable' | 'declining' | 'unknown';
+    riskLabel: 'safe' | 'borderline' | 'at-risk' | 'critical';
+    riskNarrative: string;
+    weightBearing: string;
+  };
+  prescriptive: {
+    actions: PerceptionAction[];
+    urgency: 'low' | 'medium' | 'high';
+  };
+}
+
+interface PerceptionWidgetProps {
+  courseId?: string;
+}
+
+const RISK_COLORS = {
+  safe: { bg: 'bg-green-50 dark:bg-green-950/20', border: 'border-green-200 dark:border-green-800/40', text: 'text-green-700 dark:text-green-400', badge: 'bg-green-100 text-green-800 dark:bg-green-900/40 dark:text-green-300' },
+  borderline: { bg: 'bg-yellow-50 dark:bg-yellow-950/20', border: 'border-yellow-200 dark:border-yellow-800/40', text: 'text-yellow-700 dark:text-yellow-400', badge: 'bg-yellow-100 text-yellow-800 dark:bg-yellow-900/40 dark:text-yellow-300' },
+  'at-risk': { bg: 'bg-orange-50 dark:bg-orange-950/20', border: 'border-orange-200 dark:border-orange-800/40', text: 'text-orange-700 dark:text-orange-400', badge: 'bg-orange-100 text-orange-800 dark:bg-orange-900/40 dark:text-orange-300' },
+  critical: { bg: 'bg-red-50 dark:bg-red-950/20', border: 'border-red-200 dark:border-red-800/40', text: 'text-red-700 dark:text-red-400', badge: 'bg-red-100 text-red-800 dark:bg-red-900/40 dark:text-red-300' },
+} as const;
+
+const ACTION_ICONS: Record<string, typeof Zap> = {
+  quiz: Zap,
+  revise_topic: Brain,
+  mock_exam: AlertCircle,
+  study_session: TrendingUp,
+};
+
+export default function PerceptionWidget({ courseId }: PerceptionWidgetProps) {
+  const navigate = useNavigate();
+  const [data, setData] = useState<PerceptionData | null>(null);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState(false);
+
+  useEffect(() => {
+    if (!courseId) {
+      setLoading(false);
+      setError(true);
+      return;
+    }
+
+    const load = async () => {
+      try {
+        const res = await apiGet<{ success: boolean; data: PerceptionData }>(
+          `grades/courses/${courseId}/perception`
+        );
+        if (res.success && res.data) {
+          setData(res.data as unknown as PerceptionData);
+        } else {
+          setError(true);
+        }
+      } catch {
+        setError(true);
+      } finally {
+        setLoading(false);
+      }
+    };
+    void load();
+  }, [courseId]);
+
+  if (loading) {
+    return (
+      <Card className="p-5">
+        <div className="animate-pulse space-y-3">
+          <div className="h-4 bg-muted rounded w-1/3" />
+          <div className="h-6 bg-muted rounded w-2/3" />
+          <div className="h-4 bg-muted rounded w-full" />
+        </div>
+      </Card>
+    );
+  }
+
+  if (error || !data) {
+    return (
+      <Card className="p-5">
+        <div className="flex items-center gap-3 mb-2">
+          <Brain className="w-5 h-5 text-muted-foreground" />
+          <h3 className="font-semibold text-foreground">Grade Intelligence</h3>
+        </div>
+        <p className="text-sm text-muted-foreground">
+          Upload a course outline to activate grade tracking and personalised insights.
+        </p>
+      </Card>
+    );
+  }
+
+  const colors = RISK_COLORS[data.interpretive.riskLabel];
+  const TrajectoryIcon = data.interpretive.trajectory === 'improving'
+    ? TrendingUp
+    : data.interpretive.trajectory === 'declining'
+    ? TrendingDown
+    : Minus;
+
+  return (
+    <Card className={`p-5 ${colors.bg} ${colors.border} border`}>
+      {/* Header */}
+      <div className="flex items-center justify-between mb-3">
+        <div className="flex items-center gap-3">
+          <Brain className={`w-5 h-5 ${colors.text}`} />
+          <h3 className="font-semibold text-foreground">Grade Intelligence</h3>
+        </div>
+        <div className="flex items-center gap-2">
+          <TrajectoryIcon className={`w-4 h-4 ${
+            data.interpretive.trajectory === 'improving' ? 'text-green-600' :
+            data.interpretive.trajectory === 'declining' ? 'text-red-600' :
+            'text-muted-foreground'
+          }`} />
+          <Badge className={colors.badge}>
+            {data.interpretive.riskLabel.replace('-', ' ').toUpperCase()}
+          </Badge>
+        </div>
+      </div>
+
+      {/* Layer 1: Descriptive — compact metrics */}
+      <div className="grid grid-cols-3 gap-3 mb-3">
+        <div className="text-center p-2 rounded bg-background/50">
+          <p className="text-xs text-muted-foreground">Current</p>
+          <p className="text-lg font-bold text-foreground">{data.descriptive.currentAverage.toFixed(1)}%</p>
+        </div>
+        <div className="text-center p-2 rounded bg-background/50">
+          <p className="text-xs text-muted-foreground">Projected</p>
+          <p className="text-lg font-bold text-foreground">{data.descriptive.projectedFinal.toFixed(1)}%</p>
+        </div>
+        <div className="text-center p-2 rounded bg-background/50">
+          <p className="text-xs text-muted-foreground">Pass Prob.</p>
+          <p className="text-lg font-bold text-foreground">{data.descriptive.passProbability.toFixed(0)}%</p>
+        </div>
+      </div>
+
+      {/* Layer 2: Interpretive — narrative */}
+      <div className="mb-3">
+        <p className={`text-sm ${colors.text} leading-relaxed`}>
+          {data.interpretive.riskNarrative}
+        </p>
+        <p className="text-xs text-muted-foreground mt-1.5">
+          {data.interpretive.weightBearing}
+        </p>
+      </div>
+
+      {/* Layer 3: Prescriptive — actions */}
+      {data.prescriptive.actions.length > 0 && (
+        <div className="space-y-2 pt-3 border-t border-border/50">
+          <p className="text-xs font-medium text-muted-foreground uppercase tracking-wide">
+            Recommended next steps
+          </p>
+          {data.prescriptive.actions.slice(0, 3).map((action, idx) => {
+            const Icon = ACTION_ICONS[action.type] || Zap;
+            return (
+              <Button
+                key={idx}
+                variant="outline"
+                className="w-full justify-start gap-3 h-auto py-2.5 text-left"
+                onClick={() => navigate(action.route)}
+              >
+                <Icon className="w-4 h-4 flex-shrink-0 text-blue-600" />
+                <div className="flex-1 min-w-0">
+                  <p className="text-sm text-foreground leading-snug">{action.narrative}</p>
+                  <p className="text-xs text-muted-foreground mt-0.5">
+                    +{action.impactEstimate}% impact estimate
+                  </p>
+                </div>
+              </Button>
+            );
+          })}
+        </div>
+      )}
+    </Card>
+  );
+}

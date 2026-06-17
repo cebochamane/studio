@@ -6,7 +6,8 @@ const uuid_1 = require("uuid");
 const auth_1 = require("@shared/auth");
 const errors_1 = require("@shared/errors");
 const db_1 = require("@shared/db");
-// SM-2 Spaced Repetition Algorithm
+const leitner_1 = require("./leitner");
+// SM-2 Spaced Repetition Algorithm (deprecated - keeping for migration compatibility)
 function calculateNextReview(current, quality) {
     let { interval, easeFactor } = current;
     // Update ease factor
@@ -40,62 +41,50 @@ async function createFlashcard(userId, body) {
         throw new errors_1.ValidationError('Back is required');
     const id = body.id || (0, uuid_1.v4)();
     const now = new Date().toISOString();
-    await (0, db_1.executeDb)(`INSERT INTO Flashcards (id, userId, front, back, subject, sourceId, interval, easeFactor, nextReviewDate, reviewCount, createdAt, updatedAt)
-     VALUES (@id, @userId, @front, @back, @subject, @sourceId, @interval, @easeFactor, @nextReviewDate, @reviewCount, @createdAt, @updatedAt)`, {
+    await (0, db_1.executeDb)(`INSERT INTO Flashcards (id, userId, front, back, subject, sourceId, difficulty, tags, createdAt, updatedAt)
+     VALUES (@id, @userId, @front, @back, @subject, @sourceId, @difficulty, @tags, @createdAt, @updatedAt)`, {
         id,
         userId,
         front: body.front.trim(),
         back: body.back.trim(),
         subject: body.subject || null,
         sourceId: body.sourceId || null,
-        interval: 1,
-        easeFactor: 2.5,
-        nextReviewDate: now,
-        reviewCount: 0,
+        difficulty: 'medium',
+        tags: null,
         createdAt: now,
         updatedAt: now
     });
+    // Initialize Leitner state
+    await (0, leitner_1.initializeLeitnerState)(userId, id, 2.5);
     const card = await (0, db_1.queryOneDb)('SELECT * FROM Flashcards WHERE id = @id AND userId = @userId', { id, userId });
     if (!card)
         throw new errors_1.ValidationError('Failed to create flashcard');
     return card;
 }
 async function listDueCards(userId) {
-    const now = new Date().toISOString();
-    return (0, db_1.queryDb)(`SELECT * FROM Flashcards
-     WHERE userId = @userId AND nextReviewDate <= @now
-     ORDER BY nextReviewDate ASC`, { userId, now });
+    const dueCards = await (0, leitner_1.getDueCards)(userId);
+    return dueCards;
 }
 async function listAllCards(userId) {
-    return (0, db_1.queryDb)(`SELECT * FROM Flashcards
-     WHERE userId = @userId
-     ORDER BY updatedAt DESC`, { userId });
+    return (0, db_1.queryDb)(`SELECT f.*, ls.currentBox, ls.confidenceScore, ls.nextReviewDate, ls.reviewCount, ls.masteryLevel
+     FROM Flashcards f
+     LEFT JOIN LeitnerState ls ON f.id = ls.flashcardId
+     WHERE f.userId = @userId
+     ORDER BY f.updatedAt DESC`, { userId });
 }
 async function reviewCard(userId, cardId, quality) {
-    if (quality < 0 || quality > 5)
-        throw new errors_1.ValidationError('Quality must be 0-5');
+    if (quality < 1 || quality > 5)
+        throw new errors_1.ValidationError('Quality must be 1-5 (Leitner scale)');
     const card = await (0, db_1.queryOneDb)('SELECT * FROM Flashcards WHERE id = @id AND userId = @userId', { id: cardId, userId });
     if (!card)
         throw new errors_1.ValidationError('Flashcard not found');
-    const stats = calculateNextReview({
-        interval: card.interval,
-        easeFactor: card.easeFactor,
-        lastReviewDate: card.lastReviewDate || new Date().toISOString()
-    }, quality);
-    const now = new Date().toISOString();
-    await (0, db_1.executeDb)(`UPDATE Flashcards
-     SET interval = @interval, easeFactor = @easeFactor, nextReviewDate = @nextReviewDate,
-         reviewCount = reviewCount + 1, lastReviewDate = @lastReviewDate, updatedAt = @updatedAt
-     WHERE id = @id AND userId = @userId`, {
-        id: cardId,
-        userId,
-        interval: stats.interval,
-        easeFactor: stats.easeFactor,
-        nextReviewDate: stats.nextReviewDate,
-        lastReviewDate: now,
-        updatedAt: now
-    });
-    const updated = await (0, db_1.queryOneDb)('SELECT * FROM Flashcards WHERE id = @id AND userId = @userId', { id: cardId, userId });
+    // Process using Leitner algorithm
+    const result = await (0, leitner_1.processLeitnerReview)(userId, cardId, quality);
+    // Return updated card with Leitner state
+    const updated = await (0, db_1.queryOneDb)(`SELECT f.*, ls.currentBox, ls.confidenceScore, ls.nextReviewDate, ls.reviewCount, ls.masteryLevel, ls.streak
+     FROM Flashcards f
+     JOIN LeitnerState ls ON f.id = ls.flashcardId
+     WHERE f.id = @id AND f.userId = @userId`, { id: cardId, userId });
     if (!updated)
         throw new errors_1.ValidationError('Failed to update flashcard');
     return updated;

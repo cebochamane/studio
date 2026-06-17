@@ -61,6 +61,13 @@ export interface LeagueSnapshotRow {
   xp: number;
   streak: number;
   rank: number;
+  tier?: string;
+}
+
+export interface LeagueMovement {
+  direction: 'up' | 'down' | 'stable';
+  positionsChanged: number;
+  reason: string;
 }
 
 export interface LeagueSnapshot {
@@ -70,6 +77,7 @@ export interface LeagueSnapshot {
   provincialRows: LeagueSnapshotRow[];
   groupLeaderboards: Array<{ id: string; name: string; inviteCode: string; rows: LeagueSnapshotRow[] }>;
   provinces: string[];
+  movement?: LeagueMovement;
 }
 
 export interface MockTestSource {

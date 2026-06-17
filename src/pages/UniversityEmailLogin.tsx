@@ -75,7 +75,12 @@ const UniversityEmailLogin = () => {
 
         {verificationSent ? (
           <div className="space-y-4 text-center">
-            <div className="text-5xl">🎓</div>
+            <div className="text-5xl">
+              <svg className="w-12 h-12 mx-auto" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                <path d="M4 10v6a8 8 0 0 0 8 8 8 8 0 0 0 8-8v-6" />
+              </svg>
+            </div>
             <h1 className="text-foreground" style={{ fontFamily: "'Lora', serif", fontSize: '28px', fontWeight: 500 }}>
               Verify your email
             </h1>
@@ -107,9 +112,9 @@ const UniversityEmailLogin = () => {
                   className="w-full border border-border rounded-xl px-4 py-3 bg-background text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-1 focus:ring-foreground"
                   required
                 />
-                <p className="text-muted-foreground mt-2" style={{ fontSize: '12px' }}>
-                  💡 We support student emails from major South African universities
-                </p>
+                    <p className="text-muted-foreground mt-2" style={{ fontSize: '12px' }}>
+                      <svg className="inline w-4 h-4 mr-1 align-text-bottom" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg> We support student emails from major South African universities
+                    </p>
               </div>
               {error && <p className="text-destructive" style={{ fontSize: '14px' }}>{error}</p>}
               <button type="submit" className="w-full bg-primary text-primary-foreground py-3 rounded-full hover:opacity-80 transition-opacity" style={{ fontWeight: 500 }}>
@@ -143,7 +148,9 @@ const UniversityEmailLogin = () => {
 
             <div className="bg-secondary rounded-lg p-4 mb-6 border border-border">
               <div className="flex items-center gap-3">
-                <span className="text-2xl">🎓</span>
+                <svg className="w-8 h-8 text-2xl" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                </svg>
                 <div>
                   <p className="text-foreground font-medium">{selectedUni?.shortName}</p>
                   <p className="text-muted-foreground" style={{ fontSize: '12px' }}>{email}</p>

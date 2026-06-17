@@ -9,6 +9,10 @@ interface ProfileUpdateRequest {
   studyField?: string;
   studyYear?: string;
   studyChallenge?: string;
+  educationLevel?: string;
+  institutionName?: string;
+  gradeLevel?: number;
+  degreeProgramme?: string;
 }
 
 async function profileHandler(
@@ -23,7 +27,7 @@ async function profileHandler(
 
     if (request.method === 'GET') {
       const user = await queryOneDb(
-        'SELECT id, email, firstName, lastName, studyField, studyYear, studyChallenge FROM Users WHERE id = @id',
+        'SELECT id, email, firstName, lastName, studyField, studyYear, studyChallenge, educationLevel, school, gradeLevel, institutionName, degreeProgramme FROM Users WHERE id = @id',
         { id: userId }
       );
       return { status: 200, jsonBody: { success: true, data: user } };
@@ -43,6 +47,10 @@ async function profileHandler(
            studyField = COALESCE(@studyField, studyField),
            studyYear = COALESCE(@studyYear, studyYear),
            studyChallenge = COALESCE(@studyChallenge, studyChallenge),
+           educationLevel = COALESCE(@educationLevel, educationLevel),
+           institutionName = COALESCE(@institutionName, institutionName),
+           gradeLevel = COALESCE(@gradeLevel, gradeLevel),
+           degreeProgramme = COALESCE(@degreeProgramme, degreeProgramme),
            updatedAt = @updatedAt
        WHERE id = @id`,
       {
@@ -52,12 +60,16 @@ async function profileHandler(
         studyField: body.studyField || null,
         studyYear: body.studyYear || null,
         studyChallenge: body.studyChallenge || null,
+        educationLevel: body.educationLevel || null,
+        institutionName: body.institutionName || null,
+        gradeLevel: body.gradeLevel ?? null,
+        degreeProgramme: body.degreeProgramme || null,
         updatedAt: now
       }
     );
 
     const updated = await queryOneDb(
-      'SELECT id, email, firstName, lastName, studyField, studyYear, studyChallenge FROM Users WHERE id = @id',
+      'SELECT id, email, firstName, lastName, studyField, studyYear, studyChallenge, educationLevel, school, gradeLevel, institutionName, degreeProgramme FROM Users WHERE id = @id',
       { id: userId }
     );
 

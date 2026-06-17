@@ -18,7 +18,10 @@ const Dashboard = () => {
             Welcome back{user?.name ? `, ${user.name.split(' ')[0]}` : ''}
           </h1>
           <p className="text-muted-foreground mb-8" style={{ fontSize: '16px' }}>
-            {user?.studyField ? `Studying ${user.studyField}` : 'Ready to study?'} · Build the layout you want.
+            {user?.educationLevel === 'high_school'
+              ? (user.gradeLevel ? `Grade ${user.gradeLevel}${user.institutionName ? ` at ${user.institutionName}` : ''}` : 'Ready to study?')
+              : (user?.studyField ? `Studying ${user.studyField}` : 'Ready to study?')}
+            {' · '}Build the layout you want.
           </p>
         </motion.div>
 

@@ -26,6 +26,7 @@ import SourcesPage from "./features/sources/SourcesPage";
 import PodcastStudioPage from "./features/podcasts/PodcastStudioPage";
 import LeaguePage from "./features/leagues/LeaguePage";
 import ChatPage from "./features/chat/ChatPage";
+import QuizPage from "./features/quiz/QuizPage";
 import OAuthCallback from "./pages/OAuthCallback";
 import VerifyEmail from "./pages/VerifyEmail";
 import ResetPassword from "./pages/ResetPassword";
@@ -72,6 +73,7 @@ const AppShell = () => {
         <Route path="/notes" element={<ProtectedRoute><NotesPage /></ProtectedRoute>} />
         <Route path="/sources" element={<ProtectedRoute><SourcesPage /></ProtectedRoute>} />
         <Route path="/podcasts/studio" element={<ProtectedRoute><PodcastStudioPage /></ProtectedRoute>} />
+        <Route path="/quiz" element={<ProtectedRoute><QuizPage /></ProtectedRoute>} />
         <Route path="/leagues" element={<ProtectedRoute><LeaguePage /></ProtectedRoute>} />
         <Route path="/account" element={<ProtectedRoute><Account /></ProtectedRoute>} />
         <Route path="/profile" element={<Navigate to="/account" replace />} />

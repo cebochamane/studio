@@ -3,6 +3,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '@/contexts/AuthContext';
 import { motion } from 'framer-motion';
 import { Logo } from '@/components/ui/Logo';
+import { validatePassword, PASSWORD_RULES_MESSAGE } from '@/lib/validation';
 
 const Signup = () => {
   const [name, setName] = useState('');
@@ -16,6 +17,10 @@ const Signup = () => {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setError('');
+    if (!validatePassword(password)) {
+      setError(PASSWORD_RULES_MESSAGE);
+      return;
+    }
     try {
       await signup(email, password, name);
       setVerificationSent(true);
@@ -54,7 +59,10 @@ const Signup = () => {
             to="/university-email-login"
             className="w-full border-2 border-primary rounded-full py-3 text-primary hover:bg-primary hover:text-primary-foreground transition-colors flex items-center justify-center gap-2" style={{ fontWeight: 500 }}
           >
-            <span>🎓</span>
+            <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2L2 7l10 5 10-5-10-5z" fill="currentColor" />
+              <path d="M4 10v6a8 8 0 0 0 8 8 8 8 0 0 0 8-8v-6" stroke="currentColor" strokeWidth="0" fill="currentColor" />
+            </svg>
             Continue with University Email
           </Link>
 
@@ -64,8 +72,18 @@ const Signup = () => {
           </button>
 
           <div className="flex gap-2">
-            <button onClick={() => loginWithProvider('linkedin')} className="flex-1 border border-border rounded-full py-3 text-foreground hover:bg-secondary transition-colors">Continue with LinkedIn</button>
-            <button onClick={() => loginWithProvider('apple')} className="flex-1 border border-border rounded-full py-3 text-foreground hover:bg-secondary transition-colors">Continue with Apple</button>
+            <button onClick={() => loginWithProvider('linkedin')} className="flex-1 border border-border rounded-full py-3 text-foreground hover:bg-secondary transition-colors flex items-center justify-center gap-2">
+              <svg className="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4.98 3.5C4.98 4.88 3.86 6 2.48 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.5 8.5h4V24h-4V8.5zM8.5 8.5h3.84v2.1h.05c.54-1 1.86-2.1 3.83-2.1 4.1 0 4.86 2.7 4.86 6.2V24h-4v-7.9c0-1.9-.03-4.3-2.6-4.3-2.6 0-3 2-3 4.1V24h-4V8.5z" />
+              </svg>
+              Continue with LinkedIn
+            </button>
+            <button onClick={() => loginWithProvider('apple')} className="flex-1 border border-border rounded-full py-3 text-foreground hover:bg-secondary transition-colors flex items-center justify-center gap-2">
+              <svg className="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <path d="M16.365 1.43c0 1.02-.39 1.99-1.03 2.7-.67.73-1.7 1.34-2.69 1.11-.13-.36-.2-.74-.2-1.12 0-1.02.4-1.99 1.03-2.7.67-.73 1.7-1.34 2.69-1.11.13.36.2.73.2 1.12zM12.06 6.43c2.54 0 4.2 1.64 4.2 1.64-.06.1-1.96 1.33-1.96 3.78 0 1.1.25 1.92.74 2.66.78 1.17 2.28 1.96 3.86 1.32.11-.06.73-.31 1.48-.63-.04.2-.06.41-.06.62 0 2.98-2.35 6.49-6.97 6.49-4.06 0-6.83-3.03-6.83-6.6 0-1.52.53-3.12 1.5-4.44 1.02-1.4 2.48-2.25 4.1-2.25.4 0 .79.05 1.15.13.3.07.56.1.73.1z" />
+              </svg>
+              Continue with Apple
+            </button>
           </div>
         </div>
 

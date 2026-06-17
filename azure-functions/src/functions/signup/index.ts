@@ -20,6 +20,9 @@ interface SignupRequest {
   studyYear?: string;
   school?: string;
   gradeLevel?: number;
+  educationLevel?: string;
+  institutionName?: string;
+  degreeProgramme?: string;
 }
 
 interface SignupResponse {
@@ -74,7 +77,7 @@ async function signupHandler(
 
     // Parse request body
     const body = (await request.json()) as SignupRequest;
-    const { email, password, firstName, lastName, studyField, studyYear, school, gradeLevel } = body;
+    const { email, password, firstName, lastName, studyField, studyYear, school, gradeLevel, educationLevel, institutionName, degreeProgramme } = body;
 
     // Add breadcrumb for monitoring
     addBreadcrumb(`Signup attempt for ${email}`, {}, 'auth');
@@ -143,8 +146,8 @@ async function signupHandler(
       await withRetry(
         async () =>
           executeDb(
-            `INSERT INTO Users (id, email, passwordHash, firstName, lastName, studyField, studyYear, studyChallenge, school, gradeLevel, isActive, createdAt, updatedAt)
-             VALUES (@id, @email, @passwordHash, @firstName, @lastName, @studyField, @studyYear, @studyChallenge, @school, @gradeLevel, 1, @createdAt, @updatedAt)`,
+            `INSERT INTO Users (id, email, passwordHash, firstName, lastName, studyField, studyYear, studyChallenge, school, gradeLevel, educationLevel, institutionName, degreeProgramme, isActive, createdAt, updatedAt)
+             VALUES (@id, @email, @passwordHash, @firstName, @lastName, @studyField, @studyYear, @studyChallenge, @school, @gradeLevel, @educationLevel, @institutionName, @degreeProgramme, 1, @createdAt, @updatedAt)`,
             {
               id: userId,
               email,
@@ -156,6 +159,9 @@ async function signupHandler(
               studyChallenge: null,
               school: school || null,
               gradeLevel: gradeLevel || null,
+              educationLevel: educationLevel || null,
+              institutionName: institutionName || school || null,
+              degreeProgramme: degreeProgramme || null,
               createdAt: now,
               updatedAt: now
             }

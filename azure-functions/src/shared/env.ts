@@ -18,6 +18,8 @@ interface EnvConfig {
   searchIndexName?: string;
   jwtSecret: string;
   nodeEnv: string;
+  aiEngineBaseUrl?: string;
+  aiEngineServiceToken?: string;
 }
 
 const REQUIRED_VARS: (keyof EnvConfig)[] = [
@@ -28,6 +30,15 @@ const REQUIRED_VARS: (keyof EnvConfig)[] = [
   'openaiKey',
   'openaiEndpoint',
   'jwtSecret'
+];
+
+// In production, ALL required vars must be set. In development, we allow
+// a subset to be missing for local iteration (but NEVER JWT_SECRET).
+const PRODUCTION_ONLY_VARS: (keyof EnvConfig)[] = [
+  'speechKey',
+  'openaiKey',
+  'openaiEndpoint',
+  'storageConnectionString',
 ];
 
 export class EnvironmentConfig {
@@ -53,37 +64,60 @@ export class EnvironmentConfig {
       searchApiKey: process.env.AZURE_SEARCH_API_KEY,
       searchIndexName: process.env.AZURE_SEARCH_INDEX_NAME || 'lecture-chunks',
       jwtSecret: process.env.JWT_SECRET,
-      nodeEnv: process.env.NODE_ENV || 'development'
+      nodeEnv: process.env.NODE_ENV || 'development',
+      aiEngineBaseUrl: process.env.AI_ENGINE_BASE_URL,
+      aiEngineServiceToken: process.env.AI_ENGINE_SERVICE_TOKEN
     };
   }
 
   /**
    * Validate that all critical configuration is present
+   * In production: ALL required vars must be set.
+   * In development: JWT_SECRET and SQL connection are always required;
+   *   other services (speech, openai, storage) are optional for local iteration.
    * Throws error if any required variables are missing
    */
   private validateCritical() {
-    const missing = REQUIRED_VARS.filter(key => !this.config[key]);
+    const envMapping: Record<string, string> = {
+      sqlConnectionString: 'AZURE_SQL_CONNECTION_STRING',
+      storageConnectionString: 'AZURE_STORAGE_CONNECTION_STRING',
+      speechKey: 'AZURE_SPEECH_KEY',
+      speechRegion: 'AZURE_SPEECH_REGION',
+      openaiKey: 'AZURE_OPENAI_API_KEY',
+      openaiEndpoint: 'AZURE_OPENAI_ENDPOINT',
+      jwtSecret: 'JWT_SECRET'
+    };
+
+    // Always-required vars (even in development)
+    const alwaysRequired: (keyof EnvConfig)[] = ['sqlConnectionString', 'jwtSecret'];
+
+    const isProd = (process.env.NODE_ENV || 'development') === 'production';
+
+    // Determine which vars to check based on environment
+    const varsToCheck = isProd
+      ? REQUIRED_VARS
+      : alwaysRequired;
+
+    const missing = varsToCheck.filter(key => !this.config[key]);
 
     if (missing.length > 0) {
       const missingEnvVars = missing
-        .map(key => {
-          const mapping: Record<string, string> = {
-            sqlConnectionString: 'AZURE_SQL_CONNECTION_STRING',
-            storageConnectionString: 'AZURE_STORAGE_CONNECTION_STRING',
-            speechKey: 'AZURE_SPEECH_KEY',
-            speechRegion: 'AZURE_SPEECH_REGION',
-            openaiKey: 'AZURE_OPENAI_API_KEY',
-            openaiEndpoint: 'AZURE_OPENAI_ENDPOINT',
-            jwtSecret: 'JWT_SECRET'
-          };
-          return mapping[key] || key;
-        })
+        .map(key => envMapping[key] || key)
         .join(', ');
 
       throw new Error(
         `FATAL: Missing required environment variables: ${missingEnvVars}. ` +
           'Please configure all variables before starting the application.'
       );
+    }
+
+    // In development, warn about production-only vars that are missing
+    if (!isProd) {
+      const devMissing = PRODUCTION_ONLY_VARS.filter(key => !this.config[key]);
+      if (devMissing.length > 0) {
+        const names = devMissing.map(key => envMapping[key] || key).join(', ');
+        console.warn(`WARNING: Optional env vars not set (needed for full functionality): ${names}`);
+      }
     }
   }
 
