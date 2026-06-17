@@ -14,8 +14,12 @@ import { v4 as uuidv4 } from 'uuid';
 
 interface AwardXPRequest {
   lectureId?: string;
-  activity: 'lecture_upload' | 'lesson_complete' | 'study_session' | 'quiz_complete';
+  activity: 'lecture_upload' | 'lesson_complete' | 'study_session' | 'quiz_complete'
+    | 'assessment_graded' | 'grade_improved' | 'target_achieved'
+    | 'flashcard_complete' | 'mock_exam_complete' | 'podcast_complete';
   amount: number;
+  /** Optional metadata for academic events (e.g. { percentage, previousAverage, difficulty }) */
+  meta?: Record<string, unknown>;
 }
 
 interface StreakResponse {
@@ -106,21 +110,45 @@ async function awardXPHandler(
     const userId = auth.userId;
 
     const body = (await request.json()) as AwardXPRequest;
-    const { activity, amount, lectureId } = body;
+    const { activity, amount, lectureId, meta } = body;
 
     if (!activity || !amount || amount <= 0) {
       throw new ValidationError('Invalid request: activity and amount required');
     }
 
-    // Define XP amounts by activity (can be overridden)
+    // Define XP amounts by activity (can be overridden by `amount` in request).
+    // Academic events scale with performance where applicable.
+    // AI content completion scales with difficulty multiplier.
     const defaultXP: Record<string, number> = {
       lecture_upload: 100,
       lesson_complete: 150,
       study_session: 50,
-      quiz_complete: 75
+      quiz_complete: 25,
+      // Academic performance events — reinforce real grade signals
+      assessment_graded: 50,   // Scaled by performance multiplier in caller
+      grade_improved: 30,      // Scaled by improvement delta in caller
+      target_achieved: 200,
+      // AI content completion events — scaled by difficulty multiplier
+      flashcard_complete: 10,
+      mock_exam_complete: 75,
+      podcast_complete: 15,
     };
 
-    const xpAmount = amount || defaultXP[activity] || 50;
+    // Apply difficulty multiplier for AI content activities
+    const difficultyMultipliers: Record<string, number> = {
+      easy: 1.0,
+      medium: 1.2,
+      hard: 1.5,
+      exam: 2.0,
+    };
+
+    let xpAmount = amount || defaultXP[activity] || 50;
+
+    // Apply difficulty multiplier if meta.difficulty is provided
+    if (meta?.difficulty && typeof meta.difficulty === 'string') {
+      const multiplier = difficultyMultipliers[meta.difficulty] || 1.0;
+      xpAmount = Math.round(xpAmount * multiplier);
+    }
 
     addBreadcrumb(`Award ${xpAmount} XP for ${activity}`, { userId }, 'gamification');
 

@@ -1,5 +1,6 @@
 import { useState, useEffect, useCallback } from 'react';
 import { useAuth } from '@/contexts/AuthContext';
+import { apiDelete, apiGet, apiPost } from '@/lib/api';
 
 export interface Lecture {
   id: string;
@@ -10,47 +11,63 @@ export interface Lecture {
   audioBlobUrl: string;
   transcript: string;
   duration: number;
+  summary?: string;
 }
-
-const STORAGE_KEY = 'uhambo_lectures';
 
 export const useLectures = () => {
   const { user } = useAuth();
   const [lectures, setLectures] = useState<Lecture[]>([]);
 
   useEffect(() => {
-    const stored = localStorage.getItem(STORAGE_KEY);
-    if (stored) {
-      const all: Lecture[] = JSON.parse(stored);
-      setLectures(all.filter(l => l.userId === user?.id));
-    }
-  }, [user?.id]);
-
-  const save = (updated: Lecture[]) => {
-    const stored = localStorage.getItem(STORAGE_KEY);
-    const all: Lecture[] = stored ? JSON.parse(stored) : [];
-    const others = all.filter(l => l.userId !== user?.id);
-    const merged = [...others, ...updated];
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(merged));
-    setLectures(updated);
-  };
-
-  const addLecture = useCallback((lecture: Omit<Lecture, 'id' | 'userId'>) => {
-    if (!user) return;
-    const newLecture: Lecture = {
-      ...lecture,
-      id: crypto.randomUUID(),
-      userId: user.id,
+    const load = async () => {
+      if (!user) {
+        setLectures([]);
+        return;
+      }
+      const res = await apiGet<Array<{ id: string; title: string; course: string; userId: string; blobUrl: string; transcript?: string; summary?: string; createdAt: string }>>('getLectures');
+      if (!res.success || !res.data) return;
+      const mapped = res.data.map(l => ({
+        id: l.id,
+        userId: l.userId,
+        title: l.title,
+        course: l.course,
+        dateRecorded: l.createdAt,
+        audioBlobUrl: l.blobUrl,
+        transcript: l.transcript || '',
+        duration: 0,
+        summary: l.summary
+      }));
+      setLectures(mapped);
     };
-    const updated = [newLecture, ...lectures];
-    save(updated);
-    return newLecture;
-  }, [user, lectures]);
+    void load();
+  }, [user]);
 
-  const deleteLecture = useCallback((id: string) => {
-    const updated = lectures.filter(l => l.id !== id);
-    save(updated);
-  }, [lectures, user]);
+  const addLecture = useCallback(async (lecture: { title: string; course: string; fileBase64: string }) => {
+    if (!user) return;
+    const res = await apiPost<{ lectureId: string; blobUrl: string }>('uploadLecture', {
+      title: lecture.title,
+      course: lecture.course,
+      file: lecture.fileBase64
+    });
+    if (!res.success || !res.data) return;
+    const created: Lecture = {
+      id: res.data.lectureId,
+      userId: user.id,
+      title: lecture.title,
+      course: lecture.course,
+      dateRecorded: new Date().toISOString(),
+      audioBlobUrl: res.data.blobUrl,
+      transcript: '',
+      duration: 0
+    };
+    setLectures(prev => [created, ...prev]);
+    return created;
+  }, [user]);
+
+  const deleteLecture = useCallback(async (id: string) => {
+    await apiDelete('deleteLecture', { lectureId: id });
+    setLectures(prev => prev.filter(l => l.id !== id));
+  }, []);
 
   return { lectures, addLecture, deleteLecture };
 };

@@ -1,11 +1,39 @@
+/* eslint-disable @typescript-eslint/no-require-imports */
 /**
  * Email service for sending verification and password reset emails
- * Uses SendGrid or similar service for production
+ * Uses SendGrid for production
  */
 
 import { Logger } from './errors';
 import { InvocationContext } from '@azure/functions';
 import { envConfig } from './env';
+
+// Minimal interface for the SendGrid mail client we use
+interface SendGridClient {
+  setApiKey(apiKey: string): void;
+  send(msg: Record<string, unknown>): Promise<unknown>;
+}
+
+// SendGrid is loaded dynamically at runtime via require().
+// We store it as SendGridClient | null and cast when loading.
+let sgMail: SendGridClient | null = null;
+
+/**
+ * Lazy-load SendGrid client only if API key is present
+ */
+function getSendGridClient(): SendGridClient | null {
+  if (sgMail) return sgMail;
+  const apiKey = process.env.SENDGRID_API_KEY;
+  if (!apiKey) return null;
+  try {
+    sgMail = require('@sendgrid/mail') as SendGridClient;
+    sgMail.setApiKey(apiKey);
+    return sgMail;
+  } catch (err) {
+    console.error('Failed to load SendGrid:', err);
+    return null;
+  }
+}
 
 export interface EmailConfig {
   fromEmail: string;
@@ -153,12 +181,15 @@ async function sendWithSendGrid(
   html: string
 ): Promise<boolean> {
   try {
-    if (!emailConfig?.sendGridKey) {
+    const client = getSendGridClient();
+    if (!client) {
+      console.warn('SendGrid not configured, skipping email send');
       return false;
     }
 
-    const sgMail = require('@sendgrid/mail');
-    sgMail.setApiKey(emailConfig.sendGridKey);
+    if (!emailConfig) {
+      return false;
+    }
 
     const msg = {
       to: toEmail,
@@ -167,10 +198,15 @@ async function sendWithSendGrid(
         name: emailConfig.fromName
       },
       subject,
-      html
+      html,
+      trackingSettings: {
+        clickTracking: { enabled: true },
+        openTracking: { enabled: true }
+      }
     };
 
-    await sgMail.send(msg);
+    await client.send(msg);
+    console.log(`✅ Email sent to ${toEmail}`);
     return true;
   } catch (error) {
     console.error('SendGrid error:', error);
@@ -179,13 +215,10 @@ async function sendWithSendGrid(
 }
 
 /**
- * Generate secure token for email verification or password reset
+ * Generate cryptographically secure token for email verification or password reset.
+ * Uses crypto.randomBytes instead of Math.random for security.
  */
 export function generateSecureToken(length: number = 32): string {
-  const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789';
-  let token = '';
-  for (let i = 0; i < length; i++) {
-    token += chars.charAt(Math.floor(Math.random() * chars.length));
-  }
-  return token;
+  const crypto = require('crypto');
+  return crypto.randomBytes(length).toString('hex').slice(0, length);
 }

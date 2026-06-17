@@ -6,7 +6,7 @@ param(
 )
 
 # Configuration
-$ResourceGroup = "uhambo-prod"
+$ResourceGroup = "uhambo-mvp-rg"
 $Location = "eastus"
 $RegistryName = "uhamboregistry"
 $SqlServer = "uhambo-db"
@@ -143,7 +143,7 @@ function Build-PushImages {
     
     # Build Frontend
     Write-Info "Building and pushing Frontend image..."
-    az acr build --registry $RegistryName --image frontend:latest --file Dockerfile.frontend ./frontend | Out-Null
+    az acr build --registry $RegistryName --image frontend:latest --file Dockerfile.frontend . | Out-Null
     Write-Success "Frontend image pushed"
 }
 

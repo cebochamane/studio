@@ -4,36 +4,39 @@ Uses Pydantic v2 with validation and environment variable management
 """
 
 from pydantic_settings import BaseSettings
-from pydantic import Field, validator
+from pydantic import Field, ConfigDict, model_validator
 from typing import Literal, List, Optional
 import os
 from app.core.security import SecretsManager
 
 
 class Settings(BaseSettings):
+    """Application settings with validation (Pydantic v2 style)
+
+    Uses `model_config` + `model_validator` to avoid deprecated v1 validators.
     """
-    Application settings with validation
-    Load from .env file or environment variables
-    """
-    
+    model_config = ConfigDict(
+        env_file=".env",
+        case_sensitive=False,
+        extra="allow",
+    )
+
     # ==================== Server Configuration ====================
     environment: Literal["development", "staging", "production"] = Field(
         default="development",
-        alias="ENV"
+        alias="ENV",
     )
     debug: bool = Field(default=False, description="Enable debug mode (development only)")
     api_version: str = "1.0.0"
     api_title: str = "Uhambo AI Engine"
     api_description: str = "Advanced AI features for Uhambo"
-    
+
     # ==================== Security ====================
-    secret_key: str = Field(
-        default="",
-        description="Secret key for JWT and encryption"
-    )
+    # Provide a secure default via factory; allow override from env
+    secret_key: str = Field(default_factory=SecretsManager.generate_secure_secret)
     allowed_origins: str = Field(
         default="http://localhost:3000,http://localhost:8080",
-        description="Comma-separated list of allowed CORS origins"
+        description="Comma-separated list of allowed CORS origins",
     )
     api_key_enabled: bool = Field(default=False, description="Enable API key authentication")
     
@@ -51,8 +54,8 @@ class Settings(BaseSettings):
     surrealdb_url: str = Field(default="ws://localhost:8000")
     surrealdb_namespace: str = Field(default="uhambo")
     surrealdb_database: str = Field(default="studio")
-    surrealdb_user: str = Field(default="root")
-    surrealdb_pass: str = Field(default="root")
+    surrealdb_user: str = Field(default="", description="SurrealDB username (REQUIRED in production)")
+    surrealdb_pass: str = Field(default="", description="SurrealDB password (REQUIRED in production)")
     
     # ==================== AI Provider Configuration ====================
     # OpenAI
@@ -106,33 +109,30 @@ class Settings(BaseSettings):
     default_timeout: int = Field(default=30, ge=10, le=300)
     upload_max_size: int = Field(default=104857600, ge=1048576)  # 100MB default
     
-    @validator("debug", pre=True)
-    def debug_only_in_dev(cls, v, values):
-        """Ensure debug mode is only enabled in development"""
-        if v and values.get("environment") == "production":
+    # ==================== Service Tokens ====================
+    ai_service_token: Optional[str] = Field(default=None, description="Shared service token for internal calls")
+    
+    @model_validator(mode="after")
+    def final_validation(self):
+        """Run cross-field validation after model creation to replace old v1 validators."""
+        if self.debug and self.environment == "production":
             raise ValueError("Debug mode cannot be enabled in production")
-        return v
-    
-    @validator("secret_key", always=True)
-    def validate_secret_key(cls, v, values):
-        """Validate secret key"""
-        if not v:
-            # Generate a secure secret key if not provided
-            return SecretsManager.generate_secure_secret()
-        
+
         # In production, ensure secret key meets minimum requirements
-        if values.get("environment") == "production":
-            if len(v) < 32:
+        if self.environment == "production":
+            if not self.secret_key or len(self.secret_key) < 32:
                 raise ValueError("Secret key must be at least 32 characters in production")
-        
-        return v
-    
-    @validator("api_key_enabled", pre=True)
-    def api_key_only_in_prod(cls, v, values):
-        """Ensure API key enforcement is production-appropriate"""
-        if not v and values.get("environment") == "production":
-            raise ValueError("API key authentication should be enabled in production")
-        return v
+
+            if not self.api_key_enabled:
+                raise ValueError("API key authentication should be enabled in production")
+
+            if not self.surrealdb_user or not self.surrealdb_pass:
+                raise ValueError("SurrealDB credentials (SURREALDB_USER, SURREALDB_PASS) are required in production")
+
+            if not self.azure_sql_connection_string:
+                raise ValueError("AZURE_SQL_CONNECTION_STRING is required in production")
+
+        return self
     
     @property
     def allowed_origins_list(self) -> List[str]:
@@ -151,10 +151,7 @@ class Settings(BaseSettings):
         """Check if running in development"""
         return self.environment == "development"
     
-    class Config:
-        env_file = ".env"
-        case_sensitive = False
-        extra = "allow"  # Allow extra fields from .env
+    # model_config replaces v1 `Config` class; do not define `Config` to avoid conflicts
 
 
 def get_settings() -> Settings:

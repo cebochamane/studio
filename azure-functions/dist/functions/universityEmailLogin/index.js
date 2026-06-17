@@ -1,0 +1,117 @@
+"use strict";
+/**
+ * University Email Login
+ * Allow students to sign in/up using their university email
+ */
+Object.defineProperty(exports, "__esModule", { value: true });
+const functions_1 = require("@azure/functions");
+const db_1 = require("@shared/db");
+const errors_1 = require("@shared/errors");
+const monitoring_1 = require("@shared/monitoring");
+const email_1 = require("@shared/email");
+const retry_1 = require("@shared/retry");
+const timeout_1 = require("@shared/timeout");
+const uuid_1 = require("uuid");
+// List of supported university domains
+const SUPPORTED_UNIVERSITIES = {
+    'student.wits.ac.za': { name: 'University of the Witwatersrand', shortName: 'Wits' },
+    'student.uct.ac.za': { name: 'University of Cape Town', shortName: 'UCT' },
+    'student.sun.ac.za': { name: 'Stellenbosch University', shortName: 'Stellenbosch' },
+    'student.up.ac.za': { name: 'University of Pretoria', shortName: 'UP' },
+    'student.ru.ac.za': { name: 'Rhodes University', shortName: 'Rhodes' },
+    'student.ukzn.ac.za': { name: 'University of KwaZulu-Natal', shortName: 'UKZN' },
+    'student.mandela.ac.za': { name: 'Nelson Mandela University', shortName: 'Mandela' },
+    'student.nmmu.ac.za': { name: 'Nelson Mandela Metropolitan University', shortName: 'NMMU' },
+    'student.uj.ac.za': { name: 'University of Johannesburg', shortName: 'UJ' },
+    'student.unizulu.ac.za': { name: 'University of Zululand', shortName: 'UniZulu' },
+    'student.univen.ac.za': { name: 'University of Venda', shortName: 'UNIVEN' },
+    'student.nwu.ac.za': { name: 'North-West University', shortName: 'NWU' }
+};
+/**
+ * POST /api/login-with-university-email
+ * Send verification code to university email
+ */
+async function universityEmailLoginHandler(request, context) {
+    errors_1.Logger.info(context, 'universityEmailLogin - Request started');
+    (0, monitoring_1.initializeSentry)();
+    try {
+        const body = (await request.json());
+        const { email, domain } = body;
+        // Validate input
+        if (!email || !domain) {
+            throw new errors_1.ValidationError('email and domain are required');
+        }
+        if (!SUPPORTED_UNIVERSITIES[domain]) {
+            throw new errors_1.ValidationError('Unsupported university domain');
+        }
+        // Verify email format matches domain
+        if (!email.endsWith(`@${domain}`)) {
+            throw new errors_1.ValidationError('Email does not match the specified domain');
+        }
+        // Check if user exists
+        const existingUser = await (0, timeout_1.withDatabaseTimeout)(async () => (0, db_1.queryOneDb)('SELECT id, firstName, lastName, emailVerified FROM Users WHERE email = @email', {
+            email
+        }), 'Check existing user');
+        let userId = existingUser?.id;
+        if (!existingUser) {
+            // Create new user (auto-extracted name from email)
+            userId = (0, uuid_1.v4)();
+            const emailPrefix = email.split('@')[0];
+            const firstName = emailPrefix.charAt(0).toUpperCase() + emailPrefix.slice(1);
+            const lastName = 'Student';
+            await (0, retry_1.withRetry)(async () => (0, db_1.executeDb)(`INSERT INTO Users (id, email, firstName, lastName, passwordHash, emailVerified, createdAt, updatedAt)
+             VALUES (@id, @email, @firstName, @lastName, @passwordHash, 0, @createdAt, @updatedAt)`, {
+                id: userId,
+                email,
+                firstName,
+                lastName,
+                passwordHash: '',
+                createdAt: new Date().toISOString(),
+                updatedAt: new Date().toISOString()
+            }), { maxAttempts: 3 });
+            errors_1.Logger.info(context, `New university email user created: ${email}`);
+            (0, monitoring_1.captureMessage)(`New university email signup: ${email} from ${domain}`, 'info');
+        }
+        else {
+            errors_1.Logger.info(context, `Existing university email user found: ${email}`);
+        }
+        if (!userId) {
+            throw new errors_1.ValidationError('Unable to resolve user for verification');
+        }
+        // Generate 6-digit verification code
+        const verificationCode = Math.floor(100000 + Math.random() * 900000).toString();
+        const codeExpiry = new Date(Date.now() + 10 * 60 * 1000).toISOString(); // 10 minutes
+        // Store verification code
+        await (0, retry_1.withRetry)(async () => (0, db_1.executeDb)(`INSERT INTO UniversityEmailVerifications (id, userId, email, code, codeExpiry, isVerified, createdAt)
+           VALUES (@id, @userId, @email, @code, @codeExpiry, 0, @createdAt)`, {
+            id: (0, uuid_1.v4)(),
+            userId,
+            email,
+            code: verificationCode,
+            codeExpiry,
+            createdAt: new Date().toISOString()
+        }), { maxAttempts: 3 });
+        // Send verification email with code
+        await (0, email_1.sendVerificationEmail)(email, userId, verificationCode, context);
+        errors_1.Logger.info(context, `University email verification sent to ${email}`);
+        (0, monitoring_1.captureMessage)(`University email verification code sent to ${email}`, 'info');
+        return {
+            status: 200,
+            jsonBody: {
+                sent: true,
+                message: 'Verification code has been sent to your university email'
+            }
+        };
+    }
+    catch (error) {
+        errors_1.Logger.error(context, 'universityEmailLogin failed', error);
+        const { statusCode, body } = (0, errors_1.handleError)(error);
+        return { status: statusCode, jsonBody: body };
+    }
+}
+functions_1.app.http('universityEmailLogin', {
+    methods: ['POST'],
+    authLevel: 'anonymous',
+    handler: universityEmailLoginHandler
+});
+//# sourceMappingURL=index.js.map

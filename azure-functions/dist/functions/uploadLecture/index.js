@@ -86,8 +86,8 @@ async function uploadLectureHandler(request, context) {
         const lectureId = (0, uuid_1.v4)();
         const now = new Date().toISOString();
         try {
-            await (0, retry_1.withRetry)(async () => (0, db_1.executeDb)(`INSERT INTO Lectures (id, title, course, userId, blobUrl, createdAt, updatedAt)
-             VALUES (@id, @title, @course, @userId, @blobUrl, @createdAt, @updatedAt)`, {
+            await (0, retry_1.withRetry)(async () => (0, db_1.executeDb)(`INSERT INTO Lectures (id, title, course, userId, blobUrl, processingStatus, createdAt, updatedAt)
+             VALUES (@id, @title, @course, @userId, @blobUrl, 'pending', @createdAt, @updatedAt)`, {
                 id: lectureId,
                 title,
                 course,
@@ -116,7 +116,7 @@ async function uploadLectureHandler(request, context) {
         // Send queue message for async processing (with retry)
         try {
             await (0, retry_1.withRetry)(async () => (0, queue_1.sendQueueMessage)({
-                lectureId: parseInt(lectureId.substring(0, 8), 16) % 2147483647,
+                lectureId,
                 blobUrl
             }), {
                 maxAttempts: 3,

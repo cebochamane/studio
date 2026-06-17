@@ -23,7 +23,7 @@ async def transform_content(request: TransformationRequest):
     - **timeline**: Create timeline of events
     """
     try:
-        result = await transform_service.transform(
+        result = await transform_service.transform_content(
             lecture_id=request.lecture_id,
             transcript=request.transcript,
             transformation_type=request.transformation_type,

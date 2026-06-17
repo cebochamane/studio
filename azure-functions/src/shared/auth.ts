@@ -77,3 +77,25 @@ export function authorizeResourceOwnership(userId: string, resourceOwnerId: stri
     throw new UnauthorizedError('Unauthorized: You do not have access to this resource');
   }
 }
+
+/**
+ * Generate a signed delegation token for forwarding user identity
+ * to the AI Engine. This replaces the insecure X-Forwarded-User pattern
+ * with a cryptographically signed short-lived JWT.
+ *
+ * The AI Engine validates this token using the same JWT_SECRET.
+ */
+export function generateDelegationToken(userId: string, email: string): string {
+  const jwtSecret = envConfig.get('jwtSecret');
+  return jwt.sign(
+    {
+      sub: userId,
+      userId,
+      email,
+      purpose: 'delegation',
+      iss: 'uhambo-backend',
+    },
+    jwtSecret,
+    { expiresIn: '5m' } // Short-lived: 5 minutes
+  );
+}

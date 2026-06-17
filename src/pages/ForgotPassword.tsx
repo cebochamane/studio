@@ -1,15 +1,31 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import uhamboLogo from '@/assets/uhambo-logo.png';
+import { Logo } from '@/components/ui/Logo';
+import { apiPost } from '@/lib/api';
 
 const ForgotPassword = () => {
   const [email, setEmail] = useState('');
   const [sent, setSent] = useState(false);
+  const [message, setMessage] = useState('');
+  const [isSubmitting, setIsSubmitting] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSent(true);
+    setMessage('');
+    setIsSubmitting(true);
+    try {
+      const res = await apiPost('forgot-password', { email });
+      if (res.success) {
+        setSent(true);
+      } else {
+        setMessage(res.error || 'Failed to send reset link');
+      }
+    } catch (err) {
+      setMessage('Something went wrong. Please try again.');
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -20,7 +36,7 @@ const ForgotPassword = () => {
         className="w-full max-w-sm"
       >
         <div className="flex justify-center mb-8">
-          <Link to="/"><img src={uhamboLogo} alt="Uhambo" className="h-8" /></Link>
+          <Link to="/"><Logo size="md" className="h-8" /></Link>
         </div>
         <h1 className="text-foreground text-center mb-2" style={{ fontFamily: "'Lora', serif", fontSize: '28px', fontWeight: 500 }}>
           Reset password

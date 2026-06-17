@@ -38,7 +38,7 @@ const TranscriptViewer = ({ lecture, open, onClose }: TranscriptViewerProps) => 
         </div>
         <ScrollArea className="flex-1 min-h-0 max-h-[40vh]">
           <div className="text-sm text-muted-foreground leading-relaxed whitespace-pre-wrap pr-4">
-            {lecture.transcript}
+            {lecture.transcript ? lecture.transcript : 'Transcript is still processing. Check back soon.'}
           </div>
         </ScrollArea>
       </DialogContent>

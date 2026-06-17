@@ -32,6 +32,7 @@ const errors_1 = require("@shared/errors");
 const env_1 = require("@shared/env");
 const monitoring_1 = require("@shared/monitoring");
 const retry_1 = require("@shared/retry");
+const rateLimiter_1 = require("@shared/rateLimiter");
 /**
  * signup - POST /api/signup
  * Create new user account with email and password
@@ -53,6 +54,15 @@ async function signupHandler(request, context) {
                     details: envCheck.missingVars
                 }
             };
+        }
+        // Apply rate limiting
+        const clientIp = request.headers.get('x-forwarded-for') || 'unknown';
+        try {
+            (0, rateLimiter_1.rateLimitMiddleware)(undefined, clientIp, '/api/signup');
+        }
+        catch (rateLimitError) {
+            const { statusCode, body } = (0, errors_1.handleError)(rateLimitError);
+            return { status: statusCode, jsonBody: body };
         }
         // Parse request body
         const body = (await request.json());
@@ -110,13 +120,16 @@ async function signupHandler(request, context) {
         const userId = (0, uuid_1.v4)();
         const now = new Date().toISOString();
         try {
-            await (0, retry_1.withRetry)(async () => (0, db_1.executeDb)(`INSERT INTO Users (id, email, passwordHash, firstName, lastName, school, gradeLevel, isActive, createdAt, updatedAt)
-             VALUES (@id, @email, @passwordHash, @firstName, @lastName, @school, @gradeLevel, 1, @createdAt, @updatedAt)`, {
+            await (0, retry_1.withRetry)(async () => (0, db_1.executeDb)(`INSERT INTO Users (id, email, passwordHash, firstName, lastName, studyField, studyYear, studyChallenge, school, gradeLevel, isActive, createdAt, updatedAt)
+             VALUES (@id, @email, @passwordHash, @firstName, @lastName, @studyField, @studyYear, @studyChallenge, @school, @gradeLevel, 1, @createdAt, @updatedAt)`, {
                 id: userId,
                 email,
                 passwordHash,
                 firstName,
                 lastName,
+                studyField: studyField || null,
+                studyYear: studyYear || null,
+                studyChallenge: null,
                 school: school || null,
                 gradeLevel: gradeLevel || null,
                 createdAt: now,

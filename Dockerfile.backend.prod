@@ -31,3 +31,8 @@ COPY --from=builder /app/dist ./dist
 ENV AzureWebJobsScriptRoot=/home/site/wwwroot
 ENV AzureFunctionsJobHost__Logging__Console__IsEnabled=true
 
+# Azure Functions runtime requires root for its host process,
+# but the Node.js worker processes run with reduced privileges.
+# The base image manages this internally - do NOT add a custom
+# non-root USER directive as it will break Azure Functions startup.
+

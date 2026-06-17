@@ -31,6 +31,7 @@ const errors_1 = require("@shared/errors");
 const env_1 = require("@shared/env");
 const monitoring_1 = require("@shared/monitoring");
 const retry_1 = require("@shared/retry");
+const rateLimiter_1 = require("@shared/rateLimiter");
 /**
  * login - POST /api/login
  * Authenticate user with email and password, return JWT token
@@ -52,6 +53,15 @@ async function loginHandler(request, context) {
                     details: envCheck.missingVars
                 }
             };
+        }
+        // Apply rate limiting
+        const clientIp = request.headers.get('x-forwarded-for') || 'unknown';
+        try {
+            (0, rateLimiter_1.rateLimitMiddleware)(undefined, clientIp, '/api/login');
+        }
+        catch (rateLimitError) {
+            const { statusCode, body } = (0, errors_1.handleError)(rateLimitError);
+            return { status: statusCode, jsonBody: body };
         }
         // Parse request body
         const body = (await request.json());
@@ -101,6 +111,35 @@ async function loginHandler(request, context) {
         errors_1.Logger.info(context, `User authenticated: ${user.id}`);
         // Set user context for monitoring
         (0, monitoring_1.setUserContext)(user.id, user.email);
+        // If 2FA is enabled, return a short-lived challenge token first.
+        let twoFA = null;
+        try {
+            twoFA = await (0, db_1.queryOneDb)('SELECT enabled FROM TwoFASettings WHERE userId = @userId', { userId: user.id });
+        }
+        catch {
+            // If migration isn't applied yet, continue with normal login.
+            twoFA = null;
+        }
+        if (twoFA?.enabled) {
+            const tempToken = jwt.sign({
+                userId: user.id,
+                email: user.email,
+                purpose: '2fa-login',
+                iat: Math.floor(Date.now() / 1000)
+            }, env_1.envConfig.get('jwtSecret'), { expiresIn: 300 });
+            const challengeResponse = {
+                success: true,
+                data: {
+                    email: user.email,
+                    requires2FA: true,
+                    tempToken
+                }
+            };
+            return {
+                status: 200,
+                jsonBody: challengeResponse
+            };
+        }
         // Generate JWT token
         const jwtSecret = env_1.envConfig.get('jwtSecret');
         const expiresIn = 86400; // 24 hours

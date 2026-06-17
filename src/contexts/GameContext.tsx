@@ -1,4 +1,6 @@
-import React, { createContext, useContext, useState, useEffect, ReactNode, useCallback } from 'react';
+import React, { createContext, useContext, useState, useEffect, ReactNode, useCallback, useRef } from 'react';
+import { useAuth } from '@/contexts/AuthContext';
+import { apiGet, apiPut } from '@/lib/api';
 
 const LEVELS = [
   { level: 1, title: 'Explorer', xpRequired: 0 },
@@ -24,7 +26,9 @@ interface DayActivity {
 interface GameState {
   xp: number;
   streak: number;
+  longestStreak: number;
   lastStudyDate: string | null;
+  lastDailyLoginDate: string | null;
   quests: Quest[];
   questsLastReset: string;
   activityLog: DayActivity[];
@@ -60,7 +64,9 @@ const generateDailyQuests = (): Quest[] => [
 const defaultState: GameState = {
   xp: 0,
   streak: 0,
+  longestStreak: 0,
   lastStudyDate: null,
+  lastDailyLoginDate: null,
   quests: generateDailyQuests(),
   questsLastReset: getToday(),
   activityLog: [],
@@ -68,30 +74,101 @@ const defaultState: GameState = {
 };
 
 export const GameProvider = ({ children }: { children: ReactNode }) => {
-  const [state, setState] = useState<GameState>(() => {
-    const stored = localStorage.getItem('uhambo_game');
-    if (stored) {
-      const parsed = JSON.parse(stored) as GameState;
-      // Reset quests if day changed
-      if (parsed.questsLastReset !== getToday()) {
-        parsed.quests = generateDailyQuests();
-        parsed.questsLastReset = getToday();
-      }
-      // Check streak
-      if (parsed.lastStudyDate) {
-        const last = new Date(parsed.lastStudyDate);
-        const now = new Date(getToday());
-        const diff = (now.getTime() - last.getTime()) / (1000 * 60 * 60 * 24);
-        if (diff > 1) parsed.streak = 0;
-      }
-      return parsed;
-    }
-    return defaultState;
-  });
+  const { user } = useAuth();
+  const [state, setState] = useState<GameState>(defaultState);
+  const hydratedRef = useRef(false);
 
   useEffect(() => {
-    localStorage.setItem('uhambo_game', JSON.stringify(state));
-  }, [state]);
+    hydratedRef.current = false;
+    if (!user) {
+      setState(defaultState);
+      hydratedRef.current = true;
+      return;
+    }
+
+    const load = async () => {
+      try {
+        const res = await apiGet<{
+          xp: number;
+          streak: number;
+          longestStreak: number;
+          lastStudyDate: string | null;
+          lastDailyLoginDate: string | null;
+          quests: Array<{ id: string; title: string; xpReward: number; completed: boolean }>;
+          questsLastReset?: string;
+          activityLog: Array<{ date: string; minutes: number; sessions: number }>;
+          totalSessions: number;
+        }>('gamification/state');
+
+        if (res.success && res.data) {
+          const loaded = res.data;
+          const today = getToday();
+          const yesterday = new Date(Date.now() - 86400000).toISOString().split('T')[0];
+          const shouldAwardDailyLogin = loaded.lastDailyLoginDate !== today;
+          const nextStreak = shouldAwardDailyLogin
+            ? (loaded.lastDailyLoginDate === yesterday ? (loaded.streak ?? 0) + 1 : 1)
+            : (loaded.streak ?? 0);
+          const nextLongestStreak = Math.max(loaded.longestStreak ?? 0, nextStreak);
+          const nextState: GameState = {
+            xp: (loaded.xp ?? 0) + (shouldAwardDailyLogin ? 20 : 0),
+            streak: nextStreak,
+            longestStreak: nextLongestStreak,
+            lastStudyDate: loaded.lastStudyDate ?? null,
+            lastDailyLoginDate: shouldAwardDailyLogin ? today : loaded.lastDailyLoginDate ?? null,
+            quests: loaded.quests?.length ? loaded.quests.map((quest, index) => ({
+              id: quest.id || `q${index + 1}`,
+              title: quest.title,
+              xpReward: quest.xpReward,
+              completed: quest.completed
+            })) : generateDailyQuests(),
+            questsLastReset: loaded.questsLastReset || today,
+            activityLog: loaded.activityLog ?? [],
+            totalSessions: loaded.totalSessions ?? 0,
+          };
+          setState(nextState);
+          hydratedRef.current = true;
+          if (shouldAwardDailyLogin) {
+            void apiPut('gamification/state', {
+              xp: nextState.xp,
+              streak: nextState.streak,
+              longestStreak: nextState.longestStreak,
+              lastStudyDate: nextState.lastStudyDate,
+              lastDailyLoginDate: nextState.lastDailyLoginDate,
+              quests: nextState.quests,
+              questsLastReset: nextState.questsLastReset,
+              activityLog: nextState.activityLog,
+              totalSessions: nextState.totalSessions,
+            });
+          }
+          return;
+        }
+      } catch {
+        // Fall back to a clean in-memory state; the UI still works offline.
+      }
+
+      setState(defaultState);
+      hydratedRef.current = true;
+    };
+
+    void load();
+  }, [user]);
+
+  useEffect(() => {
+    if (!user || !hydratedRef.current) return;
+    void apiPut('gamification/state', {
+      xp: state.xp,
+      streak: state.streak,
+      longestStreak: state.longestStreak,
+      lastStudyDate: state.lastStudyDate,
+      lastDailyLoginDate: state.lastDailyLoginDate,
+      quests: state.quests,
+      questsLastReset: state.questsLastReset,
+      activityLog: state.activityLog,
+      totalSessions: state.totalSessions,
+    }).catch(() => {
+      // Ignore transient persistence failures; the next write will retry.
+    });
+  }, [state, user]);
 
   const currentLevel = [...LEVELS].reverse().find(l => state.xp >= l.xpRequired) || LEVELS[0];
   const nextLevel = LEVELS.find(l => l.xpRequired > state.xp) || null;
@@ -146,7 +223,6 @@ export const GameProvider = ({ children }: { children: ReactNode }) => {
 
   const resetState = useCallback(() => {
     setState(defaultState);
-    localStorage.removeItem('uhambo_game');
   }, []);
 
   return (

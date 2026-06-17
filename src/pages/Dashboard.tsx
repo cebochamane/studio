@@ -1,11 +1,5 @@
 import Navbar from '@/components/Navbar';
-import FocusTimer from '@/components/FocusTimer';
-import DailyQuests from '@/components/DailyQuests';
-import XPProgress from '@/components/XPProgress';
-import StudyStreak from '@/components/StudyStreak';
-import StreakHeatmap from '@/components/StreakHeatmap';
-import LectureRecorder from '@/components/LectureRecorder';
-import LectureList from '@/components/LectureList';
+import DashboardBuilder from '@/components/DashboardBuilder';
 import { useAuth } from '@/contexts/AuthContext';
 import { motion } from 'framer-motion';
 
@@ -24,26 +18,14 @@ const Dashboard = () => {
             Welcome back{user?.name ? `, ${user.name.split(' ')[0]}` : ''}
           </h1>
           <p className="text-muted-foreground mb-8" style={{ fontSize: '16px' }}>
-            {user?.studyField ? `Studying ${user.studyField}` : 'Ready to study?'} · Let's keep the momentum going.
+            {user?.educationLevel === 'high_school'
+              ? (user.gradeLevel ? `Grade ${user.gradeLevel}${user.institutionName ? ` at ${user.institutionName}` : ''}` : 'Ready to study?')
+              : (user?.studyField ? `Studying ${user.studyField}` : 'Ready to study?')}
+            {' · '}Build the layout you want.
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-          {/* Left column */}
-          <div className="lg:col-span-2 space-y-6">
-            <XPProgress />
-            <FocusTimer />
-            <LectureRecorder />
-            <LectureList />
-            <StreakHeatmap />
-          </div>
-
-          {/* Right column */}
-          <div className="space-y-6">
-            <StudyStreak />
-            <DailyQuests />
-          </div>
-        </div>
+        <DashboardBuilder />
       </div>
     </div>
   );

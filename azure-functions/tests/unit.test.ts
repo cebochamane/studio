@@ -4,6 +4,7 @@
 
 import { expect } from 'chai';
 import * as jwt from 'jsonwebtoken';
+import { validatePassword, validateEmail } from '../src/shared/validation';
 
 describe('Auth Unit Tests', () => {
   const JWT_SECRET = process.env.JWT_SECRET || 'test-secret';
@@ -68,11 +69,6 @@ describe('Auth Unit Tests', () => {
   });
 
   describe('Password Strength Validation', () => {
-    const validatePassword = (password: string): boolean => {
-      const regex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)[a-zA-Z\d@$!%*?&]{8,}$/;
-      return regex.test(password);
-    };
-
     it('should accept strong passwords', () => {
       expect(validatePassword('StrongPass123')).to.be.true;
       expect(validatePassword('MyPassword456!')).to.be.true;
@@ -89,11 +85,6 @@ describe('Auth Unit Tests', () => {
   });
 
   describe('Email Validation', () => {
-    const validateEmail = (email: string): boolean => {
-      const regex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-      return regex.test(email);
-    };
-
     it('should accept valid emails', () => {
       expect(validateEmail('user@example.com')).to.be.true;
       expect(validateEmail('test.user+tag@sub.example.com')).to.be.true;

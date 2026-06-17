@@ -8,10 +8,13 @@ export interface Lecture {
   course: string;
   userId: string;
   blobUrl: string;
+  processingStatus?: 'pending' | 'processing' | 'completed' | 'failed';
+  processingError?: string | null;
   transcript?: string;
   summary?: string;
   keyConcepts?: string;
   flashcards?: string;
+  processedAt?: Date | null;
   createdAt: Date;
   updatedAt?: Date;
 }
@@ -25,7 +28,7 @@ export interface LectureInput {
 }
 
 export interface QueueMessage {
-  lectureId: number;
+  lectureId: string;
   blobUrl: string;
 }
 
@@ -38,11 +41,27 @@ export interface StudyMaterial {
   }>;
 }
 
+export interface ChatSource {
+  lectureId: string;
+  title: string;
+  excerpt: string;
+  score: number;
+}
+
+export interface ChatMessage {
+  id: string;
+  conversationId: string;
+  role: 'user' | 'assistant';
+  content: string;
+  sources?: ChatSource[];
+  createdAt: string;
+}
+
 export interface ApiResponse<T> {
   success: boolean;
   data?: T;
   error?: string;
-  details?: any;
+  details?: unknown;
 }
 
 export interface UserAuth {
