@@ -1,7 +1,6 @@
 import { app, InvocationContext } from '@azure/functions';
 import { executeDb, queryOneDb, queryDb } from '@shared/db';
 import { Logger } from '@shared/errors';
-import { generatePodcastScript } from '@shared/ai';
 import { factcheckPodcastScript } from '@shared/claude';
 import { synthesizeMultiHostToAudio } from '@shared/tts';
 import { uploadToContainer } from '@shared/blob';
@@ -99,7 +98,7 @@ async function markComplete(jobId: string, audioUrl: string): Promise<void> {
 
 // ── Worker ────────────────────────────────────────────────────────────────────
 
-async function processPodcastQueueHandler(
+export async function processPodcastQueueHandler(
   queueItem: unknown,
   context: InvocationContext
 ): Promise<void> {

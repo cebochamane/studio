@@ -11,34 +11,14 @@ interface SynthesisResult {
   audioFormat: string;
 }
 
-async function getSynthesisToken(): Promise<string> {
+export async function synthesizeToAudio(params: SynthesisRequest): Promise<SynthesisResult> {
   const key = envConfig.getOptional('speechKey');
   const region = envConfig.getOptional('speechRegion') || 'eastus';
 
-  if (!key) {
-    throw new Error('Speech synthesis not configured (missing speechKey)');
-  }
+  if (!key) throw new Error('Speech synthesis not configured (missing speechKey)');
 
-  const response = await fetch(`https://${region}.tts.speech.microsoft.com/cognitiveservices/v1`, {
-    method: 'POST',
-    headers: {
-      'Ocp-Apim-Subscription-Key': key
-    }
-  });
-
-  if (!response.ok) {
-    throw new Error(`Failed to get synthesis token: ${response.statusText}`);
-  }
-
-  return await response.text();
-}
-
-export async function synthesizeToAudio(params: SynthesisRequest): Promise<SynthesisResult> {
   const voiceName = params.voiceName || 'en-US-AriaNeural';
   const rate = params.rate ?? 1.0;
-  const region = envConfig.getOptional('speechRegion') || 'eastus';
-
-  const token = await getSynthesisToken();
 
   const ssml = `<speak version='1.0' xml:lang='en-US'>
     <voice name='${voiceName}'>
@@ -51,22 +31,19 @@ export async function synthesizeToAudio(params: SynthesisRequest): Promise<Synth
   const response = await fetch(`https://${region}.tts.speech.microsoft.com/cognitiveservices/v1`, {
     method: 'POST',
     headers: {
-      'Authorization': `Bearer ${token}`,
+      'Ocp-Apim-Subscription-Key': key,
       'Content-Type': 'application/ssml+xml',
-      'X-Microsoft-OutputFormat': 'audio-16khz-32kbitrate-mono-mp3'
+      'X-Microsoft-OutputFormat': 'audio-16khz-32kbitrate-mono-mp3',
     },
-    body: ssml
+    body: ssml,
   });
 
   if (!response.ok) {
-    throw new Error(`Speech synthesis failed: ${response.statusText}`);
+    throw new Error(`Speech synthesis failed: ${response.status} ${response.statusText}`);
   }
 
   const audioBuffer = Buffer.from(await response.arrayBuffer());
-  return {
-    audioBuffer,
-    audioFormat: 'audio/mpeg'
-  };
+  return { audioBuffer, audioFormat: 'audio/mpeg' };
 }
 
 function escapeXml(text: string): string {

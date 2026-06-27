@@ -4,7 +4,7 @@
   "description": "Uhambo study platform Azure Functions backend",
   "scripts": {
     "start": "func start",
-    "test": "vitest run",
+    "test": "vitest run --config vitest.config.mts",
     "build": "tsc",
     "prestart": "npm run build"
   },
