@@ -11,33 +11,29 @@ const REQUEST_TIMEOUT_MS = 30_000; // 30 seconds
 /**
  * Token storage.
  *
- * SECURITY NOTE: The current implementation uses sessionStorage instead of
- * localStorage to reduce the window of opportunity for XSS token theft.
- * sessionStorage is cleared when the browser tab is closed.
+ * Both the access token and refresh token live in sessionStorage so they are
+ * cleared automatically when the browser tab is closed. This avoids the
+ * persistence risk of localStorage while still enabling silent token refresh
+ * within a single browsing session.
  *
- * For full production security, migrate to httpOnly cookies set by the
- * backend on login. This requires adding a cookie-setting endpoint to
- * the Azure Functions backend (see TODO below).
- *
- * TODO: Backend should set httpOnly + Secure + SameSite=Strict cookies
- * on login, and the frontend should stop handling tokens entirely.
+ * TODO (future): Replace with httpOnly + Secure + SameSite=Strict cookies set
+ * by the backend on login. That removes token handling from the frontend
+ * entirely and eliminates XSS token theft as a vector.
  */
 const TOKEN_KEY = 'uhambo_token';
+const REFRESH_TOKEN_KEY = 'uhambo_refresh_token';
 
 export function getAuthToken(): string | null {
   const token = sessionStorage.getItem(TOKEN_KEY);
   if (!token) return null;
 
-  // Check if token is expired (decode JWT payload without verification)
   try {
     const payload = JSON.parse(atob(token.split('.')[1]));
     if (payload.exp && payload.exp * 1000 < Date.now()) {
-      // Token expired - clear it
       sessionStorage.removeItem(TOKEN_KEY);
       return null;
     }
   } catch {
-    // Invalid token format - clear it
     sessionStorage.removeItem(TOKEN_KEY);
     return null;
   }
@@ -53,8 +49,75 @@ export function setAuthToken(token: string | null) {
   }
 }
 
+export function getRefreshToken(): string | null {
+  return sessionStorage.getItem(REFRESH_TOKEN_KEY);
+}
+
+export function setRefreshToken(token: string | null) {
+  if (token) {
+    sessionStorage.setItem(REFRESH_TOKEN_KEY, token);
+  } else {
+    sessionStorage.removeItem(REFRESH_TOKEN_KEY);
+  }
+}
+
+// Prevent multiple simultaneous refresh calls
+let isRefreshing = false;
+let pendingRequests: Array<(token: string) => void> = [];
+
+async function refreshTokens(): Promise<string | null> {
+  const refreshToken = getRefreshToken();
+  if (!refreshToken) return null;
+
+  if (isRefreshing) {
+    return new Promise(resolve => {
+      pendingRequests.push(resolve);
+    });
+  }
+
+  isRefreshing = true;
+  try {
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
+
+    const response = await fetch(`${BASE_URL}/refresh`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ refreshToken }),
+      signal: controller.signal,
+    });
+    clearTimeout(timeoutId);
+
+    if (!response.ok) {
+      setAuthToken(null);
+      setRefreshToken(null);
+      return null;
+    }
+
+    const data = await response.json() as ApiResponse<{ token: string; refreshToken: string; expiresIn: number }>;
+    if (data.success && data.data) {
+      setAuthToken(data.data.token);
+      setRefreshToken(data.data.refreshToken);
+      pendingRequests.forEach(resolve => resolve(data.data!.token));
+      pendingRequests = [];
+      return data.data.token;
+    }
+
+    setAuthToken(null);
+    setRefreshToken(null);
+    return null;
+  } catch {
+    setAuthToken(null);
+    setRefreshToken(null);
+    return null;
+  } finally {
+    isRefreshing = false;
+  }
+}
+
 /**
- * Core API request with timeout, proper error handling, and auth.
+ * Core API request with timeout, proper error handling, auth, and automatic
+ * token refresh on 401 responses.
  */
 export async function apiRequest<T>(path: string, options: RequestInit = {}): Promise<ApiResponse<T>> {
   const token = getAuthToken();
@@ -65,7 +128,6 @@ export async function apiRequest<T>(path: string, options: RequestInit = {}): Pr
   }
   if (token) headers.set('Authorization', `Bearer ${token}`);
 
-  // Set up request timeout
   const controller = new AbortController();
   const timeoutId = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
 
@@ -79,20 +141,40 @@ export async function apiRequest<T>(path: string, options: RequestInit = {}): Pr
   } catch (error) {
     clearTimeout(timeoutId);
     if (error instanceof DOMException && error.name === 'AbortError') {
-      return {
-        success: false,
-        error: 'Request timed out. Please try again.',
-      } as ApiResponse<T>;
+      return { success: false, error: 'Request timed out. Please try again.' } as ApiResponse<T>;
     }
-    return {
-      success: false,
-      error: 'Network error. Please check your connection.',
-    } as ApiResponse<T>;
+    return { success: false, error: 'Network error. Please check your connection.' } as ApiResponse<T>;
   } finally {
     clearTimeout(timeoutId);
   }
 
-  // Handle non-JSON responses safely
+  // On 401, attempt a silent token refresh and retry the original request once
+  if (response.status === 401) {
+    const newToken = await refreshTokens();
+    if (newToken) {
+      const retryHeaders = new Headers(options.headers);
+      if (!isFormData && !retryHeaders.has('Content-Type')) {
+        retryHeaders.set('Content-Type', 'application/json');
+      }
+      retryHeaders.set('Authorization', `Bearer ${newToken}`);
+
+      const retryController = new AbortController();
+      const retryTimeout = setTimeout(() => retryController.abort(), REQUEST_TIMEOUT_MS);
+      try {
+        response = await fetch(`${BASE_URL}${path}`, {
+          ...options,
+          headers: retryHeaders,
+          signal: retryController.signal,
+        });
+      } catch {
+        clearTimeout(retryTimeout);
+        return { success: false, error: 'Request failed after token refresh.' } as ApiResponse<T>;
+      } finally {
+        clearTimeout(retryTimeout);
+      }
+    }
+  }
+
   const contentType = response.headers.get('content-type') || '';
   if (!contentType.includes('application/json')) {
     return {

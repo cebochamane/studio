@@ -1,5 +1,4 @@
 import { useMemo, useState } from 'react';
-import Navbar from '@/components/Navbar';
 import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
@@ -25,7 +24,7 @@ function buildPodcastScript(title: string, transcript: string, style: string, sp
   return [...intro, ...body, ...outro].join('\n\n');
 }
 
-const PodcastStudioPage = () => {
+const PodcastStudioPage = ({ embedded = false }: { embedded?: boolean }) => {
   const { lectures } = useLectures();
   const [lectureId, setLectureId] = useState(lectures[0]?.id ?? '');
   const [title, setTitle] = useState('');
@@ -87,18 +86,17 @@ const PodcastStudioPage = () => {
   };
 
   return (
-    <div className="min-h-screen bg-background">
-      <Navbar />
-      <div className="max-w-6xl mx-auto px-6 py-10">
-        <div className="mb-6">
+    <div className={embedded ? 'h-full flex flex-col' : 'bg-background'}>
+      <div className={embedded ? 'flex-1 min-h-0 flex flex-col overflow-hidden px-6 py-5' : 'px-4 py-5 sm:px-6 sm:py-8 max-w-6xl sm:mx-auto'}>
+        <div className="mb-4">
           <h1 className="text-foreground" style={{ fontFamily: "'Lora', serif", fontSize: '32px', fontWeight: 500 }}>Podcast Studio</h1>
           <p className="text-muted-foreground">Turn lecture transcripts into a spoken recap script and generate audio in real-time.</p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-          <Card className="p-4 lg:col-span-1">
+        <div className={embedded ? 'grid grid-cols-1 md:grid-cols-3 gap-4 flex-1 min-h-0' : 'grid grid-cols-1 md:grid-cols-3 gap-4'}>
+          <Card className={`p-4 lg:col-span-1 ${embedded ? 'flex flex-col overflow-hidden' : ''}`}>
             <p className="text-sm font-medium text-foreground mb-3">Lecture source</p>
-            <div className="space-y-2">
+            <div className={embedded ? 'flex-1 min-h-0 overflow-y-auto space-y-2' : 'space-y-2'}>
               {lectures.length === 0 ? (
                 <p className="text-sm text-muted-foreground">No lectures available yet.</p>
               ) : (

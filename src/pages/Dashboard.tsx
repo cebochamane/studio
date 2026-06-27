@@ -7,14 +7,14 @@ const Dashboard = () => {
   const { user } = useAuth();
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="h-[100dvh] flex flex-col overflow-hidden bg-background">
       <Navbar />
-      <div className="max-w-5xl mx-auto px-6 py-10">
+      <div className="flex-1 overflow-y-auto px-4 sm:px-6 md:px-10 lg:px-14 py-6 sm:py-8">
         <motion.div
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
         >
-          <h1 className="text-foreground mb-1" style={{ fontFamily: "'Lora', serif", fontSize: '32px', fontWeight: 500 }}>
+          <h1 className="text-foreground mb-1 text-2xl sm:text-3xl" style={{ fontFamily: "'Lora', serif", fontWeight: 500 }}>
             Welcome back{user?.name ? `, ${user.name.split(' ')[0]}` : ''}
           </h1>
           <p className="text-muted-foreground mb-8" style={{ fontSize: '16px' }}>

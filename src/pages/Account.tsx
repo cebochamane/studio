@@ -35,9 +35,9 @@ const Account = () => {
   if (!user) return null;
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="h-[100dvh] flex flex-col overflow-hidden bg-background">
       <Navbar />
-      <div className="max-w-4xl mx-auto px-6 py-10">
+      <div className="flex-1 overflow-y-auto px-4 sm:px-6 md:px-10 lg:px-14 py-6 sm:py-8">
         <Tabs defaultValue="profile">
           <div className="flex flex-col gap-6">
             <motion.div
@@ -48,7 +48,7 @@ const Account = () => {
               <div className="w-20 h-20 bg-secondary border border-border rounded-full flex items-center justify-center mx-auto mb-4">
                 <User className="w-10 h-10 text-muted-foreground" />
               </div>
-              <h1 className="text-foreground" style={{ fontFamily: "'Lora', serif", fontSize: '28px', fontWeight: 500 }}>
+              <h1 className="text-foreground text-2xl sm:text-3xl" style={{ fontFamily: "'Lora', serif", fontWeight: 500 }}>
                 {user.name || 'Student'}
               </h1>
               <p className="text-muted-foreground" style={{ fontSize: '14px' }}>{user.email}</p>
@@ -61,25 +61,28 @@ const Account = () => {
             </TabsList>
 
             <TabsContent value="profile">
-              <div className="space-y-8">
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div className="space-y-4">
+                <div className="grid grid-cols-3 gap-2 sm:gap-3">
                   {[
-                    { label: 'Level', value: `${level.level} — ${level.title}` },
-                    { label: 'Total XP', value: xp.toLocaleString() },
-                    { label: 'Streak', value: `${streak} day${streak !== 1 ? 's' : ''}` },
+                    { label: 'Level', value: level.level, sub: level.title },
+                    { label: 'Total XP', value: xp.toLocaleString(), sub: null },
+                    { label: 'Streak', value: streak, sub: `day${streak !== 1 ? 's' : ''}` },
                   ].map(s => (
-                    <div key={s.label} className="bg-card border border-border rounded-2xl p-5 text-center">
-                      <div className="text-foreground" style={{ fontFamily: "'Lora', serif", fontSize: '20px', fontWeight: 500 }}>{s.value}</div>
-                      <div className="text-muted-foreground mt-1" style={{ fontSize: '13px' }}>{s.label}</div>
+                    <div key={s.label} className="bg-card border border-border rounded-xl p-3 sm:p-5 text-center">
+                      <div className="text-foreground font-semibold text-lg sm:text-xl" style={{ fontFamily: "'Lora', serif" }}>{s.value}</div>
+                      {s.sub && <div className="text-muted-foreground text-xs truncate">{s.sub}</div>}
+                      <div className="text-muted-foreground text-xs mt-0.5">{s.label}</div>
                     </div>
                   ))}
                 </div>
 
-                <div className="bg-card border border-border rounded-2xl p-5 text-center">
-                  <div className="text-foreground" style={{ fontSize: '14px' }}>{totalSessions} focus sessions completed</div>
+                <div className="bg-card border border-border rounded-xl p-4 text-center">
+                  <div className="text-foreground text-sm">{totalSessions} focus sessions completed</div>
                 </div>
 
-                <StreakHeatmap />
+                <div className="overflow-x-auto -mx-4 px-4 sm:mx-0 sm:px-0">
+                  <StreakHeatmap />
+                </div>
               </div>
             </TabsContent>
 

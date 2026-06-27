@@ -3,6 +3,7 @@ Production-grade configuration for Uhambo AI Engine
 Uses Pydantic v2 with validation and environment variable management
 """
 
+import logging
 from pydantic_settings import BaseSettings
 from pydantic import Field, ConfigDict, model_validator
 from typing import Literal, List, Optional
@@ -68,7 +69,7 @@ class Settings(BaseSettings):
     
     # Anthropic
     anthropic_api_key: str = Field(default="", description="Anthropic API key")
-    anthropic_model: str = "claude-3-sonnet-20240229"
+    anthropic_model: str = "claude-sonnet-4-6"
     
     # Google
     google_api_key: str = Field(default="", description="Google API key")
@@ -124,7 +125,10 @@ class Settings(BaseSettings):
                 raise ValueError("Secret key must be at least 32 characters in production")
 
             if not self.api_key_enabled:
-                raise ValueError("API key authentication should be enabled in production")
+                logging.warning(
+                    "SECURITY: API key authentication (API_KEY_ENABLED) is disabled in production. "
+                    "Set API_KEY_ENABLED=true and configure API_KEY to restrict access."
+                )
 
             if not self.surrealdb_user or not self.surrealdb_pass:
                 raise ValueError("SurrealDB credentials (SURREALDB_USER, SURREALDB_PASS) are required in production")

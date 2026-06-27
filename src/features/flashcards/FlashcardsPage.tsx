@@ -1,5 +1,4 @@
 import { useEffect, useMemo, useState } from 'react';
-import Navbar from '@/components/Navbar';
 import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -16,7 +15,7 @@ interface GroupedCards {
   [subject: string]: Flashcard[];
 }
 
-const FlashcardsPage = () => {
+const FlashcardsPage = ({ embedded = false }: { embedded?: boolean }) => {
   const { user } = useAuth();
   const { xp, addXP } = useGame();
   const [cards, setCards] = useState<Flashcard[]>([]);
@@ -123,15 +122,14 @@ const FlashcardsPage = () => {
   };
 
   return (
-    <div className="min-h-screen bg-background">
-      <Navbar />
-      <div className="max-w-6xl mx-auto px-6 py-10">
-        <div className="mb-6">
+    <div className={embedded ? 'h-full flex flex-col' : 'bg-background'}>
+      <div className={embedded ? 'flex-1 min-h-0 flex flex-col overflow-hidden px-6 py-5' : 'px-4 py-5 sm:px-6 sm:py-8 max-w-6xl sm:mx-auto'}>
+        <div className="mb-4">
           <h1 className="text-foreground" style={{ fontFamily: "'Lora', serif", fontSize: '32px', fontWeight: 500 }}>Flashcards</h1>
           <p className="text-muted-foreground">Spaced repetition with SM-2 algorithm for long-term retention.</p>
         </div>
 
-        <div className="grid grid-cols-4 gap-4 mb-6">
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-4">
           <Card className="p-4">
             <p className="text-2xl font-bold text-foreground">{stats.total}</p>
             <p className="text-xs text-muted-foreground">Total cards</p>
@@ -150,15 +148,15 @@ const FlashcardsPage = () => {
           </Card>
         </div>
 
-        <Card className="p-5">
-          <Tabs value={tab} onValueChange={(v) => setTab(v as typeof tab)}>
+        <Card className={`p-5 ${embedded ? 'flex-1 flex flex-col min-h-0 overflow-hidden' : ''}`}>
+          <Tabs value={tab} onValueChange={(v) => setTab(v as typeof tab)} className={embedded ? 'flex-1 flex flex-col min-h-0' : ''}>
             <TabsList>
               <TabsTrigger value="browse">Browse</TabsTrigger>
               <TabsTrigger value="create">Create</TabsTrigger>
               <TabsTrigger value="review">Review</TabsTrigger>
             </TabsList>
 
-            <TabsContent value="browse">
+            <TabsContent value="browse" className={embedded ? 'flex-1 min-h-0 overflow-y-auto' : ''}>
               <div className="mt-4">
                 {loading ? (
                   <p className="text-muted-foreground">Loading flashcards…</p>
@@ -201,7 +199,7 @@ const FlashcardsPage = () => {
               </div>
             </TabsContent>
 
-            <TabsContent value="create">
+            <TabsContent value="create" className={embedded ? 'flex-1 min-h-0 overflow-y-auto' : ''}>
               <div className="mt-4 space-y-4 max-w-xl">
                 <div>
                   <label className="text-sm text-muted-foreground mb-2 block">Card Type</label>
@@ -250,7 +248,7 @@ const FlashcardsPage = () => {
               </div>
             </TabsContent>
 
-            <TabsContent value="review">
+            <TabsContent value="review" className={embedded ? 'flex-1 min-h-0 overflow-y-auto' : ''}>
               {currentCard ? (
                 <div className="mt-4 max-w-2xl mx-auto">
                   <div className="mb-4 text-sm text-muted-foreground">

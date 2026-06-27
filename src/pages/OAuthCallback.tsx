@@ -1,21 +1,27 @@
 import { useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { setAuthToken } from '@/lib/api';
+import { setAuthToken, setRefreshToken } from '@/lib/api';
 
 const OAuthCallback = () => {
   const navigate = useNavigate();
 
   useEffect(() => {
-    const params = new URLSearchParams(window.location.search);
+    // Tokens arrive in the URL hash fragment (#token=...&refreshToken=...)
+    // so they never appear in server logs or the Referer header.
+    const hash = window.location.hash.slice(1);
+    const params = new URLSearchParams(hash);
     const token = params.get('token');
+    const refreshToken = params.get('refreshToken');
+
     if (token) {
       setAuthToken(token);
-      // Remove token from URL
+      if (refreshToken) setRefreshToken(refreshToken);
+      // Clear the hash so tokens don't linger in browser history
       window.history.replaceState({}, document.title, window.location.pathname);
       navigate('/dashboard');
       return;
     }
-    // No token - show error and redirect to login
+
     navigate('/login');
   }, [navigate]);
 

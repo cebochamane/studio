@@ -8,6 +8,7 @@ import { initializeSentry, captureMessage, addBreadcrumb, setUserContext } from 
 import { withRetry } from '@shared/retry';
 import { rateLimitMiddleware } from '@shared/rateLimiter';
 import { withDatabaseTimeout } from '@shared/timeout';
+import { issueTokenPair } from '@shared/tokenManager';
 interface LoginRequest {
   email: string;
   password: string;
@@ -21,6 +22,7 @@ interface LoginResponse {
     firstName?: string;
     lastName?: string;
     token?: string;
+    refreshToken?: string;
     expiresIn?: number;
     requires2FA?: boolean;
     tempToken?: string;
@@ -178,20 +180,13 @@ async function loginHandler(
       };
     }
 
-    // Generate JWT token
-    const jwtSecret = envConfig.get('jwtSecret');
-    const expiresIn = 86400; // 24 hours
-    let token: string;
+    // Issue token pair (access + refresh) with JTI for blacklisting support
+    let accessToken: string;
+    let refreshToken: string;
+    let expiresIn: number;
     try {
-      token = jwt.sign(
-        {
-          userId: user.id,
-          email: user.email,
-          iat: Math.floor(Date.now() / 1000)
-        },
-        jwtSecret,
-        { expiresIn }
-      );
+      const deviceInfo = request.headers.get('user-agent') || undefined;
+      ({ accessToken, refreshToken, expiresIn } = await issueTokenPair(user.id, user.email, deviceInfo));
     } catch (error) {
       Logger.error(context, 'Token generation failed', error);
       throw error;
@@ -210,7 +205,8 @@ async function loginHandler(
         email: user.email,
         firstName: user.firstName,
         lastName: user.lastName,
-        token,
+        token: accessToken,
+        refreshToken,
         expiresIn
       }
     };

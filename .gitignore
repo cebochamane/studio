@@ -20,6 +20,10 @@ __pycache__/
 !.env.example
 !.env.template
 
+# Azure Functions local config (contains connection strings & JWT secret)
+local.settings.json
+local.settings.*.json
+
 # ==================== Logs ====================
 logs/
 *.log

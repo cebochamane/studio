@@ -28,30 +28,46 @@ const PROVINCES = [
 
 function LeaderboardTable({ rows }: { rows: LeagueSnapshotRow[] }) {
   return (
-    <div className="overflow-x-auto">
-      <table className="w-full text-sm">
-        <thead>
-          <tr className="text-left text-muted-foreground">
-            <th className="py-2 pr-3">Rank</th>
-            <th className="py-2 pr-3">User</th>
-            <th className="py-2 pr-3">Tier</th>
-            <th className="py-2 pr-3">XP</th>
-            <th className="py-2 pr-3">Streak</th>
-          </tr>
-        </thead>
-        <tbody>
-          {rows.map(r => (
-            <tr key={r.userId} className="border-t border-border">
-              <td className="py-2 pr-3">#{r.rank}</td>
-              <td className="py-2 pr-3 text-foreground font-medium">{r.username}</td>
-              <td className="py-2 pr-3"><Badge variant="secondary">{r.tier}</Badge></td>
-              <td className="py-2 pr-3">{r.xp}</td>
-              <td className="py-2 pr-3">{r.streak}</td>
+    <>
+      {/* Mobile card list */}
+      <div className="sm:hidden space-y-2">
+        {rows.map(r => (
+          <div key={r.userId} className="flex items-center gap-3 py-2.5 border-b border-border last:border-0">
+            <span className="text-muted-foreground text-sm w-7 shrink-0">#{r.rank}</span>
+            <div className="flex-1 min-w-0">
+              <p className="text-foreground font-medium text-sm truncate">{r.username}</p>
+              <p className="text-xs text-muted-foreground">{r.xp} XP · {r.streak} day streak</p>
+            </div>
+            <Badge variant="secondary" className="shrink-0">{r.tier}</Badge>
+          </div>
+        ))}
+      </div>
+      {/* Desktop table */}
+      <div className="hidden sm:block overflow-x-auto">
+        <table className="w-full text-sm">
+          <thead>
+            <tr className="text-left text-muted-foreground">
+              <th className="py-2 pr-3">Rank</th>
+              <th className="py-2 pr-3">User</th>
+              <th className="py-2 pr-3">Tier</th>
+              <th className="py-2 pr-3">XP</th>
+              <th className="py-2 pr-3">Streak</th>
             </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
+          </thead>
+          <tbody>
+            {rows.map(r => (
+              <tr key={r.userId} className="border-t border-border">
+                <td className="py-2 pr-3">#{r.rank}</td>
+                <td className="py-2 pr-3 text-foreground font-medium">{r.username}</td>
+                <td className="py-2 pr-3"><Badge variant="secondary">{r.tier}</Badge></td>
+                <td className="py-2 pr-3">{r.xp}</td>
+                <td className="py-2 pr-3">{r.streak}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </>
   );
 }
 
@@ -127,13 +143,13 @@ export default function LeagueDashboard({ currentUserId, currentUserName, curren
       </Card>
 
       <Card className="p-5">
-        <div className="flex items-center justify-between gap-4">
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
           <div>
             <p className="text-sm font-medium text-foreground">Province</p>
             <p className="text-sm text-muted-foreground">Choose your province to join the provincial leaderboard.</p>
           </div>
           <select
-            className="w-full max-w-xs rounded-md border border-border bg-background px-3 py-2 text-sm"
+            className="w-full sm:max-w-xs rounded-md border border-border bg-background px-3 py-2 text-sm"
             value={leagueProfile.province ?? ''}
             onChange={(e) => void setProvince(e.target.value)}
             disabled={savingProvince}

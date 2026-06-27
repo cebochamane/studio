@@ -20,12 +20,12 @@ const FocusTimer = () => {
   const strokeDashoffset = circumference - (progress / 100) * circumference;
 
   return (
-    <div className="bg-card border border-border rounded-2xl p-8 flex flex-col items-center">
-      <div className="text-muted-foreground mb-6">
+    <div className="bg-card border border-border rounded-2xl p-5 flex flex-col items-center h-full justify-center">
+      <div className="text-muted-foreground mb-4">
         {isBreak ? 'Break Time' : 'Focus Session'}
       </div>
 
-      <div className="relative w-52 h-52 mb-6">
+      <div className="relative w-full max-w-[180px] aspect-square mb-4">
         <svg className="w-full h-full -rotate-90" viewBox="0 0 200 200">
           <circle cx="100" cy="100" r="90" fill="none" stroke="hsl(var(--border))" strokeWidth="4" />
           <motion.circle

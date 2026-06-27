@@ -33,6 +33,8 @@ class PodcastResponse(BaseModel):
     script: str
     duration_minutes: float
     created_at: datetime
+    status: str = "queued"  # queued | processing | completed | failed
+    error: Optional[str] = None
 
 # ============= Search Models =============
 class SearchRequest(BaseModel):
