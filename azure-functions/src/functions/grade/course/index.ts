@@ -2,6 +2,7 @@
 // CRUD operations for course management
 
 import { AzureFunction, Context, HttpRequest } from '@azure/functions';
+import { v4 as uuidv4 } from 'uuid';
 import { getDatabase } from '../../database';
 import { GradeCalculationEngine } from '../../../services/gradeCalculationEngine';
 import { Course, CreateCourseRequest, UpdateCourseRequest } from '../../types/grade';
@@ -128,7 +129,7 @@ const courseFunction: AzureFunction = async (context: Context, req: HttpRequest)
         return;
       }
 
-      const courseId = require('uuid').v4();
+      const courseId = uuidv4();
       const now = new Date();
       const semesterValue = body.semester || (isHighSchool ? (body.term || 'Annual') : null);
 

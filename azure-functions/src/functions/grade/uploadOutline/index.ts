@@ -96,8 +96,8 @@ const uploadOutlineFunction = async (context: any, req: any): Promise<void> => {
 
     // Create the course
     const db = await getDatabase();
-    const courseId = require('uuid').v4();
-    const outlineId = require('uuid').v4();
+    const courseId = uuidv4();
+    const outlineId = uuidv4();
     const now = new Date();
 
     // Insert course
@@ -139,7 +139,7 @@ const uploadOutlineFunction = async (context: any, req: any): Promise<void> => {
 
     // Insert assessments
     for (const assessment of parsed.assessments) {
-      const assessmentId = require('uuid').v4();
+      const assessmentId = uuidv4();
       
       await db.request()
         .input('id', assessmentId)

@@ -2,6 +2,7 @@
 // Record and retrieve student marks for assessments
 
 import { AzureFunction, Context, HttpRequest } from '@azure/functions';
+import { v4 as uuidv4 } from 'uuid';
 import { getDatabase } from '../../database';
 import { RecordMarkRequest } from '../../types/grade';
 import { authenticateRequest } from '../../../shared/auth';
@@ -89,7 +90,7 @@ const markFunction: AzureFunction = async (context: Context, req: HttpRequest): 
         .query('SELECT id FROM AssessmentMarks WHERE assessmentId = @assessmentId AND userId = @userId') as any;
 
       const now = new Date();
-      const markId = require('uuid').v4();
+      const markId = uuidv4();
 
       if (existingMark.recordset.length) {
         // Update existing mark
@@ -168,7 +169,7 @@ const markFunction: AzureFunction = async (context: Context, req: HttpRequest): 
         .query('UPDATE Courses SET currentAverage = @avgMarks WHERE id = @courseId');
 
       // Save GradeSnapshot for trajectory tracking (used by Perception Engine)
-      const snapshotId = require('uuid').v4();
+      const snapshotId = uuidv4();
       const snapshotNow = new Date().toISOString();
       await (db.request() as any)
         .input('id', snapshotId)
