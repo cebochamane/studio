@@ -45,6 +45,8 @@ import './functions/flashcards/analytics';
 import './functions/podcastsList';
 import './functions/managePodcasts';
 import './functions/podcastGenerate';
+import './functions/podcastFromDocs';
+import './functions/processPodcastQueue';
 
 // Import chat functions
 import './functions/chatConversations';

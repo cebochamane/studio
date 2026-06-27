@@ -20,6 +20,8 @@ interface EnvConfig {
   nodeEnv: string;
   aiEngineBaseUrl?: string;
   aiEngineServiceToken?: string;
+  anthropicKey?: string;
+  podcastQueueName?: string;
 }
 
 const REQUIRED_VARS: (keyof EnvConfig)[] = [
@@ -66,7 +68,9 @@ export class EnvironmentConfig {
       jwtSecret: process.env.JWT_SECRET,
       nodeEnv: process.env.NODE_ENV || 'development',
       aiEngineBaseUrl: process.env.AI_ENGINE_BASE_URL,
-      aiEngineServiceToken: process.env.AI_ENGINE_SERVICE_TOKEN
+      aiEngineServiceToken: process.env.AI_ENGINE_SERVICE_TOKEN,
+      anthropicKey: process.env.ANTHROPIC_API_KEY,
+      podcastQueueName: process.env.PODCAST_QUEUE_NAME
     };
   }
 

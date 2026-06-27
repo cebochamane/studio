@@ -55,6 +55,38 @@ export async function deleteFile(blobUrl: string): Promise<void> {
   await blockBlobClient.delete();
 }
 
+/**
+ * Upload a buffer to an arbitrary container (not the default 'lectures' one).
+ * The container is created with private access if it doesn't exist.
+ */
+export async function uploadToContainer(
+  containerName: string,
+  blobName: string,
+  data: Buffer,
+  contentType?: string
+): Promise<string> {
+  const connStr = envConfig.get('storageConnectionString');
+  if (!connStr) {
+    throw new Error('AZURE_STORAGE_CONNECTION_STRING not configured');
+  }
+
+  const blobServiceClient = BlobServiceClient.fromConnectionString(connStr);
+  const container = blobServiceClient.getContainerClient(containerName);
+
+  try {
+    await container.create();
+  } catch (error: any) {
+    if (error.code !== 'ContainerAlreadyExists') throw error;
+  }
+
+  const blockBlobClient = container.getBlockBlobClient(blobName);
+  await blockBlobClient.upload(data, data.length, {
+    blobHTTPHeaders: contentType ? { blobContentType: contentType } : undefined,
+  });
+
+  return blockBlobClient.url;
+}
+
 export async function downloadFile(blobUrl: string): Promise<Buffer> {
   const container = await getContainerClient();
   
