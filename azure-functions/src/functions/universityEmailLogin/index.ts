@@ -137,7 +137,7 @@ async function universityEmailLoginHandler(
     );
 
     // Send verification email with code
-    await sendVerificationEmail(email, userId, verificationCode, context);
+    await sendVerificationEmail(email, userId, verificationCode);
 
     Logger.info(context, `University email verification sent to ${email}`);
     captureMessage(`University email verification code sent to ${email}`, 'info');
