@@ -261,7 +261,7 @@ Include an introduction, deep coverage of the main topics, and a closing summary
         },
         {
           role: 'user',
-          content: `Write a two-host educational podcast based on this material:\n\n${checkpoint.ingest!.slice(0, 6000)}`,
+          content: `Write a two-host educational podcast based on this material:\n\n${checkpoint.ingest!.slice(0, 80000)}`,
         },
       ]);
 
@@ -290,13 +290,18 @@ Include an introduction, deep coverage of the main topics, and a closing summary
     Logger.info(context, `[${jobId}] Stage: factcheck`);
 
     let factchecked: string;
-    try {
-      factchecked = await factcheckPodcastScript(checkpoint.draft!, checkpoint.ingest!);
-      if (!factchecked) throw new Error('Claude returned empty response');
-    } catch (error) {
-      Logger.error(context, `[${jobId}] factcheck failed`, error);
-      await markFailed(jobId, 'factcheck', error);
-      throw error;
+    if (!envConfig.getOptional('anthropicKey')) {
+      Logger.info(context, `[${jobId}] factcheck: ANTHROPIC_API_KEY not configured — skipping, copying draft unchanged`);
+      factchecked = checkpoint.draft!;
+    } else {
+      try {
+        factchecked = await factcheckPodcastScript(checkpoint.draft!, checkpoint.ingest!);
+        if (!factchecked) throw new Error('Claude returned empty response');
+      } catch (error) {
+        Logger.error(context, `[${jobId}] factcheck failed`, error);
+        await markFailed(jobId, 'factcheck', error);
+        throw error;
+      }
     }
 
     checkpoint.factcheck = factchecked;
