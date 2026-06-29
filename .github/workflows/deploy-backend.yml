@@ -10,7 +10,7 @@ on:
 
 env:
   NODE_VERSION: '20.x'
-  AZURE_FUNCTIONAPP_NAME: uhambo-study-app-2026
+  AZURE_FUNCTIONAPP_NAME: uhambo-api
 
 jobs:
   build-and-deploy:
