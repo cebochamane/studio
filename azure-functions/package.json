@@ -2,6 +2,7 @@
   "name": "uhambo-azure-functions",
   "version": "1.0.0",
   "description": "Uhambo study platform Azure Functions backend",
+  "main": "dist/index.js",
   "scripts": {
     "start": "func start",
     "test": "vitest run --config vitest.config.mts",
