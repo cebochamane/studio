@@ -26,6 +26,7 @@
   "exclude": [
     "node_modules",
     "dist",
+    "startup.js",
     "vitest.config.ts",
     "vitest.config.mts",
     "vitest.config.js",
