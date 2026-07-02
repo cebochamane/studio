@@ -54,7 +54,7 @@ async function saveCheckpoint(
 ): Promise<void> {
   await executeDb(
     `UPDATE Podcasts
-     SET stage = @stage, checkpoint = @checkpoint, updatedAt = @updatedAt
+     SET stage = @stage, [checkpoint] = @checkpoint, updatedAt = @updatedAt
      WHERE id = @jobId`,
     {
       jobId,
@@ -86,7 +86,7 @@ async function markComplete(jobId: string, audioUrl: string): Promise<void> {
   await executeDb(
     `UPDATE Podcasts
      SET status = 'complete', stage = NULL, audioUrl = @audioUrl,
-         checkpoint = NULL, processingError = NULL, updatedAt = @updatedAt
+         [checkpoint] = NULL, processingError = NULL, updatedAt = @updatedAt
      WHERE id = @jobId`,
     {
       jobId,
@@ -127,7 +127,7 @@ export async function processPodcastQueueHandler(
 
   // ── Load job record ────────────────────────────────────────────────────────
   const job = await queryOneDb<PodcastJobRow>(
-    `SELECT id, userId, title, status, stage, checkpoint, sourceIds, voiceName
+    `SELECT id, userId, title, status, stage, [checkpoint], sourceIds, voiceName
      FROM Podcasts
      WHERE id = @jobId AND userId = @userId`,
     { jobId, userId }

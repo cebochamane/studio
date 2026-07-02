@@ -29,6 +29,7 @@ const db_1 = require("@shared/db");
 const errors_1 = require("@shared/errors");
 const env_1 = require("@shared/env");
 const twofa_1 = require("@shared/twofa");
+const tokenManager_1 = require("@shared/tokenManager");
 async function twoFALoginVerifyHandler(request, context) {
     errors_1.Logger.info(context, '2fa/login/verify - Request started');
     try {
@@ -85,12 +86,8 @@ async function twoFALoginVerifyHandler(request, context) {
         if (!user) {
             throw new errors_1.UnauthorizedError('User not found');
         }
-        const expiresIn = 86400;
-        const token = jwt.sign({
-            userId: user.id,
-            email: user.email,
-            iat: Math.floor(Date.now() / 1000)
-        }, env_1.envConfig.get('jwtSecret'), { expiresIn });
+        const deviceInfo = request.headers.get('user-agent') || undefined;
+        const { accessToken, refreshToken, expiresIn } = await (0, tokenManager_1.issueTokenPair)(user.id, user.email, deviceInfo);
         return {
             status: 200,
             jsonBody: {
@@ -100,7 +97,8 @@ async function twoFALoginVerifyHandler(request, context) {
                     email: user.email,
                     firstName: user.firstName,
                     lastName: user.lastName,
-                    token,
+                    token: accessToken,
+                    refreshToken,
                     expiresIn
                 }
             }

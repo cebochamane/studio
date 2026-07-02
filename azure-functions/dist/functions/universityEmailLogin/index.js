@@ -92,7 +92,7 @@ async function universityEmailLoginHandler(request, context) {
             createdAt: new Date().toISOString()
         }), { maxAttempts: 3 });
         // Send verification email with code
-        await (0, email_1.sendVerificationEmail)(email, userId, verificationCode, context);
+        await (0, email_1.sendVerificationEmail)(email, userId, verificationCode);
         errors_1.Logger.info(context, `University email verification sent to ${email}`);
         (0, monitoring_1.captureMessage)(`University email verification code sent to ${email}`, 'info');
         return {

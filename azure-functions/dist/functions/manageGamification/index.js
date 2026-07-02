@@ -60,18 +60,40 @@ async function awardXPHandler(request, context) {
         const auth = (0, auth_1.authenticateRequest)(request);
         const userId = auth.userId;
         const body = (await request.json());
-        const { activity, amount, lectureId } = body;
+        const { activity, amount, lectureId, meta } = body;
         if (!activity || !amount || amount <= 0) {
             throw new errors_1.ValidationError('Invalid request: activity and amount required');
         }
-        // Define XP amounts by activity (can be overridden)
+        // Define XP amounts by activity (can be overridden by `amount` in request).
+        // Academic events scale with performance where applicable.
+        // AI content completion scales with difficulty multiplier.
         const defaultXP = {
             lecture_upload: 100,
             lesson_complete: 150,
             study_session: 50,
-            quiz_complete: 75
+            quiz_complete: 25,
+            // Academic performance events — reinforce real grade signals
+            assessment_graded: 50,
+            grade_improved: 30,
+            target_achieved: 200,
+            // AI content completion events — scaled by difficulty multiplier
+            flashcard_complete: 10,
+            mock_exam_complete: 75,
+            podcast_complete: 15,
         };
-        const xpAmount = amount || defaultXP[activity] || 50;
+        // Apply difficulty multiplier for AI content activities
+        const difficultyMultipliers = {
+            easy: 1.0,
+            medium: 1.2,
+            hard: 1.5,
+            exam: 2.0,
+        };
+        let xpAmount = amount || defaultXP[activity] || 50;
+        // Apply difficulty multiplier if meta.difficulty is provided
+        if (meta?.difficulty && typeof meta.difficulty === 'string') {
+            const multiplier = difficultyMultipliers[meta.difficulty] || 1.0;
+            xpAmount = Math.round(xpAmount * multiplier);
+        }
         (0, monitoring_1.addBreadcrumb)(`Award ${xpAmount} XP for ${activity}`, { userId }, 'gamification');
         // Insert XP record
         const pointId = (0, uuid_1.v4)();

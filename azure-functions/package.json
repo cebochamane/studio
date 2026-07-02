@@ -2,7 +2,7 @@
   "name": "uhambo-azure-functions",
   "version": "1.0.0",
   "description": "Uhambo study platform Azure Functions backend",
-  "main": "dist/index.js",
+  "main": "startup.js",
   "scripts": {
     "start": "func start",
     "test": "vitest run --config vitest.config.mts",
@@ -29,7 +29,7 @@
     "mssql": "^7.2.0",
     "qrcode": "^1.5.4",
     "speakeasy": "^2.0.0",
-    "uuid": "^14.0.0"
+    "uuid": "^9.0.1"
   },
   "devDependencies": {
     "@types/bcryptjs": "^2.4.6",

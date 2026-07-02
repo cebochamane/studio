@@ -59,7 +59,7 @@ export class EnvironmentConfig {
       storageQueueName: process.env.AZURE_STORAGE_QUEUE_NAME || 'process-lectures',
       speechKey: process.env.AZURE_SPEECH_KEY,
       speechRegion: process.env.AZURE_SPEECH_REGION || 'eastus',
-      openaiKey: process.env.AZURE_OPENAI_API_KEY,
+      openaiKey: process.env.AZURE_OPENAI_KEY,
       openaiEndpoint: process.env.AZURE_OPENAI_ENDPOINT,
       openaiDeployment: process.env.AZURE_OPENAI_DEPLOYMENT_NAME || 'gpt-4',
       searchEndpoint: process.env.AZURE_SEARCH_ENDPOINT,
@@ -87,7 +87,7 @@ export class EnvironmentConfig {
       storageConnectionString: 'AZURE_STORAGE_CONNECTION_STRING',
       speechKey: 'AZURE_SPEECH_KEY',
       speechRegion: 'AZURE_SPEECH_REGION',
-      openaiKey: 'AZURE_OPENAI_API_KEY',
+      openaiKey: 'AZURE_OPENAI_KEY',
       openaiEndpoint: 'AZURE_OPENAI_ENDPOINT',
       jwtSecret: 'JWT_SECRET'
     };

@@ -23,7 +23,6 @@ import './functions/twofa/verify';
 import './functions/twofa/loginVerify';
 
 // Import content management functions
-import './functions/lectures';
 import './functions/uploadLecture';
 import './functions/deleteLecture';
 import './functions/getLectures';

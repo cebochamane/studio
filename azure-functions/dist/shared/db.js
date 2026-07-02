@@ -26,7 +26,7 @@ async function getPool() {
         },
         options: {
             encrypt: true,
-            trustServerCertificate: true,
+            trustServerCertificate: process.env.NODE_ENV !== 'production',
             connectTimeout: 30000,
             requestTimeout: 30000
         }
@@ -49,7 +49,14 @@ async function getPool() {
         config.authentication.options.userName = userMatch[1];
     if (passwordMatch)
         config.authentication.options.password = passwordMatch[1];
+    // Cap connections per function instance so scale-out doesn't exhaust the
+    // Azure SQL connection limit. Adjust max based on your SQL tier.
+    config.pool = { max: 10, min: 2, idleTimeoutMillis: 30000 };
     pool = new mssql_1.default.ConnectionPool(config);
+    pool.on('error', (err) => {
+        console.error('[DB] Pool error:', err?.message ?? err);
+        pool = null; // force reconnect on next request
+    });
     await pool.connect();
     return pool;
 }
