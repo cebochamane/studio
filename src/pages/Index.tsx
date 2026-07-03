@@ -1,199 +1,329 @@
 import { Link } from 'react-router-dom';
 import Navbar from '@/components/Navbar';
 import { motion } from 'framer-motion';
-import { ArrowRight, Timer, Target, TrendingUp, Flame } from 'lucide-react';
+import {
+  ArrowRight, Timer, Target, TrendingUp, Flame,
+  Brain, BookOpen, Mic, Zap,
+} from 'lucide-react';
 import { useEffect, useRef, useCallback } from 'react';
-import gsap from 'gsap';
 
-const phrases = ['your journey', 'your future', 'the next chapter', 'great things', 'you'];
+// ─── Typewriter ────────────────────────────────────────────────────────────────
 
-const useTypewriter = (ref: React.RefObject<HTMLSpanElement | null>) => {
-  const cursorRef = useRef<HTMLSpanElement | null>(null);
+const phrases = ['your journey', 'your future', 'great things', 'you'];
 
-  const animate = useCallback(async () => {
+const sleep = (ms: number) => new Promise<void>(r => setTimeout(r, ms));
+
+function useTypewriter(ref: React.RefObject<HTMLSpanElement | null>) {
+  return useCallback(async () => {
     const el = ref.current;
     if (!el) return;
-
-    let phraseIndex = 0;
-    const typePhrase = async () => {
-      const phrase = phrases[phraseIndex];
-      // Type in
+    let idx = 0;
+    const loop = async () => {
+      const phrase = phrases[idx];
       for (let i = 0; i <= phrase.length; i++) {
-        if (!el) return;
-        el.textContent = phrase.slice(0, i);
-        await new Promise(r => setTimeout(r, 60));
+        if (!ref.current) return;
+        ref.current.textContent = phrase.slice(0, i);
+        await sleep(110);
       }
-      // Hold
-      await new Promise(r => setTimeout(r, 1500));
-      // Delete
+      await sleep(2800);
       for (let i = phrase.length; i >= 0; i--) {
-        if (!el) return;
-        el.textContent = phrase.slice(0, i);
-        await new Promise(r => setTimeout(r, 35));
+        if (!ref.current) return;
+        ref.current.textContent = phrase.slice(0, i);
+        await sleep(65);
       }
-      await new Promise(r => setTimeout(r, 300));
-      phraseIndex = (phraseIndex + 1) % phrases.length;
-      typePhrase();
+      await sleep(500);
+      idx = (idx + 1) % phrases.length;
+      loop();
     };
-    typePhrase();
+    loop();
   }, [ref]);
+}
 
-  return { animate, cursorRef };
+// ─── Data ──────────────────────────────────────────────────────────────────────
+
+const stats = [
+  { num: '3×',   label: 'better retention vs passive reading' },
+  { num: 'Beta', label: 'early access — join now'            },
+  { num: '50+',  label: 'subjects supported'                 },
+  { num: 'Free', label: 'to get started, always'             },
+];
+
+const features = [
+  { num: '01', Icon: Timer,    title: 'Focus Timer',      desc: 'Pomodoro sessions to keep you in flow. Earn XP for every completed block and build an unbreakable study habit.' },
+  { num: '02', Icon: Target,   title: 'Daily Quests',     desc: 'Small daily goals that compound into big results. Complete them for bonus XP and streak protection.' },
+  { num: '03', Icon: Brain,    title: 'AI Study Chat',    desc: 'Ask questions grounded in your own uploaded notes and sources. Your tutor that knows your exact material.' },
+  { num: '04', Icon: BookOpen, title: 'Mock Tests',       desc: 'AI generates MCQ, short answer, and essay questions from your notes. Practice under exam conditions until you\'re confident.' },
+  { num: '05', Icon: TrendingUp, title: 'XP & Leveling', desc: 'Earn experience points, level up, and unlock titles. Your progress is visible, measurable, and rewarding.' },
+  { num: '06', Icon: Mic,      title: 'Podcast Studio',   desc: 'Turn your lecture notes into spoken recaps. Listen while commuting — revision happens everywhere.' },
+];
+
+const tickerItems = [
+  'Focus Timer', 'AI Study Chat', 'Mock Tests', 'Podcast Studio',
+  'Flashcards', 'Study Streaks', 'Leagues', 'APS Tracker', 'Grade Intelligence', 'Daily Quests',
+];
+
+const steps = [
+  { step: '01', title: 'Create your account',  desc: 'Sign up in seconds. Tell us your level, subject, and biggest study challenge.' },
+  { step: '02', title: 'Start a focus session', desc: 'Open the Pomodoro timer and lock in. 25 minutes earns you XP and progresses your streak.' },
+  { step: '03', title: 'Build your streak',     desc: 'Come back every day. Complete quests, level up, and watch your academic confidence grow.' },
+];
+
+// ─── Animation helpers ─────────────────────────────────────────────────────────
+
+const fadeUp = {
+  hidden:  { opacity: 0, y: 28 },
+  visible: (i: number = 0) => ({
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.65, delay: i * 0.08, ease: [0.22, 1, 0.36, 1] },
+  }),
 };
 
+// ─── Component ────────────────────────────────────────────────────────────────
+
 const Index = () => {
-  const heroRef = useRef<HTMLDivElement>(null);
   const typedRef = useRef<HTMLSpanElement>(null);
-  const { animate } = useTypewriter(typedRef);
+  const startTypewriter = useTypewriter(typedRef);
 
   useEffect(() => {
-    // GSAP entrance
-    const ctx = gsap.context(() => {
-      const tl = gsap.timeline({ defaults: { ease: 'power3.out', duration: 0.8 } });
-      tl.from('.hero-static', { opacity: 0, y: 20 })
-        .from('.hero-typed-line', { opacity: 0, y: 20 }, '-=0.5')
-        .from('.hero-desc', { opacity: 0, y: 15 }, '-=0.4')
-        .from('.hero-cta', { opacity: 0, y: 15 }, '-=0.3');
-    }, heroRef);
-
-    animate();
-
-    return () => ctx.revert();
-  }, [animate]);
+    startTypewriter();
+  }, [startTypewriter]);
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-background grain">
       <Navbar />
 
-      {/* Hero */}
-      <section ref={heroRef} className="max-w-3xl mx-auto px-6 pt-24 pb-20 text-center">
-        <div className="inline-flex items-center gap-2 border border-border rounded-full px-4 py-1.5 mb-8 bg-secondary">
-          <span className="w-1.5 h-1.5 rounded-full bg-foreground" />
-          <span className="text-muted-foreground" style={{ fontSize: '13px' }}>Now in early access · Built for students</span>
-        </div>
-
-        <h1 style={{ fontFamily: "'Lora', serif", fontSize: 'clamp(40px, 6vw, 68px)', fontWeight: 500, lineHeight: 1.1, letterSpacing: '-0.03em' }} className="mb-6">
-          <span className="hero-static text-foreground block">Built for</span>
-          <span className="hero-typed-line block text-muted-foreground" style={{ minHeight: '1.1em' }}>
-            <span ref={typedRef}></span>
-            <span className="inline-block w-[3px] ml-1 bg-muted-foreground animate-pulse" style={{ height: '0.85em', verticalAlign: 'text-bottom' }} />
+      {/* ── HERO ──────────────────────────────────────────────────── */}
+      <section className="relative flex flex-col justify-center py-12 sm:py-0 sm:min-h-[calc(100svh-58px)] px-4 sm:px-6 md:px-10 lg:px-14 border-b border-border overflow-hidden">
+        {/* Top meta row */}
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 0.5, delay: 0.1 }}
+          className="flex items-center justify-between mb-5 sm:mb-10 md:mb-14"
+        >
+          <span className="text-micro uppercase tracking-[0.14em] text-muted-foreground font-sans">
+            Academic companion · For South African students
           </span>
-        </h1>
+          <span className="hidden sm:flex items-center gap-1.5 border border-border rounded-full px-3 py-1 bg-secondary">
+            <span className="w-1.5 h-1.5 rounded-full bg-foreground/50 animate-pulse" />
+            <span className="text-micro text-muted-foreground">Early access</span>
+          </span>
+        </motion.div>
 
-        <p className="hero-desc text-muted-foreground max-w-lg mx-auto mb-10" style={{ fontSize: '18px', fontWeight: 300, lineHeight: 1.65 }}>
-          Uhambo is the academic companion that guides you from high school to university — with smart study tools, progress tracking, and an AI tutor that never sleeps.
-        </p>
-
-        <div className="hero-cta flex items-center justify-center gap-3 flex-wrap">
-          <Link
-            to="/signup"
-            className="bg-primary text-primary-foreground px-7 py-3.5 rounded-full inline-flex items-center gap-2 hover:opacity-80 transition-opacity"
-            style={{ fontSize: '15px', fontWeight: 500 }}
+        {/* Main headline */}
+        <div className="mb-6 sm:mb-10 md:mb-14">
+          <motion.p
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.55, delay: 0.18, ease: [0.22, 1, 0.36, 1] }}
+            className="font-sans font-light text-muted-foreground text-body sm:text-body-lg mb-1"
           >
-            Begin your journey
-            <ArrowRight className="w-4 h-4" />
-          </Link>
-          <a
-            href="#how"
-            className="border border-border text-muted-foreground px-7 py-3.5 rounded-full hover:bg-secondary hover:text-foreground transition-colors"
-            style={{ fontSize: '15px' }}
+            Built for
+          </motion.p>
+          <motion.h1
+            initial={{ opacity: 0, y: 24 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, delay: 0.24, ease: [0.22, 1, 0.36, 1] }}
+            className="font-serif text-hero text-foreground leading-none"
           >
-            See how it works
-          </a>
+            <span ref={typedRef} />
+            <span
+              className="inline-block bg-foreground animate-pulse ml-1"
+              style={{ width: '0.06em', height: '0.82em', verticalAlign: 'text-bottom' }}
+            />
+          </motion.h1>
         </div>
+
+        {/* Bottom row — description + CTAs */}
+        <motion.div
+          initial={{ opacity: 0, y: 18 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.42, ease: [0.22, 1, 0.36, 1] }}
+          className="flex flex-col sm:flex-row sm:items-end justify-between gap-5 sm:gap-8"
+        >
+          <p className="font-sans font-light text-muted-foreground text-body sm:text-body-lg leading-relaxed max-w-md text-balance">
+            The academic companion that guides you from high school to university — with smart study tools, progress tracking, and an AI tutor that never sleeps.
+          </p>
+          <div className="flex items-center gap-2 sm:gap-3 shrink-0 flex-wrap">
+            <Link
+              to="/signup"
+              className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-5 py-2.5 sm:px-6 sm:py-3 rounded-full text-body-sm sm:text-body font-medium hover:opacity-80 transition-opacity"
+            >
+              Begin your journey
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+            <a
+              href="#features"
+              className="inline-flex items-center gap-2 border border-border text-muted-foreground px-5 py-2.5 sm:px-6 sm:py-3 rounded-full text-body-sm sm:text-body hover:bg-secondary hover:text-foreground transition-colors"
+            >
+              Explore
+            </a>
+          </div>
+        </motion.div>
+
+        {/* Scroll nudge — desktop only */}
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 1.4, duration: 0.5 }}
+          className="hidden sm:flex absolute bottom-8 left-1/2 -translate-x-1/2 flex-col items-center gap-2 pointer-events-none"
+        >
+          <span className="text-micro text-muted-foreground/40 uppercase tracking-widest">scroll</span>
+          <div className="w-px h-10 bg-gradient-to-b from-border to-transparent" />
+        </motion.div>
       </section>
 
-      {/* Stats */}
-      <div className="flex justify-center gap-12 py-16 border-y border-border mx-6 flex-wrap">
-        {[
-          { num: '3×', label: 'better retention vs passive reading' },
-          { num: '12k+', label: 'students on the waitlist' },
-          { num: '50+', label: 'subjects supported' },
-          { num: 'Free', label: 'to get started, always' },
-        ].map(s => (
-          <div key={s.num} className="text-center">
-            <div className="text-foreground" style={{ fontFamily: "'Lora', serif", fontSize: '36px', fontWeight: 500, lineHeight: 1 }}>{s.num}</div>
-            <div className="text-muted-foreground mt-1" style={{ fontSize: '13px' }}>{s.label}</div>
-          </div>
-        ))}
+      {/* ── TICKER ────────────────────────────────────────────────── */}
+      <div className="border-b border-border py-3.5 overflow-hidden select-none fade-edges">
+        <div className="marquee-track">
+          {[...tickerItems, ...tickerItems, ...tickerItems].map((item, i) => (
+            <span key={i} className="inline-flex items-center gap-5 px-5">
+              <span className="text-body-sm font-sans font-light text-muted-foreground whitespace-nowrap">{item}</span>
+              <Zap className="w-3 h-3 text-border shrink-0" />
+            </span>
+          ))}
+        </div>
       </div>
 
-      {/* Features */}
-      <section className="max-w-4xl mx-auto px-6 py-24" id="features">
-        <div className="text-muted-foreground mb-4" style={{ fontSize: '12px', textTransform: 'uppercase', letterSpacing: '0.1em' }}>Core features</div>
-        <h2 className="text-foreground mb-12" style={{ fontFamily: "'Lora', serif", fontSize: 'clamp(28px, 4vw, 40px)', fontWeight: 500, lineHeight: 1.2, letterSpacing: '-0.02em' }}>
-          Everything your study session needs
-        </h2>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-          {[
-            { icon: Timer, title: 'Focus timer', desc: 'Pomodoro sessions to keep you in flow. Earn XP for every completed session.' },
-            { icon: Target, title: 'Daily quests', desc: 'Small daily goals that build consistency. Complete them all for bonus XP.' },
-            { icon: TrendingUp, title: 'XP & leveling', desc: 'Earn experience points, level up, and unlock new titles as you progress.' },
-            { icon: Flame, title: 'Study streaks', desc: 'Track consecutive study days. The longer your streak, the stronger your habit.' },
-          ].map(f => (
+      {/* ── STATS ─────────────────────────────────────────────────── */}
+      <section className="border-b border-border">
+        <div className="grid grid-cols-2 md:grid-cols-4 divide-x divide-y md:divide-y-0 divide-border">
+          {stats.map((s, i) => (
             <motion.div
-              key={f.title}
-              whileHover={{ y: -2 }}
-              className="bg-secondary/50 border border-border rounded-2xl p-7 transition-colors hover:bg-secondary"
+              key={s.num}
+              variants={fadeUp}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true }}
+              custom={i}
+              className="px-4 py-6 sm:px-8 sm:py-10 md:px-10 md:py-12"
             >
-              <div className="w-10 h-10 bg-secondary border border-border rounded-xl flex items-center justify-center mb-4">
-                <f.icon className="w-5 h-5 text-foreground" />
-              </div>
-              <div className="text-foreground mb-2" style={{ fontSize: '16px', fontWeight: 500 }}>{f.title}</div>
-              <div className="text-muted-foreground" style={{ fontSize: '14px', lineHeight: 1.6 }}>{f.desc}</div>
+              <div className="font-serif text-display text-foreground mb-1 sm:mb-2">{s.num}</div>
+              <div className="text-body-sm text-muted-foreground leading-snug">{s.label}</div>
             </motion.div>
           ))}
         </div>
       </section>
 
-      {/* How it works */}
-      <section className="max-w-4xl mx-auto px-6 pb-24" id="how">
-        <div className="text-muted-foreground mb-4" style={{ fontSize: '12px', textTransform: 'uppercase', letterSpacing: '0.1em' }}>Getting started</div>
-        <h2 className="text-foreground mb-12" style={{ fontFamily: "'Lora', serif", fontSize: 'clamp(28px, 4vw, 40px)', fontWeight: 500, lineHeight: 1.2, letterSpacing: '-0.02em' }}>
-          Up and studying in minutes
-        </h2>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {[
-            { step: '01', title: 'Create your account', desc: 'Sign up in seconds. Tell us what you\'re studying and your biggest challenge.' },
-            { step: '02', title: 'Start a focus session', desc: 'Open the Pomodoro timer and lock in. 25 minutes of deep focus earns you XP.' },
-            { step: '03', title: 'Build your streak', desc: 'Come back every day. Complete quests, maintain your streak, and level up.' },
-          ].map(s => (
-            <div key={s.step}>
-              <div className="text-muted-foreground/30 mb-3" style={{ fontFamily: "'Lora', serif", fontSize: '13px' }}>{s.step}</div>
-              <div className="text-foreground mb-2" style={{ fontSize: '17px', fontWeight: 500 }}>{s.title}</div>
-              <div className="text-muted-foreground" style={{ fontSize: '14px', lineHeight: 1.6 }}>{s.desc}</div>
-            </div>
+      {/* ── FEATURES ──────────────────────────────────────────────── */}
+      <section className="px-4 sm:px-6 md:px-10 lg:px-14 py-10 sm:py-16 md:py-24" id="features">
+        {/* Section header */}
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6 sm:mb-10 pb-6 sm:pb-8 border-b border-border">
+          <div>
+            <p className="text-label uppercase tracking-[0.12em] text-muted-foreground mb-2 sm:mb-4">Features</p>
+            <h2 className="font-serif text-heading text-foreground text-balance">
+              Everything your<br className="hidden sm:block" /> study session needs
+            </h2>
+          </div>
+          <Link
+            to="/signup"
+            className="hidden md:inline-flex items-center gap-1.5 text-body-sm text-muted-foreground hover:text-foreground transition-colors link-underline pb-px shrink-0"
+          >
+            Get started free <ArrowRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
+
+        {/* Feature grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-border rounded-2xl overflow-hidden">
+          {features.map((f, i) => (
+            <motion.div
+              key={f.num}
+              variants={fadeUp}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, margin: '-40px' }}
+              custom={i * 0.6}
+              className="group bg-background p-5 sm:p-8 hover:bg-secondary/40 transition-colors duration-200"
+            >
+              <div className="flex items-start justify-between mb-4 sm:mb-8">
+                <span className="text-label text-muted-foreground/30 font-sans font-medium">{f.num}</span>
+                <div className="w-8 h-8 border border-border rounded-lg flex items-center justify-center group-hover:border-foreground/20 transition-colors">
+                  <f.Icon className="w-3.5 h-3.5 text-muted-foreground group-hover:text-foreground transition-colors" />
+                </div>
+              </div>
+              <p className="font-serif text-title text-foreground mb-2">{f.title}</p>
+              <p className="text-body-sm text-muted-foreground leading-relaxed">{f.desc}</p>
+            </motion.div>
           ))}
         </div>
       </section>
 
-      {/* CTA */}
-      <div className="max-w-2xl mx-auto px-6 pb-24">
-        <div className="bg-secondary border border-border rounded-3xl p-16 text-center">
-          <h2 className="text-foreground mb-4" style={{ fontFamily: "'Lora', serif", fontSize: 'clamp(26px, 4vw, 38px)', fontWeight: 500, lineHeight: 1.15, letterSpacing: '-0.02em' }}>
-            Your journey starts here.
-          </h2>
-          <p className="text-muted-foreground mb-8" style={{ fontSize: '16px', fontWeight: 300 }}>
-            Join thousands of students building better study habits with Uhambo.
-          </p>
-          <Link
-            to="/signup"
-            className="bg-primary text-primary-foreground px-8 py-3.5 rounded-full inline-flex items-center gap-2 hover:opacity-80 transition-opacity"
-            style={{ fontSize: '15px', fontWeight: 500 }}
-          >
-            Get started free
-            <ArrowRight className="w-4 h-4" />
-          </Link>
+      {/* ── HOW IT WORKS ──────────────────────────────────────────── */}
+      <section className="px-4 sm:px-6 md:px-10 lg:px-14 pb-12 sm:pb-20 md:pb-28" id="how">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 sm:mb-12 pb-6 sm:pb-8 border-b border-border">
+          <div>
+            <p className="text-label uppercase tracking-[0.12em] text-muted-foreground mb-2 sm:mb-4">Getting started</p>
+            <h2 className="font-serif text-heading text-foreground text-balance">
+              Up and studying<br className="hidden sm:block" /> in minutes
+            </h2>
+          </div>
         </div>
-      </div>
 
-      {/* Footer */}
-      <footer className="border-t border-border px-6 py-8 flex items-center justify-between flex-wrap gap-4">
-        <span className="text-muted-foreground" style={{ fontSize: '13px' }}>© 2026 Uhambo. Made in South Africa.</span>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-6">
+          {steps.map((s, i) => (
+            <motion.div
+              key={s.step}
+              variants={fadeUp}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true }}
+              custom={i}
+            >
+              <div className="font-serif text-display text-muted-foreground/12 leading-none mb-3 sm:mb-6 select-none">
+                {s.step}
+              </div>
+              <p className="font-serif text-title text-foreground mb-2">{s.title}</p>
+              <p className="text-body-sm text-muted-foreground leading-relaxed">{s.desc}</p>
+            </motion.div>
+          ))}
+        </div>
+      </section>
+
+      {/* ── CTA BANNER (inverted) ──────────────────────────────────── */}
+      <motion.section
+        variants={fadeUp}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true }}
+        className="mx-4 sm:mx-6 md:mx-10 lg:mx-14 mb-10 sm:mb-16 rounded-2xl sm:rounded-3xl bg-foreground text-background overflow-hidden"
+      >
+        <div className="px-6 sm:px-10 md:px-16 py-10 sm:py-16 md:py-24 flex flex-col md:flex-row md:items-center justify-between gap-6 sm:gap-10">
+          <div>
+            <p className="text-label uppercase tracking-[0.12em] text-background/40 mb-3 sm:mb-5">Ready?</p>
+            <h2 className="font-serif text-heading text-background leading-tight text-balance">
+              Your journey<br />starts here.
+            </h2>
+          </div>
+          <div className="flex flex-col gap-2 shrink-0">
+            <Link
+              to="/signup"
+              className="inline-flex items-center gap-2 bg-background text-foreground px-6 py-3 sm:px-7 sm:py-3.5 rounded-full text-body-sm sm:text-body font-medium hover:opacity-90 transition-opacity"
+            >
+              Get started free
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+            <p className="text-micro text-background/35 text-center">No credit card required</p>
+          </div>
+        </div>
+      </motion.section>
+
+      {/* ── FOOTER ────────────────────────────────────────────────── */}
+      <footer className="border-t border-border px-4 sm:px-6 md:px-10 lg:px-14 py-6 sm:py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div>
+          <p className="font-serif text-body text-foreground mb-0.5">Uhambo</p>
+          <p className="text-micro text-muted-foreground">© 2026 · Made in South Africa</p>
+        </div>
         <div className="flex gap-6">
-          <Link to="/privacy" className="text-muted-foreground hover:text-foreground transition-colors" style={{ fontSize: '13px' }}>Privacy</Link>
-          <Link to="/terms" className="text-muted-foreground hover:text-foreground transition-colors" style={{ fontSize: '13px' }}>Terms</Link>
-          <Link to="/contact" className="text-muted-foreground hover:text-foreground transition-colors" style={{ fontSize: '13px' }}>Contact</Link>
+          {['Privacy', 'Terms', 'Contact'].map(l => (
+            <Link
+              key={l}
+              to={`/${l.toLowerCase()}`}
+              className="text-body-sm text-muted-foreground hover:text-foreground transition-colors link-underline pb-px"
+            >
+              {l}
+            </Link>
+          ))}
         </div>
       </footer>
     </div>

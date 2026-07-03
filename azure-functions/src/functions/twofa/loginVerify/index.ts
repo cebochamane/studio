@@ -4,6 +4,7 @@ import { queryOneDb, executeDb } from '@shared/db';
 import { Logger, handleError, UnauthorizedError, ValidationError } from '@shared/errors';
 import { envConfig } from '@shared/env';
 import { decryptTwoFAValue, encryptTwoFAValue, verifyTotpCode } from '@shared/twofa';
+import { issueTokenPair } from '@shared/tokenManager';
 
 interface VerifyLoginRequest {
   tempToken: string;
@@ -112,16 +113,8 @@ async function twoFALoginVerifyHandler(
       throw new UnauthorizedError('User not found');
     }
 
-    const expiresIn = 86400;
-    const token = jwt.sign(
-      {
-        userId: user.id,
-        email: user.email,
-        iat: Math.floor(Date.now() / 1000)
-      },
-      envConfig.get('jwtSecret'),
-      { expiresIn }
-    );
+    const deviceInfo = request.headers.get('user-agent') || undefined;
+    const { accessToken, refreshToken, expiresIn } = await issueTokenPair(user.id, user.email, deviceInfo);
 
     return {
       status: 200,
@@ -132,7 +125,8 @@ async function twoFALoginVerifyHandler(
           email: user.email,
           firstName: user.firstName,
           lastName: user.lastName,
-          token,
+          token: accessToken,
+          refreshToken,
           expiresIn
         }
       }

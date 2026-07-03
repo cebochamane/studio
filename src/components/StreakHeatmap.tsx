@@ -40,24 +40,26 @@ const StreakHeatmap = () => {
   };
 
   return (
-    <div className="bg-card border border-border rounded-2xl p-6">
-      <div className="text-foreground mb-4" style={{ fontFamily: "'Lora', serif", fontSize: '20px', fontWeight: 500 }}>
+    <div className="bg-card border border-border rounded-2xl p-4 sm:p-6">
+      <div className="text-foreground mb-4 text-lg sm:text-xl" style={{ fontFamily: "'Lora', serif", fontWeight: 500 }}>
         Activity
       </div>
-      <div className="flex gap-1 overflow-x-auto">
-        {weeks.map((week, wi) => (
-          <div key={wi} className="flex flex-col gap-1">
-            {week.map((day) => (
-              <div
-                key={day.date}
-                className={`w-3 h-3 rounded-sm ${getColor(day.level)} transition-colors`}
-                title={`${day.date}: Level ${day.level}`}
-              />
-            ))}
-          </div>
-        ))}
+      <div className="overflow-x-auto -mx-1 px-1 pb-1">
+        <div className="flex gap-1 w-max">
+          {weeks.map((week, wi) => (
+            <div key={wi} className="flex flex-col gap-1">
+              {week.map((day) => (
+                <div
+                  key={day.date}
+                  className={`w-3 h-3 sm:w-3.5 sm:h-3.5 rounded-sm ${getColor(day.level)} transition-colors`}
+                  title={`${day.date}: Level ${day.level}`}
+                />
+              ))}
+            </div>
+          ))}
+        </div>
       </div>
-      <div className="flex items-center gap-2 mt-3 text-muted-foreground">
+      <div className="flex items-center gap-2 mt-3 text-xs text-muted-foreground">
         <span>Less</span>
         <div className="w-3 h-3 rounded-sm bg-secondary" />
         <div className="w-3 h-3 rounded-sm bg-muted-foreground/30" />

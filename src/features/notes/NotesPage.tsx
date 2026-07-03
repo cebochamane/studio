@@ -1,4 +1,3 @@
-import Navbar from '@/components/Navbar';
 import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -18,7 +17,7 @@ function newId() {
   return crypto.randomUUID?.() ?? `note_${Date.now()}_${Math.random().toString(16).slice(2)}`;
 }
 
-const NotesPage = () => {
+const NotesPage = ({ embedded = false }: { embedded?: boolean }) => {
   const { user } = useAuth();
   const { xp, addXP } = useGame();
   const [refreshKey, setRefreshKey] = useState(0);
@@ -92,10 +91,9 @@ const NotesPage = () => {
   };
 
   return (
-    <div className="min-h-screen bg-background">
-      <Navbar />
-      <div className="max-w-6xl mx-auto px-6 py-10">
-        <div className="flex items-start justify-between gap-4 mb-6">
+    <div className={embedded ? 'h-full flex flex-col' : 'bg-background'}>
+      <div className={embedded ? 'flex-1 min-h-0 flex flex-col overflow-hidden px-6 py-5' : 'px-4 py-5 sm:px-6 sm:py-8 max-w-6xl sm:mx-auto'}>
+        <div className="flex items-start justify-between gap-4 mb-4">
           <div>
             <h1 className="text-foreground" style={{ fontFamily: "'Lora', serif", fontSize: '32px', fontWeight: 500 }}>Notes Hub</h1>
             <p className="text-muted-foreground">Store lecture notes in your account, organise by subject, and tag them for quick revision.</p>
@@ -103,10 +101,10 @@ const NotesPage = () => {
           <Button variant="secondary" onClick={resetForm}>New Note</Button>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-          <Card className="p-4 lg:col-span-1">
+        <div className={embedded ? 'grid grid-cols-1 md:grid-cols-3 gap-4 flex-1 min-h-0' : 'grid grid-cols-1 md:grid-cols-3 gap-4'}>
+          <Card className={`p-4 lg:col-span-1 ${embedded ? 'flex flex-col overflow-hidden' : ''}`}>
             <p className="text-sm font-medium text-foreground mb-3">Your notes</p>
-            <div className="space-y-2">
+            <div className={embedded ? 'flex-1 min-h-0 overflow-y-auto space-y-2' : 'space-y-2'}>
               {loading ? (
                 <p className="text-sm text-muted-foreground">Loading notes…</p>
               ) : notes.length === 0 ? (
@@ -133,14 +131,14 @@ const NotesPage = () => {
             </div>
           </Card>
 
-          <Card className="p-5 lg:col-span-2">
-            <Tabs defaultValue="edit">
+          <Card className={`p-5 lg:col-span-2 ${embedded ? 'flex flex-col overflow-hidden' : ''}`}>
+            <Tabs defaultValue="edit" className={embedded ? 'flex-1 flex flex-col min-h-0' : ''}>
               <TabsList>
                 <TabsTrigger value="edit">New / Edit</TabsTrigger>
                 <TabsTrigger value="help">Tips</TabsTrigger>
               </TabsList>
 
-              <TabsContent value="edit">
+              <TabsContent value="edit" className={embedded ? 'flex-1 flex flex-col min-h-0 overflow-y-auto' : ''}>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
                   <div>
                     <label className="text-sm text-muted-foreground">Subject</label>
@@ -169,17 +167,17 @@ const NotesPage = () => {
                   </div>
                 </div>
 
-                <div className="mt-4">
+                <div className={`mt-4 ${embedded ? 'flex-1 flex flex-col min-h-0' : ''}`}>
                   <label className="text-sm text-muted-foreground">Content</label>
                   <Textarea
                     value={content}
                     onChange={(e) => setContent(e.target.value)}
                     placeholder="Paste lecture notes here..."
-                    className="min-h-[220px]"
+                    className={embedded ? 'flex-1 min-h-0 resize-none mt-1' : 'min-h-[220px]'}
                   />
                 </div>
 
-                <Separator className="my-5" />
+                <Separator className="my-4" />
 
                 <div className="flex flex-col sm:flex-row gap-3">
                   <Button onClick={onSave} disabled={!canSave}>{activeId ? 'Save Changes' : 'Save Note'}</Button>

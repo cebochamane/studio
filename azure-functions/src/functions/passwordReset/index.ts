@@ -90,7 +90,7 @@ async function forgotPasswordHandler(
     }
 
     // Send reset email
-    await sendPasswordResetEmail(user.email, user.id, resetToken, context);
+    await sendPasswordResetEmail(user.email, user.id, resetToken);
 
     Logger.info(context, `Password reset email sent to ${user.email}`);
     captureMessage(`Password reset requested for ${user.email}`, 'info');

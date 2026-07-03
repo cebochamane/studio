@@ -1,8 +1,8 @@
 import { app, HttpRequest, HttpResponseInit, InvocationContext } from '@azure/functions';
 import { v4 as uuidv4 } from 'uuid';
 import * as bcrypt from 'bcryptjs';
-import * as jwt from 'jsonwebtoken';
 import { queryOneDb, executeDb } from '@shared/db';
+import { issueTokenPair } from '@shared/tokenManager';
 import { Logger, handleError, ValidationError, ConflictError } from '@shared/errors';
 import { envConfig } from '@shared/env';
 import { initializeSentry, captureMessage, addBreadcrumb, setUserContext } from '@shared/monitoring';
@@ -33,6 +33,7 @@ interface SignupResponse {
     firstName: string;
     lastName: string;
     token: string;
+    refreshToken: string;
     expiresIn: number;
   };
   error?: string;
@@ -189,20 +190,13 @@ async function signupHandler(
     // Set user context for monitoring
     setUserContext(userId, email);
 
-    // Generate JWT token
-    const jwtSecret = envConfig.get('jwtSecret');
-    const expiresIn = 86400; // 24 hours
-    let token: string;
+    // Issue token pair (access + refresh) with JTI for blacklisting support
+    let accessToken: string;
+    let refreshToken: string;
+    let expiresIn: number;
     try {
-      token = jwt.sign(
-        {
-          userId,
-          email,
-          iat: Math.floor(Date.now() / 1000)
-        },
-        jwtSecret,
-        { expiresIn }
-      );
+      const deviceInfo = request.headers.get('user-agent') || undefined;
+      ({ accessToken, refreshToken, expiresIn } = await issueTokenPair(userId, email, deviceInfo));
     } catch (error) {
       Logger.error(context, 'Token generation failed', error);
       throw error;
@@ -221,7 +215,8 @@ async function signupHandler(
         email,
         firstName,
         lastName,
-        token,
+        token: accessToken,
+        refreshToken,
         expiresIn
       }
     };

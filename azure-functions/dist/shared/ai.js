@@ -3,9 +3,13 @@
  * AI utilities for generating study materials
  */
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.generateChatResponse = exports.generateFlashcards = exports.generateKeyConcepts = exports.generateSummary = exports.generateStudyMaterials = void 0;
+exports.generateMockExamPaper = exports.generatePodcastScript = exports.generateCourseQuiz = exports.generateCourseFlashcards = exports.generateChatResponse = exports.generateFlashcards = exports.generateKeyConcepts = exports.generateSummary = exports.generateStudyMaterials = void 0;
 const openai_1 = require("@azure/openai");
 const env_1 = require("./env");
+/** Extract text content from the first choice of an OpenAI completion response */
+function choiceContent(choices) {
+    return choices[0]?.message?.content ?? '';
+}
 let openaiClient = null;
 function getOpenAIClient() {
     if (!openaiClient) {
@@ -22,7 +26,7 @@ async function generateStudyMaterials(transcript) {
     const client = getOpenAIClient();
     const deployment = env_1.envConfig.get('openaiDeployment') || 'gpt-4';
     // Generate summary
-    const summaryResponse = await client.getCompletions(deployment, [
+    const summaryResponse = await client.getChatCompletions(deployment, [
         {
             role: 'system',
             content: 'You are an expert study material generator. Create concise, clear summaries.'
@@ -32,9 +36,9 @@ async function generateStudyMaterials(transcript) {
             content: `Create a clear, concise summary of this lecture transcript (max 500 words):\n\n${transcript}`
         }
     ]);
-    const summary = summaryResponse.choices[0].message?.content || '';
+    const summary = choiceContent(summaryResponse.choices);
     // Generate key concepts
-    const conceptsResponse = await client.getCompletions(deployment, [
+    const conceptsResponse = await client.getChatCompletions(deployment, [
         {
             role: 'system',
             content: 'You are an expert study material generator. Extract ONLY key concepts as a JSON array of strings.'
@@ -46,14 +50,14 @@ async function generateStudyMaterials(transcript) {
     ]);
     let keyConcepts = [];
     try {
-        const conceptsText = conceptsResponse.choices[0].message?.content || '[]';
+        const conceptsText = choiceContent(conceptsResponse.choices) || '[]';
         keyConcepts = JSON.parse(conceptsText);
     }
     catch {
         keyConcepts = [];
     }
     // Generate flashcards
-    const flashcardsResponse = await client.getCompletions(deployment, [
+    const flashcardsResponse = await client.getChatCompletions(deployment, [
         {
             role: 'system',
             content: 'You generate educational flashcards. Return ONLY valid JSON array.'
@@ -65,7 +69,7 @@ async function generateStudyMaterials(transcript) {
     ]);
     let flashcards = [];
     try {
-        const flashcardsText = flashcardsResponse.choices[0].message?.content || '[]';
+        const flashcardsText = choiceContent(flashcardsResponse.choices) || '[]';
         flashcards = JSON.parse(flashcardsText);
     }
     catch {
@@ -81,7 +85,7 @@ exports.generateStudyMaterials = generateStudyMaterials;
 async function generateSummary(transcript) {
     const client = getOpenAIClient();
     const deployment = env_1.envConfig.get('openaiDeployment') || 'gpt-4';
-    const response = await client.getCompletions(deployment, [
+    const response = await client.getChatCompletions(deployment, [
         {
             role: 'system',
             content: 'You are an expert study material generator. Create concise, clear summaries.'
@@ -91,13 +95,13 @@ async function generateSummary(transcript) {
             content: `Create a clear, concise summary of this lecture transcript (max 500 words):\n\n${transcript}`
         }
     ]);
-    return response.choices[0].message?.content || '';
+    return choiceContent(response.choices);
 }
 exports.generateSummary = generateSummary;
 async function generateKeyConcepts(transcript) {
     const client = getOpenAIClient();
     const deployment = env_1.envConfig.get('openaiDeployment') || 'gpt-4';
-    const response = await client.getCompletions(deployment, [
+    const response = await client.getChatCompletions(deployment, [
         {
             role: 'system',
             content: 'You are an expert study material generator. Extract key concepts as a JSON array of strings.'
@@ -108,7 +112,7 @@ async function generateKeyConcepts(transcript) {
         }
     ]);
     try {
-        const text = response.choices[0].message?.content || '[]';
+        const text = choiceContent(response.choices) || '[]';
         return JSON.parse(text);
     }
     catch {
@@ -119,7 +123,7 @@ exports.generateKeyConcepts = generateKeyConcepts;
 async function generateFlashcards(transcript) {
     const client = getOpenAIClient();
     const deployment = env_1.envConfig.get('openaiDeployment') || 'gpt-4';
-    const response = await client.getCompletions(deployment, [
+    const response = await client.getChatCompletions(deployment, [
         {
             role: 'system',
             content: 'You generate educational flashcards. Return ONLY valid JSON array.'
@@ -130,7 +134,7 @@ async function generateFlashcards(transcript) {
         }
     ]);
     try {
-        const text = response.choices[0].message?.content || '[]';
+        const text = choiceContent(response.choices) || '[]';
         return JSON.parse(text);
     }
     catch {
@@ -146,8 +150,133 @@ async function generateChatResponse(params) {
         temperature,
         maxTokens: 1200
     });
-    const content = response.choices[0]?.message?.content;
-    return content || '';
+    return choiceContent(response.choices);
 }
 exports.generateChatResponse = generateChatResponse;
+/**
+ * Generate structured flashcards from course content using OpenAI.
+ */
+async function generateCourseFlashcards(content, cardCount = 10, weakTopics) {
+    const client = getOpenAIClient();
+    const deployment = env_1.envConfig.get('openaiDeployment') || 'gpt-4';
+    const weakTopicHint = weakTopics?.length
+        ? `\n\nPrioritize these weak topics: ${weakTopics.join(', ')}.`
+        : '';
+    const response = await client.getChatCompletions(deployment, [
+        {
+            role: 'system',
+            content: `You generate educational flashcards from course content. Return ONLY a valid JSON array.
+Each object must have: "question", "answer", "cardType" (one of: definition, concept, process, formula), "difficulty" (one of: easy, medium, hard), "topic".
+Generate a mix of card types. Be specific and educational.`
+        },
+        {
+            role: 'user',
+            content: `Generate ${cardCount} flashcards from this course content:${weakTopicHint}\n\n${content.slice(0, 6000)}`
+        }
+    ]);
+    try {
+        const text = choiceContent(response.choices) || '[]';
+        const cards = JSON.parse(text);
+        return Array.isArray(cards) ? cards : [];
+    }
+    catch {
+        return [];
+    }
+}
+exports.generateCourseFlashcards = generateCourseFlashcards;
+/**
+ * Generate structured MCQ quiz questions from course content using OpenAI.
+ */
+async function generateCourseQuiz(content, questionCount = 5, difficulty = 'medium', weakTopics) {
+    const client = getOpenAIClient();
+    const deployment = env_1.envConfig.get('openaiDeployment') || 'gpt-4';
+    const weakTopicHint = weakTopics?.length
+        ? `\n\nPrioritize these weak topics: ${weakTopics.join(', ')}.`
+        : '';
+    const response = await client.getChatCompletions(deployment, [
+        {
+            role: 'system',
+            content: `You generate multiple-choice quiz questions from course content. Return ONLY a valid JSON array.
+Each object must have: "question", "optionA", "optionB", "optionC", "optionD", "correctOption" (one of: A, B, C, D), "explanation", "difficulty" (one of: easy, medium, hard, exam), "topic".
+Ensure distractors are plausible but clearly wrong. Explanations should clarify why the correct answer is right.`
+        },
+        {
+            role: 'user',
+            content: `Generate ${questionCount} ${difficulty}-difficulty MCQ questions from this course content:${weakTopicHint}\n\n${content.slice(0, 6000)}`
+        }
+    ]);
+    try {
+        const text = choiceContent(response.choices) || '[]';
+        const questions = JSON.parse(text);
+        return Array.isArray(questions) ? questions : [];
+    }
+    catch {
+        return [];
+    }
+}
+exports.generateCourseQuiz = generateCourseQuiz;
+/**
+ * Generate a podcast/revision script from course content using OpenAI.
+ */
+async function generatePodcastScript(content, podcastType, topic) {
+    const client = getOpenAIClient();
+    const deployment = env_1.envConfig.get('openaiDeployment') || 'gpt-4';
+    let systemPrompt;
+    let userPrompt;
+    switch (podcastType) {
+        case 'topic':
+            systemPrompt = 'You write engaging educational podcast scripts. Write a focused 5-minute script on a specific topic. Use conversational tone with clear explanations. Include an intro, main content, and summary.';
+            userPrompt = `Write a podcast script focused on the topic: "${topic || 'the key concept'}".\n\nCourse content:\n${content.slice(0, 5000)}`;
+            break;
+        case 'revision':
+            systemPrompt = 'You write comprehensive exam revision podcast scripts. Cover all key topics systematically. Use clear, memorable explanations. Include exam tips and common mistakes to avoid.';
+            userPrompt = `Write a comprehensive exam revision podcast script covering all key topics.\n\nCourse content:\n${content.slice(0, 5000)}`;
+            break;
+        case 'weekly':
+            systemPrompt = 'You write weekly study recap podcast scripts. Summarize the week\'s learning, highlight key takeaways, and preview what\'s coming next. Keep it encouraging and structured.';
+            userPrompt = `Write a weekly study recap podcast script.\n\nCourse content:\n${content.slice(0, 5000)}`;
+            break;
+    }
+    const response = await client.getChatCompletions(deployment, [
+        { role: 'system', content: systemPrompt },
+        { role: 'user', content: userPrompt }
+    ]);
+    return choiceContent(response.choices) || '';
+}
+exports.generatePodcastScript = generatePodcastScript;
+/**
+ * Generate a structured mock exam paper from course content using OpenAI.
+ */
+async function generateMockExamPaper(content, assessments, difficulty = 'medium', weakTopics) {
+    const client = getOpenAIClient();
+    const deployment = env_1.envConfig.get('openaiDeployment') || 'gpt-4';
+    const weakTopicHint = weakTopics?.length
+        ? `\n\nPrioritize these weak areas: ${weakTopics.join(', ')}.`
+        : '';
+    const assessmentStructure = assessments.map(a => `- ${a.name} (${a.type}, ${a.weight}% weight)`).join('\n');
+    const response = await client.getChatCompletions(deployment, [
+        {
+            role: 'system',
+            content: `You generate mock exam papers from course content. Return ONLY a valid JSON array.
+Each object must have: "section" (A, B, or C), "question", "marks", and optionally "options" (for MCQs), "correctAnswer", "guidance" (for essays).
+Section A: 10 MCQs (1 mark each) — 4 options each.
+Section B: 5 short-answer questions (5 marks each).
+Section C: 3 essay/long-answer questions (10-15 marks each).
+Mirror the course assessment structure. ${weakTopicHint}`
+        },
+        {
+            role: 'user',
+            content: `Generate a mock exam paper for this course.\n\nAssessment structure:\n${assessmentStructure}\n\nDifficulty: ${difficulty}\n\nCourse content:\n${content.slice(0, 6000)}`
+        }
+    ]);
+    try {
+        const text = choiceContent(response.choices) || '[]';
+        const questions = JSON.parse(text);
+        return Array.isArray(questions) ? questions : [];
+    }
+    catch {
+        return [];
+    }
+}
+exports.generateMockExamPaper = generateMockExamPaper;
 //# sourceMappingURL=ai.js.map

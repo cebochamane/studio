@@ -81,7 +81,7 @@ async function sendVerificationHandler(
     );
 
     // Send verification email
-    await sendVerificationEmail(email, userId, verificationToken, context);
+    await sendVerificationEmail(email, userId, verificationToken);
 
     Logger.info(context, `Verification email sent to ${email}`);
     captureMessage(`Email verification sent to ${email}`, 'info');

@@ -1,5 +1,5 @@
 import React, { createContext, useContext, useState, useEffect, ReactNode } from 'react';
-import { apiGet, apiPost, apiPut, getAuthToken, setAuthToken } from '@/lib/api';
+import { apiGet, apiPost, apiPut, getAuthToken, setAuthToken, getRefreshToken, setRefreshToken } from '@/lib/api';
 
 interface User {
   id: string;
@@ -30,9 +30,11 @@ interface AuthContextType {
   loginWithGoogle: () => Promise<void>;
   loginWithProvider: (provider: string) => void;
   loginWithUniversityEmail: (email: string, domain: string) => Promise<void>;
+  loginAsMaster: () => void;
   logout: () => void;
+  refreshProfile: () => Promise<void>;
   updateProfile: (updates: Partial<User>) => Promise<void>;
-  completeOnboarding: (data: { studyField?: string; studyYear?: string; studyChallenge: string; university?: string; preferredStudyTime?: string; educationLevel?: string; institutionName?: string; gradeLevel?: number; degreeProgramme?: string }) => void;
+  completeOnboarding: (data: { studyField?: string; studyYear?: string; studyChallenge: string; university?: string; preferredStudyTime?: string; educationLevel?: string; institutionName?: string; gradeLevel?: number; degreeProgramme?: string }) => Promise<void>;
   changePassword: (currentPassword: string, newPassword: string) => Promise<void>;
   getLinkedAccounts: () => Promise<Array<{ provider: string; linkedAt: string }>>;
   unlinkAccount: (provider: string) => Promise<void>;
@@ -45,7 +47,7 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
   const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
-    const stored = localStorage.getItem('uhambo_user');
+    const stored = sessionStorage.getItem('uhambo_user');
     if (stored) setUser(JSON.parse(stored));
 
     const hydrate = async () => {
@@ -92,15 +94,16 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
 
   const saveUser = (u: User) => {
     setUser(u);
-    localStorage.setItem('uhambo_user', JSON.stringify(u));
+    sessionStorage.setItem('uhambo_user', JSON.stringify(u));
   };
 
   const getOauthRedirectUrl = () => {
     return import.meta.env.VITE_OAUTH_REDIRECT_URL || `${window.location.origin}/oauth/callback`;
   };
 
-  const finalizeLoggedInUser = async (payload: { userId: string; email: string; firstName: string; lastName: string; token: string }) => {
+  const finalizeLoggedInUser = async (payload: { userId: string; email: string; firstName: string; lastName: string; token: string; refreshToken?: string }) => {
     setAuthToken(payload.token);
+    if (payload.refreshToken) setRefreshToken(payload.refreshToken);
     const baseUser: User = {
       id: payload.userId,
       email: payload.email,
@@ -145,6 +148,7 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
       firstName?: string;
       lastName?: string;
       token?: string;
+      refreshToken?: string;
       expiresIn?: number;
       requires2FA?: boolean;
       tempToken?: string;
@@ -169,14 +173,15 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
       email: res.data.email,
       firstName: res.data.firstName,
       lastName: res.data.lastName,
-      token: res.data.token
+      token: res.data.token,
+      refreshToken: res.data.refreshToken,
     });
 
     return { requires2FA: false };
   };
 
   const verifyLogin2FA = async (tempToken: string, code: string) => {
-    const res = await apiPost<{ userId: string; email: string; firstName: string; lastName: string; token: string }>('2fa/login/verify', {
+    const res = await apiPost<{ userId: string; email: string; firstName: string; lastName: string; token: string; refreshToken?: string }>('2fa/login/verify', {
       tempToken,
       code
     });
@@ -190,14 +195,15 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
       email: res.data.email,
       firstName: res.data.firstName,
       lastName: res.data.lastName,
-      token: res.data.token
+      token: res.data.token,
+      refreshToken: res.data.refreshToken,
     });
   };
 
   const signup = async (email: string, password: string, name: string) => {
     const [firstName, ...rest] = name.trim().split(' ');
     const lastName = rest.join(' ') || 'Student';
-    const res = await apiPost<{ userId: string; email: string; firstName: string; lastName: string; token: string; expiresIn: number }>('signup', {
+    const res = await apiPost<{ userId: string; email: string; firstName: string; lastName: string; token: string; refreshToken?: string; expiresIn: number }>('signup', {
       email,
       password,
       firstName: firstName || 'Student',
@@ -207,6 +213,7 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
       throw new Error(res.error || 'Signup failed');
     }
     setAuthToken(res.data.token);
+    if (res.data.refreshToken) setRefreshToken(res.data.refreshToken);
     const u: User = {
       id: res.data.userId,
       email: res.data.email,
@@ -226,16 +233,69 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
   };
 
   const loginWithGoogle = async () => {
-    // Redirect the browser to backend OAuth start endpoint for Google
     const base = import.meta.env.VITE_API_BASE_URL || '';
     const redirectTo = getOauthRedirectUrl();
-    window.location.href = `${base}/api/oauth/google/start?redirectTo=${encodeURIComponent(redirectTo)}`;
+    window.location.href = `${base}oauth/google/start?redirectTo=${encodeURIComponent(redirectTo)}`;
   };
 
   const loginWithProvider = (provider: string) => {
     const base = import.meta.env.VITE_API_BASE_URL || '';
     const redirectTo = getOauthRedirectUrl();
-    window.location.href = `${base}/api/oauth/${provider}/start?redirectTo=${encodeURIComponent(redirectTo)}`;
+    window.location.href = `${base}oauth/${provider}/start?redirectTo=${encodeURIComponent(redirectTo)}`;
+  };
+
+  const refreshProfile = async (): Promise<void> => {
+    if (!getAuthToken()) return;
+    try {
+      const profile = await apiGet<{ id: string; email: string; firstName: string; lastName: string; studyField?: string; studyYear?: string; studyChallenge?: string; university?: string; preferredStudyTime?: string; educationLevel?: string; school?: string; gradeLevel?: number; institutionName?: string; degreeProgramme?: string }>('profile');
+      if (profile.success && profile.data) {
+        const updated: User = {
+          id: profile.data.id,
+          email: profile.data.email,
+          name: `${profile.data.firstName} ${profile.data.lastName}`.trim(),
+          firstName: profile.data.firstName,
+          lastName: profile.data.lastName,
+          studyField: profile.data.studyField,
+          studyYear: profile.data.studyYear,
+          studyChallenge: profile.data.studyChallenge,
+          university: profile.data.university,
+          preferredStudyTime: profile.data.preferredStudyTime,
+          educationLevel: profile.data.educationLevel,
+          institutionName: profile.data.institutionName,
+          gradeLevel: profile.data.gradeLevel,
+          degreeProgramme: profile.data.degreeProgramme,
+          school: profile.data.school,
+          onboarded: Boolean(
+            profile.data.educationLevel
+              ? (profile.data.educationLevel === 'high_school' ? profile.data.gradeLevel : profile.data.studyField)
+              : (profile.data.studyField && profile.data.studyYear)
+          )
+        };
+        saveUser(updated);
+      }
+    } catch {
+      // ignore
+    }
+  };
+
+  const loginAsMaster = () => {
+    if (!import.meta.env.DEV) return;
+    setAuthToken('dev-master-token');
+    const master: User = {
+      id: 'master-dev-001',
+      email: 'master@uhambo.dev',
+      name: 'Master Dev',
+      firstName: 'Master',
+      lastName: 'Dev',
+      studyField: 'Computer Science',
+      studyYear: '2',
+      studyChallenge: 'Time management',
+      university: 'University of Cape Town',
+      educationLevel: 'university',
+      institutionName: 'University of Cape Town',
+      onboarded: true,
+    };
+    saveUser(master);
   };
 
   const loginWithUniversityEmail = async (email: string, domain: string) => {
@@ -250,8 +310,9 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
 
   const logout = () => {
     setUser(null);
-    localStorage.removeItem('uhambo_user');
+    sessionStorage.removeItem('uhambo_user');
     setAuthToken(null);
+    setRefreshToken(null);
   };
 
   const updateProfile = async (updates: Partial<User>) => {
@@ -296,19 +357,26 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
     saveUser(updated);
   };
 
-  const completeOnboarding = (data: { studyField?: string; studyYear?: string; studyChallenge: string; university?: string; preferredStudyTime?: string; educationLevel?: string; institutionName?: string; gradeLevel?: number; degreeProgramme?: string }) => {
+  const completeOnboarding = async (data: { studyField?: string; studyYear?: string; studyChallenge: string; university?: string; preferredStudyTime?: string; educationLevel?: string; institutionName?: string; gradeLevel?: number; degreeProgramme?: string }) => {
     if (!user) return;
-    const updated = { ...user, ...data, onboarded: true };
-    saveUser(updated);
-    void updateProfile({
-      studyField: data.studyField,
-      studyYear: data.studyYear,
-      studyChallenge: data.studyChallenge,
-      educationLevel: data.educationLevel,
-      institutionName: data.institutionName,
-      gradeLevel: data.gradeLevel,
-      degreeProgramme: data.degreeProgramme,
-    });
+    const previous = { ...user };
+    const optimistic = { ...user, ...data, onboarded: true };
+    saveUser(optimistic);
+    try {
+      await updateProfile({
+        studyField: data.studyField,
+        studyYear: data.studyYear,
+        studyChallenge: data.studyChallenge,
+        educationLevel: data.educationLevel,
+        institutionName: data.institutionName,
+        gradeLevel: data.gradeLevel,
+        degreeProgramme: data.degreeProgramme,
+      });
+    } catch {
+      // Roll back optimistic update so the user isn't stuck in a broken state
+      saveUser(previous);
+      throw new Error('Failed to save onboarding data. Please try again.');
+    }
   };
 
   const changePassword = async (currentPassword: string, newPassword: string) => {
@@ -339,7 +407,7 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
   };
 
   return (
-    <AuthContext.Provider value={{ user, isLoading, login, verifyLogin2FA, signup, loginWithGoogle, loginWithProvider, loginWithUniversityEmail, logout, updateProfile, completeOnboarding, changePassword, getLinkedAccounts, unlinkAccount }}>
+    <AuthContext.Provider value={{ user, isLoading, login, verifyLogin2FA, signup, loginWithGoogle, loginWithProvider, loginWithUniversityEmail, loginAsMaster, logout, refreshProfile, updateProfile, completeOnboarding, changePassword, getLinkedAccounts, unlinkAccount }}>
       {children}
     </AuthContext.Provider>
   );

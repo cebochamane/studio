@@ -30,6 +30,7 @@ const errors_1 = require("@shared/errors");
 const env_1 = require("@shared/env");
 const monitoring_1 = require("@shared/monitoring");
 const auth_1 = require("@shared/auth");
+const fieldEncryption_1 = require("@shared/fieldEncryption");
 /**
  * enable2fa - POST /api/2fa/enable
  * Generate TOTP secret and QR code for user to scan with authenticator app
@@ -71,6 +72,10 @@ async function enable2FAHandler(request, context) {
             throw error;
         }
         errors_1.Logger.info(context, `Generated TOTP secret for user ${userId}`);
+        // Warn if field encryption is not configured
+        if (!(0, fieldEncryption_1.isFieldEncryptionConfigured)()) {
+            errors_1.Logger.warn(context, 'FIELD_ENCRYPTION_KEY not set - 2FA secret will be stored unencrypted. Configure for production.');
+        }
         const response = {
             success: true,
             data: {

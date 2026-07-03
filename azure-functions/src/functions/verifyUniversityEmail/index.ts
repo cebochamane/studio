@@ -73,8 +73,8 @@ async function verifyUniversityEmailHandler(
     const verification = await withDatabaseTimeout(
       async () =>
         queryOneDb(
-          `SELECT id, userId, codeExpiry, isVerified FROM UniversityEmailVerifications 
-           WHERE email = @email AND code = @code ORDER BY createdAt DESC LIMIT 1`,
+          `SELECT TOP 1 id, userId, codeExpiry, isVerified FROM UniversityEmailVerifications
+           WHERE email = @email AND code = @code ORDER BY createdAt DESC`,
           { email, code }
         ),
       'Check verification code'
@@ -169,5 +169,6 @@ async function verifyUniversityEmailHandler(
 app.http('verifyUniversityEmail', {
   methods: ['POST'],
   authLevel: 'anonymous',
+  route: 'verify-university-email',
   handler: verifyUniversityEmailHandler
 });

@@ -26,8 +26,8 @@ Object.defineProperty(exports, "__esModule", { value: true });
 const functions_1 = require("@azure/functions");
 const uuid_1 = require("uuid");
 const bcrypt = __importStar(require("bcryptjs"));
-const jwt = __importStar(require("jsonwebtoken"));
 const db_1 = require("@shared/db");
+const tokenManager_1 = require("@shared/tokenManager");
 const errors_1 = require("@shared/errors");
 const env_1 = require("@shared/env");
 const monitoring_1 = require("@shared/monitoring");
@@ -66,7 +66,7 @@ async function signupHandler(request, context) {
         }
         // Parse request body
         const body = (await request.json());
-        const { email, password, firstName, lastName, studyField, studyYear, school, gradeLevel } = body;
+        const { email, password, firstName, lastName, studyField, studyYear, school, gradeLevel, educationLevel, institutionName, degreeProgramme } = body;
         // Add breadcrumb for monitoring
         (0, monitoring_1.addBreadcrumb)(`Signup attempt for ${email}`, {}, 'auth');
         // Validate required fields
@@ -120,8 +120,8 @@ async function signupHandler(request, context) {
         const userId = (0, uuid_1.v4)();
         const now = new Date().toISOString();
         try {
-            await (0, retry_1.withRetry)(async () => (0, db_1.executeDb)(`INSERT INTO Users (id, email, passwordHash, firstName, lastName, studyField, studyYear, studyChallenge, school, gradeLevel, isActive, createdAt, updatedAt)
-             VALUES (@id, @email, @passwordHash, @firstName, @lastName, @studyField, @studyYear, @studyChallenge, @school, @gradeLevel, 1, @createdAt, @updatedAt)`, {
+            await (0, retry_1.withRetry)(async () => (0, db_1.executeDb)(`INSERT INTO Users (id, email, passwordHash, firstName, lastName, studyField, studyYear, studyChallenge, school, gradeLevel, educationLevel, institutionName, degreeProgramme, isActive, createdAt, updatedAt)
+             VALUES (@id, @email, @passwordHash, @firstName, @lastName, @studyField, @studyYear, @studyChallenge, @school, @gradeLevel, @educationLevel, @institutionName, @degreeProgramme, 1, @createdAt, @updatedAt)`, {
                 id: userId,
                 email,
                 passwordHash,
@@ -132,6 +132,9 @@ async function signupHandler(request, context) {
                 studyChallenge: null,
                 school: school || null,
                 gradeLevel: gradeLevel || null,
+                educationLevel: educationLevel || null,
+                institutionName: institutionName || school || null,
+                degreeProgramme: degreeProgramme || null,
                 createdAt: now,
                 updatedAt: now
             }), {
@@ -154,16 +157,13 @@ async function signupHandler(request, context) {
         errors_1.Logger.info(context, `User created successfully: ${userId}`);
         // Set user context for monitoring
         (0, monitoring_1.setUserContext)(userId, email);
-        // Generate JWT token
-        const jwtSecret = env_1.envConfig.get('jwtSecret');
-        const expiresIn = 86400; // 24 hours
-        let token;
+        // Issue token pair (access + refresh) with JTI for blacklisting support
+        let accessToken;
+        let refreshToken;
+        let expiresIn;
         try {
-            token = jwt.sign({
-                userId,
-                email,
-                iat: Math.floor(Date.now() / 1000)
-            }, jwtSecret, { expiresIn });
+            const deviceInfo = request.headers.get('user-agent') || undefined;
+            ({ accessToken, refreshToken, expiresIn } = await (0, tokenManager_1.issueTokenPair)(userId, email, deviceInfo));
         }
         catch (error) {
             errors_1.Logger.error(context, 'Token generation failed', error);
@@ -180,7 +180,8 @@ async function signupHandler(request, context) {
                 email,
                 firstName,
                 lastName,
-                token,
+                token: accessToken,
+                refreshToken,
                 expiresIn
             }
         };

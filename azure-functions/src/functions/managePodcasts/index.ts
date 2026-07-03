@@ -252,11 +252,13 @@ app.http('createPodcast', {
   route: 'podcasts'
 });
 
+// Previously registered on GET 'podcasts' (colliding with podcastsList).
+// Moved to 'podcasts/by-lecture' — callers must pass ?lectureId=<id>.
 app.http('getPodcasts', {
   methods: ['GET'],
   authLevel: 'anonymous',
   handler: getPodcastsHandler,
-  route: 'podcasts'
+  route: 'podcasts/by-lecture'
 });
 
 app.http('deletePodcast', {

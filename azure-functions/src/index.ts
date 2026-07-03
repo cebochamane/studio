@@ -23,7 +23,6 @@ import './functions/twofa/verify';
 import './functions/twofa/loginVerify';
 
 // Import content management functions
-import './functions/lectures';
 import './functions/uploadLecture';
 import './functions/deleteLecture';
 import './functions/getLectures';
@@ -45,6 +44,8 @@ import './functions/flashcards/analytics';
 import './functions/podcastsList';
 import './functions/managePodcasts';
 import './functions/podcastGenerate';
+import './functions/podcastFromDocs';
+import './functions/processPodcastQueue';
 
 // Import chat functions
 import './functions/chatConversations';

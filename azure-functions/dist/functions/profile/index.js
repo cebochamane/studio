@@ -10,7 +10,7 @@ async function profileHandler(request, context) {
         const auth = (0, auth_1.authenticateRequest)(request);
         const userId = auth.userId;
         if (request.method === 'GET') {
-            const user = await (0, db_1.queryOneDb)('SELECT id, email, firstName, lastName, studyField, studyYear, studyChallenge FROM Users WHERE id = @id', { id: userId });
+            const user = await (0, db_1.queryOneDb)('SELECT id, email, firstName, lastName, studyField, studyYear, studyChallenge, educationLevel, school, gradeLevel, institutionName, degreeProgramme FROM Users WHERE id = @id', { id: userId });
             return { status: 200, jsonBody: { success: true, data: user } };
         }
         if (request.method !== 'PUT') {
@@ -24,6 +24,10 @@ async function profileHandler(request, context) {
            studyField = COALESCE(@studyField, studyField),
            studyYear = COALESCE(@studyYear, studyYear),
            studyChallenge = COALESCE(@studyChallenge, studyChallenge),
+           educationLevel = COALESCE(@educationLevel, educationLevel),
+           institutionName = COALESCE(@institutionName, institutionName),
+           gradeLevel = COALESCE(@gradeLevel, gradeLevel),
+           degreeProgramme = COALESCE(@degreeProgramme, degreeProgramme),
            updatedAt = @updatedAt
        WHERE id = @id`, {
             id: userId,
@@ -32,9 +36,13 @@ async function profileHandler(request, context) {
             studyField: body.studyField || null,
             studyYear: body.studyYear || null,
             studyChallenge: body.studyChallenge || null,
+            educationLevel: body.educationLevel || null,
+            institutionName: body.institutionName || null,
+            gradeLevel: body.gradeLevel ?? null,
+            degreeProgramme: body.degreeProgramme || null,
             updatedAt: now
         });
-        const updated = await (0, db_1.queryOneDb)('SELECT id, email, firstName, lastName, studyField, studyYear, studyChallenge FROM Users WHERE id = @id', { id: userId });
+        const updated = await (0, db_1.queryOneDb)('SELECT id, email, firstName, lastName, studyField, studyYear, studyChallenge, educationLevel, school, gradeLevel, institutionName, degreeProgramme FROM Users WHERE id = @id', { id: userId });
         return { status: 200, jsonBody: { success: true, data: updated } };
     }
     catch (error) {

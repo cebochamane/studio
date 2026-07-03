@@ -27,10 +27,11 @@ var __importStar = (this && this.__importStar) || function (mod) {
     return result;
 };
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.authorizeResourceOwnership = exports.authenticateRequest = exports.verifyToken = exports.extractToken = void 0;
+exports.generateDelegationToken = exports.authenticateRequestChecked = exports.authorizeResourceOwnership = exports.authenticateRequest = exports.verifyToken = exports.extractToken = void 0;
 const jwt = __importStar(require("jsonwebtoken"));
 const errors_1 = require("./errors");
 const env_1 = require("./env");
+const tokenManager_1 = require("./tokenManager");
 /**
  * Extract JWT token from Authorization header
  * Expects: "Bearer <token>"
@@ -92,4 +93,37 @@ function authorizeResourceOwnership(userId, resourceOwnerId) {
     }
 }
 exports.authorizeResourceOwnership = authorizeResourceOwnership;
+/**
+ * Authenticate request and check the token's JTI against the blacklist.
+ * Use this on sensitive endpoints (password change, account deletion, etc.)
+ * where a logged-out token must be rejected immediately without waiting for
+ * natural expiry.
+ */
+async function authenticateRequestChecked(request) {
+    const payload = authenticateRequest(request);
+    if (payload.jti && await (0, tokenManager_1.isTokenBlacklisted)(payload.jti)) {
+        throw new errors_1.UnauthorizedError('Token has been revoked. Please log in again.');
+    }
+    return payload;
+}
+exports.authenticateRequestChecked = authenticateRequestChecked;
+/**
+ * Generate a signed delegation token for forwarding user identity
+ * to the AI Engine. This replaces the insecure X-Forwarded-User pattern
+ * with a cryptographically signed short-lived JWT.
+ *
+ * The AI Engine validates this token using the same JWT_SECRET.
+ */
+function generateDelegationToken(userId, email) {
+    const jwtSecret = env_1.envConfig.get('jwtSecret');
+    return jwt.sign({
+        sub: userId,
+        userId,
+        email,
+        purpose: 'delegation',
+        iss: 'uhambo-backend',
+    }, jwtSecret, { expiresIn: '5m' } // Short-lived: 5 minutes
+    );
+}
+exports.generateDelegationToken = generateDelegationToken;
 //# sourceMappingURL=auth.js.map

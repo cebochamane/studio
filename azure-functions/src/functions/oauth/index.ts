@@ -7,11 +7,53 @@ import { Logger, handleError, ValidationError } from '@shared/errors';
 import { envConfig } from '@shared/env';
 import { initializeSentry, captureMessage, setUserContext } from '@shared/monitoring';
 import { withRetry } from '@shared/retry';
+import { issueTokenPair } from '@shared/tokenManager';
 
 // Generic OAuth start and callback handler for Google, LinkedIn, Apple
 
 function buildRedirectUrl(origin: string, path: string) {
   return `${origin}${path}`;
+}
+
+/**
+ * Validate redirectTo against the CORS allowed origins / frontend base URL whitelist.
+ * Compares origins exactly (scheme + host + port) to prevent startsWith bypass attacks
+ * where an attacker registers app.allowed.com.evil.com to pass a prefix check.
+ */
+function validateRedirectTo(redirectTo: string): string {
+  const fallback = process.env.FRONTEND_BASE_URL || '';
+  if (!redirectTo) return fallback;
+
+  const allowedRaw = process.env.CORS_ALLOWED_ORIGINS || '';
+  const allowed = [
+    ...allowedRaw.split(',').map(s => s.trim()).filter(Boolean),
+    fallback,
+  ].filter(Boolean);
+
+  let incomingOrigin: string;
+  try {
+    incomingOrigin = new URL(redirectTo).origin;
+  } catch {
+    return fallback;
+  }
+
+  const safe = allowed.some(origin => {
+    try { return new URL(origin).origin === incomingOrigin; } catch { return false; }
+  });
+
+  return safe ? redirectTo : fallback;
+}
+
+/** Generate a signed CSRF nonce for the OAuth state parameter. */
+function generateOAuthNonce(): string {
+  return require('crypto').randomBytes(32).toString('hex');
+}
+
+/** Parse the _oauth_nonce cookie from a request. */
+function parseNonceCookie(request: HttpRequest): string | null {
+  const cookieHeader = request.headers.get('cookie') || '';
+  const match = cookieHeader.split(';').map(c => c.trim()).find(c => c.startsWith('_oauth_nonce='));
+  return match ? match.slice('_oauth_nonce='.length) : null;
 }
 
 async function exchangeGoogleCode(code: string, redirectUri: string) {
@@ -163,10 +205,14 @@ async function startHandler(request: HttpRequest, context: InvocationContext): P
     const provider = (request.params.provider || '').toLowerCase();
     const origin = request.headers.get('x-forwarded-proto') ? `${request.headers.get('x-forwarded-proto')}://${request.headers.get('x-forwarded-host') || request.headers.get('host')}` : `${request.headers.get('host') ? 'https' : 'http'}://${request.headers.get('host')}`;
     const urlSearch = request.url.includes('?') ? new URL(request.url).searchParams : null;
-    const redirectTo = urlSearch ? urlSearch.get('redirectTo') || '' : '';
+    const redirectTo = validateRedirectTo(urlSearch ? urlSearch.get('redirectTo') || '' : '');
     const rawState = urlSearch ? urlSearch.get('state') || '' : '';
 
     const redirectUri = buildRedirectUrl(origin, `/api/oauth/${provider}/callback`);
+    const nonce = generateOAuthNonce();
+    const statePayload = encodeURIComponent(JSON.stringify({ redirectTo, nonce }));
+    const isSecure = process.env.NODE_ENV === 'production';
+    const nonceCookie = `_oauth_nonce=${nonce}; HttpOnly; SameSite=Lax; Path=/api/oauth${isSecure ? '; Secure' : ''}; Max-Age=600`;
 
     if (provider === 'google') {
       const clientId = process.env.GOOGLE_CLIENT_ID;
@@ -175,9 +221,8 @@ async function startHandler(request: HttpRequest, context: InvocationContext): P
       url.searchParams.set('redirect_uri', redirectUri);
       url.searchParams.set('response_type', 'code');
       url.searchParams.set('scope', 'openid email profile');
-      if (rawState) url.searchParams.set('state', encodeURIComponent(rawState));
-      else if (redirectTo) url.searchParams.set('state', encodeURIComponent(JSON.stringify({ redirectTo })));
-      return { status: 302, headers: { Location: url.toString() } };
+      url.searchParams.set('state', statePayload);
+      return { status: 302, headers: { Location: url.toString(), 'Set-Cookie': nonceCookie } };
     }
 
     if (provider === 'linkedin') {
@@ -187,9 +232,8 @@ async function startHandler(request: HttpRequest, context: InvocationContext): P
       url.searchParams.set('client_id', clientId || '');
       url.searchParams.set('redirect_uri', redirectUri);
       url.searchParams.set('scope', 'r_liteprofile r_emailaddress');
-      if (rawState) url.searchParams.set('state', encodeURIComponent(rawState));
-      else if (redirectTo) url.searchParams.set('state', encodeURIComponent(JSON.stringify({ redirectTo })));
-      return { status: 302, headers: { Location: url.toString() } };
+      url.searchParams.set('state', statePayload);
+      return { status: 302, headers: { Location: url.toString(), 'Set-Cookie': nonceCookie } };
     }
 
     if (provider === 'apple') {
@@ -200,9 +244,8 @@ async function startHandler(request: HttpRequest, context: InvocationContext): P
       url.searchParams.set('client_id', clientId || '');
       url.searchParams.set('redirect_uri', redirectUri);
       url.searchParams.set('scope', 'name email');
-      if (rawState) url.searchParams.set('state', encodeURIComponent(rawState));
-      else if (redirectTo) url.searchParams.set('state', encodeURIComponent(JSON.stringify({ redirectTo })));
-      return { status: 302, headers: { Location: url.toString() } };
+      url.searchParams.set('state', statePayload);
+      return { status: 302, headers: { Location: url.toString(), 'Set-Cookie': nonceCookie } };
     }
 
     return { status: 400, jsonBody: { success: false, error: 'Unsupported provider' } };
@@ -229,7 +272,19 @@ async function callbackHandler(request: HttpRequest, context: InvocationContext)
     const code = codeFromUrl || codeFromBody;
     const state = stateFromUrl;
     const origin = request.headers.get('x-forwarded-proto') ? `${request.headers.get('x-forwarded-proto')}://${request.headers.get('x-forwarded-host') || request.headers.get('host')}` : `${request.headers.get('host') ? 'https' : 'http'}://${request.headers.get('host')}`;
-    const redirectTo = state ? JSON.parse(decodeURIComponent(state)).redirectTo : '';
+
+    // Verify CSRF nonce: the nonce stored in the HttpOnly cookie must match the
+    // one embedded in the state parameter. Mismatch means someone replayed a
+    // foreign OAuth code against this callback (login CSRF).
+    let stateObj: any = {};
+    try { stateObj = state ? JSON.parse(decodeURIComponent(state)) : {}; } catch {}
+    const cookieNonce = parseNonceCookie(request);
+    if (!cookieNonce || !stateObj.nonce || cookieNonce !== stateObj.nonce) {
+      Logger.error(context, 'oauth callback - CSRF nonce mismatch');
+      return { status: 403, jsonBody: { success: false, error: 'Invalid OAuth state. Please try signing in again.' } };
+    }
+
+    const redirectTo = stateObj.redirectTo || '';
     const redirectUri = buildRedirectUrl(origin, `/api/oauth/${provider}/callback`);
 
     if (!code) throw new ValidationError('Missing authorization code');
@@ -241,9 +296,7 @@ async function callbackHandler(request: HttpRequest, context: InvocationContext)
     else throw new ValidationError('Unsupported provider');
 
     let user: any;
-    // support explicit linking via short-lived linkToken passed in state
-    let stateObj: any = {};
-    try { stateObj = state ? JSON.parse(decodeURIComponent(state)) : {}; } catch {}
+    // stateObj already parsed and nonce-verified above
     if (stateObj && stateObj.linkToken) {
       const nowIso = new Date().toISOString();
       const linkRec = await queryOneDb('SELECT userId FROM LinkTokens WHERE token = @token AND expiresAt > @now', { token: stateObj.linkToken, now: nowIso }).catch(() => undefined) as { userId?: string } | undefined;
@@ -270,17 +323,36 @@ async function callbackHandler(request: HttpRequest, context: InvocationContext)
       user = await ensureLocalUserForSocial(provider, profile.providerId, profile.email, profile.firstName, profile.lastName);
     }
 
-    // Issue JWT
-    const jwtSecret = envConfig.get('jwtSecret');
-    const expiresIn = 86400;
-    const token = jwt.sign({ userId: user.id || user.userId || user.id, email: profile.email }, jwtSecret, { expiresIn });
+    const userId = user.id || user.userId;
+    const deviceInfo = request.headers.get('user-agent') || undefined;
+    const finalRedirect = validateRedirectTo(redirectTo) || process.env.FRONTEND_BASE_URL || '/';
+
+    // If the account has 2FA enabled, issue a short-lived challenge token and
+    // redirect to the 2FA screen instead of granting full access. This prevents
+    // bypassing 2FA by signing in via a linked OAuth provider.
+    const twoFA = await queryOneDb<{ enabled: boolean }>(
+      'SELECT enabled FROM TwoFASettings WHERE userId = @userId',
+      { userId }
+    ).catch(() => null);
+
+    if (twoFA?.enabled) {
+      const tempToken = jwt.sign(
+        { userId, email: profile.email, purpose: '2fa-login' },
+        envConfig.get('jwtSecret'),
+        { expiresIn: 300 }
+      );
+      const location = `${finalRedirect}#requires2FA=true&tempToken=${encodeURIComponent(tempToken)}`;
+      return { status: 302, headers: { Location: location } };
+    }
+
+    // Issue token pair (access + refresh) with JTI for blacklisting support
+    const { accessToken, refreshToken } = await issueTokenPair(userId, profile.email, deviceInfo);
 
     captureMessage(`Social login: ${provider} user ${profile.email}`, 'info');
 
-    // Redirect back to frontend with token
-    const finalRedirect = redirectTo || (process.env.FRONTEND_BASE_URL || (request.headers.get('origin') || '/'));
-    const separator = finalRedirect.includes('?') ? '&' : '?';
-    const location = `${finalRedirect}${separator}token=${encodeURIComponent(token)}`;
+    // Redirect back to frontend using a hash fragment so the token never
+    // appears in server logs or the Referer header.
+    const location = `${finalRedirect}#token=${encodeURIComponent(accessToken)}&refreshToken=${encodeURIComponent(refreshToken)}`;
     return { status: 302, headers: { Location: location } };
   } catch (error) {
     Logger.error(context, 'oauth callback failed', error);

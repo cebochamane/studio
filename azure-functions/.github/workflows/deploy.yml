@@ -6,9 +6,9 @@ on:
   workflow_dispatch:
 
 env:
-  NODE_VERSION: '18.x'
-  AZURE_FUNCTIONAPP_NAME: uhambo-backend
-  AZURE_FUNCTIONAPP_PACKAGE_PATH: './publish'
+  NODE_VERSION: '20.x'
+  AZURE_FUNCTIONAPP_NAME: uhambo-api
+  AZURE_FUNCTIONAPP_PACKAGE_PATH: './azure-functions'
 
 jobs:
   build-and-deploy:

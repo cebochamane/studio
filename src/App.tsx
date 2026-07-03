@@ -1,11 +1,13 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Route, Routes, Navigate } from "react-router-dom";
+import { BrowserRouter, Route, Routes, Navigate, useLocation } from "react-router-dom";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { AuthProvider, useAuth } from "@/contexts/AuthContext";
 import { GameProvider } from "@/contexts/GameContext";
 import LoadingSplash from "@/components/ui/LoadingSplash";
+import { useLayoutEffect, useRef } from "react";
+import gsap from "gsap";
 import Index from "./pages/Index";
 import Login from "./pages/Login";
 import Signup from "./pages/Signup";
@@ -49,16 +51,23 @@ const OnboardingRoute = ({ children }: { children: React.ReactNode }) => {
   return <>{children}</>;
 };
 
-const AppShell = () => {
-  const { isLoading } = useAuth();
+const AnimatedRoutes = () => {
+  const location = useLocation();
+  const wrapperRef = useRef<HTMLDivElement>(null);
 
-  if (isLoading) {
-    return <LoadingSplash />;
-  }
+  useLayoutEffect(() => {
+    const el = wrapperRef.current;
+    if (!el) return;
+    gsap.fromTo(
+      el,
+      { opacity: 0, y: 10 },
+      { opacity: 1, y: 0, duration: 0.28, ease: 'power2.out', clearProps: 'transform' }
+    );
+  }, [location.pathname]);
 
   return (
-    <BrowserRouter>
-      <Routes>
+    <div ref={wrapperRef} className="contents">
+      <Routes location={location}>
         <Route path="/" element={<Index />} />
         <Route path="/login" element={<Login />} />
         <Route path="/signup" element={<Signup />} />
@@ -86,6 +95,20 @@ const AppShell = () => {
         <Route path="/verify-email" element={<VerifyEmail />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
+    </div>
+  );
+};
+
+const AppShell = () => {
+  const { isLoading } = useAuth();
+
+  if (isLoading) {
+    return <LoadingSplash />;
+  }
+
+  return (
+    <BrowserRouter>
+      <AnimatedRoutes />
     </BrowserRouter>
   );
 };

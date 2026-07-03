@@ -2,6 +2,7 @@
 // CRUD operations for assessments within courses
 
 import { AzureFunction, Context, HttpRequest } from '@azure/functions';
+import { v4 as uuidv4 } from 'uuid';
 import { getDatabase } from '../../database';
 import { CreateAssessmentRequest, UpdateAssessmentRequest } from '../../types/grade';
 import { authenticateRequest } from '../../../shared/auth';
@@ -84,7 +85,7 @@ const assessmentFunction: AzureFunction = async (context: Context, req: HttpRequ
         return;
       }
 
-      const assessmentId = require('uuid').v4();
+      const assessmentId = uuidv4();
       const now = new Date();
 
       await db.request()

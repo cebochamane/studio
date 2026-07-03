@@ -7,11 +7,13 @@ import { HttpRequest, InvocationContext } from '@azure/functions';
 import * as jwt from 'jsonwebtoken';
 import { UnauthorizedError } from './errors';
 import { envConfig } from './env';
+import { isTokenBlacklisted } from './tokenManager';
 
 export interface AuthPayload {
   userId: string;
   email: string;
   iat: number;
+  jti?: string;
 }
 
 /**
@@ -76,6 +78,20 @@ export function authorizeResourceOwnership(userId: string, resourceOwnerId: stri
   if (userId !== resourceOwnerId) {
     throw new UnauthorizedError('Unauthorized: You do not have access to this resource');
   }
+}
+
+/**
+ * Authenticate request and check the token's JTI against the blacklist.
+ * Use this on sensitive endpoints (password change, account deletion, etc.)
+ * where a logged-out token must be rejected immediately without waiting for
+ * natural expiry.
+ */
+export async function authenticateRequestChecked(request: HttpRequest): Promise<AuthPayload> {
+  const payload = authenticateRequest(request);
+  if (payload.jti && await isTokenBlacklisted(payload.jti)) {
+    throw new UnauthorizedError('Token has been revoked. Please log in again.');
+  }
+  return payload;
 }
 
 /**

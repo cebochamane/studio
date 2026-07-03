@@ -157,11 +157,13 @@ functions_1.app.http('createPodcast', {
     handler: createPodcastHandler,
     route: 'podcasts'
 });
+// Previously registered on GET 'podcasts' (colliding with podcastsList).
+// Moved to 'podcasts/by-lecture' — callers must pass ?lectureId=<id>.
 functions_1.app.http('getPodcasts', {
     methods: ['GET'],
     authLevel: 'anonymous',
     handler: getPodcastsHandler,
-    route: 'podcasts'
+    route: 'podcasts/by-lecture'
 });
 functions_1.app.http('deletePodcast', {
     methods: ['DELETE'],

@@ -1,5 +1,4 @@
 import { useEffect, useMemo, useState } from 'react';
-import Navbar from '@/components/Navbar';
 import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
@@ -32,7 +31,7 @@ interface ChatMessage {
   createdAt: string;
 }
 
-const ChatPage = () => {
+const ChatPage = ({ embedded = false }: { embedded?: boolean }) => {
   const { user } = useAuth();
   const [conversations, setConversations] = useState<ConversationItem[]>([]);
   const [activeId, setActiveId] = useState<string | null>(null);
@@ -127,10 +126,9 @@ const ChatPage = () => {
   };
 
   return (
-    <div className="min-h-screen bg-background">
-      <Navbar />
-      <div className="max-w-6xl mx-auto px-6 py-10">
-        <div className="flex items-start justify-between gap-4 mb-6">
+    <div className={embedded ? 'h-full flex flex-col' : 'bg-background'}>
+      <div className={embedded ? 'flex-1 min-h-0 flex flex-col overflow-hidden px-6 py-5' : 'px-4 py-5 sm:px-6 sm:py-8 max-w-6xl sm:mx-auto'}>
+        <div className="flex items-start justify-between gap-4 mb-4">
           <div>
             <h1 className="text-foreground" style={{ fontFamily: "'Lora', serif", fontSize: '32px', fontWeight: 500 }}>AI Study Chat</h1>
             <p className="text-muted-foreground">Ask questions and get answers grounded in your study sources.</p>
@@ -138,10 +136,10 @@ const ChatPage = () => {
           <Button variant="secondary" onClick={startNewChat}>New chat</Button>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-          <Card className="p-4 lg:col-span-1">
+        <div className={embedded ? 'grid grid-cols-1 md:grid-cols-3 gap-4 flex-1 min-h-0' : 'grid grid-cols-1 md:grid-cols-3 gap-4'}>
+          <Card className={`p-4 lg:col-span-1 ${embedded ? 'flex flex-col overflow-hidden' : ''}`}>
             <p className="text-sm font-medium text-foreground mb-3">Conversations</p>
-            <div className="space-y-2">
+            <div className={embedded ? 'flex-1 min-h-0 overflow-y-auto space-y-2' : 'space-y-2'}>
               {conversations.length === 0 ? (
                 <p className="text-sm text-muted-foreground">No conversations yet.</p>
               ) : (
@@ -159,7 +157,7 @@ const ChatPage = () => {
             </div>
           </Card>
 
-          <Card className="p-5 lg:col-span-2 flex flex-col gap-4 min-h-[520px]">
+          <Card className={`p-5 lg:col-span-2 flex flex-col gap-4 ${embedded ? 'overflow-hidden' : 'min-h-[520px]'}`}>
             {!user ? (
               <p className="text-sm text-muted-foreground">Log in to start chatting.</p>
             ) : (

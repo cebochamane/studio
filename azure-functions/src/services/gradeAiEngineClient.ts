@@ -79,7 +79,7 @@ export class GradeAiEngineClient {
       headers['X-Service-Token'] = serviceToken;
     }
     if (forwardedUser) {
-      // Generate a signed delegation token instead of trusting a raw header value
+      headers['X-Forwarded-User'] = forwardedUser;
       headers['X-Delegated-User-Token'] = generateDelegationToken(forwardedUser, '');
     }
     headers['X-Correlation-ID'] = correlationId || headers['X-Correlation-ID'] || (process.env.CORRELATION_ID || '');

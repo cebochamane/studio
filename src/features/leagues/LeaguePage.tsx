@@ -46,13 +46,13 @@ const LeaguePage = () => {
   };
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="h-[100dvh] flex flex-col overflow-hidden bg-background">
       <Navbar />
-      <div className="max-w-6xl mx-auto px-6 py-10">
-        <h1 className="text-foreground mb-1" style={{ fontFamily: "'Lora', serif", fontSize: '32px', fontWeight: 500 }}>
+      <div className="flex-1 overflow-y-auto px-4 sm:px-6 md:px-10 lg:px-14 py-6 sm:py-8">
+        <h1 className="text-foreground mb-1 text-2xl sm:text-3xl" style={{ fontFamily: "'Lora', serif", fontWeight: 500 }}>
           Uhambo Leagues
         </h1>
-        <p className="text-muted-foreground mb-8">Global, provincial, and group leaderboards — powered by XP and streaks (localStorage V1).</p>
+        <p className="text-muted-foreground mb-5 sm:mb-8 text-sm sm:text-base">Global, provincial, and group leaderboards — powered by XP and streaks.</p>
 
         <Tabs value={tab} onValueChange={(v) => setTab(v as 'overview' | 'create' | 'join')}>
           <TabsList>

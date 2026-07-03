@@ -32,6 +32,7 @@ const env_1 = require("@shared/env");
 const monitoring_1 = require("@shared/monitoring");
 const retry_1 = require("@shared/retry");
 const rateLimiter_1 = require("@shared/rateLimiter");
+const tokenManager_1 = require("@shared/tokenManager");
 /**
  * login - POST /api/login
  * Authenticate user with email and password, return JWT token
@@ -140,16 +141,13 @@ async function loginHandler(request, context) {
                 jsonBody: challengeResponse
             };
         }
-        // Generate JWT token
-        const jwtSecret = env_1.envConfig.get('jwtSecret');
-        const expiresIn = 86400; // 24 hours
-        let token;
+        // Issue token pair (access + refresh) with JTI for blacklisting support
+        let accessToken;
+        let refreshToken;
+        let expiresIn;
         try {
-            token = jwt.sign({
-                userId: user.id,
-                email: user.email,
-                iat: Math.floor(Date.now() / 1000)
-            }, jwtSecret, { expiresIn });
+            const deviceInfo = request.headers.get('user-agent') || undefined;
+            ({ accessToken, refreshToken, expiresIn } = await (0, tokenManager_1.issueTokenPair)(user.id, user.email, deviceInfo));
         }
         catch (error) {
             errors_1.Logger.error(context, 'Token generation failed', error);
@@ -166,7 +164,8 @@ async function loginHandler(request, context) {
                 email: user.email,
                 firstName: user.firstName,
                 lastName: user.lastName,
-                token,
+                token: accessToken,
+                refreshToken,
                 expiresIn
             }
         };

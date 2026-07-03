@@ -12,21 +12,44 @@ const email_1 = require("@shared/email");
 const retry_1 = require("@shared/retry");
 const timeout_1 = require("@shared/timeout");
 const uuid_1 = require("uuid");
-// List of supported university domains
-const SUPPORTED_UNIVERSITIES = {
-    'student.wits.ac.za': { name: 'University of the Witwatersrand', shortName: 'Wits' },
-    'student.uct.ac.za': { name: 'University of Cape Town', shortName: 'UCT' },
-    'student.sun.ac.za': { name: 'Stellenbosch University', shortName: 'Stellenbosch' },
-    'student.up.ac.za': { name: 'University of Pretoria', shortName: 'UP' },
-    'student.ru.ac.za': { name: 'Rhodes University', shortName: 'Rhodes' },
-    'student.ukzn.ac.za': { name: 'University of KwaZulu-Natal', shortName: 'UKZN' },
-    'student.mandela.ac.za': { name: 'Nelson Mandela University', shortName: 'Mandela' },
-    'student.nmmu.ac.za': { name: 'Nelson Mandela Metropolitan University', shortName: 'NMMU' },
+// Known university domains for display names — any .ac.za domain is accepted
+const KNOWN_UNIVERSITIES = {
+    'myuct.ac.za': { name: 'University of Cape Town', shortName: 'UCT' },
+    'uct.ac.za': { name: 'University of Cape Town', shortName: 'UCT' },
+    'students.wits.ac.za': { name: 'University of the Witwatersrand', shortName: 'Wits' },
+    'wits.ac.za': { name: 'University of the Witwatersrand', shortName: 'Wits' },
+    'sun.ac.za': { name: 'Stellenbosch University', shortName: 'Stellenbosch' },
+    'stud.sun.ac.za': { name: 'Stellenbosch University', shortName: 'Stellenbosch' },
+    'tuks.co.za': { name: 'University of Pretoria', shortName: 'UP' },
+    'up.ac.za': { name: 'University of Pretoria', shortName: 'UP' },
+    'stu.ukzn.ac.za': { name: 'University of KwaZulu-Natal', shortName: 'UKZN' },
+    'ukzn.ac.za': { name: 'University of KwaZulu-Natal', shortName: 'UKZN' },
+    'mandela.ac.za': { name: 'Nelson Mandela University', shortName: 'NMU' },
     'student.uj.ac.za': { name: 'University of Johannesburg', shortName: 'UJ' },
-    'student.unizulu.ac.za': { name: 'University of Zululand', shortName: 'UniZulu' },
-    'student.univen.ac.za': { name: 'University of Venda', shortName: 'UNIVEN' },
-    'student.nwu.ac.za': { name: 'North-West University', shortName: 'NWU' }
+    'uj.ac.za': { name: 'University of Johannesburg', shortName: 'UJ' },
+    'ru.ac.za': { name: 'Rhodes University', shortName: 'Rhodes' },
+    'nwu.ac.za': { name: 'North-West University', shortName: 'NWU' },
+    'unizulu.ac.za': { name: 'University of Zululand', shortName: 'UniZulu' },
+    'univen.ac.za': { name: 'University of Venda', shortName: 'UNIVEN' },
+    'dut.ac.za': { name: 'Durban University of Technology', shortName: 'DUT' },
+    'cput.ac.za': { name: 'Cape Peninsula University of Technology', shortName: 'CPUT' },
+    'tut.ac.za': { name: 'Tshwane University of Technology', shortName: 'TUT' },
+    'wsu.ac.za': { name: 'Walter Sisulu University', shortName: 'WSU' },
+    'ufh.ac.za': { name: 'University of Fort Hare', shortName: 'UFH' },
+    'ul.ac.za': { name: 'University of Limpopo', shortName: 'UL' },
+    'uwc.ac.za': { name: 'University of the Western Cape', shortName: 'UWC' },
+    'unisa.ac.za': { name: 'University of South Africa', shortName: 'UNISA' },
+    'smu.ac.za': { name: 'Sefako Makgatho Health Sciences University', shortName: 'SMU' },
+    'cut.ac.za': { name: 'Central University of Technology', shortName: 'CUT' },
+    'mut.ac.za': { name: 'Mangosuthu University of Technology', shortName: 'MUT' },
+    'vut.ac.za': { name: 'Vaal University of Technology', shortName: 'VUT' },
 };
+function getUniversityInfo(domain) {
+    return KNOWN_UNIVERSITIES[domain] ?? { name: 'South African University', shortName: domain.replace('.ac.za', '').replace('.co.za', '').toUpperCase() };
+}
+function isSupportedDomain(domain) {
+    return domain.endsWith('.ac.za') || domain in KNOWN_UNIVERSITIES;
+}
 /**
  * POST /api/login-with-university-email
  * Send verification code to university email
@@ -41,8 +64,8 @@ async function universityEmailLoginHandler(request, context) {
         if (!email || !domain) {
             throw new errors_1.ValidationError('email and domain are required');
         }
-        if (!SUPPORTED_UNIVERSITIES[domain]) {
-            throw new errors_1.ValidationError('Unsupported university domain');
+        if (!isSupportedDomain(domain)) {
+            throw new errors_1.ValidationError('Please use a South African university email address (.ac.za)');
         }
         // Verify email format matches domain
         if (!email.endsWith(`@${domain}`)) {
@@ -91,8 +114,14 @@ async function universityEmailLoginHandler(request, context) {
             codeExpiry,
             createdAt: new Date().toISOString()
         }), { maxAttempts: 3 });
-        // Send verification email with code
-        await (0, email_1.sendVerificationEmail)(email, userId, verificationCode, context);
+        // Send verification email with 6-digit code
+        const uniName = getUniversityInfo(domain).name;
+        (0, email_1.getEmailService)().enqueue({
+            to: email,
+            subject: `${verificationCode} — your Uhambo verification code`,
+            html: `<!DOCTYPE html><html><body style="margin:0;padding:40px 20px;font-family:Georgia,serif;background:#f9f9f9;color:#111"><table width="100%" cellpadding="0" cellspacing="0"><tr><td align="center"><table width="560" cellpadding="0" cellspacing="0" style="background:#fff;border:1px solid #e5e5e5;border-radius:12px;overflow:hidden"><tr><td style="padding:40px 48px 32px"><p style="margin:0 0 4px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#888">Uhambo</p><h1 style="margin:0 0 24px;font-size:28px;font-weight:500">Your verification code</h1><p style="margin:0 0 24px;font-size:16px;line-height:1.6;color:#444">Enter this code to verify your ${uniName} email and sign in to Uhambo:</p><div style="background:#f5f5f5;border-radius:12px;padding:24px;text-align:center;margin-bottom:24px"><span style="font-size:42px;font-weight:700;letter-spacing:0.2em;color:#111;font-family:monospace">${verificationCode}</span></div><p style="margin:0;font-size:13px;color:#888">This code expires in 10 minutes. Do not share it with anyone.</p></td></tr><tr><td style="padding:20px 48px;border-top:1px solid #f0f0f0"><p style="margin:0;font-size:12px;color:#bbb">If you didn't request this, you can safely ignore this email.</p></td></tr></table></td></tr></table></body></html>`,
+            text: `Your Uhambo verification code is: ${verificationCode}\n\nThis code expires in 10 minutes.`,
+        });
         errors_1.Logger.info(context, `University email verification sent to ${email}`);
         (0, monitoring_1.captureMessage)(`University email verification code sent to ${email}`, 'info');
         return {
@@ -112,6 +141,7 @@ async function universityEmailLoginHandler(request, context) {
 functions_1.app.http('universityEmailLogin', {
     methods: ['POST'],
     authLevel: 'anonymous',
+    route: 'login-with-university-email',
     handler: universityEmailLoginHandler
 });
 //# sourceMappingURL=index.js.map

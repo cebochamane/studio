@@ -49,7 +49,7 @@ async function sendVerificationHandler(request, context) {
             createdAt: new Date().toISOString()
         }), { maxAttempts: 3 });
         // Send verification email
-        await (0, email_1.sendVerificationEmail)(email, userId, verificationToken, context);
+        await (0, email_1.sendVerificationEmail)(email, userId, verificationToken);
         errors_1.Logger.info(context, `Verification email sent to ${email}`);
         (0, monitoring_1.captureMessage)(`Email verification sent to ${email}`, 'info');
         return {

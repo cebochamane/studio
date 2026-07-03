@@ -82,7 +82,7 @@ async function forgotPasswordHandler(request, context) {
             // Don't expose token storage error to user
         }
         // Send reset email
-        await (0, email_1.sendPasswordResetEmail)(user.email, user.id, resetToken, context);
+        await (0, email_1.sendPasswordResetEmail)(user.email, user.id, resetToken);
         errors_1.Logger.info(context, `Password reset email sent to ${user.email}`);
         (0, monitoring_1.captureMessage)(`Password reset requested for ${user.email}`, 'info');
         return {

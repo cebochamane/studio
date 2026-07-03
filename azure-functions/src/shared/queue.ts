@@ -59,6 +59,28 @@ export async function receiveQueueMessage(): Promise<{ id: string; body: QueueMe
   };
 }
 
+/**
+ * Send a message to a named queue (not the default one from env config).
+ * Creates the queue if it doesn't exist.
+ */
+export async function sendToNamedQueue(queueName: string, message: unknown): Promise<void> {
+  const connStr = envConfig.get('storageConnectionString');
+  if (!connStr) throw new Error('AZURE_STORAGE_CONNECTION_STRING not configured');
+
+  const serviceClient = QueueServiceClient.fromConnectionString(connStr);
+  const queue = serviceClient.getQueueClient(queueName);
+
+  try {
+    await queue.create();
+  } catch (error: any) {
+    if (error.code !== 'QueueAlreadyExists') throw error;
+  }
+
+  await queue.sendMessage(
+    Buffer.from(JSON.stringify(message)).toString('base64')
+  );
+}
+
 export async function deleteQueueMessage(messageId: string, popReceipt: string): Promise<void> {
   const queue = await getQueueClient();
   await queue.deleteMessage(messageId, popReceipt);
