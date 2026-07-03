@@ -1,0 +1,265 @@
+import { app, HttpRequest, HttpResponseInit, InvocationContext } from '@azure/functions';
+import { v4 as uuidv4 } from 'uuid';
+import { getDatabase } from '../database';
+import { authenticateRequest } from '../../shared/auth';
+import { CourseOutlineParser } from '../../services/courseOutlineParser';
+import { GradeAiEngineClient } from '../../services/gradeAiEngineClient';
+import { GradeCalculationEngine } from '../../services/gradeCalculationEngine';
+import { envConfig } from '../../shared/env';
+
+// ── List courses ──────────────────────────────────────────────────────────────
+
+async function listCoursesHandler(req: HttpRequest, ctx: InvocationContext): Promise<HttpResponseInit> {
+  let userId: string;
+  try { userId = authenticateRequest(req as any).userId; }
+  catch { return { status: 401, jsonBody: { error: 'Unauthorized' } }; }
+
+  const db = await getDatabase();
+  const result = await db.request()
+    .input('userId', userId)
+    .query('SELECT * FROM Courses WHERE userId = @userId ORDER BY updatedAt DESC') as any;
+
+  return { status: 200, jsonBody: { success: true, data: result.recordset } };
+}
+
+// ── Upload & parse a course outline ──────────────────────────────────────────
+
+async function uploadOutlineHandler(req: HttpRequest, ctx: InvocationContext): Promise<HttpResponseInit> {
+  let userId: string;
+  try { userId = authenticateRequest(req as any).userId; }
+  catch { return { status: 401, jsonBody: { error: 'Unauthorized' } }; }
+
+  const body = await req.json() as any;
+  if (!body?.content || !body?.moduleName) {
+    return { status: 400, jsonBody: { error: 'content and moduleName are required' } };
+  }
+
+  const authorization = req.headers.get('Authorization') || req.headers.get('authorization') || undefined;
+
+  let parsed: any;
+  if (GradeAiEngineClient.isConfigured()) {
+    const correlationId = req.headers.get('x-correlation-id') || uuidv4();
+    const aiParsed: any = await GradeAiEngineClient.parseOutline(
+      {
+        module_name: body.moduleName,
+        text: body.content,
+        semester: body.semester,
+        credits: body.credits ? Number(body.credits) : undefined,
+        lecturer_name: body.lecturerName,
+        target_grade: body.targetGrade ? Number(body.targetGrade) : undefined,
+      },
+      authorization,
+      userId,
+      correlationId,
+    );
+    parsed = {
+      courseName: aiParsed.course?.module_name || body.moduleName,
+      courseCode: body.courseCode,
+      lecturer: aiParsed.course?.lecturer_name || body.lecturerName,
+      semester: aiParsed.course?.semester || body.semester || 'Semester 1',
+      year: new Date().getFullYear(),
+      credits: aiParsed.course?.credits || (body.credits ? Number(body.credits) : null),
+      targetGrade: body.targetGrade ? Number(body.targetGrade) : 50,
+      assessments: (aiParsed.assessments || []).map((a: any) => ({
+        name: a.name,
+        type: a.assessment_type || 'other',
+        weight: a.weighting,
+        dueDate: a.due_date,
+      })),
+    };
+  } else if (envConfig.isProduction()) {
+    return { status: 503, jsonBody: { error: 'Grade AI service unavailable' } };
+  } else {
+    parsed = CourseOutlineParser.parseText(body.content);
+    parsed.courseName = parsed.courseName || body.moduleName;
+    parsed.targetGrade = body.targetGrade ? Number(body.targetGrade) : 50;
+    parsed.semester = parsed.semester || body.semester || 'Semester 1';
+    parsed.lecturer = parsed.lecturer || body.lecturerName || null;
+    parsed.credits = body.credits ? Number(body.credits) : null;
+  }
+
+  const validation = CourseOutlineParser.validate(parsed);
+  if (!validation.valid) {
+    return { status: 400, jsonBody: { error: 'Invalid course outline', details: validation.errors } };
+  }
+
+  const db = await getDatabase();
+  const courseId = uuidv4();
+  const outlineId = uuidv4();
+  const now = new Date();
+
+  await db.request()
+    .input('id', courseId)
+    .input('userId', userId)
+    .input('name', parsed.courseName)
+    .input('code', parsed.courseCode || null)
+    .input('lecturerName', parsed.lecturer || null)
+    .input('semester', parsed.semester)
+    .input('year', parsed.year || now.getFullYear())
+    .input('credits', parsed.credits || null)
+    .input('targetGrade', String(parsed.targetGrade || 50))
+    .input('status', 'active')
+    .input('now', now)
+    .query(`
+      INSERT INTO Courses (id, userId, name, code, lecturerName, semester, year, credits, targetGrade, currentAverage, status, createdAt, updatedAt)
+      VALUES (@id, @userId, @name, @code, @lecturerName, @semester, @year, @credits, @targetGrade, 0, @status, @now, @now)
+    `);
+
+  await db.request()
+    .input('id', outlineId)
+    .input('courseId', courseId)
+    .input('sourceType', 'text_input')
+    .input('sourceFileName', `${parsed.courseName}.txt`)
+    .input('parsedJson', JSON.stringify(parsed))
+    .input('now', now)
+    .query(`
+      INSERT INTO CourseOutlines (id, courseId, sourceType, sourceFileName, parsedJson, parseStatus, createdAt, updatedAt)
+      VALUES (@id, @courseId, @sourceType, @sourceFileName, @parsedJson, 'parsed', @now, @now)
+    `);
+
+  for (const assessment of parsed.assessments || []) {
+    await db.request()
+      .input('id', uuidv4())
+      .input('courseId', courseId)
+      .input('name', assessment.name)
+      .input('type', assessment.type || 'other')
+      .input('weight', assessment.weight || 0)
+      .input('dueDate', assessment.dueDate ? new Date(assessment.dueDate) : null)
+      .input('now', now)
+      .query(`
+        INSERT INTO CourseAssessments (id, courseId, name, assessmentType, weight, dueDate, status, createdAt, updatedAt)
+        VALUES (@id, @courseId, @name, @type, @weight, @dueDate, 'pending', @now, @now)
+      `);
+  }
+
+  return {
+    status: 201,
+    jsonBody: {
+      success: true,
+      data: {
+        courseId,
+        courseName: parsed.courseName,
+        assessmentsCreated: (parsed.assessments || []).length,
+      },
+    },
+  };
+}
+
+// ── Get single course with grade breakdown ────────────────────────────────────
+
+async function getCourseHandler(req: HttpRequest, ctx: InvocationContext): Promise<HttpResponseInit> {
+  let userId: string;
+  try { userId = authenticateRequest(req as any).userId; }
+  catch { return { status: 401, jsonBody: { error: 'Unauthorized' } }; }
+
+  const courseId = req.params.courseId;
+  const db = await getDatabase();
+
+  const courseResult = await db.request()
+    .input('courseId', courseId)
+    .input('userId', userId)
+    .query('SELECT * FROM Courses WHERE id = @courseId AND userId = @userId') as any;
+
+  if (!courseResult.recordset.length) {
+    return { status: 404, jsonBody: { error: 'Course not found' } };
+  }
+
+  const assessmentsResult = await db.request()
+    .input('courseId', courseId)
+    .query('SELECT * FROM CourseAssessments WHERE courseId = @courseId ORDER BY dueDate ASC') as any;
+
+  const marksResult = await db.request()
+    .input('courseId', courseId)
+    .input('userId', userId)
+    .query('SELECT * FROM AssessmentMarks WHERE courseId = @courseId AND userId = @userId') as any;
+
+  const course = courseResult.recordset[0];
+  const assessments = assessmentsResult.recordset;
+  const marks = marksResult.recordset;
+
+  const grades = GradeCalculationEngine.calculateCourseGrades(course, assessments, marks);
+
+  return {
+    status: 200,
+    jsonBody: {
+      success: true,
+      data: { course, assessments, grades },
+    },
+  };
+}
+
+// ── Record a mark ─────────────────────────────────────────────────────────────
+
+async function recordMarkHandler(req: HttpRequest, ctx: InvocationContext): Promise<HttpResponseInit> {
+  let userId: string;
+  try { userId = authenticateRequest(req as any).userId; }
+  catch { return { status: 401, jsonBody: { error: 'Unauthorized' } }; }
+
+  const { courseId, assessmentId } = req.params;
+  const body = await req.json() as any;
+  const { score, maxScore = 100 } = body;
+
+  if (score == null) return { status: 400, jsonBody: { error: 'score is required' } };
+
+  const db = await getDatabase();
+  const percentage = (Number(score) / Number(maxScore)) * 100;
+  const now = new Date();
+  const markId = uuidv4();
+
+  // Upsert: delete existing then insert
+  await db.request()
+    .input('assessmentId', assessmentId)
+    .input('userId', userId)
+    .query('DELETE FROM AssessmentMarks WHERE assessmentId = @assessmentId AND userId = @userId');
+
+  await db.request()
+    .input('id', markId)
+    .input('courseId', courseId)
+    .input('assessmentId', assessmentId)
+    .input('userId', userId)
+    .input('marksObtained', Number(score))
+    .input('maxMarks', Number(maxScore))
+    .input('marksPercentage', percentage)
+    .input('now', now)
+    .query(`
+      INSERT INTO AssessmentMarks (id, courseId, assessmentId, userId, marksObtained, maxMarks, marksPercentage, createdAt, updatedAt)
+      VALUES (@id, @courseId, @assessmentId, @userId, @marksObtained, @maxMarks, @marksPercentage, @now, @now)
+    `);
+
+  await db.request()
+    .input('courseId', courseId)
+    .input('now', now)
+    .query('UPDATE Courses SET updatedAt = @now WHERE id = @courseId');
+
+  return { status: 200, jsonBody: { success: true } };
+}
+
+// ── Registrations ─────────────────────────────────────────────────────────────
+
+app.http('gradeCoursesList', {
+  methods: ['GET'],
+  authLevel: 'anonymous',
+  handler: listCoursesHandler,
+  route: 'grades/courses',
+});
+
+app.http('gradeCourseUploadOutline', {
+  methods: ['POST'],
+  authLevel: 'anonymous',
+  handler: uploadOutlineHandler,
+  route: 'grades/courses/upload-outline',
+});
+
+app.http('gradeCourseSingle', {
+  methods: ['GET'],
+  authLevel: 'anonymous',
+  handler: getCourseHandler,
+  route: 'grades/courses/{courseId}',
+});
+
+app.http('gradeCourseRecordMark', {
+  methods: ['POST'],
+  authLevel: 'anonymous',
+  handler: recordMarkHandler,
+  route: 'grades/courses/{courseId}/assessments/{assessmentId}/mark',
+});

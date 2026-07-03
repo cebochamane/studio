@@ -12,6 +12,7 @@ import SourcesPage from '@/features/sources/SourcesPage';
 import FlashcardsPage from '@/features/flashcards/FlashcardsPage';
 import MockTestPage from '@/features/mock-tests/MockTestPage';
 import PodcastStudioPage from '@/features/podcasts/PodcastStudioPage';
+import GradesPage from '@/features/grades/GradesPage';
 import { useAuth } from '@/contexts/AuthContext';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
@@ -22,6 +23,7 @@ import {
   BookOpen,
   Presentation,
   Podcast,
+  BarChart2,
   Timer,
   Target,
   ChevronRight,
@@ -30,7 +32,7 @@ import {
 
 // ─── Types ────────────────────────────────────────────────────────────────────
 
-type Tool = 'overview' | 'chat' | 'notes' | 'sources' | 'flashcards' | 'mock-tests' | 'podcasts';
+type Tool = 'overview' | 'chat' | 'notes' | 'sources' | 'flashcards' | 'mock-tests' | 'podcasts' | 'grades';
 
 // ─── Sidebar config ───────────────────────────────────────────────────────────
 
@@ -41,6 +43,7 @@ const TOOLS: { id: Tool; label: string; Icon: React.ElementType; desc: string }[
   { id: 'flashcards', label: 'Flashcards',     Icon: BookOpen,          desc: 'Spaced repetition review'     },
   { id: 'mock-tests', label: 'Mock Tests',     Icon: Presentation,      desc: 'AI-generated practice tests'  },
   { id: 'podcasts',   label: 'Podcast Studio', Icon: Podcast,           desc: 'Turn lectures into audio'     },
+  { id: 'grades',     label: 'Grades',         Icon: BarChart2,         desc: 'Track marks and forecast grade'},
 ];
 
 // ─── Overview panel ───────────────────────────────────────────────────────────
@@ -120,7 +123,7 @@ const OverviewPanel = ({
 
 // ─── Component ────────────────────────────────────────────────────────────────
 
-const VALID_TOOLS = new Set<Tool>(['overview', 'chat', 'notes', 'sources', 'flashcards', 'mock-tests', 'podcasts']);
+const VALID_TOOLS = new Set<Tool>(['overview', 'chat', 'notes', 'sources', 'flashcards', 'mock-tests', 'podcasts', 'grades']);
 
 const StudyWorkspace = () => {
   const [searchParams, setSearchParams] = useSearchParams();
@@ -153,6 +156,7 @@ const StudyWorkspace = () => {
       case 'flashcards': return <FlashcardsPage embedded={embedded} />;
       case 'mock-tests': return <MockTestPage embedded={embedded} />;
       case 'podcasts':   return <PodcastStudioPage embedded={embedded} />;
+      case 'grades':     return <GradesPage embedded={embedded} />;
     }
   };
 
