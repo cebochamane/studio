@@ -19,10 +19,10 @@ function useParallax() {
   const my = useMotionValue(0.5);
   const sx = useSpring(mx, { stiffness: 60, damping: 20 });
   const sy = useSpring(my, { stiffness: 60, damping: 20 });
-  const rotX = useTransform(sy, [0, 1], [6, -6]);
-  const rotY = useTransform(sx, [0, 1], [-6, 6]);
-  const tx   = useTransform(sx, [0, 1], [-12, 12]);
-  const ty   = useTransform(sy, [0, 1], [-8, 8]);
+  const rotateX = useTransform(sy, [0, 1], [6, -6]);
+  const rotateY = useTransform(sx, [0, 1], [-6, 6]);
+  const tx      = useTransform(sx, [0, 1], [-12, 12]);
+  const ty      = useTransform(sy, [0, 1], [-8, 8]);
 
   useEffect(() => {
     const move = (e: MouseEvent) => {
@@ -33,13 +33,13 @@ function useParallax() {
     return () => window.removeEventListener('mousemove', move);
   }, [mx, my]);
 
-  return { rotX, rotY, tx, ty };
+  return { rotateX, rotateY, tx, ty };
 }
 
 const NotFound = () => {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const rafRef    = useRef<number>(0);
-  const { rotX, rotY, tx, ty } = useParallax();
+  const { rotateX, rotateY, tx, ty } = useParallax();
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -123,11 +123,14 @@ const NotFound = () => {
         style={{ background: 'radial-gradient(ellipse at center, transparent 30%, rgba(0,0,0,0.75) 100%)' }}
       />
 
-      {/* 3-D tilting 404 */}
+      {/* 3-D tilting 404 — entrance wrapper separate from parallax */}
       <motion.div
         initial={{ opacity: 0, scale: 0.82, y: 24 }}
         animate={{ opacity: 1, scale: 1,    y: 0  }}
         transition={{ duration: 1.1, ease: [0.22, 1, 0.36, 1] }}
+        style={{ zIndex: 10 }}
+      >
+      <motion.div
         style={{
           rotateX,
           rotateY,
@@ -135,7 +138,6 @@ const NotFound = () => {
           y: ty,
           transformStyle: 'preserve-3d',
           perspective: 900,
-          zIndex: 10,
         }}
       >
         <div
@@ -156,6 +158,7 @@ const NotFound = () => {
         >
           404
         </div>
+      </motion.div>
       </motion.div>
 
       {/* Copy block */}
