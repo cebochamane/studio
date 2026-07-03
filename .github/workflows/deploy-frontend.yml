@@ -46,7 +46,7 @@ jobs:
             --name uhambo-study-app-2026 \
             --resource-group uhambo-mvp-rg \
             --query "properties.apiKey" -o tsv)
-          npx --yes @azure/static-web-apps-cli deploy frontend/dist \
+          npx --yes @azure/static-web-apps-cli deploy "$GITHUB_WORKSPACE/frontend/dist" \
             --deployment-token "$TOKEN" \
             --env production
 
