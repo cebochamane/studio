@@ -52,14 +52,29 @@ export async function deleteFlashcard(cardId: string): Promise<void> {
   await apiDelete('flashcards', { cardId });
 }
 
+export type FlashcardDifficulty = 'semi-pro' | 'professional' | 'world-class' | 'legendary' | 'ultimate';
+
+export const DIFFICULTY_CONFIG: Record<FlashcardDifficulty, {
+  label: string;
+  cardCount: number;
+  description: string;
+}> = {
+  'semi-pro':     { label: 'Semi-Pro',     cardCount: 5,  description: 'Core definitions and basic recall' },
+  'professional': { label: 'Professional', cardCount: 10, description: 'Active application and reasoning' },
+  'world-class':  { label: 'World Class',  cardCount: 15, description: 'Tactical depth and comparisons' },
+  'legendary':    { label: 'Legendary',    cardCount: 20, description: 'Edge cases and nuanced distinctions' },
+  'ultimate':     { label: 'Ultimate',     cardCount: 25, description: 'Cross-topic mastery, no mercy' },
+};
+
 export async function autoGenerateFlashcards(
   sourceId: string,
+  difficulty: FlashcardDifficulty = 'professional',
   subject?: string,
-  cardCount?: number
 ): Promise<{ cardsGenerated: number; cards: { id: string; front: string; back: string }[] }> {
+  const { cardCount } = DIFFICULTY_CONFIG[difficulty];
   const res = await apiPost<{ cardsGenerated: number; cards: { id: string; front: string; back: string }[] }>(
     'flashcards/auto-generate',
-    { sourceId, subject, cardCount }
+    { sourceId, subject, cardCount, difficulty }
   );
   if (!res.success || !res.data) throw new Error(res.error || 'Failed to generate flashcards');
   return res.data;
