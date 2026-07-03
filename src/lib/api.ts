@@ -187,6 +187,12 @@ export async function apiRequest<T>(path: string, options: RequestInit = {}): Pr
     success: false,
     error: 'Invalid response from server',
   }));
+
+  // Backend wraps errors as { message, code, errorId } objects — flatten to string
+  if (data && typeof data.error === 'object' && data.error !== null) {
+    data.error = (data.error as { message?: string }).message ?? 'An error occurred';
+  }
+
   return data as ApiResponse<T>;
 }
 
