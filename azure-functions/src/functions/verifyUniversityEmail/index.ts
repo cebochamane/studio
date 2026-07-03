@@ -169,5 +169,6 @@ async function verifyUniversityEmailHandler(
 app.http('verifyUniversityEmail', {
   methods: ['POST'],
   authLevel: 'anonymous',
+  route: 'verify-university-email',
   handler: verifyUniversityEmailHandler
 });

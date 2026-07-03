@@ -32,6 +32,7 @@ interface AuthContextType {
   loginWithUniversityEmail: (email: string, domain: string) => Promise<void>;
   loginAsMaster: () => void;
   logout: () => void;
+  refreshProfile: () => Promise<void>;
   updateProfile: (updates: Partial<User>) => Promise<void>;
   completeOnboarding: (data: { studyField?: string; studyYear?: string; studyChallenge: string; university?: string; preferredStudyTime?: string; educationLevel?: string; institutionName?: string; gradeLevel?: number; degreeProgramme?: string }) => Promise<void>;
   changePassword: (currentPassword: string, newPassword: string) => Promise<void>;
@@ -232,16 +233,49 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
   };
 
   const loginWithGoogle = async () => {
-    // Redirect the browser to backend OAuth start endpoint for Google
     const base = import.meta.env.VITE_API_BASE_URL || '';
     const redirectTo = getOauthRedirectUrl();
-    window.location.href = `${base}/api/oauth/google/start?redirectTo=${encodeURIComponent(redirectTo)}`;
+    window.location.href = `${base}oauth/google/start?redirectTo=${encodeURIComponent(redirectTo)}`;
   };
 
   const loginWithProvider = (provider: string) => {
     const base = import.meta.env.VITE_API_BASE_URL || '';
     const redirectTo = getOauthRedirectUrl();
-    window.location.href = `${base}/api/oauth/${provider}/start?redirectTo=${encodeURIComponent(redirectTo)}`;
+    window.location.href = `${base}oauth/${provider}/start?redirectTo=${encodeURIComponent(redirectTo)}`;
+  };
+
+  const refreshProfile = async (): Promise<void> => {
+    if (!getAuthToken()) return;
+    try {
+      const profile = await apiGet<{ id: string; email: string; firstName: string; lastName: string; studyField?: string; studyYear?: string; studyChallenge?: string; university?: string; preferredStudyTime?: string; educationLevel?: string; school?: string; gradeLevel?: number; institutionName?: string; degreeProgramme?: string }>('profile');
+      if (profile.success && profile.data) {
+        const updated: User = {
+          id: profile.data.id,
+          email: profile.data.email,
+          name: `${profile.data.firstName} ${profile.data.lastName}`.trim(),
+          firstName: profile.data.firstName,
+          lastName: profile.data.lastName,
+          studyField: profile.data.studyField,
+          studyYear: profile.data.studyYear,
+          studyChallenge: profile.data.studyChallenge,
+          university: profile.data.university,
+          preferredStudyTime: profile.data.preferredStudyTime,
+          educationLevel: profile.data.educationLevel,
+          institutionName: profile.data.institutionName,
+          gradeLevel: profile.data.gradeLevel,
+          degreeProgramme: profile.data.degreeProgramme,
+          school: profile.data.school,
+          onboarded: Boolean(
+            profile.data.educationLevel
+              ? (profile.data.educationLevel === 'high_school' ? profile.data.gradeLevel : profile.data.studyField)
+              : (profile.data.studyField && profile.data.studyYear)
+          )
+        };
+        saveUser(updated);
+      }
+    } catch {
+      // ignore
+    }
   };
 
   const loginAsMaster = () => {
@@ -373,7 +407,7 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
   };
 
   return (
-    <AuthContext.Provider value={{ user, isLoading, login, verifyLogin2FA, signup, loginWithGoogle, loginWithProvider, loginWithUniversityEmail, loginAsMaster, logout, updateProfile, completeOnboarding, changePassword, getLinkedAccounts, unlinkAccount }}>
+    <AuthContext.Provider value={{ user, isLoading, login, verifyLogin2FA, signup, loginWithGoogle, loginWithProvider, loginWithUniversityEmail, loginAsMaster, logout, refreshProfile, updateProfile, completeOnboarding, changePassword, getLinkedAccounts, unlinkAccount }}>
       {children}
     </AuthContext.Provider>
   );

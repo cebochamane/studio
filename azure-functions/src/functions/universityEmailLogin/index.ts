@@ -159,5 +159,6 @@ async function universityEmailLoginHandler(
 app.http('universityEmailLogin', {
   methods: ['POST'],
   authLevel: 'anonymous',
+  route: 'login-with-university-email',
   handler: universityEmailLoginHandler
 });
