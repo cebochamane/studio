@@ -43,7 +43,7 @@ function useTypewriter(ref: React.RefObject<HTMLSpanElement | null>) {
 
 const stats = [
   { num: '3×',   label: 'better retention vs passive reading' },
-  { num: '12k+', label: 'students on the waitlist'           },
+  { num: 'Beta', label: 'early access — join now'            },
   { num: '50+',  label: 'subjects supported'                 },
   { num: 'Free', label: 'to get started, always'             },
 ];
