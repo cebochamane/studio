@@ -5,6 +5,7 @@ import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { toast } from '@/hooks/use-toast';
 import { Upload, FileText, ChevronLeft, ChevronRight } from 'lucide-react';
+import { extractPdfText } from '@/features/sources/sourcesApi';
 import {
   Course,
   CourseDetail,
@@ -29,11 +30,21 @@ function UploadView({ onDone }: { onDone: () => void }) {
     const file = e.target.files?.[0];
     if (!file) return;
     try {
-      const text = await file.text();
+      let text: string;
+      if (file.type === 'application/pdf' || file.name.endsWith('.pdf')) {
+        text = await extractPdfText(file);
+      } else {
+        text = await file.text();
+      }
+      if (!text.trim()) throw new Error('No text found in file');
       setContent(text);
       setStep('fill');
-    } catch {
-      toast({ title: 'Could not read file', variant: 'destructive' });
+    } catch (err) {
+      toast({
+        title: 'Could not read file',
+        description: err instanceof Error ? err.message : 'Try copying and pasting the text instead',
+        variant: 'destructive',
+      });
     }
   };
 
