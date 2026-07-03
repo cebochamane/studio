@@ -33,16 +33,22 @@ interface OnboardingAnswers {
 
 const Onboarding = () => {
   const [step, setStep] = useState(0);
+  const { completeOnboarding, user } = useAuth();
+  const navigate = useNavigate();
+
+  // University email users (.ac.za) are implicitly university students — skip the level question
+  const isUniversityEmail = !!user?.email && (
+    user.email.split('@')[1]?.endsWith('.ac.za') || user.email.split('@')[1]?.endsWith('.co.za')
+  );
+
   const [answers, setAnswers] = useState<OnboardingAnswers>({
-    educationLevel: '',
+    educationLevel: isUniversityEmail ? 'university' : '',
     studyField: '',
     studyYear: '',
     gradeLevel: '',
     schoolName: '',
     studyChallenge: '',
   });
-  const { completeOnboarding } = useAuth();
-  const navigate = useNavigate();
 
   const isHighSchool = answers.educationLevel === 'high_school';
   const isUniversity = answers.educationLevel === 'university';
@@ -57,6 +63,14 @@ const Onboarding = () => {
         { type: 'level_select' as const },
         { type: 'grade_select' as const },
         { type: 'school_input' as const },
+        { type: 'challenge_select' as const },
+      ];
+    }
+    // University email users skip the level selection screen
+    if (isUniversityEmail) {
+      return [
+        { type: 'field_input' as const },
+        { type: 'year_select' as const },
         { type: 'challenge_select' as const },
       ];
     }

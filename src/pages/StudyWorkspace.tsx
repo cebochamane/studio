@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import Navbar from '@/components/Navbar';
 import FocusTimer from '@/components/FocusTimer';
 import DailyQuests from '@/components/DailyQuests';
@@ -119,8 +120,14 @@ const OverviewPanel = ({
 
 // ─── Component ────────────────────────────────────────────────────────────────
 
+const VALID_TOOLS = new Set<Tool>(['overview', 'chat', 'notes', 'sources', 'flashcards', 'mock-tests', 'podcasts']);
+
 const StudyWorkspace = () => {
-  const [activeTool, setActiveTool] = useState<Tool>('overview');
+  const [searchParams, setSearchParams] = useSearchParams();
+  const toolParam = searchParams.get('tool') as Tool | null;
+  const [activeTool, setActiveTool] = useState<Tool>(
+    toolParam && VALID_TOOLS.has(toolParam) ? toolParam : 'overview'
+  );
   const [sidebarOpen, setSidebarOpen] = useState(false);
 
   const activeConfig = TOOLS.find(t => t.id === activeTool);
@@ -130,6 +137,11 @@ const StudyWorkspace = () => {
   const handleNav = (id: Tool) => {
     setActiveTool(id);
     setSidebarOpen(false);
+    if (id === 'overview') {
+      setSearchParams({}, { replace: true });
+    } else {
+      setSearchParams({ tool: id }, { replace: true });
+    }
   };
 
   const renderTool = (embedded: boolean) => {
