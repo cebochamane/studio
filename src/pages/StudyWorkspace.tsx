@@ -16,18 +16,13 @@ import { BookOpen, MessageSquareText, NotebookPen, Presentation, Podcast, ScanSe
 const StudyWorkspace = () => {
   const navigate = useNavigate();
 
-  const jumpTo = (id: string) => {
-    const element = document.getElementById(id);
-    element?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  };
-
   const tools = [
-    { label: 'AI Chat', description: 'Ask questions grounded in your sources.', icon: MessageSquareText, action: () => jumpTo('tool-chat') },
-    { label: 'Notes', description: 'Capture summaries, examples, and reminders.', icon: NotebookPen, action: () => jumpTo('tool-notes') },
-    { label: 'Sources', description: 'Keep PDFs, transcripts, links, and uploads in one place.', icon: ScanSearch, action: () => jumpTo('tool-sources') },
-    { label: 'Flashcards', description: 'Review with spaced repetition and card templates.', icon: BookOpen, action: () => jumpTo('tool-flashcards') },
-    { label: 'Mock Tests', description: 'Generate practice tests from your notes.', icon: Presentation, action: () => jumpTo('tool-mock-tests') },
-    { label: 'Podcast Studio', description: 'Turn lectures into a spoken recap.', icon: Podcast, action: () => jumpTo('tool-podcasts') },
+    { label: 'AI Chat',        description: 'Ask questions grounded in your sources.',            icon: MessageSquareText, route: '/chat'            },
+    { label: 'Notes',          description: 'Capture summaries, examples, and reminders.',        icon: NotebookPen,       route: '/notes'           },
+    { label: 'Sources',        description: 'Keep PDFs, transcripts, links, and uploads here.',   icon: ScanSearch,        route: '/sources'         },
+    { label: 'Flashcards',     description: 'Review with spaced repetition and card templates.',  icon: BookOpen,          route: '/flashcards'      },
+    { label: 'Mock Tests',     description: 'Generate practice tests from your notes.',           icon: Presentation,      route: '/mock-tests'      },
+    { label: 'Podcast Hub',    description: 'Turn lectures into an educational podcast.',         icon: Podcast,           route: '/podcasts/studio' },
   ];
 
   return (
@@ -84,7 +79,7 @@ const StudyWorkspace = () => {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
-            {tools.map(({ label, description, icon: Icon, action }) => (
+            {tools.map(({ label, description, icon: Icon, route }) => (
               <Card key={label} className="p-5 flex flex-col gap-4">
                 <div className="w-11 h-11 rounded-2xl bg-secondary flex items-center justify-center">
                   <Icon className="w-5 h-5 text-foreground" />
@@ -93,7 +88,7 @@ const StudyWorkspace = () => {
                   <p className="text-foreground font-medium">{label}</p>
                   <p className="text-sm text-muted-foreground mt-1">{description}</p>
                 </div>
-                <Button onClick={action} className="mt-auto">Open {label}</Button>
+                <Button onClick={() => navigate(route)} className="mt-auto">Open {label}</Button>
               </Card>
             ))}
           </div>
