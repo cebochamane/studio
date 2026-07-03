@@ -217,14 +217,13 @@ const StudyWorkspace = () => {
               <span className="text-body-sm font-medium">Overview</span>
             </button>
           </div>
-          <nav className="flex-1 overflow-y-auto p-3 space-y-0.5">
-            <p className="text-micro uppercase tracking-[0.10em] text-muted-foreground/60 px-2 mb-2 pt-1">Tools</p>
+          <nav className="flex-1 overflow-y-auto px-2 py-2 space-y-0.5">
             {TOOLS.map(({ id, label, Icon }) => (
               <button
                 key={id}
                 onClick={() => handleNav(id)}
                 className={[
-                  'w-full flex items-center gap-2.5 px-3 py-2.5 rounded-lg transition-colors text-left group',
+                  'w-full flex items-center gap-2 px-2.5 py-1.5 rounded-lg transition-colors text-left group',
                   activeTool === id
                     ? 'bg-secondary text-foreground'
                     : 'text-muted-foreground hover:bg-secondary/70 hover:text-foreground',
@@ -236,8 +235,7 @@ const StudyWorkspace = () => {
               </button>
             ))}
           </nav>
-          <div className="border-t border-border p-3 shrink-0 space-y-2">
-            <p className="text-micro uppercase tracking-[0.10em] text-muted-foreground/60 px-1">Progress</p>
+          <div className="border-t border-border px-3 py-2 shrink-0 space-y-1.5">
             <div className="px-1"><XPProgress /></div>
             <div className="px-1"><StudyStreak compact /></div>
           </div>
