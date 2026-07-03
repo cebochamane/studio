@@ -22,21 +22,46 @@ interface UniversityEmailLoginResponse {
   message: string;
 }
 
-// List of supported university domains
-const SUPPORTED_UNIVERSITIES: Record<string, { name: string; shortName: string }> = {
-  'student.wits.ac.za': { name: 'University of the Witwatersrand', shortName: 'Wits' },
-  'student.uct.ac.za': { name: 'University of Cape Town', shortName: 'UCT' },
-  'student.sun.ac.za': { name: 'Stellenbosch University', shortName: 'Stellenbosch' },
-  'student.up.ac.za': { name: 'University of Pretoria', shortName: 'UP' },
-  'student.ru.ac.za': { name: 'Rhodes University', shortName: 'Rhodes' },
-  'student.ukzn.ac.za': { name: 'University of KwaZulu-Natal', shortName: 'UKZN' },
-  'student.mandela.ac.za': { name: 'Nelson Mandela University', shortName: 'Mandela' },
-  'student.nmmu.ac.za': { name: 'Nelson Mandela Metropolitan University', shortName: 'NMMU' },
+// Known university domains for display names — any .ac.za domain is accepted
+const KNOWN_UNIVERSITIES: Record<string, { name: string; shortName: string }> = {
+  'myuct.ac.za': { name: 'University of Cape Town', shortName: 'UCT' },
+  'uct.ac.za': { name: 'University of Cape Town', shortName: 'UCT' },
+  'students.wits.ac.za': { name: 'University of the Witwatersrand', shortName: 'Wits' },
+  'wits.ac.za': { name: 'University of the Witwatersrand', shortName: 'Wits' },
+  'sun.ac.za': { name: 'Stellenbosch University', shortName: 'Stellenbosch' },
+  'stud.sun.ac.za': { name: 'Stellenbosch University', shortName: 'Stellenbosch' },
+  'tuks.co.za': { name: 'University of Pretoria', shortName: 'UP' },
+  'up.ac.za': { name: 'University of Pretoria', shortName: 'UP' },
+  'stu.ukzn.ac.za': { name: 'University of KwaZulu-Natal', shortName: 'UKZN' },
+  'ukzn.ac.za': { name: 'University of KwaZulu-Natal', shortName: 'UKZN' },
+  'mandela.ac.za': { name: 'Nelson Mandela University', shortName: 'NMU' },
   'student.uj.ac.za': { name: 'University of Johannesburg', shortName: 'UJ' },
-  'student.unizulu.ac.za': { name: 'University of Zululand', shortName: 'UniZulu' },
-  'student.univen.ac.za': { name: 'University of Venda', shortName: 'UNIVEN' },
-  'student.nwu.ac.za': { name: 'North-West University', shortName: 'NWU' }
+  'uj.ac.za': { name: 'University of Johannesburg', shortName: 'UJ' },
+  'ru.ac.za': { name: 'Rhodes University', shortName: 'Rhodes' },
+  'nwu.ac.za': { name: 'North-West University', shortName: 'NWU' },
+  'unizulu.ac.za': { name: 'University of Zululand', shortName: 'UniZulu' },
+  'univen.ac.za': { name: 'University of Venda', shortName: 'UNIVEN' },
+  'dut.ac.za': { name: 'Durban University of Technology', shortName: 'DUT' },
+  'cput.ac.za': { name: 'Cape Peninsula University of Technology', shortName: 'CPUT' },
+  'tut.ac.za': { name: 'Tshwane University of Technology', shortName: 'TUT' },
+  'wsu.ac.za': { name: 'Walter Sisulu University', shortName: 'WSU' },
+  'ufh.ac.za': { name: 'University of Fort Hare', shortName: 'UFH' },
+  'ul.ac.za': { name: 'University of Limpopo', shortName: 'UL' },
+  'uwc.ac.za': { name: 'University of the Western Cape', shortName: 'UWC' },
+  'unisa.ac.za': { name: 'University of South Africa', shortName: 'UNISA' },
+  'smu.ac.za': { name: 'Sefako Makgatho Health Sciences University', shortName: 'SMU' },
+  'cut.ac.za': { name: 'Central University of Technology', shortName: 'CUT' },
+  'mut.ac.za': { name: 'Mangosuthu University of Technology', shortName: 'MUT' },
+  'vut.ac.za': { name: 'Vaal University of Technology', shortName: 'VUT' },
 };
+
+function getUniversityInfo(domain: string): { name: string; shortName: string } {
+  return KNOWN_UNIVERSITIES[domain] ?? { name: 'South African University', shortName: domain.replace('.ac.za', '').replace('.co.za', '').toUpperCase() };
+}
+
+function isSupportedDomain(domain: string): boolean {
+  return domain.endsWith('.ac.za') || domain in KNOWN_UNIVERSITIES;
+}
 
 /**
  * POST /api/login-with-university-email
@@ -59,8 +84,8 @@ async function universityEmailLoginHandler(
       throw new ValidationError('email and domain are required');
     }
 
-    if (!SUPPORTED_UNIVERSITIES[domain]) {
-      throw new ValidationError('Unsupported university domain');
+    if (!isSupportedDomain(domain)) {
+      throw new ValidationError('Please use a South African university email address (.ac.za)');
     }
 
     // Verify email format matches domain
@@ -137,7 +162,7 @@ async function universityEmailLoginHandler(
     );
 
     // Send verification email with 6-digit code
-    const uniName = SUPPORTED_UNIVERSITIES[domain]?.name ?? domain;
+    const uniName = getUniversityInfo(domain).name;
     await sendUniversityVerificationCode(email, verificationCode, uniName);
 
     Logger.info(context, `University email verification sent to ${email}`);
