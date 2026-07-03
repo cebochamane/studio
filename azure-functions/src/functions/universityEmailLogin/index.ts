@@ -181,9 +181,12 @@ async function universityEmailLoginHandler(
     return {
       status: 200,
       jsonBody: {
-        sent: true,
-        message: 'Verification code has been sent to your university email'
-      } as UniversityEmailLoginResponse
+        success: true,
+        data: {
+          sent: true,
+          message: 'Verification code has been sent to your university email'
+        } as UniversityEmailLoginResponse
+      }
     };
   } catch (error) {
     Logger.error(context, 'universityEmailLogin failed', error);
