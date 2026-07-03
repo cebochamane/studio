@@ -36,10 +36,10 @@ const Navbar = () => {
         scrolled ? 'shadow-[0_1px_0_0_hsl(var(--border))]' : 'border-b border-border',
       ].join(' ')}
     >
-      <div className="flex items-center justify-between px-4 sm:px-6 md:px-10 lg:px-14 h-[58px] landscape:h-10">
+      <div className="flex items-center justify-between px-4 sm:px-6 md:px-10 lg:px-14 h-[72px] landscape:h-12">
         {/* Wordmark */}
         <Link to="/" className="flex items-center shrink-0">
-          <Logo size="lg" className="h-16" />
+          <Logo size="lg" />
         </Link>
 
         {/* Desktop nav */}

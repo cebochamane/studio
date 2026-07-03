@@ -6,9 +6,9 @@ import logoSvgUrl from '@/assets/uhambo-logo.svg';
 type LogoSize = 'sm' | 'md' | 'lg';
 
 const sizeClasses: Record<LogoSize, string> = {
-  sm: 'h-6',
-  md: 'h-8',
-  lg: 'h-12',
+  sm: 'h-7',
+  md: 'h-10',
+  lg: 'h-16',
 };
 
 export function Logo(props: {
