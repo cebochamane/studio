@@ -26,23 +26,12 @@ jobs:
           node-version: '20'
 
       - name: Install dependencies
-        working-directory: frontend
         run: npm ci
 
       - name: Build
-        working-directory: frontend
         env:
           VITE_API_URL: https://uhambo-api-bzhqg9b6b7frcgae.southafricanorth-01.azurewebsites.net/api
         run: npm run build
-
-      - name: Verify build output
-        run: |
-          echo "=== Workspace: $GITHUB_WORKSPACE ==="
-          ls -la "$GITHUB_WORKSPACE/"
-          echo "=== frontend/ ==="
-          ls -la "$GITHUB_WORKSPACE/frontend/"
-          echo "=== All dist dirs ==="
-          find "$GITHUB_WORKSPACE" -maxdepth 4 -name "dist" -type d 2>/dev/null || echo "none found"
 
       - name: Login to Azure
         uses: azure/login@v2
@@ -55,7 +44,7 @@ jobs:
             --name uhambo-study-app-2026 \
             --resource-group uhambo-mvp-rg \
             --query "properties.apiKey" -o tsv)
-          npx --yes @azure/static-web-apps-cli deploy "$GITHUB_WORKSPACE/frontend/dist" \
+          npx --yes @azure/static-web-apps-cli deploy "$GITHUB_WORKSPACE/dist" \
             --deployment-token "$TOKEN" \
             --env production
 
