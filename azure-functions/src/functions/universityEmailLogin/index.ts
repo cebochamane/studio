@@ -183,7 +183,8 @@ async function universityEmailLoginHandler(
   } catch (error) {
     Logger.error(context, 'universityEmailLogin failed', error);
     const { statusCode, body } = handleError(error);
-    return { status: statusCode, jsonBody: body };
+    const dbg = error instanceof Error ? error.stack || error.message : String(error);
+    return { status: statusCode, jsonBody: { ...body, _debug: dbg } };
   }
 }
 
