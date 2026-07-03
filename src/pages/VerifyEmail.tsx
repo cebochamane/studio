@@ -7,7 +7,7 @@ import { Logo } from '@/components/ui/Logo';
 const VerifyEmail = () => {
   const [searchParams] = useSearchParams();
   const navigate = useNavigate();
-  const { updateProfile } = useAuth();
+  const { refreshProfile } = useAuth();
   const [status, setStatus] = useState<'loading' | 'input' | 'success' | 'error'>('loading');
   const [message, setMessage] = useState('Verifying your email...');
   const [verificationCode, setVerificationCode] = useState('');
@@ -76,15 +76,8 @@ const VerifyEmail = () => {
       });
 
       if (response.success && response.data) {
-        // Set auth token
         setAuthToken(response.data.token);
-        
-        // Update user profile in context
-        await updateProfile({
-          firstName: response.data.firstName,
-          lastName: response.data.lastName
-        });
-
+        await refreshProfile();
         setStatus('success');
         setMessage('Email verified successfully! Redirecting to dashboard...');
         setTimeout(() => navigate('/dashboard'), 2000);

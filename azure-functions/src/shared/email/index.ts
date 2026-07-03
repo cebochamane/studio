@@ -52,6 +52,20 @@ export function generateSecureToken(length = 32): string {
 const FRONTEND_URL = (): string =>
   process.env.FRONTEND_URL ?? 'https://uhambo.io';
 
+export async function sendUniversityVerificationCode(
+  email: string,
+  code: string,
+  universityName: string,
+): Promise<boolean> {
+  getEmailService().enqueue({
+    to: email,
+    subject: `${code} — your Uhambo verification code`,
+    html: universityCodeHtml(code, universityName),
+    text: `Your Uhambo verification code is: ${code}\n\nThis code expires in 10 minutes.`,
+  });
+  return true;
+}
+
 export async function sendVerificationEmail(
   email: string,
   userId: string,
@@ -87,6 +101,37 @@ export async function sendPasswordResetEmail(
 }
 
 // ─── HTML templates ───────────────────────────────────────────────────────────
+
+function universityCodeHtml(code: string, universityName: string): string {
+  return `<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head>
+<body style="margin:0;padding:40px 20px;font-family:Georgia,serif;background:#f9f9f9;color:#111">
+  <table width="100%" cellpadding="0" cellspacing="0">
+    <tr><td align="center">
+      <table width="560" cellpadding="0" cellspacing="0" style="background:#fff;border:1px solid #e5e5e5;border-radius:12px;overflow:hidden">
+        <tr><td style="padding:40px 48px 32px">
+          <p style="margin:0 0 4px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#888">Uhambo</p>
+          <h1 style="margin:0 0 24px;font-size:28px;font-weight:500;line-height:1.2">Your verification code</h1>
+          <p style="margin:0 0 24px;font-size:16px;line-height:1.6;color:#444">
+            Enter this code to verify your ${universityName} email and sign in to Uhambo:
+          </p>
+          <div style="background:#f5f5f5;border-radius:12px;padding:24px;text-align:center;margin-bottom:24px">
+            <span style="font-size:42px;font-weight:700;letter-spacing:0.2em;color:#111;font-family:monospace">${code}</span>
+          </div>
+          <p style="margin:0;font-size:13px;color:#888">This code expires in 10 minutes. Do not share it with anyone.</p>
+        </td></tr>
+        <tr><td style="padding:20px 48px;border-top:1px solid #f0f0f0">
+          <p style="margin:0;font-size:12px;color:#bbb">
+            If you didn't request this, you can safely ignore this email.
+          </p>
+        </td></tr>
+      </table>
+    </td></tr>
+  </table>
+</body>
+</html>`;
+}
 
 function verificationHtml(url: string): string {
   return `<!DOCTYPE html>

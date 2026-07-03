@@ -7,7 +7,7 @@ import { app, HttpRequest, HttpResponseInit, InvocationContext } from '@azure/fu
 import { queryOneDb, executeDb } from '@shared/db';
 import { Logger, handleError, ValidationError } from '@shared/errors';
 import { initializeSentry, captureMessage } from '@shared/monitoring';
-import { sendVerificationEmail } from '@shared/email';
+import { sendUniversityVerificationCode } from '@shared/email';
 import { withRetry } from '@shared/retry';
 import { withDatabaseTimeout } from '@shared/timeout';
 import { v4 as uuidv4 } from 'uuid';
@@ -136,8 +136,9 @@ async function universityEmailLoginHandler(
       { maxAttempts: 3 }
     );
 
-    // Send verification email with code
-    await sendVerificationEmail(email, userId, verificationCode);
+    // Send verification email with 6-digit code
+    const uniName = SUPPORTED_UNIVERSITIES[domain]?.name ?? domain;
+    await sendUniversityVerificationCode(email, verificationCode, uniName);
 
     Logger.info(context, `University email verification sent to ${email}`);
     captureMessage(`University email verification code sent to ${email}`, 'info');
