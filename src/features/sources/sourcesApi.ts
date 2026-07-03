@@ -58,8 +58,10 @@ export async function extractPdfText(file: File): Promise<string> {
   // Dynamic import to avoid bundling PDF.js if not needed
   const pdfjsLib = await import('pdfjs-dist');
   
-  // Set up PDF.js worker - use CDN version
-  pdfjsLib.GlobalWorkerOptions.workerSrc = `//cdnjs.cloudflare.com/ajax/libs/pdf.js/${pdfjsLib.version}/pdf.worker.min.js`;
+  pdfjsLib.GlobalWorkerOptions.workerSrc = new URL(
+    'pdfjs-dist/build/pdf.worker.min.mjs',
+    import.meta.url,
+  ).href;
 
   const arrayBuffer = await file.arrayBuffer();
   const pdf = await pdfjsLib.getDocument({ data: arrayBuffer }).promise;
