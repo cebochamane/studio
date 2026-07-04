@@ -33,6 +33,7 @@ export interface PerceptionOutput {
     projectedFinal: number;
     passProbability: number;
     requiredForTarget: number | null;
+    targetGrade: number;
   };
 
   /** Layer 2: INTERPRETIVE — what it means */
@@ -58,6 +59,7 @@ export class PerceptionEngine {
       projectedFinal: input.projectedFinal,
       passProbability: input.passProbability,
       requiredForTarget: input.requiredForTarget,
+      targetGrade: input.targetGrade,
     };
 
     const interpretive = this.buildInterpretive(input);

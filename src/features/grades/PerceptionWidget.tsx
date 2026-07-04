@@ -9,6 +9,7 @@ import { Button } from '@/components/ui/button';
 import { Brain, TrendingUp, TrendingDown, Minus, AlertCircle, Zap } from 'lucide-react';
 import { apiGet } from '@/lib/api';
 import { listCourses } from './gradesApi';
+import GradeRing from './GradeRing';
 
 interface PerceptionAction {
   type: 'quiz' | 'revise_topic' | 'mock_exam' | 'study_session';
@@ -24,6 +25,7 @@ interface PerceptionData {
     projectedFinal: number;
     passProbability: number;
     requiredForTarget: number | null;
+    targetGrade: number;
   };
   interpretive: {
     trajectory: 'improving' | 'stable' | 'declining' | 'unknown';
@@ -154,20 +156,24 @@ export default function PerceptionWidget({ courseId: propCourseId }: PerceptionW
         </div>
       </div>
 
-      {/* Layer 1: Descriptive — compact metrics */}
-      <div className="grid grid-cols-3 gap-3 mb-3">
-        <div className="text-center p-2 rounded bg-background/50">
-          <p className="text-xs text-muted-foreground">Current</p>
-          <p className="text-lg font-bold text-foreground">{data.descriptive.currentAverage.toFixed(1)}%</p>
-        </div>
-        <div className="text-center p-2 rounded bg-background/50">
-          <p className="text-xs text-muted-foreground">Projected</p>
-          <p className="text-lg font-bold text-foreground">{data.descriptive.projectedFinal.toFixed(1)}%</p>
-        </div>
-        <div className="text-center p-2 rounded bg-background/50">
-          <p className="text-xs text-muted-foreground">Pass Prob.</p>
-          <p className="text-lg font-bold text-foreground">{data.descriptive.passProbability.toFixed(0)}%</p>
-        </div>
+      {/* Grade ring */}
+      <div className="flex justify-center mb-3">
+        <GradeRing
+          current={data.descriptive.currentAverage}
+          projected={data.descriptive.projectedFinal}
+          target={data.descriptive.targetGrade}
+          size={160}
+        />
+      </div>
+
+      {/* Pass probability pill */}
+      <div className="flex justify-center mb-3">
+        <span className="text-xs px-3 py-1 rounded-full bg-background/50 text-muted-foreground">
+          Pass probability — <strong className="text-foreground">{data.descriptive.passProbability.toFixed(0)}%</strong>
+          {data.descriptive.accountedWeight > 0 && (
+            <> · {data.descriptive.accountedWeight.toFixed(0)}% of marks in</>
+          )}
+        </span>
       </div>
 
       {/* Layer 2: Interpretive — narrative */}
