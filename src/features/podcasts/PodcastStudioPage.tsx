@@ -3,6 +3,7 @@ import Navbar from '@/components/Navbar';
 import { useLectures } from '@/hooks/useLectures';
 import { toast } from '@/hooks/use-toast';
 import { generatePodcast, listUserPodcasts, Podcast } from './podcastsApi';
+import { popEvents } from '@/lib/popEvents';
 
 // ── Journey phrases shown while generating ────────────────────────────────────
 
@@ -86,7 +87,19 @@ function ReadyView({ podcast, onAnother }: { podcast: Podcast; onAnother: () => 
         <p className="text-foreground font-medium">{podcast.title || 'Your podcast'}</p>
       </div>
       {podcast.audioUrl && (
-        <audio controls className="w-full rounded-lg">
+        <audio
+          controls
+          className="w-full rounded-lg"
+          onEnded={() => {
+            popEvents.emit({
+              emoji: '🎯',
+              headline: 'Lecture finished!',
+              message: "You've listened — now test your retention. Generate a mock exam while it's still fresh.",
+              color: '#f59e0b',
+              duration: 7000,
+            });
+          }}
+        >
           <source src={podcast.audioUrl} type="audio/mpeg" />
         </audio>
       )}

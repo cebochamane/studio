@@ -21,6 +21,7 @@ import {
 } from './flashcardsApi';
 import { getAllTemplates, CardTemplate, getTemplate } from './cardTemplates';
 import { awardXpEvent } from '@/features/gamification/leaderboardService';
+import { popEvents } from '@/lib/popEvents';
 
 // ── Difficulty order ──────────────────────────────────────────────────────────
 
@@ -152,7 +153,19 @@ const FlashcardsPage = ({ embedded = false }: { embedded?: boolean }) => {
         const res = awardXpEvent({ userId: user.id, event: { type: 'flashcard_reviewed', meta: { quality } }, hasAnyXp: xp > 0 });
         if (res.xpDelta > 0) addXP(res.xpDelta);
       }
-      setReviewIdx(prev => prev + 1);
+      const nextIdx = reviewIdx + 1;
+      setReviewIdx(nextIdx);
+      if (nextIdx >= dueCards.length) {
+        setTimeout(() => {
+          popEvents.emit({
+            emoji: '🧠',
+            headline: 'Review session complete!',
+            message: "Cards locked in. Ready to test yourself? Try a mock exam while it's fresh.",
+            color: '#6366f1',
+            duration: 6000,
+          });
+        }, 600);
+      }
     } catch (err) {
       toast({ title: 'Failed to save review', description: err instanceof Error ? err.message : 'Try again', variant: 'destructive' });
     }
@@ -207,6 +220,23 @@ const FlashcardsPage = ({ embedded = false }: { embedded?: boolean }) => {
             </Card>
           ))}
         </div>
+
+        {/* SM-2 due-card reminder */}
+        {dueCards.length > 0 && tab !== 'review' && (
+          <div className="flex items-center justify-between gap-3 rounded-xl border border-blue-200 dark:border-blue-800/50 bg-blue-50 dark:bg-blue-950/20 px-4 py-3 mb-4">
+            <div>
+              <p className="text-sm font-medium text-blue-800 dark:text-blue-300">
+                {dueCards.length} card{dueCards.length !== 1 ? 's' : ''} due for review
+              </p>
+              <p className="text-xs text-blue-600 dark:text-blue-400 mt-0.5">
+                SM-2 spaced repetition — review now to lock them in long-term.
+              </p>
+            </div>
+            <Button size="sm" onClick={startReview} className="shrink-0">
+              Review now
+            </Button>
+          </div>
+        )}
 
         {/* Tabs */}
         <Card className={`p-5 ${embedded ? 'flex-1 flex flex-col min-h-0 overflow-hidden' : ''}`}>
