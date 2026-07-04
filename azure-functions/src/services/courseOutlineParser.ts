@@ -202,23 +202,21 @@ export class CourseOutlineParser {
       errors.push('Course name is required');
     }
 
-    if (outline.assessments.length === 0) {
-      errors.push('At least one assessment is required');
-    }
-
-    const totalWeight = outline.assessments.reduce((sum, a) => sum + a.weight, 0);
-    if (totalWeight !== 100) {
-      errors.push(`Assessment weights must total 100% (got ${totalWeight}%)`);
-    }
-
-    outline.assessments.forEach((assessment, index) => {
-      if (!assessment.name || assessment.name.length === 0) {
-        errors.push(`Assessment ${index + 1}: name is required`);
+    if (outline.assessments.length > 0) {
+      const totalWeight = outline.assessments.reduce((sum, a) => sum + a.weight, 0);
+      if (totalWeight !== 100) {
+        errors.push(`Assessment weights must total 100% (got ${totalWeight}%)`);
       }
-      if (assessment.weight < 0 || assessment.weight > 100) {
-        errors.push(`Assessment ${index + 1}: weight must be between 0 and 100`);
-      }
-    });
+
+      outline.assessments.forEach((assessment, index) => {
+        if (!assessment.name || assessment.name.length === 0) {
+          errors.push(`Assessment ${index + 1}: name is required`);
+        }
+        if (assessment.weight < 0 || assessment.weight > 100) {
+          errors.push(`Assessment ${index + 1}: weight must be between 0 and 100`);
+        }
+      });
+    }
 
     return {
       valid: errors.length === 0,
