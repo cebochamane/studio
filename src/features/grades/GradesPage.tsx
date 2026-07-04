@@ -427,11 +427,22 @@ function UploadView({ onDone, prefill }: { onDone: () => void; prefill?: { unive
       </div>
 
       <div>
-        <label className="text-sm text-muted-foreground">Course outline / syllabus *</label>
+        <div className="flex items-center justify-between mb-1">
+          <label className="text-sm text-muted-foreground">Course outline / syllabus *</label>
+          <label className="flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground transition-colors cursor-pointer">
+            <Upload className="w-3.5 h-3.5" />
+            {selectedFileName ? (
+              <span className="max-w-[160px] truncate">{selectedFileName}</span>
+            ) : (
+              <span>Upload PDF or Word doc</span>
+            )}
+            <input type="file" accept=".pdf,.txt,.doc,.docx" onChange={handleFile} className="hidden" />
+          </label>
+        </div>
         <Textarea
           value={content}
           onChange={e => setContent(e.target.value)}
-          placeholder="Paste your course outline here. Include assessment names, weights, and due dates…"
+          placeholder="Paste your course outline here, or upload a file above. Include assessment names, weights, and due dates…"
           className="min-h-[180px] font-mono text-xs"
         />
       </div>
