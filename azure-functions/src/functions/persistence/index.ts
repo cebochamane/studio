@@ -155,6 +155,14 @@ function previousDay(): string {
   return new Date(Date.now() - 86400000).toISOString().split('T')[0];
 }
 
+// SQL Server DATE/DATETIME columns come back as JS Date objects via mssql.
+// Normalize to YYYY-MM-DD so string comparisons work regardless of column type.
+function toDateString(value: string | Date | null | undefined): string | null {
+  if (!value) return null;
+  if (value instanceof Date) return value.toISOString().split('T')[0];
+  return (value as string).split('T')[0];
+}
+
 function newCode(): string {
   const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
   let code = '';
@@ -193,8 +201,8 @@ async function loadGamificationState(userId: string): Promise<GamificationState>
     xp: row.xp ?? 0,
     streak: row.streak ?? 0,
     longestStreak: row.longestStreak ?? 0,
-    lastStudyDate: row.lastStudyDate ?? null,
-    lastDailyLoginDate: row.lastDailyLoginDate ?? null,
+    lastStudyDate: toDateString(row.lastStudyDate),
+    lastDailyLoginDate: toDateString(row.lastDailyLoginDate),
     totalSessions: row.totalSessions ?? 0,
     hasCompletedMockTest: Boolean(row.hasCompletedMockTest),
     quests: normalizeQuests(safeParse(row.questsJson, DEFAULT_QUESTS)),
