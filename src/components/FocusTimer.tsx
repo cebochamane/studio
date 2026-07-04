@@ -20,7 +20,7 @@ const FocusTimer = () => {
   const strokeDashoffset = circumference - (progress / 100) * circumference;
 
   return (
-    <div className="bg-card border border-border rounded-2xl p-5 flex flex-col items-center min-h-[280px] h-full justify-center">
+    <div className="bg-card border border-border rounded-2xl p-5 flex flex-col items-center justify-center">
       <div className="text-muted-foreground mb-4">
         {isBreak ? 'Break Time' : 'Focus Session'}
       </div>
