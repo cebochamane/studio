@@ -58,20 +58,24 @@ async function getPerceptionHandler(
       marks.recordset
     );
 
-    // Get last snapshot for trajectory comparison
-    const lastSnapshot = await (db.request() as any)
-      .input('courseId', courseId)
-      .input('userId', userId)
-      .query(`
-        SELECT TOP 1 currentAverage
-        FROM GradeSnapshots
-        WHERE courseId = @courseId
-        ORDER BY snapshotDate DESC
-      `) as any;
-
-    const previousAverage = lastSnapshot.recordset.length > 0
-      ? Number(lastSnapshot.recordset[0].currentAverage)
-      : null;
+    // Get last snapshot for trajectory comparison — non-fatal if table doesn't exist yet
+    let previousAverage: number | null = null;
+    try {
+      const lastSnapshot = await (db.request() as any)
+        .input('courseId', courseId)
+        .input('userId', userId)
+        .query(`
+          SELECT TOP 1 currentAverage
+          FROM GradeSnapshots
+          WHERE courseId = @courseId
+          ORDER BY snapshotDate DESC
+        `) as any;
+      previousAverage = lastSnapshot.recordset.length > 0
+        ? Number(lastSnapshot.recordset[0].currentAverage)
+        : null;
+    } catch {
+      // GradeSnapshots table may not be provisioned — trajectory defaults to null
+    }
 
     // Build remaining assessments list for perception engine
     const remainingAssessments = gradeResult.assessmentBreakdown
@@ -100,23 +104,27 @@ async function getPerceptionHandler(
     // Compute perception output
     const perception: PerceptionOutput = PerceptionEngine.compute(input);
 
-    // Save new snapshot for future trajectory comparison
-    const snapshotId = require('uuid').v4();
-    const now = new Date().toISOString();
-    await (db.request() as any)
-      .input('id', snapshotId)
-      .input('courseId', courseId)
-      .input('userId', userId)
-      .input('currentAverage', gradeResult.currentAverage)
-      .input('weightedAverage', gradeResult.weightedAverage)
-      .input('projectedFinalGrade', gradeResult.projectedFinalGrade)
-      .input('passLikelihood', gradeResult.passLikelihood)
-      .input('snapshotDate', now)
-      .query(`
-        INSERT INTO GradeSnapshots
-        (id, courseId, currentAverage, weightedAverage, projectedFinalGrade, passLikelihood, snapshotDate)
-        VALUES (@id, @courseId, @currentAverage, @weightedAverage, @projectedFinalGrade, @passLikelihood, @snapshotDate)
-      `);
+    // Save snapshot — non-fatal if table doesn't exist yet
+    try {
+      const snapshotId = require('uuid').v4();
+      const now = new Date().toISOString();
+      await (db.request() as any)
+        .input('id', snapshotId)
+        .input('courseId', courseId)
+        .input('userId', userId)
+        .input('currentAverage', gradeResult.currentAverage)
+        .input('weightedAverage', gradeResult.weightedAverage)
+        .input('projectedFinalGrade', gradeResult.projectedFinalGrade)
+        .input('passLikelihood', gradeResult.passLikelihood)
+        .input('snapshotDate', now)
+        .query(`
+          INSERT INTO GradeSnapshots
+          (id, courseId, currentAverage, weightedAverage, projectedFinalGrade, passLikelihood, snapshotDate)
+          VALUES (@id, @courseId, @currentAverage, @weightedAverage, @projectedFinalGrade, @passLikelihood, @snapshotDate)
+        `);
+    } catch {
+      // Skip silently
+    }
 
     return {
       status: 200,
