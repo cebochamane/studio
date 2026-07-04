@@ -5,7 +5,7 @@ import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { toast } from '@/hooks/use-toast';
 import { Upload, FileText, ChevronLeft, ChevronRight, Search, Users } from 'lucide-react';
-import { extractPdfText } from '@/features/sources/sourcesApi';
+import { extractPdfText, extractDocxText } from '@/features/sources/sourcesApi';
 import { popEvents } from '@/lib/popEvents';
 import { useAuth } from '@/contexts/AuthContext';
 import {
@@ -263,6 +263,7 @@ function UploadView({ onDone, prefill }: { onDone: () => void; prefill?: { unive
   const { user } = useAuth();
   const [step, setStep] = useState<'method' | 'fill'>(prefill ? 'fill' : 'method');
   const [content, setContent] = useState('');
+  const [selectedFileName, setSelectedFileName] = useState('');
   const [moduleName, setModuleName] = useState('');
   const [courseCode, setCourseCode] = useState(prefill?.courseCode || '');
   const [university, setUniversity] = useState(prefill?.university || user?.university || '');
@@ -275,15 +276,26 @@ function UploadView({ onDone, prefill }: { onDone: () => void; prefill?: { unive
   const handleFile = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
     if (!file) return;
+    const isDocx = file.name.endsWith('.docx') || file.name.endsWith('.doc') ||
+      file.type === 'application/vnd.openxmlformats-officedocument.wordprocessingml.document' ||
+      file.type === 'application/msword';
+    const isPdf = file.name.endsWith('.pdf') || file.type === 'application/pdf';
     try {
       let text: string;
-      if (file.type === 'application/pdf' || file.name.endsWith('.pdf')) {
+      if (isPdf) {
         text = await extractPdfText(file);
+      } else if (isDocx) {
+        text = await extractDocxText(file);
       } else {
         text = await file.text();
       }
       if (!text.trim()) throw new Error('No text found in file');
       setContent(text);
+      setSelectedFileName(file.name);
+      if (!moduleName) {
+        const nameWithoutExt = file.name.replace(/\.[^.]+$/, '').replace(/[-_]/g, ' ');
+        setModuleName(nameWithoutExt);
+      }
       setStep('fill');
     } catch (err) {
       toast({
@@ -292,6 +304,7 @@ function UploadView({ onDone, prefill }: { onDone: () => void; prefill?: { unive
         variant: 'destructive',
       });
     }
+    e.target.value = '';
   };
 
   const submit = async () => {
@@ -352,9 +365,9 @@ function UploadView({ onDone, prefill }: { onDone: () => void; prefill?: { unive
 
         <label className="w-full flex items-center gap-4 px-5 py-4 rounded-xl border border-border hover:bg-muted/40 transition-colors text-left cursor-pointer">
           <Upload className="w-6 h-6 text-foreground/60 shrink-0" />
-          <div>
+          <div className="min-w-0">
             <p className="text-sm font-medium text-foreground">Upload file</p>
-            <p className="text-xs text-muted-foreground">PDF, .txt, .docx</p>
+            <p className="text-xs text-muted-foreground truncate">PDF, Word (.docx), or plain text</p>
           </div>
           <input type="file" accept=".pdf,.txt,.doc,.docx" onChange={handleFile} className="hidden" />
         </label>
@@ -369,9 +382,16 @@ function UploadView({ onDone, prefill }: { onDone: () => void; prefill?: { unive
   return (
     <div className="max-w-xl space-y-4">
       {!prefill && (
-        <button onClick={() => setStep('method')} className="flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground transition-colors mb-2">
-          <ChevronLeft className="w-4 h-4" /> Back
-        </button>
+        <div className="flex items-center gap-3 mb-2">
+          <button onClick={() => setStep('method')} className="flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground transition-colors">
+            <ChevronLeft className="w-4 h-4" /> Back
+          </button>
+          {selectedFileName && (
+            <span className="text-xs text-muted-foreground bg-muted px-2 py-0.5 rounded-full truncate max-w-[200px]">
+              {selectedFileName}
+            </span>
+          )}
+        </div>
       )}
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">

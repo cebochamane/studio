@@ -78,6 +78,14 @@ export async function extractPdfText(file: File): Promise<string> {
   return fullText;
 }
 
+export async function extractDocxText(file: File): Promise<string> {
+  const mammoth = await import('mammoth');
+  const arrayBuffer = await file.arrayBuffer();
+  const result = await mammoth.extractRawText({ arrayBuffer });
+  if (!result.value?.trim()) throw new Error('No text found in document');
+  return result.value;
+}
+
 /**
  * Get a formatted excerpt from content
  */
