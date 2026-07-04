@@ -154,6 +154,105 @@ function UploadView({ onDone }: { onDone: () => void }) {
   );
 }
 
+// ── Grade ring ────────────────────────────────────────────────────────────────
+
+function GradeRing({ current, projected, target }: {
+  current: number | null;
+  projected: number | null;
+  target: number;
+}) {
+  const SIZE = 220;
+  const TRACK = 14;
+  const R = (SIZE - TRACK) / 2;
+  const CIRC = 2 * Math.PI * R;
+
+  const pct = Math.min(current ?? 0, 100);
+  const projPct = Math.min(projected ?? pct, 100);
+
+  const color = pct >= 75 ? '#22c55e'
+    : pct >= 65           ? '#84cc16'
+    : pct >= 50           ? '#f59e0b'
+    :                       '#ef4444';
+
+  const tier = current == null ? 'No marks yet'
+    : pct >= 75            ? 'Distinction'
+    : pct >= 65            ? 'Merit'
+    : pct >= 50            ? 'Pass'
+    :                        'Fail';
+
+  const targetAngle = (target / 100) * 2 * Math.PI - Math.PI / 2;
+  const tx = SIZE / 2 + R * Math.cos(targetAngle);
+  const ty = SIZE / 2 + R * Math.sin(targetAngle);
+
+  return (
+    <div className="flex flex-col items-center gap-3">
+      <div className="relative" style={{ width: SIZE, height: SIZE }}>
+        <svg width={SIZE} height={SIZE}>
+          {/* Track */}
+          <circle cx={SIZE / 2} cy={SIZE / 2} r={R} fill="none"
+            stroke="hsl(var(--border))" strokeWidth={TRACK} />
+
+          {/* Projected arc (faint) */}
+          {projected != null && projPct > pct && (
+            <circle cx={SIZE / 2} cy={SIZE / 2} r={R} fill="none"
+              stroke={color} strokeWidth={TRACK} strokeOpacity={0.2}
+              strokeDasharray={CIRC}
+              strokeDashoffset={CIRC - (projPct / 100) * CIRC}
+              strokeLinecap="round"
+              transform={`rotate(-90 ${SIZE / 2} ${SIZE / 2})`}
+              style={{ transition: 'stroke-dashoffset 0.8s cubic-bezier(.4,0,.2,1)' }}
+            />
+          )}
+
+          {/* Current arc */}
+          <circle cx={SIZE / 2} cy={SIZE / 2} r={R} fill="none"
+            stroke={pct > 0 ? color : 'transparent'}
+            strokeWidth={TRACK}
+            strokeDasharray={CIRC}
+            strokeDashoffset={CIRC - (pct / 100) * CIRC}
+            strokeLinecap="round"
+            transform={`rotate(-90 ${SIZE / 2} ${SIZE / 2})`}
+            style={{ transition: 'stroke-dashoffset 0.8s cubic-bezier(.4,0,.2,1), stroke 0.4s ease' }}
+          />
+
+          {/* Target dot */}
+          <circle cx={tx} cy={ty} r={5}
+            fill="hsl(var(--background))" stroke="hsl(var(--foreground))" strokeWidth={2} />
+        </svg>
+
+        <div className="absolute inset-0 flex flex-col items-center justify-center">
+          <span style={{ fontFamily: "'Geist', sans-serif", fontSize: '46px', fontWeight: 600, lineHeight: 1, color: current != null ? color : 'hsl(var(--muted-foreground))' }}>
+            {current != null ? current.toFixed(1) : '—'}
+          </span>
+          {current != null && (
+            <span className="text-muted-foreground" style={{ fontSize: '15px' }}>%</span>
+          )}
+          <span className="text-muted-foreground mt-1" style={{ fontSize: '11px', letterSpacing: '0.08em', textTransform: 'uppercase', fontWeight: 500 }}>
+            {tier}
+          </span>
+        </div>
+      </div>
+
+      <div className="flex items-center gap-4 text-xs text-muted-foreground">
+        <span className="flex items-center gap-1.5">
+          <span className="block w-3 h-[3px] rounded-full" style={{ backgroundColor: color }} />
+          Current
+        </span>
+        {projected != null && projPct > pct && (
+          <span className="flex items-center gap-1.5">
+            <span className="block w-3 h-[3px] rounded-full opacity-40" style={{ backgroundColor: color }} />
+            Projected
+          </span>
+        )}
+        <span className="flex items-center gap-1.5">
+          <span className="block w-2 h-2 rounded-full border border-foreground bg-background" />
+          Target ({target}%)
+        </span>
+      </div>
+    </div>
+  );
+}
+
 // ── Course detail ─────────────────────────────────────────────────────────────
 
 function CourseDetailView({ courseId, onBack }: { courseId: string; onBack: () => void }) {
@@ -214,20 +313,40 @@ function CourseDetailView({ courseId, onBack }: { courseId: string; onBack: () =
         {course.semester && <p className="text-xs text-muted-foreground">{course.semester}</p>}
       </div>
 
-      {/* Stats */}
-      <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
+      {/* Grade ring */}
+      <div className="flex justify-center mb-5">
+        <GradeRing
+          current={grades.currentAverage ?? null}
+          projected={grades.projectedFinalGrade ?? null}
+          target={target}
+        />
+      </div>
+
+      {/* Condensed stats */}
+      <div className="grid grid-cols-3 gap-2 mb-6">
         {[
-          { label: 'Current avg', value: grades.currentAverage != null ? `${grades.currentAverage.toFixed(1)}%` : '—' },
-          { label: 'Projected final', value: grades.projectedFinalGrade != null ? `${grades.projectedFinalGrade.toFixed(1)}%` : '—', highlight: projected >= target ? 'green' : 'red' },
-          { label: 'Remaining weight', value: grades.remainingWeight != null ? `${grades.remainingWeight.toFixed(0)}%` : '—' },
-          { label: 'Target', value: `${target}%` },
+          {
+            label: 'Projected final',
+            value: grades.projectedFinalGrade != null ? `${grades.projectedFinalGrade.toFixed(1)}%` : '—',
+            color: grades.projectedFinalGrade != null
+              ? (projected >= target ? '#22c55e' : '#ef4444')
+              : undefined,
+          },
+          {
+            label: 'Remaining weight',
+            value: grades.remainingWeight != null ? `${grades.remainingWeight.toFixed(0)}%` : '—',
+            color: undefined,
+          },
+          {
+            label: 'Target',
+            value: `${target}%`,
+            color: undefined,
+          },
         ].map(s => (
-          <Card key={s.label} className="p-4">
-            <p className={`text-2xl font-bold ${s.highlight === 'green' ? 'text-green-600 dark:text-green-400' : s.highlight === 'red' ? 'text-red-500' : 'text-foreground'}`}>
-              {s.value}
-            </p>
-            <p className="text-xs text-muted-foreground">{s.label}</p>
-          </Card>
+          <div key={s.label} className="text-center px-3 py-3 rounded-xl border border-border bg-muted/20">
+            <p className="text-xl font-semibold" style={{ color: s.color }}>{s.value}</p>
+            <p className="text-xs text-muted-foreground mt-0.5">{s.label}</p>
+          </div>
         ))}
       </div>
 
