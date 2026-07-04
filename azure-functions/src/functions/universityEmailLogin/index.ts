@@ -16,6 +16,8 @@ import { v4 as uuidv4 } from 'uuid';
 interface UniversityEmailLoginRequest {
   email: string;
   domain: string;
+  firstName?: string;
+  lastName?: string;
 }
 
 interface UniversityEmailLoginResponse {
@@ -78,7 +80,7 @@ async function universityEmailLoginHandler(
 
   try {
     const body = (await request.json()) as UniversityEmailLoginRequest;
-    const { email, domain } = body;
+    const { email, domain, firstName: bodyFirstName, lastName: bodyLastName } = body;
 
     // Validate input
     if (!email || !domain) {
@@ -106,11 +108,9 @@ async function universityEmailLoginHandler(
     let userId = existingUser?.id;
 
     if (!existingUser) {
-      // Create new user (auto-extracted name from email)
       userId = uuidv4();
-      const emailPrefix = email.split('@')[0];
-      const firstName = emailPrefix.charAt(0).toUpperCase() + emailPrefix.slice(1);
-      const lastName = 'Student';
+      const firstName = bodyFirstName?.trim() || email.split('@')[0];
+      const lastName = bodyLastName?.trim() || 'Student';
 
       await withRetry(
         async () =>
@@ -134,6 +134,14 @@ async function universityEmailLoginHandler(
       captureMessage(`New university email signup: ${email} from ${domain}`, 'info');
     } else {
       Logger.info(context, `Existing university email user found: ${email}`);
+      // Update name if it looks like a student number and real names were provided
+      const looksLikeStudentNumber = /\d/.test(existingUser.firstName) || existingUser.lastName === 'Student';
+      if (looksLikeStudentNumber && bodyFirstName?.trim() && bodyLastName?.trim()) {
+        await executeDb(
+          'UPDATE Users SET firstName = @firstName, lastName = @lastName, updatedAt = @updatedAt WHERE id = @id',
+          { id: userId, firstName: bodyFirstName.trim(), lastName: bodyLastName.trim(), updatedAt: new Date().toISOString() }
+        );
+      }
     }
 
     if (!userId) {

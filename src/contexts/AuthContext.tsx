@@ -29,7 +29,7 @@ interface AuthContextType {
   signup: (email: string, password: string, name: string) => Promise<void>;
   loginWithGoogle: () => Promise<void>;
   loginWithProvider: (provider: string) => void;
-  loginWithUniversityEmail: (email: string, domain: string) => Promise<void>;
+  loginWithUniversityEmail: (email: string, domain: string, firstName?: string, lastName?: string) => Promise<void>;
   loginAsMaster: () => void;
   logout: () => void;
   refreshProfile: () => Promise<void>;
@@ -298,10 +298,12 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
     saveUser(master);
   };
 
-  const loginWithUniversityEmail = async (email: string, domain: string) => {
+  const loginWithUniversityEmail = async (email: string, domain: string, firstName?: string, lastName?: string) => {
     const res = await apiPost<{ sent: boolean; message: string }>('login-with-university-email', {
       email,
-      domain
+      domain,
+      ...(firstName ? { firstName } : {}),
+      ...(lastName ? { lastName } : {}),
     });
     if (!res.success || !res.data?.sent) {
       throw new Error(res.error || 'Failed to send verification email');

@@ -38,6 +38,8 @@ const KNOWN_UNIVERSITIES: Record<string, { name: string; shortName: string }> = 
 
 const UniversityEmailLogin = () => {
   const [email, setEmail] = useState('');
+  const [firstName, setFirstName] = useState('');
+  const [lastName, setLastName] = useState('');
   const [error, setError] = useState('');
   const [step, setStep] = useState<'email' | 'university'>('email');
   const [selectedUni, setSelectedUni] = useState<{ domain: string; name: string; shortName: string } | null>(null);
@@ -75,10 +77,15 @@ const UniversityEmailLogin = () => {
     }
   };
 
-  const handleVerificationSubmit = async () => {
+  const handleVerificationSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
     setError('');
+    if (!firstName.trim() || !lastName.trim()) {
+      setError('Please enter your first name and last name.');
+      return;
+    }
     try {
-      await loginWithUniversityEmail(email, selectedUni!.domain);
+      await loginWithUniversityEmail(email, selectedUni!.domain, firstName.trim(), lastName.trim());
       setVerificationSent(true);
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Failed to send verification email.');
@@ -163,45 +170,61 @@ const UniversityEmailLogin = () => {
         ) : (
           <>
             <h1 className="text-foreground text-center mb-2" style={{ fontFamily: "'Lora', serif", fontSize: '28px', fontWeight: 500 }}>
-              Verify your university
+              Almost there
             </h1>
             <p className="text-muted-foreground text-center mb-6" style={{ fontSize: '14px' }}>
-              We detected your email is from <strong>{selectedUni?.name}</strong>
+              Signing in with <strong>{selectedUni?.shortName}</strong> email
             </p>
 
-            <div className="bg-secondary rounded-lg p-4 mb-6 border border-border">
-              <div className="flex items-center gap-3">
-                <svg className="w-8 h-8 text-2xl" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M12 2L2 7l10 5 10-5-10-5z" />
-                </svg>
+            <form onSubmit={handleVerificationSubmit} className="space-y-4">
+              <div className="grid grid-cols-2 gap-3">
                 <div>
-                  <p className="text-foreground font-medium">{selectedUni?.shortName}</p>
-                  <p className="text-muted-foreground" style={{ fontSize: '12px' }}>{email}</p>
+                  <label className="text-sm text-muted-foreground block mb-1">First name</label>
+                  <input
+                    type="text"
+                    placeholder="Thabo"
+                    value={firstName}
+                    onChange={e => setFirstName(e.target.value)}
+                    className="w-full border border-border rounded-xl px-4 py-3 bg-background text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-1 focus:ring-foreground"
+                    required
+                    autoFocus
+                  />
+                </div>
+                <div>
+                  <label className="text-sm text-muted-foreground block mb-1">Last name</label>
+                  <input
+                    type="text"
+                    placeholder="Nkosi"
+                    value={lastName}
+                    onChange={e => setLastName(e.target.value)}
+                    className="w-full border border-border rounded-xl px-4 py-3 bg-background text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-1 focus:ring-foreground"
+                    required
+                  />
                 </div>
               </div>
-            </div>
 
-            <div className="space-y-3">
+              <div className="bg-secondary rounded-lg px-4 py-3 border border-border text-sm text-muted-foreground">
+                {email}
+              </div>
+
+              {error && <p className="text-destructive" style={{ fontSize: '14px' }}>{error}</p>}
+
               <button
-                onClick={handleVerificationSubmit}
+                type="submit"
                 className="w-full bg-primary text-primary-foreground py-3 rounded-full hover:opacity-80 transition-opacity"
                 style={{ fontWeight: 500 }}
               >
                 Send verification code
               </button>
               <button
-                onClick={() => {
-                  setStep('email');
-                  setError('');
-                }}
+                type="button"
+                onClick={() => { setStep('email'); setError(''); }}
                 className="w-full border border-border rounded-full py-3 text-foreground hover:bg-secondary transition-colors"
                 style={{ fontWeight: 500 }}
               >
                 Change email
               </button>
-            </div>
-
-            {error && <p className="text-destructive mt-4 text-center" style={{ fontSize: '14px' }}>{error}</p>}
+            </form>
 
             <p className="text-center text-muted-foreground mt-6" style={{ fontSize: '13px' }}>
               <Link to="/login" className="text-foreground hover:underline">Back to login</Link>
