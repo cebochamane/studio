@@ -244,7 +244,66 @@ async function useHandler(req: HttpRequest, ctx: InvocationContext): Promise<Htt
   }
 }
 
+// ── Autocomplete suggestions ──────────────────────────────────────────────────
+
+async function suggestionsHandler(req: HttpRequest, ctx: InvocationContext): Promise<HttpResponseInit> {
+  try { authenticateRequest(req as any); } catch { return { status: 401, jsonBody: { error: 'Unauthorized' } }; }
+
+  try {
+    const field = req.query.get('field') || 'university'; // 'university' | 'courseCode'
+    const q = (req.query.get('q') || '').trim();
+    const university = (req.query.get('university') || '').trim();
+
+    if (!q) return { status: 200, jsonBody: { success: true, data: [] } };
+
+    const db = await getDatabase();
+    const request = db.request();
+    request.input('q', `%${q}%`);
+
+    let sql: string;
+    if (field === 'courseCode') {
+      if (university) {
+        request.input('university', `%${university}%`);
+        sql = `
+          SELECT DISTINCT TOP 8 courseCode, courseName, university
+          FROM SharedCourseOutlines
+          WHERE (LOWER(courseCode) LIKE LOWER(@q) OR LOWER(courseName) LIKE LOWER(@q))
+            AND LOWER(university) LIKE LOWER(@university)
+          ORDER BY courseCode
+        `;
+      } else {
+        sql = `
+          SELECT DISTINCT TOP 8 courseCode, courseName, university
+          FROM SharedCourseOutlines
+          WHERE LOWER(courseCode) LIKE LOWER(@q) OR LOWER(courseName) LIKE LOWER(@q)
+          ORDER BY courseCode
+        `;
+      }
+    } else {
+      sql = `
+        SELECT DISTINCT TOP 8 university
+        FROM SharedCourseOutlines
+        WHERE LOWER(university) LIKE LOWER(@q)
+        ORDER BY university
+      `;
+    }
+
+    const result = await (request as any).query(sql) as any;
+    return { status: 200, jsonBody: { success: true, data: result.recordset } };
+  } catch (err: any) {
+    ctx.error('sharedOutlines suggestions failed', err);
+    return { status: 200, jsonBody: { success: true, data: [] } };
+  }
+}
+
 // ── Registrations ─────────────────────────────────────────────────────────────
+
+app.http('sharedOutlinesSuggestions', {
+  methods: ['GET'],
+  authLevel: 'anonymous',
+  handler: suggestionsHandler,
+  route: 'grades/shared-outlines/suggestions',
+});
 
 app.http('sharedOutlinesSearch', {
   methods: ['GET'],

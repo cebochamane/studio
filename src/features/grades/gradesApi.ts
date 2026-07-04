@@ -132,3 +132,16 @@ export async function useSharedOutline(sharedId: string): Promise<UploadOutlineR
   if (!res.success || !res.data) throw new Error(res.error || 'Failed to add course');
   return res.data;
 }
+
+export async function getSharedOutlineSuggestions(params: {
+  field: 'university' | 'courseCode';
+  q: string;
+  university?: string;
+}): Promise<Array<{ university?: string; courseCode?: string; courseName?: string }>> {
+  const parts = [`field=${params.field}`, `q=${encodeURIComponent(params.q)}`];
+  if (params.university) parts.push(`university=${encodeURIComponent(params.university)}`);
+  const res = await apiGet<Array<{ university?: string; courseCode?: string; courseName?: string }>>(
+    `grades/shared-outlines/suggestions?${parts.join('&')}`
+  );
+  return res.success && res.data ? res.data : [];
+}

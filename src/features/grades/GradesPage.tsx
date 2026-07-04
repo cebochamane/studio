@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState, useCallback } from 'react';
 import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -19,8 +19,83 @@ import {
   searchSharedOutlines,
   useSharedOutline,
   contributeOutline,
+  getSharedOutlineSuggestions,
 } from './gradesApi';
 import GradeRing from './GradeRing';
+
+// ── Autocomplete input ────────────────────────────────────────────────────────
+
+function AutocompleteInput({ label, placeholder, value, onChange, suggestions, onSelectSuggestion, renderSuggestion }: {
+  label: string;
+  placeholder: string;
+  value: string;
+  onChange: (v: string) => void;
+  suggestions: string[];
+  onSelectSuggestion: (v: string) => void;
+  renderSuggestion?: (v: string) => React.ReactNode;
+}) {
+  const [open, setOpen] = useState(false);
+  const [activeIdx, setActiveIdx] = useState(-1);
+  const containerRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    setOpen(suggestions.length > 0);
+    setActiveIdx(-1);
+  }, [suggestions]);
+
+  useEffect(() => {
+    const handler = (e: MouseEvent) => {
+      if (containerRef.current && !containerRef.current.contains(e.target as Node)) {
+        setOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', handler);
+    return () => document.removeEventListener('mousedown', handler);
+  }, []);
+
+  const pick = (v: string) => {
+    onSelectSuggestion(v);
+    setOpen(false);
+    setActiveIdx(-1);
+  };
+
+  const onKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
+    if (!open) return;
+    if (e.key === 'ArrowDown') { e.preventDefault(); setActiveIdx(i => Math.min(i + 1, suggestions.length - 1)); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); setActiveIdx(i => Math.max(i - 1, 0)); }
+    else if (e.key === 'Enter' && activeIdx >= 0) { e.preventDefault(); pick(suggestions[activeIdx]); }
+    else if (e.key === 'Escape') { setOpen(false); }
+  };
+
+  return (
+    <div ref={containerRef} className="relative">
+      <label className="text-xs text-muted-foreground block mb-1">{label}</label>
+      <Input
+        placeholder={placeholder}
+        value={value}
+        onChange={e => { onChange(e.target.value); }}
+        onFocus={() => { if (suggestions.length > 0) setOpen(true); }}
+        onKeyDown={onKeyDown}
+        autoComplete="off"
+      />
+      {open && (
+        <div className="absolute z-50 top-full mt-1 left-0 right-0 bg-background border border-border rounded-xl shadow-lg overflow-hidden">
+          {suggestions.map((s, i) => (
+            <button
+              key={s}
+              type="button"
+              onMouseDown={() => pick(s)}
+              className={`w-full text-left px-4 py-2.5 text-sm transition-colors flex items-center gap-2 ${i === activeIdx ? 'bg-muted' : 'hover:bg-muted/60'}`}
+            >
+              <Search className="w-3.5 h-3.5 text-muted-foreground shrink-0" />
+              {renderSuggestion ? renderSuggestion(s) : <span className="text-foreground">{s}</span>}
+            </button>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
 
 // ── Community search step ─────────────────────────────────────────────────────
 
@@ -31,17 +106,41 @@ function CommunitySearchView({ onDone, onUploadInstead }: {
   const { user } = useAuth();
   const [university, setUniversity] = useState(user?.university || '');
   const [courseCode, setCourseCode] = useState('');
+  const [uniSuggestions, setUniSuggestions] = useState<string[]>([]);
+  const [codeSuggestions, setCodeSuggestions] = useState<string[]>([]);
   const [results, setResults] = useState<SharedOutline[] | null>(null);
   const [searching, setSearching] = useState(false);
   const [adding, setAdding] = useState<string | null>(null);
+  const uniDebounce = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const codeDebounce = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  const fetchUniSuggestions = useCallback((q: string) => {
+    if (uniDebounce.current) clearTimeout(uniDebounce.current);
+    if (q.length < 2) { setUniSuggestions([]); return; }
+    uniDebounce.current = setTimeout(async () => {
+      const data = await getSharedOutlineSuggestions({ field: 'university', q });
+      setUniSuggestions(data.map(d => d.university || '').filter(Boolean));
+    }, 200);
+  }, []);
+
+  const fetchCodeSuggestions = useCallback((q: string, uni: string) => {
+    if (codeDebounce.current) clearTimeout(codeDebounce.current);
+    if (q.length < 1) { setCodeSuggestions([]); return; }
+    codeDebounce.current = setTimeout(async () => {
+      const data = await getSharedOutlineSuggestions({ field: 'courseCode', q, university: uni || undefined });
+      setCodeSuggestions(data.map(d => [d.courseCode, d.courseName].filter(Boolean).join(' — ')));
+    }, 200);
+  }, []);
 
   const search = async () => {
     if (!university.trim() && !courseCode.trim()) return;
     setSearching(true);
+    setUniSuggestions([]);
+    setCodeSuggestions([]);
     try {
       const data = await searchSharedOutlines({
         university: university.trim() || undefined,
-        courseCode: courseCode.trim() || undefined,
+        courseCode: courseCode.trim().split(' — ')[0] || undefined,
       });
       setResults(data);
     } catch {
@@ -75,24 +174,26 @@ function CommunitySearchView({ onDone, onUploadInstead }: {
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-        <div>
-          <label className="text-xs text-muted-foreground block mb-1">University</label>
-          <Input
-            placeholder="e.g. University of Johannesburg"
-            value={university}
-            onChange={e => setUniversity(e.target.value)}
-            onKeyDown={e => e.key === 'Enter' && void search()}
-          />
-        </div>
-        <div>
-          <label className="text-xs text-muted-foreground block mb-1">Course code</label>
-          <Input
-            placeholder="e.g. CSC1010"
-            value={courseCode}
-            onChange={e => setCourseCode(e.target.value)}
-            onKeyDown={e => e.key === 'Enter' && void search()}
-          />
-        </div>
+        <AutocompleteInput
+          label="University"
+          placeholder="e.g. University of Johannesburg"
+          value={university}
+          onChange={v => { setUniversity(v); fetchUniSuggestions(v); }}
+          suggestions={uniSuggestions}
+          onSelectSuggestion={v => { setUniversity(v); setUniSuggestions([]); }}
+        />
+        <AutocompleteInput
+          label="Course code or name"
+          placeholder="e.g. CSC1010"
+          value={courseCode}
+          onChange={v => { setCourseCode(v); fetchCodeSuggestions(v, university); }}
+          suggestions={codeSuggestions}
+          onSelectSuggestion={v => { setCourseCode(v.split(' — ')[0]); setCodeSuggestions([]); }}
+          renderSuggestion={v => {
+            const [code, name] = v.split(' — ');
+            return <><span className="font-medium text-foreground">{code}</span>{name && <span className="text-muted-foreground ml-1">— {name}</span>}</>;
+          }}
+        />
       </div>
 
       <Button
@@ -111,7 +212,7 @@ function CommunitySearchView({ onDone, onUploadInstead }: {
             <Button
               variant="secondary"
               className="rounded-full"
-              onClick={() => onUploadInstead({ university: university.trim(), courseCode: courseCode.trim() })}
+              onClick={() => onUploadInstead({ university: university.trim(), courseCode: courseCode.trim().split(' — ')[0] })}
             >
               Upload yours and share it with students
             </Button>
@@ -147,7 +248,7 @@ function CommunitySearchView({ onDone, onUploadInstead }: {
         Have a different outline?{' '}
         <button
           className="underline underline-offset-2 hover:text-foreground transition-colors"
-          onClick={() => onUploadInstead({ university: university.trim(), courseCode: courseCode.trim() })}
+          onClick={() => onUploadInstead({ university: university.trim(), courseCode: courseCode.trim().split(' — ')[0] })}
         >
           Upload your own
         </button>
