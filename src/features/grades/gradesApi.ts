@@ -64,7 +64,8 @@ export interface UploadOutlineResult {
 
 export async function listCourses(): Promise<Course[]> {
   const res = await apiGet<Course[]>('grades/courses');
-  return res.success && res.data ? res.data : [];
+  if (!res.success) throw new Error(res.error || 'Failed to load courses');
+  return res.data ?? [];
 }
 
 export async function uploadCourseOutline(payload: UploadOutlinePayload): Promise<UploadOutlineResult> {

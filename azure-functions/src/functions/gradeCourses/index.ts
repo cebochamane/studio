@@ -67,8 +67,6 @@ async function uploadOutlineHandler(req: HttpRequest, ctx: InvocationContext): P
         dueDate: a.due_date,
       })),
     };
-  } else if (envConfig.isProduction()) {
-    return { status: 503, jsonBody: { error: 'Grade AI service unavailable' } };
   } else {
     parsed = CourseOutlineParser.parseText(body.content);
     parsed.courseName = parsed.courseName || body.moduleName;

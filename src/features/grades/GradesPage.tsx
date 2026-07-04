@@ -347,6 +347,8 @@ const GradesPage = ({ embedded = false }: { embedded?: boolean }) => {
     try {
       const data = await listCourses();
       setCourses(data);
+    } catch (err) {
+      toast({ title: 'Could not load courses', description: err instanceof Error ? err.message : 'Try refreshing', variant: 'destructive' });
     } finally {
       setLoading(false);
     }
