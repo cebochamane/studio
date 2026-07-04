@@ -65,8 +65,8 @@ async function verifyUniversityEmailHandler(request, context) {
             throw new errors_1.ValidationError('Invalid verification code format');
         }
         // Check verification code
-        const verification = await (0, timeout_1.withDatabaseTimeout)(async () => (0, db_1.queryOneDb)(`SELECT id, userId, codeExpiry, isVerified FROM UniversityEmailVerifications 
-           WHERE email = @email AND code = @code ORDER BY createdAt DESC LIMIT 1`, { email, code }), 'Check verification code');
+        const verification = await (0, timeout_1.withDatabaseTimeout)(async () => (0, db_1.queryOneDb)(`SELECT TOP 1 id, userId, codeExpiry, isVerified FROM UniversityEmailVerifications
+           WHERE email = @email AND code = @code ORDER BY createdAt DESC`, { email, code }), 'Check verification code');
         if (!verification) {
             throw new errors_1.UnauthorizedError('Invalid verification code');
         }
@@ -130,6 +130,7 @@ async function verifyUniversityEmailHandler(request, context) {
 functions_1.app.http('verifyUniversityEmail', {
     methods: ['POST'],
     authLevel: 'anonymous',
+    route: 'verify-university-email',
     handler: verifyUniversityEmailHandler
 });
 //# sourceMappingURL=index.js.map

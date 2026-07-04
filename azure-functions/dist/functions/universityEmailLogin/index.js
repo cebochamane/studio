@@ -8,7 +8,8 @@ const functions_1 = require("@azure/functions");
 const db_1 = require("@shared/db");
 const errors_1 = require("@shared/errors");
 const monitoring_1 = require("@shared/monitoring");
-const email_1 = require("@shared/email");
+// eslint-disable-next-line @typescript-eslint/no-require-imports
+const sgMail = require('@sendgrid/mail');
 const retry_1 = require("@shared/retry");
 const timeout_1 = require("@shared/timeout");
 const uuid_1 = require("uuid");
@@ -114,12 +115,17 @@ async function universityEmailLoginHandler(request, context) {
             codeExpiry,
             createdAt: new Date().toISOString()
         }), { maxAttempts: 3 });
-        // Send verification email with 6-digit code
+        // Send verification email with 6-digit code directly via SendGrid
         const uniName = getUniversityInfo(domain).name;
-        (0, email_1.getEmailService)().enqueue({
+        const apiKey = process.env.SENDGRID_API_KEY;
+        if (!apiKey)
+            throw new Error('SENDGRID_API_KEY is not configured');
+        sgMail.setApiKey(apiKey);
+        await sgMail.send({
             to: email,
+            from: { email: 'noreply@uhambo.io', name: 'Uhambo' },
             subject: `${verificationCode} — your Uhambo verification code`,
-            html: `<!DOCTYPE html><html><body style="margin:0;padding:40px 20px;font-family:Georgia,serif;background:#f9f9f9;color:#111"><table width="100%" cellpadding="0" cellspacing="0"><tr><td align="center"><table width="560" cellpadding="0" cellspacing="0" style="background:#fff;border:1px solid #e5e5e5;border-radius:12px;overflow:hidden"><tr><td style="padding:40px 48px 32px"><p style="margin:0 0 4px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#888">Uhambo</p><h1 style="margin:0 0 24px;font-size:28px;font-weight:500">Your verification code</h1><p style="margin:0 0 24px;font-size:16px;line-height:1.6;color:#444">Enter this code to verify your ${uniName} email and sign in to Uhambo:</p><div style="background:#f5f5f5;border-radius:12px;padding:24px;text-align:center;margin-bottom:24px"><span style="font-size:42px;font-weight:700;letter-spacing:0.2em;color:#111;font-family:monospace">${verificationCode}</span></div><p style="margin:0;font-size:13px;color:#888">This code expires in 10 minutes. Do not share it with anyone.</p></td></tr><tr><td style="padding:20px 48px;border-top:1px solid #f0f0f0"><p style="margin:0;font-size:12px;color:#bbb">If you didn't request this, you can safely ignore this email.</p></td></tr></table></td></tr></table></body></html>`,
+            html: `<!DOCTYPE html><html><body style="margin:0;padding:40px 20px;font-family:Georgia,serif;background:#f9f9f9;color:#111"><table width="100%"><tr><td align="center"><table width="560" style="background:#fff;border:1px solid #e5e5e5;border-radius:12px;overflow:hidden"><tr><td style="padding:40px 48px 32px"><p style="margin:0 0 4px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#888">Uhambo</p><h1 style="margin:0 0 24px;font-size:28px;font-weight:500">Your verification code</h1><p style="margin:0 0 24px;font-size:16px;line-height:1.6;color:#444">Enter this code to verify your ${uniName} email and sign in to Uhambo:</p><div style="background:#f5f5f5;border-radius:12px;padding:24px;text-align:center;margin-bottom:24px"><span style="font-size:42px;font-weight:700;letter-spacing:0.2em;color:#111;font-family:monospace">${verificationCode}</span></div><p style="margin:0;font-size:13px;color:#888">This code expires in 10 minutes.</p></td></tr></table></td></tr></table></body></html>`,
             text: `Your Uhambo verification code is: ${verificationCode}\n\nThis code expires in 10 minutes.`,
         });
         errors_1.Logger.info(context, `University email verification sent to ${email}`);
@@ -127,8 +133,11 @@ async function universityEmailLoginHandler(request, context) {
         return {
             status: 200,
             jsonBody: {
-                sent: true,
-                message: 'Verification code has been sent to your university email'
+                success: true,
+                data: {
+                    sent: true,
+                    message: 'Verification code has been sent to your university email'
+                }
             }
         };
     }

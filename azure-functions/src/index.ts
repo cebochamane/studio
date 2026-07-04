@@ -66,6 +66,7 @@ import './functions/grade/calculate';
 import './functions/grade/uploadOutline';
 import './functions/grade/perception';
 import './functions/grade/recommendations';
+import './functions/gradeCourses';
 
 // Import APS intelligence functions
 import './functions/aps';
