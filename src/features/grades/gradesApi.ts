@@ -84,3 +84,51 @@ export async function recordMark(courseId: string, assessmentId: string, score: 
   const res = await apiPost(`grades/courses/${courseId}/assessments/${assessmentId}/mark`, { score, maxScore });
   if (!res.success) throw new Error(res.error || 'Failed to save mark');
 }
+
+// ── Community shared outlines ─────────────────────────────────────────────────
+
+export interface SharedOutline {
+  id: string;
+  university: string;
+  courseCode: string;
+  courseName: string;
+  semester?: string;
+  year?: number;
+  assessmentsCount: number;
+  usageCount: number;
+  createdAt: string;
+}
+
+export async function searchSharedOutlines(params: {
+  university?: string;
+  courseCode?: string;
+  q?: string;
+}): Promise<SharedOutline[]> {
+  const parts: string[] = [];
+  if (params.university) parts.push(`university=${encodeURIComponent(params.university)}`);
+  if (params.courseCode) parts.push(`courseCode=${encodeURIComponent(params.courseCode)}`);
+  if (params.q) parts.push(`q=${encodeURIComponent(params.q)}`);
+  const qs = parts.join('&');
+  const res = await apiGet<SharedOutline[]>(`grades/shared-outlines${qs ? `?${qs}` : ''}`);
+  return res.success && res.data ? res.data : [];
+}
+
+export async function contributeOutline(payload: {
+  university: string;
+  courseCode: string;
+  courseName: string;
+  semester?: string;
+  year?: number;
+  content: string;
+  parsedJson?: unknown;
+}): Promise<{ id: string }> {
+  const res = await apiPost<{ id: string }>('grades/shared-outlines', payload as unknown as Record<string, unknown>);
+  if (!res.success || !res.data) throw new Error(res.error || 'Failed to contribute');
+  return res.data;
+}
+
+export async function useSharedOutline(sharedId: string): Promise<UploadOutlineResult> {
+  const res = await apiPost<UploadOutlineResult>(`grades/shared-outlines/${sharedId}/use`, {});
+  if (!res.success || !res.data) throw new Error(res.error || 'Failed to add course');
+  return res.data;
+}

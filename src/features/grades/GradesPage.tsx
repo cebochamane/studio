@@ -4,28 +4,171 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { toast } from '@/hooks/use-toast';
-import { Upload, FileText, ChevronLeft, ChevronRight } from 'lucide-react';
+import { Upload, FileText, ChevronLeft, ChevronRight, Search, Users } from 'lucide-react';
 import { extractPdfText } from '@/features/sources/sourcesApi';
 import { popEvents } from '@/lib/popEvents';
+import { useAuth } from '@/contexts/AuthContext';
 import {
   Course,
   CourseDetail,
+  SharedOutline,
   listCourses,
   uploadCourseOutline,
   getCourse,
   recordMark,
+  searchSharedOutlines,
+  useSharedOutline,
+  contributeOutline,
 } from './gradesApi';
 import GradeRing from './GradeRing';
 
+// ── Community search step ─────────────────────────────────────────────────────
+
+function CommunitySearchView({ onDone, onUploadInstead }: {
+  onDone: () => void;
+  onUploadInstead: (prefill: { university: string; courseCode: string }) => void;
+}) {
+  const { user } = useAuth();
+  const [university, setUniversity] = useState(user?.university || '');
+  const [courseCode, setCourseCode] = useState('');
+  const [results, setResults] = useState<SharedOutline[] | null>(null);
+  const [searching, setSearching] = useState(false);
+  const [adding, setAdding] = useState<string | null>(null);
+
+  const search = async () => {
+    if (!university.trim() && !courseCode.trim()) return;
+    setSearching(true);
+    try {
+      const data = await searchSharedOutlines({
+        university: university.trim() || undefined,
+        courseCode: courseCode.trim() || undefined,
+      });
+      setResults(data);
+    } catch {
+      setResults([]);
+    } finally {
+      setSearching(false);
+    }
+  };
+
+  const add = async (outline: SharedOutline) => {
+    setAdding(outline.id);
+    try {
+      const result = await useSharedOutline(outline.id);
+      toast({
+        title: `${result.courseName} added`,
+        description: `${result.assessmentsCreated} assessment${result.assessmentsCreated !== 1 ? 's' : ''} loaded from community library`,
+      });
+      onDone();
+    } catch (err) {
+      toast({ title: 'Failed to add course', description: err instanceof Error ? err.message : 'Try again', variant: 'destructive' });
+    } finally {
+      setAdding(null);
+    }
+  };
+
+  return (
+    <div className="max-w-xl space-y-5">
+      <div>
+        <h2 className="text-foreground font-medium text-lg mb-1">Find your course</h2>
+        <p className="text-sm text-muted-foreground">Search the community library — if your course is already there, add it in one click.</p>
+      </div>
+
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <div>
+          <label className="text-xs text-muted-foreground block mb-1">University</label>
+          <Input
+            placeholder="e.g. University of Johannesburg"
+            value={university}
+            onChange={e => setUniversity(e.target.value)}
+            onKeyDown={e => e.key === 'Enter' && void search()}
+          />
+        </div>
+        <div>
+          <label className="text-xs text-muted-foreground block mb-1">Course code</label>
+          <Input
+            placeholder="e.g. CSC1010"
+            value={courseCode}
+            onChange={e => setCourseCode(e.target.value)}
+            onKeyDown={e => e.key === 'Enter' && void search()}
+          />
+        </div>
+      </div>
+
+      <Button
+        onClick={() => void search()}
+        disabled={searching || (!university.trim() && !courseCode.trim())}
+        className="w-full rounded-full gap-2"
+      >
+        <Search className="w-4 h-4" />
+        {searching ? 'Searching…' : 'Search community library'}
+      </Button>
+
+      {results !== null && (
+        results.length === 0 ? (
+          <div className="rounded-xl border border-dashed border-border px-5 py-6 text-center space-y-3">
+            <p className="text-sm text-muted-foreground">No outlines found for this course yet.</p>
+            <Button
+              variant="secondary"
+              className="rounded-full"
+              onClick={() => onUploadInstead({ university: university.trim(), courseCode: courseCode.trim() })}
+            >
+              Upload yours and share it with students
+            </Button>
+          </div>
+        ) : (
+          <div className="space-y-2">
+            <p className="text-xs text-muted-foreground flex items-center gap-1.5">
+              <Users className="w-3 h-3" />
+              {results.length} outline{results.length !== 1 ? 's' : ''} found
+            </p>
+            {results.map(outline => (
+              <div key={outline.id} className="rounded-xl border border-border px-4 py-3 flex items-center justify-between gap-3">
+                <div className="min-w-0">
+                  <p className="text-sm font-medium text-foreground truncate">{outline.courseName}</p>
+                  <p className="text-xs text-muted-foreground mt-0.5">
+                    {outline.courseCode}
+                    {outline.semester ? ` · ${outline.semester}` : ''}
+                    {outline.assessmentsCount > 0 ? ` · ${outline.assessmentsCount} assessments` : ''}
+                    {outline.usageCount > 0 ? ` · ${outline.usageCount} student${outline.usageCount !== 1 ? 's' : ''} using this` : ''}
+                  </p>
+                  <p className="text-xs text-muted-foreground">{outline.university}</p>
+                </div>
+                <Button size="sm" disabled={adding === outline.id} onClick={() => void add(outline)} className="shrink-0">
+                  {adding === outline.id ? '…' : 'Add'}
+                </Button>
+              </div>
+            ))}
+          </div>
+        )
+      )}
+
+      <p className="text-xs text-muted-foreground text-center pt-1">
+        Have a different outline?{' '}
+        <button
+          className="underline underline-offset-2 hover:text-foreground transition-colors"
+          onClick={() => onUploadInstead({ university: university.trim(), courseCode: courseCode.trim() })}
+        >
+          Upload your own
+        </button>
+      </p>
+    </div>
+  );
+}
+
 // ── Upload flow ───────────────────────────────────────────────────────────────
 
-function UploadView({ onDone }: { onDone: () => void }) {
-  const [step, setStep] = useState<'method' | 'fill'>('method');
+function UploadView({ onDone, prefill }: { onDone: () => void; prefill?: { university: string; courseCode: string } }) {
+  const { user } = useAuth();
+  const [step, setStep] = useState<'method' | 'fill'>(prefill ? 'fill' : 'method');
   const [content, setContent] = useState('');
   const [moduleName, setModuleName] = useState('');
+  const [courseCode, setCourseCode] = useState(prefill?.courseCode || '');
+  const [university, setUniversity] = useState(prefill?.university || user?.university || '');
   const [semester, setSemester] = useState('');
   const [lecturerName, setLecturerName] = useState('');
   const [targetGrade, setTargetGrade] = useState('50');
+  const [shareWithCommunity, setShareWithCommunity] = useState(true);
   const [submitting, setSubmitting] = useState(false);
 
   const handleFile = async (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -61,9 +204,23 @@ function UploadView({ onDone }: { onDone: () => void }) {
         lecturerName: lecturerName.trim() || undefined,
         targetGrade: targetGrade ? Number(targetGrade) : undefined,
       });
+
+      // Contribute to community library if user opted in
+      if (shareWithCommunity && university.trim()) {
+        try {
+          await contributeOutline({
+            university: university.trim(),
+            courseCode: (courseCode.trim() || moduleName.trim()).toUpperCase(),
+            courseName: result.courseName,
+            semester: semester.trim() || undefined,
+            content,
+          });
+        } catch { /* non-fatal */ }
+      }
+
       toast({
         title: `${result.courseName} imported`,
-        description: `${result.assessmentsCreated} assessment${result.assessmentsCreated !== 1 ? 's' : ''} detected`,
+        description: `${result.assessmentsCreated} assessment${result.assessmentsCreated !== 1 ? 's' : ''} detected${shareWithCommunity ? ' · shared with community' : ''}`,
       });
       onDone();
     } catch (err) {
@@ -110,13 +267,26 @@ function UploadView({ onDone }: { onDone: () => void }) {
 
   return (
     <div className="max-w-xl space-y-4">
-      <button onClick={() => setStep('method')} className="flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground transition-colors mb-2">
-        <ChevronLeft className="w-4 h-4" /> Back
-      </button>
+      {!prefill && (
+        <button onClick={() => setStep('method')} className="flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground transition-colors mb-2">
+          <ChevronLeft className="w-4 h-4" /> Back
+        </button>
+      )}
+
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <div>
+          <label className="text-sm text-muted-foreground">Course name *</label>
+          <Input value={moduleName} onChange={e => setModuleName(e.target.value)} placeholder="e.g. Introduction to Calculus" />
+        </div>
+        <div>
+          <label className="text-sm text-muted-foreground">Course code (optional)</label>
+          <Input value={courseCode} onChange={e => setCourseCode(e.target.value)} placeholder="e.g. MTH1010" />
+        </div>
+      </div>
 
       <div>
-        <label className="text-sm text-muted-foreground">Course name *</label>
-        <Input value={moduleName} onChange={e => setModuleName(e.target.value)} placeholder="e.g. Introduction to Calculus" />
+        <label className="text-sm text-muted-foreground">University (optional)</label>
+        <Input value={university} onChange={e => setUniversity(e.target.value)} placeholder="e.g. University of Johannesburg" />
       </div>
 
       <div className="grid grid-cols-2 gap-3">
@@ -141,12 +311,28 @@ function UploadView({ onDone }: { onDone: () => void }) {
           value={content}
           onChange={e => setContent(e.target.value)}
           placeholder="Paste your course outline here. Include assessment names, weights, and due dates…"
-          className="min-h-[200px] font-mono text-xs"
+          className="min-h-[180px] font-mono text-xs"
         />
       </div>
 
+      {/* Share toggle */}
+      {university.trim() && (
+        <label className="flex items-start gap-3 cursor-pointer rounded-xl border border-border px-4 py-3 hover:bg-muted/30 transition-colors">
+          <input
+            type="checkbox"
+            checked={shareWithCommunity}
+            onChange={e => setShareWithCommunity(e.target.checked)}
+            className="mt-0.5 accent-foreground"
+          />
+          <div>
+            <p className="text-sm text-foreground font-medium">Share with students at {university.trim().split(' ').slice(0, 3).join(' ')}</p>
+            <p className="text-xs text-muted-foreground mt-0.5">Other students doing this course can find and use your outline without re-uploading.</p>
+          </div>
+        </label>
+      )}
+
       <Button
-        onClick={submit}
+        onClick={() => void submit()}
         disabled={!moduleName.trim() || !content.trim() || submitting}
         className="w-full rounded-full"
       >
@@ -403,7 +589,8 @@ function CourseListView({ courses, onSelect, onImport }: {
 const GradesPage = ({ embedded = false }: { embedded?: boolean }) => {
   const [courses, setCourses] = useState<Course[]>([]);
   const [loading, setLoading] = useState(true);
-  const [view, setView] = useState<'list' | 'import' | 'detail'>('list');
+  const [view, setView] = useState<'list' | 'search' | 'upload' | 'detail'>('list');
+  const [uploadPrefill, setUploadPrefill] = useState<{ university: string; courseCode: string } | undefined>();
   const [selectedCourseId, setSelectedCourseId] = useState<string | null>(null);
 
   const loadCourses = async () => {
@@ -421,8 +608,9 @@ const GradesPage = ({ embedded = false }: { embedded?: boolean }) => {
   useEffect(() => { void loadCourses(); }, []);
 
   const goToCourse = (id: string) => { setSelectedCourseId(id); setView('detail'); };
-  const goToImport = () => setView('import');
-  const goToList = () => { setView('list'); setSelectedCourseId(null); void loadCourses(); };
+  const goToSearch = () => { setUploadPrefill(undefined); setView('search'); };
+  const goToUpload = (prefill?: { university: string; courseCode: string }) => { setUploadPrefill(prefill); setView('upload'); };
+  const goToList = () => { setView('list'); setSelectedCourseId(null); setUploadPrefill(undefined); void loadCourses(); };
 
   const wrapClass = embedded ? 'h-full flex flex-col' : 'bg-background';
   const innerClass = embedded
@@ -433,23 +621,41 @@ const GradesPage = ({ embedded = false }: { embedded?: boolean }) => {
     <div className={wrapClass}>
       <div className={innerClass}>
         {/* Header */}
-        <div className="mb-6">
-          <h1 className="text-foreground" style={{ fontFamily: "'Lora', serif", fontSize: '32px', fontWeight: 500 }}>
-            Grade Intelligence
-          </h1>
-          <p className="text-muted-foreground text-sm">Import your course outline to track assessments and forecast your final grade.</p>
+        <div className="mb-6 flex items-start justify-between gap-4">
+          <div>
+            <h1 className="text-foreground" style={{ fontFamily: "'Lora', serif", fontSize: '32px', fontWeight: 500 }}>
+              Grade Intelligence
+            </h1>
+            <p className="text-muted-foreground text-sm">Track assessments and forecast your final grade.</p>
+          </div>
+          {(view === 'list' || view === 'search' || view === 'upload') && (
+            <div className="flex gap-2 pt-1 shrink-0">
+              {view !== 'list' && (
+                <Button variant="ghost" size="sm" onClick={goToList} className="gap-1">
+                  <ChevronLeft className="w-4 h-4" /> Back
+                </Button>
+              )}
+              {view === 'list' && (
+                <Button variant="secondary" size="sm" onClick={goToSearch} className="gap-1">
+                  + Import course
+                </Button>
+              )}
+            </div>
+          )}
         </div>
 
         {loading ? (
           <p className="text-muted-foreground text-sm">Loading…</p>
-        ) : view === 'import' ? (
-          <UploadView onDone={goToList} />
+        ) : view === 'search' ? (
+          <CommunitySearchView onDone={goToList} onUploadInstead={goToUpload} />
+        ) : view === 'upload' ? (
+          <UploadView onDone={goToList} prefill={uploadPrefill} />
         ) : view === 'detail' && selectedCourseId ? (
           <CourseDetailView courseId={selectedCourseId} onBack={goToList} />
         ) : courses.length === 0 ? (
-          <UploadView onDone={goToList} />
+          <CommunitySearchView onDone={goToList} onUploadInstead={goToUpload} />
         ) : (
-          <CourseListView courses={courses} onSelect={goToCourse} onImport={goToImport} />
+          <CourseListView courses={courses} onSelect={goToCourse} onImport={goToSearch} />
         )}
       </div>
     </div>

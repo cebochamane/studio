@@ -67,6 +67,7 @@ import './functions/grade/uploadOutline';
 import './functions/grade/perception';
 import './functions/grade/recommendations';
 import './functions/gradeCourses';
+import './functions/sharedCourseOutlines';
 
 // Import APS intelligence functions
 import './functions/aps';
