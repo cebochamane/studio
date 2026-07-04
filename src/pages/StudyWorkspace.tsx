@@ -71,11 +71,11 @@ const OverviewPanel = ({
       {/* Widgets */}
       <div className={embedded ? 'grid grid-cols-1 md:grid-cols-3 gap-4 flex-1 min-h-0' : 'grid grid-cols-1 gap-4'}>
         {/* Focus timer */}
-        <div className={embedded ? 'flex flex-col min-h-0 overflow-hidden' : ''}>
+        <div className={embedded ? 'flex flex-col min-h-0' : ''}>
           <p className="text-label uppercase tracking-[0.10em] text-muted-foreground mb-2 flex items-center gap-1.5 shrink-0">
             <Timer className="w-3 h-3" /> Focus timer
           </p>
-          <div className={embedded ? 'flex-1 min-h-0 overflow-hidden' : ''}>
+          <div className={embedded ? 'flex-1 overflow-y-auto min-h-0' : ''}>
             <FocusTimer />
           </div>
         </div>
