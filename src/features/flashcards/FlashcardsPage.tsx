@@ -265,7 +265,7 @@ const FlashcardsPage = ({ embedded = false }: { embedded?: boolean }) => {
 
                 {/* Difficulty selector */}
                 <div>
-                  <p className="text-sm text-muted-foreground mb-2">Difficulty</p>
+                  <p className="text-sm text-muted-foreground mb-2">Question difficulty</p>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                     {DIFFICULTIES.map(d => {
                       const cfg = DIFFICULTY_CONFIG[d];
@@ -280,12 +280,9 @@ const FlashcardsPage = ({ embedded = false }: { embedded?: boolean }) => {
                               : 'border-border hover:bg-muted/40'
                           }`}
                         >
-                          <div className="flex items-center justify-between mb-0.5">
-                            <p className={`text-sm font-medium ${active ? 'text-foreground' : 'text-foreground/80'}`}>
-                              {cfg.label}
-                            </p>
-                            <span className="text-xs text-muted-foreground">{cfg.cardCount} cards</span>
-                          </div>
+                          <p className={`text-sm font-medium mb-0.5 ${active ? 'text-foreground' : 'text-foreground/80'}`}>
+                            {cfg.label}
+                          </p>
                           <p className="text-xs text-muted-foreground leading-snug">{cfg.description}</p>
                         </button>
                       );
@@ -298,9 +295,7 @@ const FlashcardsPage = ({ embedded = false }: { embedded?: boolean }) => {
                   disabled={generating || !selectedSourceId || sources.length === 0}
                   className="w-full rounded-full"
                 >
-                  {generating
-                    ? 'Generating…'
-                    : `Generate ${DIFFICULTY_CONFIG[difficulty].cardCount} flashcards`}
+                  {generating ? 'Generating…' : `Generate flashcards — ${DIFFICULTY_CONFIG[difficulty].label}`}
                 </Button>
               </div>
             </TabsContent>

@@ -56,25 +56,25 @@ export type FlashcardDifficulty = 'semi-pro' | 'professional' | 'world-class' | 
 
 export const DIFFICULTY_CONFIG: Record<FlashcardDifficulty, {
   label: string;
-  cardCount: number;
   description: string;
 }> = {
-  'semi-pro':     { label: 'Semi-Pro',     cardCount: 5,  description: 'Core definitions and basic recall' },
-  'professional': { label: 'Professional', cardCount: 10, description: 'Active application and reasoning' },
-  'world-class':  { label: 'World Class',  cardCount: 15, description: 'Tactical depth and comparisons' },
-  'legendary':    { label: 'Legendary',    cardCount: 20, description: 'Edge cases and nuanced distinctions' },
-  'ultimate':     { label: 'Ultimate',     cardCount: 25, description: 'Cross-topic mastery, no mercy' },
+  'semi-pro':     { label: 'Semi-Pro',     description: 'Basic recall — definitions, terms, and facts' },
+  'professional': { label: 'Professional', description: 'Application — explain and use concepts' },
+  'world-class':  { label: 'World Class',  description: 'Analysis — compare, contrast, and reason' },
+  'legendary':    { label: 'Legendary',    description: 'Synthesis — edge cases and deep distinctions' },
+  'ultimate':     { label: 'Ultimate',     description: 'Mastery — cross-topic reasoning, no hints' },
 };
+
+export const FLASHCARD_GENERATE_COUNT = 10;
 
 export async function autoGenerateFlashcards(
   sourceId: string,
   difficulty: FlashcardDifficulty = 'professional',
   subject?: string,
 ): Promise<{ cardsGenerated: number; cards: { id: string; front: string; back: string }[] }> {
-  const { cardCount } = DIFFICULTY_CONFIG[difficulty];
   const res = await apiPost<{ cardsGenerated: number; cards: { id: string; front: string; back: string }[] }>(
     'flashcards/auto-generate',
-    { sourceId, subject, cardCount, difficulty }
+    { sourceId, subject, cardCount: FLASHCARD_GENERATE_COUNT, difficulty }
   );
   if (!res.success || !res.data) throw new Error(res.error || 'Failed to generate flashcards');
   return res.data;
