@@ -36,7 +36,7 @@ const courseFunction: AzureFunction = async (context: Context, req: HttpRequest)
       const req = db.request();
       const courses = await (req as any).input('userId', userId).query('SELECT * FROM Courses WHERE userId = @userId ORDER BY updatedAt DESC') as any;
 
-      context.res = { status: 200, body: courses.recordset };
+      context.res = { status: 200, body: { success: true, data: courses.recordset } };
       return;
     }
 
@@ -111,8 +111,11 @@ const courseFunction: AzureFunction = async (context: Context, req: HttpRequest)
       context.res = {
         status: 200,
         body: {
-          course: course.recordset[0],
-          grades: gradeResult
+          success: true,
+          data: {
+            course: course.recordset[0],
+            grades: gradeResult
+          }
         }
       };
       return;

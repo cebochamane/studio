@@ -354,7 +354,46 @@ const DashboardBuilder = () => {
         </Card>
       )}
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
+      {/* Two-column masonry: odd-index → left, even-index → right */}
+      <div className="hidden md:flex gap-4">
+        {[layout.filter((_, i) => i % 2 === 0), layout.filter((_, i) => i % 2 === 1)].map((col, colIdx) => (
+          <div key={colIdx} className="flex-1 flex flex-col gap-4">
+            {col.map(widgetId => {
+              const widget = widgetCatalog[widgetId];
+              return (
+                <motion.div
+                  key={widget.id}
+                  initial={{ opacity: 0, y: 10 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  draggable={isEditing}
+                  onDragStart={() => setDraggedWidget(widget.id)}
+                  onDragOver={event => event.preventDefault()}
+                  onDrop={() => handleDrop(widget.id)}
+                  className="relative"
+                >
+                  {isEditing && (
+                    <div className="absolute right-3 top-3 z-10 flex items-center gap-2 rounded-full border border-border bg-background/95 px-3 py-1 text-xs text-muted-foreground shadow-sm">
+                      <GripVertical className="w-4 h-4" />
+                      Drag
+                      <button
+                        type="button"
+                        onClick={() => setLayout(current => removeDashboardWidget(current, widget.id))}
+                        className="ml-1 rounded-full p-1 text-muted-foreground hover:text-foreground"
+                        aria-label={`Remove ${widget.title}`}
+                      >
+                        <Trash2 className="w-4 h-4" />
+                      </button>
+                    </div>
+                  )}
+                  {widget.render()}
+                </motion.div>
+              );
+            })}
+          </div>
+        ))}
+      </div>
+      {/* Single column on mobile */}
+      <div className="flex flex-col gap-4 md:hidden">
         {layout.map(widgetId => {
           const widget = widgetCatalog[widgetId];
           return (
@@ -362,26 +401,8 @@ const DashboardBuilder = () => {
               key={widget.id}
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
-              draggable={isEditing}
-              onDragStart={() => setDraggedWidget(widget.id)}
-              onDragOver={event => event.preventDefault()}
-              onDrop={() => handleDrop(widget.id)}
               className="relative"
             >
-              {isEditing && (
-                <div className="absolute right-3 top-3 z-10 flex items-center gap-2 rounded-full border border-border bg-background/95 px-3 py-1 text-xs text-muted-foreground shadow-sm">
-                  <GripVertical className="w-4 h-4" />
-                  Drag
-                  <button
-                    type="button"
-                    onClick={() => setLayout(current => removeDashboardWidget(current, widget.id))}
-                    className="ml-1 rounded-full p-1 text-muted-foreground hover:text-foreground"
-                    aria-label={`Remove ${widget.title}`}
-                  >
-                    <Trash2 className="w-4 h-4" />
-                  </button>
-                </div>
-              )}
               {widget.render()}
             </motion.div>
           );
