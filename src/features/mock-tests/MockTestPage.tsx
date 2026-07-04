@@ -4,6 +4,7 @@ import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { Separator } from '@/components/ui/separator';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
+import Navbar from '@/components/Navbar';
 import { useEffect, useMemo, useState } from 'react';
 import { generateMockTestFromNotes, MockTest, MockTestDifficulty, MockTestMode } from './aiMockTestGenerator';
 import { useAuth } from '@/contexts/AuthContext';
@@ -180,20 +181,21 @@ const MockTestPage = ({ embedded = false }: { embedded?: boolean }) => {
   }, [activeId, completionSet]);
 
   return (
-    <div className={embedded ? 'h-full flex flex-col' : 'bg-background'}>
-      <div className={embedded ? 'flex-1 min-h-0 flex flex-col overflow-hidden px-6 py-5' : 'px-4 py-5 sm:px-6 sm:py-8 max-w-6xl sm:mx-auto'}>
-        <div className="flex items-start justify-between gap-4 mb-4">
+    <div className={embedded ? 'h-full flex flex-col' : 'h-[100dvh] flex flex-col overflow-hidden bg-background'}>
+      {!embedded && <Navbar />}
+      <div className={embedded ? 'flex-1 min-h-0 flex flex-col overflow-hidden px-6 py-5' : 'flex-1 min-h-0 flex flex-col overflow-hidden px-4 py-5 sm:px-6 sm:py-6 max-w-6xl mx-auto w-full'}>
+        <div className="flex items-start justify-between gap-4 mb-4 shrink-0">
           <div>
-            <h1 className="text-foreground" style={{ fontFamily: "'Lora', serif", fontSize: '32px', fontWeight: 500 }}>Mock Test Generator</h1>
-            <p className="text-muted-foreground">Paste notes, save them into a simulated "mock-tests/…" folder, and generate a full mock exam (frontend-only).</p>
+            <h1 className="text-foreground" style={{ fontFamily: "'Lora', serif", fontSize: '28px', fontWeight: 500 }}>Mock Test Generator</h1>
+            <p className="text-sm text-muted-foreground">Paste notes, save them into a folder, and generate a full mock exam.</p>
           </div>
           <Button variant="secondary" onClick={resetForm}>New Source</Button>
         </div>
 
-        <div className={embedded ? 'grid grid-cols-1 md:grid-cols-3 gap-4 flex-1 min-h-0' : 'grid grid-cols-1 md:grid-cols-3 gap-4'}>
-          <Card className={`p-4 lg:col-span-1 ${embedded ? 'flex flex-col overflow-hidden' : ''}`}>
-            <p className="text-sm font-medium text-foreground mb-3">Saved sources</p>
-            <div className={embedded ? 'flex-1 min-h-0 overflow-y-auto space-y-2' : 'space-y-2'}>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 flex-1 min-h-0">
+          <Card className="p-4 md:col-span-1 flex flex-col overflow-hidden">
+            <p className="text-sm font-medium text-foreground mb-3 shrink-0">Saved sources</p>
+            <div className="flex-1 min-h-0 overflow-y-auto space-y-2">
               {sources.length === 0 ? (
                 <p className="text-sm text-muted-foreground">No saved sources yet.</p>
               ) : (
@@ -213,14 +215,14 @@ const MockTestPage = ({ embedded = false }: { embedded?: boolean }) => {
             </div>
           </Card>
 
-          <Card className="p-5 lg:col-span-2">
-            <Tabs defaultValue="build">
-              <TabsList>
+          <Card className="p-5 md:col-span-2 flex flex-col overflow-hidden">
+            <Tabs defaultValue="build" className="flex flex-col flex-1 min-h-0 overflow-hidden">
+              <TabsList className="shrink-0">
                 <TabsTrigger value="build">Build</TabsTrigger>
                 <TabsTrigger value="output">Output</TabsTrigger>
               </TabsList>
 
-              <TabsContent value="build">
+              <TabsContent value="build" className="flex-1 min-h-0 overflow-y-auto">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
                   <div>
                     <label className="text-sm text-muted-foreground">Folder (subject)</label>
@@ -265,7 +267,7 @@ const MockTestPage = ({ embedded = false }: { embedded?: boolean }) => {
                     value={notes}
                     onChange={(e) => setNotes(e.target.value)}
                     placeholder="Paste or type study notes here..."
-                    className="min-h-[260px]"
+                    className="min-h-[120px]"
                   />
                 </div>
 
@@ -278,7 +280,7 @@ const MockTestPage = ({ embedded = false }: { embedded?: boolean }) => {
                 </div>
               </TabsContent>
 
-              <TabsContent value="output">
+              <TabsContent value="output" className="flex-1 min-h-0 overflow-y-auto">
                 <div className="mt-4">
                   {!generated ? (
                     <p className="text-sm text-muted-foreground">Generate a mock test to see output here.</p>
