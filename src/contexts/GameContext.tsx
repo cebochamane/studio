@@ -1,6 +1,27 @@
 import React, { createContext, useContext, useState, useEffect, ReactNode, useCallback, useRef } from 'react';
 import { useAuth } from '@/contexts/AuthContext';
 import { apiGet, apiPut } from '@/lib/api';
+import { popEvents } from '@/lib/popEvents';
+
+const XP_MESSAGES = [
+  "You showed up. That's everything.",
+  "Hard work stacks up. Keep going.",
+  "Every session gets you closer.",
+  "Consistency is your superpower.",
+  "You're building something real.",
+  "Small steps, big destinations.",
+  "Your future self will thank you.",
+];
+
+const QUEST_MESSAGES = [
+  "Another one down. You're on a roll!",
+  "Habits like these change lives.",
+  "Checked off. Keep the momentum.",
+  "You're doing the work. It shows.",
+  "One more step in the right direction.",
+];
+
+const pick = <T,>(arr: T[]): T => arr[Math.floor(Math.random() * arr.length)];
 
 const LEVELS = [
   { level: 1, title: 'Explorer', xpRequired: 0 },
@@ -77,6 +98,7 @@ export const GameProvider = ({ children }: { children: ReactNode }) => {
   const { user } = useAuth();
   const [state, setState] = useState<GameState>(defaultState);
   const hydratedRef = useRef(false);
+  const prevLevelRef = useRef<number>(1);
 
   useEffect(() => {
     hydratedRef.current = false;
@@ -128,6 +150,15 @@ export const GameProvider = ({ children }: { children: ReactNode }) => {
           setState(nextState);
           hydratedRef.current = true;
           if (shouldAwardDailyLogin) {
+            prevLevelRef.current = [...LEVELS].reverse().find(l => nextState.xp >= l.xpRequired)?.level ?? 1;
+            setTimeout(() => {
+              popEvents.emit({
+                emoji: '🌅',
+                headline: 'Welcome back!',
+                message: `+20 XP for showing up today.${nextStreak > 1 ? ` Day ${nextStreak} streak!` : ''}`,
+                color: '#f59e0b',
+              });
+            }, 1200);
             void apiPut('gamification/state', {
               xp: nextState.xp,
               streak: nextState.streak,
@@ -176,6 +207,21 @@ export const GameProvider = ({ children }: { children: ReactNode }) => {
     ? ((state.xp - currentLevel.xpRequired) / (nextLevel.xpRequired - currentLevel.xpRequired)) * 100
     : 100;
 
+  useEffect(() => {
+    if (!hydratedRef.current) return;
+    const newLevel = currentLevel.level;
+    if (newLevel > prevLevelRef.current) {
+      popEvents.emit({
+        emoji: '🚀',
+        headline: `Level ${newLevel} — ${currentLevel.title}!`,
+        message: "You're levelling up for real. Keep stacking knowledge.",
+        color: '#f59e0b',
+        duration: 5000,
+      });
+    }
+    prevLevelRef.current = newLevel;
+  }, [currentLevel.level, currentLevel.title]);
+
   const addXP = useCallback((amount: number) => {
     setState(prev => ({ ...prev, xp: prev.xp + amount }));
   }, []);
@@ -184,6 +230,12 @@ export const GameProvider = ({ children }: { children: ReactNode }) => {
     setState(prev => {
       const quest = prev.quests.find(q => q.id === questId);
       if (!quest || quest.completed) return prev;
+      popEvents.emit({
+        emoji: '⚡',
+        headline: `+${quest.xpReward} XP!`,
+        message: pick(QUEST_MESSAGES),
+        color: '#22c55e',
+      });
       return {
         ...prev,
         xp: prev.xp + quest.xpReward,
@@ -209,11 +261,21 @@ export const GameProvider = ({ children }: { children: ReactNode }) => {
 
       const isNewDay = prev.lastStudyDate !== today;
       const wasYesterday = prev.lastStudyDate === new Date(Date.now() - 86400000).toISOString().split('T')[0];
+      const newStreak = isNewDay ? (wasYesterday || prev.streak === 0 ? prev.streak + 1 : 1) : prev.streak;
+
+      popEvents.emit({
+        emoji: isNewDay && newStreak > 1 ? '🔥' : '✨',
+        headline: `+50 XP!`,
+        message: isNewDay && newStreak > 1
+          ? `${newStreak}-day streak! ${pick(XP_MESSAGES)}`
+          : pick(XP_MESSAGES),
+        color: '#22c55e',
+      });
 
       return {
         ...prev,
         xp: prev.xp + 50,
-        streak: isNewDay ? (wasYesterday || prev.streak === 0 ? prev.streak + 1 : 1) : prev.streak,
+        streak: newStreak,
         lastStudyDate: today,
         activityLog: newLog,
         totalSessions: prev.totalSessions + 1,

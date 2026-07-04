@@ -6,6 +6,7 @@ import { Textarea } from '@/components/ui/textarea';
 import { toast } from '@/hooks/use-toast';
 import { Upload, FileText, ChevronLeft, ChevronRight } from 'lucide-react';
 import { extractPdfText } from '@/features/sources/sourcesApi';
+import { popEvents } from '@/lib/popEvents';
 import {
   Course,
   CourseDetail,
@@ -261,13 +262,38 @@ function CourseDetailView({ courseId, onBack }: { courseId: string; onBack: () =
   const [draftScores, setDraftScores] = useState<Record<string, string>>({});
   const [saving, setSaving] = useState<string | null>(null);
 
-  const load = async () => {
+  const GRADE_MESSAGES_IMPROVING = [
+    "Your average is climbing. Keep stacking those marks.",
+    "Progress! Every assessment gets you closer.",
+    "That's the momentum — keep it going.",
+    "You're building something real here.",
+  ];
+
+  const GRADE_MESSAGES_NEUTRAL = [
+    "Mark saved! Your grade is taking shape.",
+    "Keep going — every mark tells a story.",
+    "You're putting in the work. That matters.",
+    "Great consistency. Keep showing up.",
+  ];
+
+  const GRADE_MESSAGES_BELOW_TARGET = [
+    "Still plenty of room to turn it around. You've got this.",
+    "Every assessment is another chance. Stay focused.",
+    "Progress takes time. You're still in the game.",
+    "Keep going — one mark at a time.",
+  ];
+
+  const pick = (arr: string[]) => arr[Math.floor(Math.random() * arr.length)];
+
+  const load = async (): Promise<CourseDetail | null> => {
     setLoading(true);
     try {
       const d = await getCourse(courseId);
       setDetail(d);
+      return d;
     } catch (err) {
       toast({ title: 'Failed to load course', description: err instanceof Error ? err.message : 'Try again', variant: 'destructive' });
+      return null;
     } finally {
       setLoading(false);
     }
@@ -278,12 +304,28 @@ function CourseDetailView({ courseId, onBack }: { courseId: string; onBack: () =
   const saveMark = async (assessmentId: string) => {
     const score = draftScores[assessmentId];
     if (score == null || score === '') return;
+    const prevProjected = detail?.grades.projectedFinalGrade ?? null;
+    const prevAverage = detail?.grades.currentAverage ?? null;
+    const courseTarget = Number(detail?.course.targetGrade) || 50;
     setSaving(assessmentId);
     try {
       await recordMark(courseId, assessmentId, Number(score));
       setDraftScores(prev => ({ ...prev, [assessmentId]: '' }));
-      toast({ title: 'Mark saved' });
-      await load();
+      const newDetail = await load();
+      const newProjected = newDetail?.grades.projectedFinalGrade ?? null;
+      const newAverage = newDetail?.grades.currentAverage ?? null;
+
+      if (prevAverage == null && newAverage != null) {
+        popEvents.emit({ emoji: '📊', headline: 'First mark in!', message: "The journey has begun. Keep adding marks as you get them.", color: '#22c55e' });
+      } else if (newProjected != null && prevProjected != null && newProjected >= courseTarget && prevProjected < courseTarget) {
+        popEvents.emit({ emoji: '🎯', headline: 'Target reached!', message: "Your dedication is showing. Keep this up.", color: '#22c55e', duration: 5000 });
+      } else if (newProjected != null && prevProjected != null && newProjected > prevProjected + 0.5) {
+        popEvents.emit({ emoji: '📈', headline: 'Climbing up!', message: pick(GRADE_MESSAGES_IMPROVING), color: '#22c55e' });
+      } else if (newProjected != null && courseTarget != null && newProjected < courseTarget) {
+        popEvents.emit({ emoji: '💪', headline: 'Mark saved!', message: pick(GRADE_MESSAGES_BELOW_TARGET), color: '#f59e0b' });
+      } else {
+        popEvents.emit({ emoji: '✅', headline: 'Mark saved!', message: pick(GRADE_MESSAGES_NEUTRAL), color: '#22c55e' });
+      }
     } catch (err) {
       toast({ title: 'Failed to save mark', description: err instanceof Error ? err.message : 'Try again', variant: 'destructive' });
     } finally {

@@ -32,6 +32,7 @@ import QuizPage from "./features/quiz/QuizPage";
 import OAuthCallback from "./pages/OAuthCallback";
 import VerifyEmail from "./pages/VerifyEmail";
 import ResetPassword from "./pages/ResetPassword";
+import PopNotification from "./components/PopNotification";
 
 const queryClient = new QueryClient();
 
@@ -121,6 +122,7 @@ const App = () => (
           <Toaster />
           <Sonner />
           <AppShell />
+          <PopNotification />
         </TooltipProvider>
       </GameProvider>
     </AuthProvider>
