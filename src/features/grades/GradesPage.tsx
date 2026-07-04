@@ -207,15 +207,18 @@ function CommunitySearchView({ onDone, onUploadInstead }: {
 
       {results !== null && (
         results.length === 0 ? (
-          <div className="rounded-xl border border-dashed border-border px-5 py-6 text-center space-y-3">
-            <p className="text-sm text-muted-foreground">No outlines found for this course yet.</p>
-            <Button
-              variant="secondary"
-              className="rounded-full"
-              onClick={() => onUploadInstead({ university: university.trim(), courseCode: courseCode.trim().split(' — ')[0] })}
-            >
-              Upload yours and share it with students
-            </Button>
+          <div className="rounded-xl border border-dashed border-border px-5 py-8 text-center space-y-2">
+            <p className="text-sm font-medium text-foreground">No outlines found for this course yet</p>
+            <p className="text-xs text-muted-foreground">Be the first — upload yours and it'll appear here for other students at your university.</p>
+            <div className="pt-2">
+              <Button
+                className="rounded-full gap-2"
+                onClick={() => onUploadInstead({ university: university.trim(), courseCode: courseCode.trim().split(' — ')[0] })}
+              >
+                <Upload className="w-4 h-4" />
+                Upload outline
+              </Button>
+            </div>
           </div>
         ) : (
           <div className="space-y-2">
@@ -244,15 +247,6 @@ function CommunitySearchView({ onDone, onUploadInstead }: {
         )
       )}
 
-      <p className="text-xs text-muted-foreground text-center pt-1">
-        Have a different outline?{' '}
-        <button
-          className="underline underline-offset-2 hover:text-foreground transition-colors"
-          onClick={() => onUploadInstead({ university: university.trim(), courseCode: courseCode.trim().split(' — ')[0] })}
-        >
-          Upload your own
-        </button>
-      </p>
     </div>
   );
 }
@@ -426,24 +420,27 @@ function UploadView({ onDone, prefill }: { onDone: () => void; prefill?: { unive
         <Input type="number" value={targetGrade} onChange={e => setTargetGrade(e.target.value)} min={0} max={100} placeholder="50" />
       </div>
 
-      <div>
-        <div className="flex items-center justify-between mb-1">
-          <label className="text-sm text-muted-foreground">Course outline / syllabus *</label>
-          <label className="flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground transition-colors cursor-pointer">
-            <Upload className="w-3.5 h-3.5" />
-            {selectedFileName ? (
-              <span className="max-w-[160px] truncate">{selectedFileName}</span>
-            ) : (
-              <span>Upload PDF or Word doc</span>
-            )}
-            <input type="file" accept=".pdf,.txt,.doc,.docx" onChange={handleFile} className="hidden" />
-          </label>
+      <div className="space-y-2">
+        <label className="text-sm text-muted-foreground">Course outline / syllabus *</label>
+        <label className="flex items-center justify-center gap-2 w-full px-4 py-3 rounded-xl border border-dashed border-border hover:bg-muted/40 transition-colors cursor-pointer text-sm text-muted-foreground hover:text-foreground">
+          <Upload className="w-4 h-4 shrink-0" />
+          {selectedFileName ? (
+            <span className="truncate max-w-xs font-medium text-foreground">{selectedFileName}</span>
+          ) : (
+            <span>Upload PDF or Word doc (.pdf, .docx, .doc)</span>
+          )}
+          <input type="file" accept=".pdf,.txt,.doc,.docx" onChange={handleFile} className="hidden" />
+        </label>
+        <div className="flex items-center gap-2 text-xs text-muted-foreground">
+          <div className="flex-1 h-px bg-border" />
+          <span>or paste below</span>
+          <div className="flex-1 h-px bg-border" />
         </div>
         <Textarea
           value={content}
           onChange={e => setContent(e.target.value)}
-          placeholder="Paste your course outline here, or upload a file above. Include assessment names, weights, and due dates…"
-          className="min-h-[180px] font-mono text-xs"
+          placeholder="Paste your course outline here. Include assessment names, weights, and due dates…"
+          className="min-h-[160px] font-mono text-xs"
         />
       </div>
 
