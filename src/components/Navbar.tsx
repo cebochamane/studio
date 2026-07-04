@@ -38,7 +38,7 @@ const Navbar = () => {
     >
       <div className="flex items-center justify-between px-4 sm:px-6 md:px-10 lg:px-14 h-[72px] landscape:h-12">
         {/* Wordmark */}
-        <Link to="/" className="flex items-center shrink-0">
+        <Link to={user ? '/dashboard' : '/'} className="flex items-center shrink-0">
           <Logo size="lg" />
         </Link>
 
