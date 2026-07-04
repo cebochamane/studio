@@ -8,6 +8,7 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Brain, TrendingUp, TrendingDown, Minus, AlertCircle, Zap } from 'lucide-react';
 import { apiGet } from '@/lib/api';
+import { listCourses } from './gradesApi';
 
 interface PerceptionAction {
   type: 'quiz' | 'revise_topic' | 'mock_exam' | 'study_session';
@@ -54,21 +55,28 @@ const ACTION_ICONS: Record<string, typeof Zap> = {
   study_session: TrendingUp,
 };
 
-export default function PerceptionWidget({ courseId }: PerceptionWidgetProps) {
+export default function PerceptionWidget({ courseId: propCourseId }: PerceptionWidgetProps) {
   const navigate = useNavigate();
   const [data, setData] = useState<PerceptionData | null>(null);
   const [loading, setLoading] = useState(true);
+  const [noCourses, setNoCourses] = useState(false);
   const [error, setError] = useState(false);
 
   useEffect(() => {
-    if (!courseId) {
-      setLoading(false);
-      setError(true);
-      return;
-    }
-
     const load = async () => {
       try {
+        let courseId = propCourseId;
+
+        if (!courseId) {
+          const courses = await listCourses();
+          if (courses.length === 0) {
+            setNoCourses(true);
+            setLoading(false);
+            return;
+          }
+          courseId = courses[0].id;
+        }
+
         const res = await apiGet<{ success: boolean; data: PerceptionData }>(
           `grades/courses/${courseId}/perception`
         );
@@ -84,7 +92,7 @@ export default function PerceptionWidget({ courseId }: PerceptionWidgetProps) {
       }
     };
     void load();
-  }, [courseId]);
+  }, [propCourseId]);
 
   if (loading) {
     return (
@@ -98,16 +106,23 @@ export default function PerceptionWidget({ courseId }: PerceptionWidgetProps) {
     );
   }
 
-  if (error || !data) {
+  if (noCourses || error || !data) {
     return (
       <Card className="p-5">
         <div className="flex items-center gap-3 mb-2">
           <Brain className="w-5 h-5 text-muted-foreground" />
           <h3 className="font-semibold text-foreground">Grade Intelligence</h3>
         </div>
-        <p className="text-sm text-muted-foreground">
-          Upload a course outline to activate grade tracking and personalised insights.
+        <p className="text-sm text-muted-foreground mb-3">
+          {noCourses
+            ? 'Upload a course outline to activate grade tracking and personalised insights.'
+            : 'Could not load grade data. Try refreshing.'}
         </p>
+        {noCourses && (
+          <Button size="sm" variant="secondary" onClick={() => navigate('/study?tool=grades')}>
+            Import course outline
+          </Button>
+        )}
       </Card>
     );
   }
