@@ -126,6 +126,27 @@ function normalizeActivityLog(raw: unknown): ActivityLogItem[] {
     .filter(item => item.date.length > 0);
 }
 
+interface ActivityLogStorage {
+  items: ActivityLogItem[];
+  serverMeta: { lastSessionAt?: string };
+}
+
+function parseActivityLogStorage(json: string | null): ActivityLogStorage {
+  if (!json) return { items: [], serverMeta: {} };
+  try {
+    const parsed = JSON.parse(json);
+    if (Array.isArray(parsed)) {
+      return { items: normalizeActivityLog(parsed), serverMeta: {} };
+    }
+    return {
+      items: normalizeActivityLog((parsed as any).items ?? []),
+      serverMeta: ((parsed as any).serverMeta as { lastSessionAt?: string }) ?? {}
+    };
+  } catch {
+    return { items: [], serverMeta: {} };
+  }
+}
+
 function currentDay(): string {
   return new Date().toISOString().split('T')[0];
 }
@@ -177,13 +198,18 @@ async function loadGamificationState(userId: string): Promise<GamificationState>
     totalSessions: row.totalSessions ?? 0,
     hasCompletedMockTest: Boolean(row.hasCompletedMockTest),
     quests: normalizeQuests(safeParse(row.questsJson, DEFAULT_QUESTS)),
-    activityLog: normalizeActivityLog(safeParse(row.activityLogJson, [])),
+    activityLog: parseActivityLogStorage(row.activityLogJson).items,
     badges: normalizeStringArray(safeParse(row.badgesJson, []), [])
   };
 }
 
-async function saveGamificationState(state: GamificationState): Promise<void> {
+async function saveGamificationStateCore(
+  state: GamificationState,
+  activityLogItems: ActivityLogItem[],
+  serverMeta: { lastSessionAt?: string }
+): Promise<void> {
   const now = new Date().toISOString();
+  const activityLogJson = JSON.stringify({ items: activityLogItems, serverMeta });
   const existing = await queryOneDb<{ userId: string }>('SELECT userId FROM UserGamificationState WHERE userId = @userId', { userId: state.userId });
   const params = {
     userId: state.userId,
@@ -195,7 +221,7 @@ async function saveGamificationState(state: GamificationState): Promise<void> {
     totalSessions: state.totalSessions,
     hasCompletedMockTest: state.hasCompletedMockTest ? 1 : 0,
     questsJson: JSON.stringify(state.quests),
-    activityLogJson: JSON.stringify(state.activityLog),
+    activityLogJson,
     badgesJson: JSON.stringify(state.badges),
     updatedAt: now,
     createdAt: now
@@ -218,6 +244,15 @@ async function saveGamificationState(state: GamificationState): Promise<void> {
       params
     );
   }
+}
+
+async function saveGamificationState(state: GamificationState): Promise<void> {
+  const raw = await queryOneDb<{ activityLogJson: string }>(
+    'SELECT activityLogJson FROM UserGamificationState WHERE userId = @userId',
+    { userId: state.userId }
+  );
+  const { serverMeta } = parseActivityLogStorage(raw?.activityLogJson ?? null);
+  await saveGamificationStateCore(state, state.activityLog, serverMeta);
 }
 
 async function loadDashboardLayout(userId: string): Promise<string[]> {
@@ -792,14 +827,16 @@ async function gamificationStateHandler(request: HttpRequest, context: Invocatio
 
     const body = (await request.json()) as Partial<GamificationState>;
     const current = await loadGamificationState(userId);
+    // XP, streak, and session counters are server-authoritative.
+    // Only cosmetic/display fields are accepted from the client.
     const next: GamificationState = {
       userId,
-      xp: Number(body.xp ?? current.xp ?? 0),
-      streak: Number(body.streak ?? current.streak ?? 0),
-      longestStreak: Number(body.longestStreak ?? current.longestStreak ?? 0),
-      lastStudyDate: body.lastStudyDate ?? current.lastStudyDate,
-      lastDailyLoginDate: body.lastDailyLoginDate ?? current.lastDailyLoginDate,
-      totalSessions: Number(body.totalSessions ?? current.totalSessions ?? 0),
+      xp: current.xp,
+      streak: current.streak,
+      longestStreak: current.longestStreak,
+      lastStudyDate: current.lastStudyDate,
+      lastDailyLoginDate: current.lastDailyLoginDate,
+      totalSessions: current.totalSessions,
       hasCompletedMockTest: Boolean(body.hasCompletedMockTest ?? current.hasCompletedMockTest),
       quests: normalizeQuests(body.quests ?? current.quests),
       activityLog: normalizeActivityLog(body.activityLog ?? current.activityLog),
@@ -974,6 +1011,138 @@ async function mockTestsHandler(request: HttpRequest, context: InvocationContext
     return { status: statusCode, jsonBody: body };
   }
 }
+
+const SESSION_COOLDOWN_MS = 20 * 60 * 1000; // 20-minute Pomodoro cooldown
+
+async function xpAwardHandler(request: HttpRequest, context: InvocationContext): Promise<HttpResponseInit> {
+  try {
+    const { userId } = authenticateRequest(request);
+    const body = (await request.json()) as { activity: string; questId?: string };
+
+    const validActivities = ['study_session', 'daily_login', 'quest'] as const;
+    type XpActivity = typeof validActivities[number];
+    if (!validActivities.includes(body.activity as XpActivity)) {
+      throw new ValidationError('Invalid activity');
+    }
+    const activity = body.activity as XpActivity;
+    const today = currentDay();
+    const now = new Date().toISOString();
+
+    const state = await loadGamificationState(userId);
+    const raw = await queryOneDb<{ activityLogJson: string }>(
+      'SELECT activityLogJson FROM UserGamificationState WHERE userId = @userId',
+      { userId }
+    );
+    const logStorage = parseActivityLogStorage(raw?.activityLogJson ?? null);
+    const newServerMeta = { ...logStorage.serverMeta };
+    const newLogItems = [...logStorage.items];
+
+    let xpToAdd = 0;
+    let newStreak = state.streak;
+    let newLongestStreak = state.longestStreak;
+    let newLastStudyDate = state.lastStudyDate;
+    let newLastDailyLoginDate = state.lastDailyLoginDate;
+    let newTotalSessions = state.totalSessions;
+    let newQuests = state.quests;
+
+    if (activity === 'daily_login') {
+      if (state.lastDailyLoginDate === today) {
+        return { status: 200, jsonBody: { success: true, data: { xp: state.xp, streak: state.streak, alreadyAwarded: true } } };
+      }
+      xpToAdd = 20;
+      const wasYesterday = state.lastDailyLoginDate === previousDay();
+      newStreak = wasYesterday ? state.streak + 1 : 1;
+      newLongestStreak = Math.max(state.longestStreak, newStreak);
+      newLastDailyLoginDate = today;
+
+    } else if (activity === 'study_session') {
+      const lastSessionAt = newServerMeta.lastSessionAt;
+      if (lastSessionAt) {
+        const msSince = Date.now() - new Date(lastSessionAt).getTime();
+        if (msSince < SESSION_COOLDOWN_MS) {
+          return {
+            status: 429,
+            jsonBody: { success: false, error: 'Session cooldown active', waitMs: SESSION_COOLDOWN_MS - msSince }
+          };
+        }
+      }
+      xpToAdd = 50;
+      newServerMeta.lastSessionAt = now;
+      newTotalSessions = state.totalSessions + 1;
+      const isNewDay = state.lastStudyDate !== today;
+      const wasYesterday = state.lastStudyDate === previousDay();
+      if (isNewDay) {
+        newStreak = (wasYesterday || state.streak === 0) ? state.streak + 1 : 1;
+        newLongestStreak = Math.max(state.longestStreak, newStreak);
+        newLastStudyDate = today;
+      }
+      const existingIdx = newLogItems.findIndex(a => a.date === today);
+      if (existingIdx >= 0) {
+        newLogItems[existingIdx] = {
+          ...newLogItems[existingIdx],
+          minutes: newLogItems[existingIdx].minutes + 25,
+          sessions: newLogItems[existingIdx].sessions + 1
+        };
+      } else {
+        newLogItems.push({ date: today, minutes: 25, sessions: 1 });
+      }
+
+    } else if (activity === 'quest') {
+      if (!body.questId) throw new ValidationError('questId is required for quest activity');
+      const quest = state.quests.find(q => q.id === body.questId);
+      if (!quest || quest.completed) {
+        return { status: 200, jsonBody: { success: true, data: { xp: state.xp, alreadyAwarded: true } } };
+      }
+      xpToAdd = quest.xpReward;
+      newQuests = state.quests.map(q => q.id === body.questId ? { ...q, completed: true } : q);
+    }
+
+    const nextState: GamificationState = {
+      ...state,
+      xp: state.xp + xpToAdd,
+      streak: newStreak,
+      longestStreak: newLongestStreak,
+      lastStudyDate: newLastStudyDate,
+      lastDailyLoginDate: newLastDailyLoginDate,
+      totalSessions: newTotalSessions,
+      quests: newQuests,
+      activityLog: newLogItems,
+    };
+
+    await saveGamificationStateCore(nextState, newLogItems, newServerMeta);
+
+    Logger.info(context, `xpAward: +${xpToAdd} for ${activity}`, { userId });
+
+    return {
+      status: 200,
+      jsonBody: {
+        success: true,
+        data: {
+          xp: nextState.xp,
+          streak: nextState.streak,
+          longestStreak: nextState.longestStreak,
+          lastStudyDate: nextState.lastStudyDate,
+          lastDailyLoginDate: nextState.lastDailyLoginDate,
+          totalSessions: nextState.totalSessions,
+          xpAwarded: xpToAdd,
+          activityLog: newLogItems,
+          quests: nextState.quests,
+        }
+      }
+    };
+  } catch (error) {
+    Logger.error(context, 'xpAward failed', error);
+    const { statusCode, body } = handleError(error);
+    return { status: statusCode, jsonBody: body };
+  }
+}
+
+app.http('xpAward', {
+  methods: ['POST'],
+  authLevel: 'anonymous',
+  handler: xpAwardHandler,
+  route: 'gamification/xp/award'
+});
 
 app.http('gamificationState', {
   methods: ['GET', 'PUT'],

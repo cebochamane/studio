@@ -1,6 +1,6 @@
 import React, { createContext, useContext, useState, useEffect, ReactNode, useCallback, useRef } from 'react';
 import { useAuth } from '@/contexts/AuthContext';
-import { apiGet, apiPut } from '@/lib/api';
+import { apiGet, apiPost, apiPut } from '@/lib/api';
 import { popEvents } from '@/lib/popEvents';
 
 const XP_MESSAGES = [
@@ -94,11 +94,26 @@ const defaultState: GameState = {
   totalSessions: 0,
 };
 
+type XpAwardResponse = {
+  xp: number;
+  streak: number;
+  longestStreak: number;
+  lastStudyDate: string | null;
+  lastDailyLoginDate?: string;
+  totalSessions?: number;
+  xpAwarded: number;
+  activityLog?: DayActivity[];
+  quests?: Quest[];
+  alreadyAwarded?: boolean;
+};
+
 export const GameProvider = ({ children }: { children: ReactNode }) => {
   const { user } = useAuth();
   const [state, setState] = useState<GameState>(defaultState);
   const hydratedRef = useRef(false);
   const prevLevelRef = useRef<number>(1);
+  const stateRef = useRef(state);
+  useEffect(() => { stateRef.current = state; }, [state]);
 
   useEffect(() => {
     hydratedRef.current = false;
@@ -125,18 +140,13 @@ export const GameProvider = ({ children }: { children: ReactNode }) => {
         if (res.success && res.data) {
           const loaded = res.data;
           const today = getToday();
-          const yesterday = new Date(Date.now() - 86400000).toISOString().split('T')[0];
           const shouldAwardDailyLogin = loaded.lastDailyLoginDate !== today;
-          const nextStreak = shouldAwardDailyLogin
-            ? (loaded.lastDailyLoginDate === yesterday ? (loaded.streak ?? 0) + 1 : 1)
-            : (loaded.streak ?? 0);
-          const nextLongestStreak = Math.max(loaded.longestStreak ?? 0, nextStreak);
           const nextState: GameState = {
-            xp: (loaded.xp ?? 0) + (shouldAwardDailyLogin ? 20 : 0),
-            streak: nextStreak,
-            longestStreak: nextLongestStreak,
+            xp: loaded.xp ?? 0,
+            streak: loaded.streak ?? 0,
+            longestStreak: loaded.longestStreak ?? 0,
             lastStudyDate: loaded.lastStudyDate ?? null,
-            lastDailyLoginDate: shouldAwardDailyLogin ? today : loaded.lastDailyLoginDate ?? null,
+            lastDailyLoginDate: loaded.lastDailyLoginDate ?? null,
             quests: loaded.quests?.length ? loaded.quests.map((quest, index) => ({
               id: quest.id || `q${index + 1}`,
               title: quest.title,
@@ -149,27 +159,29 @@ export const GameProvider = ({ children }: { children: ReactNode }) => {
           };
           setState(nextState);
           hydratedRef.current = true;
+          prevLevelRef.current = [...LEVELS].reverse().find(l => nextState.xp >= l.xpRequired)?.level ?? 1;
+
           if (shouldAwardDailyLogin) {
-            prevLevelRef.current = [...LEVELS].reverse().find(l => nextState.xp >= l.xpRequired)?.level ?? 1;
-            setTimeout(() => {
-              popEvents.emit({
-                emoji: '🌅',
-                headline: 'Welcome back!',
-                message: `+20 XP for showing up today.${nextStreak > 1 ? ` Day ${nextStreak} streak!` : ''}`,
-                color: '#f59e0b',
-              });
-            }, 1200);
-            void apiPut('gamification/state', {
-              xp: nextState.xp,
-              streak: nextState.streak,
-              longestStreak: nextState.longestStreak,
-              lastStudyDate: nextState.lastStudyDate,
-              lastDailyLoginDate: nextState.lastDailyLoginDate,
-              quests: nextState.quests,
-              questsLastReset: nextState.questsLastReset,
-              activityLog: nextState.activityLog,
-              totalSessions: nextState.totalSessions,
-            });
+            void apiPost<XpAwardResponse>('gamification/xp/award', { activity: 'daily_login' }).then(awardRes => {
+              if (awardRes.success && awardRes.data && !awardRes.data.alreadyAwarded) {
+                const d = awardRes.data;
+                setState(prev => ({
+                  ...prev,
+                  xp: d.xp,
+                  streak: d.streak,
+                  longestStreak: d.longestStreak,
+                  lastDailyLoginDate: today,
+                }));
+                setTimeout(() => {
+                  popEvents.emit({
+                    emoji: '🌅',
+                    headline: 'Welcome back!',
+                    message: `+${d.xpAwarded} XP for showing up today.${d.streak > 1 ? ` Day ${d.streak} streak!` : ''}`,
+                    color: '#f59e0b',
+                  });
+                }, 1200);
+              }
+            }).catch(() => {});
           }
           return;
         }
@@ -186,16 +198,12 @@ export const GameProvider = ({ children }: { children: ReactNode }) => {
 
   useEffect(() => {
     if (!user || !hydratedRef.current) return;
+    // Only safe display fields are sent — XP/streak are server-authoritative
     void apiPut('gamification/state', {
-      xp: state.xp,
-      streak: state.streak,
-      longestStreak: state.longestStreak,
-      lastStudyDate: state.lastStudyDate,
-      lastDailyLoginDate: state.lastDailyLoginDate,
-      quests: state.quests,
+      quests: state.quests as unknown as Record<string, unknown>[],
       questsLastReset: state.questsLastReset,
-      activityLog: state.activityLog,
-      totalSessions: state.totalSessions,
+      activityLog: state.activityLog as unknown as Record<string, unknown>[],
+      hasCompletedMockTest: state.hasCompletedMockTest,
     }).catch(() => {
       // Ignore transient persistence failures; the next write will retry.
     });
@@ -227,60 +235,67 @@ export const GameProvider = ({ children }: { children: ReactNode }) => {
   }, []);
 
   const completeQuest = useCallback((questId: string) => {
-    setState(prev => {
-      const quest = prev.quests.find(q => q.id === questId);
-      if (!quest || quest.completed) return prev;
-      popEvents.emit({
-        emoji: '⚡',
-        headline: `+${quest.xpReward} XP!`,
-        message: pick(QUEST_MESSAGES),
-        color: '#22c55e',
-      });
-      return {
-        ...prev,
-        xp: prev.xp + quest.xpReward,
-        quests: prev.quests.map(q => q.id === questId ? { ...q, completed: true } : q),
-      };
-    });
+    const quest = stateRef.current.quests.find(q => q.id === questId);
+    if (!quest || quest.completed) return;
+    // Optimistic: mark quest complete immediately for responsive UI
+    setState(prev => ({
+      ...prev,
+      quests: prev.quests.map(q => q.id === questId ? { ...q, completed: true } : q),
+    }));
+    void apiPost<XpAwardResponse>('gamification/xp/award', { activity: 'quest', questId })
+      .then(res => {
+        if (res.success && res.data && !res.data.alreadyAwarded) {
+          setState(prev => ({ ...prev, xp: res.data!.xp }));
+          popEvents.emit({
+            emoji: '⚡',
+            headline: `+${res.data!.xpAwarded} XP!`,
+            message: pick(QUEST_MESSAGES),
+            color: '#22c55e',
+          });
+        }
+      })
+      .catch(() => {});
   }, []);
 
   const logSession = useCallback((minutes: number) => {
     const today = getToday();
+    const prevStreak = stateRef.current.streak;
+    // Optimistic activityLog update for the chart
     setState(prev => {
       const existingIdx = prev.activityLog.findIndex(a => a.date === today);
       const newLog = [...prev.activityLog];
       if (existingIdx >= 0) {
-        newLog[existingIdx] = {
-          ...newLog[existingIdx],
-          minutes: newLog[existingIdx].minutes + minutes,
-          sessions: newLog[existingIdx].sessions + 1,
-        };
+        newLog[existingIdx] = { ...newLog[existingIdx], minutes: newLog[existingIdx].minutes + minutes, sessions: newLog[existingIdx].sessions + 1 };
       } else {
         newLog.push({ date: today, minutes, sessions: 1 });
       }
-
-      const isNewDay = prev.lastStudyDate !== today;
-      const wasYesterday = prev.lastStudyDate === new Date(Date.now() - 86400000).toISOString().split('T')[0];
-      const newStreak = isNewDay ? (wasYesterday || prev.streak === 0 ? prev.streak + 1 : 1) : prev.streak;
-
-      popEvents.emit({
-        emoji: isNewDay && newStreak > 1 ? '🔥' : '✨',
-        headline: `+50 XP!`,
-        message: isNewDay && newStreak > 1
-          ? `${newStreak}-day streak! ${pick(XP_MESSAGES)}`
-          : pick(XP_MESSAGES),
-        color: '#22c55e',
-      });
-
-      return {
-        ...prev,
-        xp: prev.xp + 50,
-        streak: newStreak,
-        lastStudyDate: today,
-        activityLog: newLog,
-        totalSessions: prev.totalSessions + 1,
-      };
+      return { ...prev, activityLog: newLog };
     });
+    void apiPost<XpAwardResponse>('gamification/xp/award', { activity: 'study_session' })
+      .then(res => {
+        if (res.success && res.data) {
+          const d = res.data;
+          const isNewStreak = d.streak > prevStreak;
+          setState(prev => ({
+            ...prev,
+            xp: d.xp,
+            streak: d.streak,
+            longestStreak: d.longestStreak,
+            lastStudyDate: d.lastStudyDate,
+            totalSessions: d.totalSessions ?? prev.totalSessions,
+            activityLog: d.activityLog ?? prev.activityLog,
+          }));
+          popEvents.emit({
+            emoji: isNewStreak ? '🔥' : '✨',
+            headline: `+${d.xpAwarded} XP!`,
+            message: isNewStreak
+              ? `${d.streak}-day streak! ${pick(XP_MESSAGES)}`
+              : pick(XP_MESSAGES),
+            color: '#22c55e',
+          });
+        }
+      })
+      .catch(() => {});
   }, []);
 
   const resetState = useCallback(() => {
