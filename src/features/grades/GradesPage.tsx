@@ -426,7 +426,7 @@ function UploadView({ onDone, prefill }: { onDone: () => void; prefill?: { unive
             className="mt-0.5 accent-foreground"
           />
           <div>
-            <p className="text-sm text-foreground font-medium">Share with students at {university.trim().split(' ').slice(0, 3).join(' ')}</p>
+            <p className="text-sm text-foreground font-medium">Share with students at {university.trim()}</p>
             <p className="text-xs text-muted-foreground mt-0.5">Other students doing this course can find and use your outline without re-uploading.</p>
           </div>
         </label>
