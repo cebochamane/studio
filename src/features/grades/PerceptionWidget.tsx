@@ -111,20 +111,29 @@ export default function PerceptionWidget({ courseId: propCourseId }: PerceptionW
   if (noCourses || error || !data) {
     return (
       <Card className="p-5">
-        <div className="flex items-center gap-3 mb-2">
+        <div className="flex items-center gap-3 mb-3">
           <Brain className="w-5 h-5 text-muted-foreground" />
           <h3 className="font-semibold text-foreground">Grade Intelligence</h3>
         </div>
-        <p className="text-sm text-muted-foreground mb-3">
+        <div className="flex justify-center mb-3">
+          <GradeRing current={null} projected={null} target={75} size={160} />
+        </div>
+        <p className="text-sm text-muted-foreground text-center mb-3">
           {noCourses
-            ? 'Upload a course outline to activate grade tracking and personalised insights.'
+            ? 'Import a course outline to start tracking your grades.'
             : 'Could not load grade data. Try refreshing.'}
         </p>
-        {noCourses && (
-          <Button size="sm" variant="secondary" onClick={() => navigate('/study?tool=grades')}>
-            Import course outline
-          </Button>
-        )}
+        <div className="flex justify-center">
+          {noCourses ? (
+            <Button size="sm" variant="secondary" onClick={() => navigate('/study?tool=grades')}>
+              Import course outline
+            </Button>
+          ) : (
+            <Button size="sm" variant="secondary" onClick={() => window.location.reload()}>
+              Retry
+            </Button>
+          )}
+        </div>
       </Card>
     );
   }

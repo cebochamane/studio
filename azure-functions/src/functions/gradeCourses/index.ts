@@ -14,12 +14,16 @@ async function listCoursesHandler(req: HttpRequest, ctx: InvocationContext): Pro
   try { userId = authenticateRequest(req as any).userId; }
   catch { return { status: 401, jsonBody: { error: 'Unauthorized' } }; }
 
-  const db = await getDatabase();
-  const result = await db.request()
-    .input('userId', userId)
-    .query('SELECT * FROM Courses WHERE userId = @userId ORDER BY updatedAt DESC') as any;
-
-  return { status: 200, jsonBody: { success: true, data: result.recordset } };
+  try {
+    const db = await getDatabase();
+    const result = await db.request()
+      .input('userId', userId)
+      .query('SELECT * FROM Courses WHERE userId = @userId ORDER BY updatedAt DESC') as any;
+    return { status: 200, jsonBody: { success: true, data: result.recordset } };
+  } catch (err: any) {
+    ctx.error('listCourses failed', err);
+    return { status: 500, jsonBody: { success: false, error: 'Failed to load courses' } };
+  }
 }
 
 // ── Upload & parse a course outline ──────────────────────────────────────────
@@ -29,7 +33,8 @@ async function uploadOutlineHandler(req: HttpRequest, ctx: InvocationContext): P
   try { userId = authenticateRequest(req as any).userId; }
   catch { return { status: 401, jsonBody: { error: 'Unauthorized' } }; }
 
-  const body = await req.json() as any;
+  let body: any;
+  try { body = await req.json(); } catch { return { status: 400, jsonBody: { error: 'Invalid JSON body' } }; }
   if (!body?.content || !body?.moduleName) {
     return { status: 400, jsonBody: { error: 'content and moduleName are required' } };
   }
@@ -37,6 +42,7 @@ async function uploadOutlineHandler(req: HttpRequest, ctx: InvocationContext): P
   const authorization = req.headers.get('Authorization') || req.headers.get('authorization') || undefined;
 
   let parsed: any;
+  try {
   if (GradeAiEngineClient.isConfigured()) {
     const correlationId = req.headers.get('x-correlation-id') || uuidv4();
     const aiParsed: any = await GradeAiEngineClient.parseOutline(
@@ -141,6 +147,10 @@ async function uploadOutlineHandler(req: HttpRequest, ctx: InvocationContext): P
       },
     },
   };
+  } catch (err: any) {
+    ctx.error('uploadOutline failed', err);
+    return { status: 500, jsonBody: { success: false, error: err?.message || 'Failed to import course outline' } };
+  }
 }
 
 // ── Get single course with grade breakdown ────────────────────────────────────
@@ -150,40 +160,45 @@ async function getCourseHandler(req: HttpRequest, ctx: InvocationContext): Promi
   try { userId = authenticateRequest(req as any).userId; }
   catch { return { status: 401, jsonBody: { error: 'Unauthorized' } }; }
 
-  const courseId = req.params.courseId;
-  const db = await getDatabase();
+  try {
+    const courseId = req.params.courseId;
+    const db = await getDatabase();
 
-  const courseResult = await db.request()
-    .input('courseId', courseId)
-    .input('userId', userId)
-    .query('SELECT * FROM Courses WHERE id = @courseId AND userId = @userId') as any;
+    const courseResult = await db.request()
+      .input('courseId', courseId)
+      .input('userId', userId)
+      .query('SELECT * FROM Courses WHERE id = @courseId AND userId = @userId') as any;
 
-  if (!courseResult.recordset.length) {
-    return { status: 404, jsonBody: { error: 'Course not found' } };
+    if (!courseResult.recordset.length) {
+      return { status: 404, jsonBody: { error: 'Course not found' } };
+    }
+
+    const assessmentsResult = await db.request()
+      .input('courseId', courseId)
+      .query('SELECT * FROM CourseAssessments WHERE courseId = @courseId ORDER BY dueDate ASC') as any;
+
+    const marksResult = await db.request()
+      .input('courseId', courseId)
+      .input('userId', userId)
+      .query('SELECT * FROM AssessmentMarks WHERE courseId = @courseId AND userId = @userId') as any;
+
+    const course = courseResult.recordset[0];
+    const assessments = assessmentsResult.recordset;
+    const marks = marksResult.recordset;
+
+    const grades = GradeCalculationEngine.calculateCourseGrades(course, assessments, marks);
+
+    return {
+      status: 200,
+      jsonBody: {
+        success: true,
+        data: { course, assessments, grades },
+      },
+    };
+  } catch (err: any) {
+    ctx.error('getCourse failed', err);
+    return { status: 500, jsonBody: { success: false, error: 'Failed to load course' } };
   }
-
-  const assessmentsResult = await db.request()
-    .input('courseId', courseId)
-    .query('SELECT * FROM CourseAssessments WHERE courseId = @courseId ORDER BY dueDate ASC') as any;
-
-  const marksResult = await db.request()
-    .input('courseId', courseId)
-    .input('userId', userId)
-    .query('SELECT * FROM AssessmentMarks WHERE courseId = @courseId AND userId = @userId') as any;
-
-  const course = courseResult.recordset[0];
-  const assessments = assessmentsResult.recordset;
-  const marks = marksResult.recordset;
-
-  const grades = GradeCalculationEngine.calculateCourseGrades(course, assessments, marks);
-
-  return {
-    status: 200,
-    jsonBody: {
-      success: true,
-      data: { course, assessments, grades },
-    },
-  };
 }
 
 // ── Record a mark ─────────────────────────────────────────────────────────────
@@ -193,43 +208,47 @@ async function recordMarkHandler(req: HttpRequest, ctx: InvocationContext): Prom
   try { userId = authenticateRequest(req as any).userId; }
   catch { return { status: 401, jsonBody: { error: 'Unauthorized' } }; }
 
-  const { courseId, assessmentId } = req.params;
-  const body = await req.json() as any;
-  const { score, maxScore = 100 } = body;
+  try {
+    const { courseId, assessmentId } = req.params;
+    const body = await req.json() as any;
+    const { score, maxScore = 100 } = body;
 
-  if (score == null) return { status: 400, jsonBody: { error: 'score is required' } };
+    if (score == null) return { status: 400, jsonBody: { error: 'score is required' } };
 
-  const db = await getDatabase();
-  const percentage = (Number(score) / Number(maxScore)) * 100;
-  const now = new Date();
-  const markId = uuidv4();
+    const db = await getDatabase();
+    const percentage = (Number(score) / Number(maxScore)) * 100;
+    const now = new Date();
+    const markId = uuidv4();
 
-  // Upsert: delete existing then insert
-  await db.request()
-    .input('assessmentId', assessmentId)
-    .input('userId', userId)
-    .query('DELETE FROM AssessmentMarks WHERE assessmentId = @assessmentId AND userId = @userId');
+    await db.request()
+      .input('assessmentId', assessmentId)
+      .input('userId', userId)
+      .query('DELETE FROM AssessmentMarks WHERE assessmentId = @assessmentId AND userId = @userId');
 
-  await db.request()
-    .input('id', markId)
-    .input('courseId', courseId)
-    .input('assessmentId', assessmentId)
-    .input('userId', userId)
-    .input('marksObtained', Number(score))
-    .input('maxMarks', Number(maxScore))
-    .input('marksPercentage', percentage)
-    .input('now', now)
-    .query(`
-      INSERT INTO AssessmentMarks (id, courseId, assessmentId, userId, marksObtained, maxMarks, marksPercentage, createdAt, updatedAt)
-      VALUES (@id, @courseId, @assessmentId, @userId, @marksObtained, @maxMarks, @marksPercentage, @now, @now)
-    `);
+    await db.request()
+      .input('id', markId)
+      .input('courseId', courseId)
+      .input('assessmentId', assessmentId)
+      .input('userId', userId)
+      .input('marksObtained', Number(score))
+      .input('maxMarks', Number(maxScore))
+      .input('marksPercentage', percentage)
+      .input('now', now)
+      .query(`
+        INSERT INTO AssessmentMarks (id, courseId, assessmentId, userId, marksObtained, maxMarks, marksPercentage, createdAt, updatedAt)
+        VALUES (@id, @courseId, @assessmentId, @userId, @marksObtained, @maxMarks, @marksPercentage, @now, @now)
+      `);
 
-  await db.request()
-    .input('courseId', courseId)
-    .input('now', now)
-    .query('UPDATE Courses SET updatedAt = @now WHERE id = @courseId');
+    await db.request()
+      .input('courseId', courseId)
+      .input('now', now)
+      .query('UPDATE Courses SET updatedAt = @now WHERE id = @courseId');
 
-  return { status: 200, jsonBody: { success: true } };
+    return { status: 200, jsonBody: { success: true } };
+  } catch (err: any) {
+    ctx.error('recordMark failed', err);
+    return { status: 500, jsonBody: { success: false, error: 'Failed to save mark' } };
+  }
 }
 
 // ── Registrations ─────────────────────────────────────────────────────────────
