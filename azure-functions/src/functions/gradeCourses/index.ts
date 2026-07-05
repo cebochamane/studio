@@ -267,6 +267,51 @@ async function recordMarkHandler(req: HttpRequest, ctx: InvocationContext): Prom
   }
 }
 
+// ── Add a new assessment to an existing course ────────────────────────────────
+
+async function addAssessmentHandler(req: HttpRequest, ctx: InvocationContext): Promise<HttpResponseInit> {
+  let userId: string;
+  try { userId = authenticateRequest(req as any).userId; }
+  catch { return { status: 401, jsonBody: { error: 'Unauthorized' } }; }
+
+  try {
+    const { courseId } = req.params;
+    const body = await req.json() as any;
+    const { name, assessmentType = 'assignment', weight } = body;
+
+    if (!name?.trim()) return { status: 400, jsonBody: { error: 'name is required' } };
+    if (weight == null || isNaN(Number(weight))) return { status: 400, jsonBody: { error: 'weight is required' } };
+
+    const db = await getDatabase();
+    const courseCheck = await db.request()
+      .input('courseId', courseId)
+      .input('userId', userId)
+      .query('SELECT id FROM Courses WHERE id = @courseId AND userId = @userId') as any;
+
+    if (!courseCheck.recordset.length) return { status: 404, jsonBody: { error: 'Course not found' } };
+
+    const assessmentId = uuidv4();
+    const now = new Date();
+
+    await db.request()
+      .input('id', assessmentId)
+      .input('courseId', courseId)
+      .input('name', name.trim())
+      .input('type', assessmentType)
+      .input('weight', Number(weight))
+      .input('now', now)
+      .query(`
+        INSERT INTO CourseAssessments (id, courseId, name, assessmentType, weight, dueDate, status, createdAt, updatedAt)
+        VALUES (@id, @courseId, @name, @type, @weight, NULL, 'pending', @now, @now)
+      `);
+
+    return { status: 201, jsonBody: { success: true, data: { id: assessmentId, courseId, name: name.trim(), assessmentType, weight: Number(weight) } } };
+  } catch (err: any) {
+    ctx.error('addAssessment failed', err);
+    return { status: 500, jsonBody: { success: false, error: 'Failed to add assessment' } };
+  }
+}
+
 // ── Registrations ─────────────────────────────────────────────────────────────
 
 app.http('gradeCoursesList', {
@@ -295,4 +340,11 @@ app.http('gradeCourseRecordMark', {
   authLevel: 'anonymous',
   handler: recordMarkHandler,
   route: 'grades/courses/{courseId}/assessments/{assessmentId}/mark',
+});
+
+app.http('gradeCourseAddAssessment', {
+  methods: ['POST'],
+  authLevel: 'anonymous',
+  handler: addAssessmentHandler,
+  route: 'grades/courses/{courseId}/assessments',
 });

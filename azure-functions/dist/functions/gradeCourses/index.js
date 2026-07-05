@@ -256,6 +256,40 @@ async function recordMarkHandler(req, ctx) {
         return { status: 500, jsonBody: { success: false, error: 'Failed to save mark' } };
     }
 }
+// ── Add a new assessment to an existing course ────────────────────────────────
+async function addAssessmentHandler(req, ctx) {
+    let userId;
+    try { userId = (0, auth_1.authenticateRequest)(req).userId; }
+    catch { return { status: 401, jsonBody: { error: 'Unauthorized' } }; }
+    try {
+        const { courseId } = req.params;
+        const body = await req.json();
+        const { name, assessmentType = 'assignment', weight } = body;
+        if (!name?.trim()) return { status: 400, jsonBody: { error: 'name is required' } };
+        if (weight == null || isNaN(Number(weight))) return { status: 400, jsonBody: { error: 'weight is required' } };
+        const db = await (0, db_1.getDatabase)();
+        const courseCheck = await db.request()
+            .input('courseId', courseId)
+            .input('userId', userId)
+            .query('SELECT id FROM Courses WHERE id = @courseId AND userId = @userId');
+        if (!courseCheck.recordset.length) return { status: 404, jsonBody: { error: 'Course not found' } };
+        const assessmentId = (0, uuid_1.v4)();
+        const now = new Date();
+        await db.request()
+            .input('id', assessmentId)
+            .input('courseId', courseId)
+            .input('name', name.trim())
+            .input('type', assessmentType)
+            .input('weight', Number(weight))
+            .input('now', now)
+            .query(`INSERT INTO CourseAssessments (id, courseId, name, assessmentType, weight, dueDate, status, createdAt, updatedAt) VALUES (@id, @courseId, @name, @type, @weight, NULL, 'pending', @now, @now)`);
+        return { status: 201, jsonBody: { success: true, data: { id: assessmentId, courseId, name: name.trim(), assessmentType, weight: Number(weight) } } };
+    }
+    catch (err) {
+        ctx.error('addAssessment failed', err);
+        return { status: 500, jsonBody: { success: false, error: 'Failed to add assessment' } };
+    }
+}
 // ── Registrations ─────────────────────────────────────────────────────────────
 functions_1.app.http('gradeCoursesList', {
     methods: ['GET'],
@@ -280,5 +314,11 @@ functions_1.app.http('gradeCourseRecordMark', {
     authLevel: 'anonymous',
     handler: recordMarkHandler,
     route: 'grades/courses/{courseId}/assessments/{assessmentId}/mark',
+});
+functions_1.app.http('gradeCourseAddAssessment', {
+    methods: ['POST'],
+    authLevel: 'anonymous',
+    handler: addAssessmentHandler,
+    route: 'grades/courses/{courseId}/assessments',
 });
 //# sourceMappingURL=index.js.map

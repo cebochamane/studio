@@ -87,6 +87,16 @@ export async function recordMark(courseId: string, assessmentId: string, score: 
   if (!res.success) throw new Error(res.error || 'Failed to save mark');
 }
 
+export async function addAssessment(courseId: string, params: {
+  name: string;
+  assessmentType: string;
+  weight: number;
+}): Promise<Assessment> {
+  const res = await apiPost<Assessment>(`grades/courses/${courseId}/assessments`, params as unknown as Record<string, unknown>);
+  if (!res.success || !res.data) throw new Error(res.error || 'Failed to add assessment');
+  return res.data;
+}
+
 // ── Community shared outlines ─────────────────────────────────────────────────
 
 export interface SharedOutline {
