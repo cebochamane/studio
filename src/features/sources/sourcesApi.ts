@@ -55,9 +55,7 @@ export async function searchSources(query: string, limit: number = 5): Promise<S
  * Extract text from a PDF file (browser-side with PDF.js)
  */
 export async function extractPdfText(file: File): Promise<string> {
-  // Dynamic import to avoid bundling PDF.js if not needed
   const pdfjsLib = await import('pdfjs-dist');
-  
   pdfjsLib.GlobalWorkerOptions.workerSrc = new URL(
     'pdfjs-dist/build/pdf.worker.min.mjs',
     import.meta.url,
@@ -65,16 +63,28 @@ export async function extractPdfText(file: File): Promise<string> {
 
   const arrayBuffer = await file.arrayBuffer();
   const pdf = await pdfjsLib.getDocument({ data: arrayBuffer }).promise;
-  
+
   let fullText = '';
-  
+
   for (let pageNum = 1; pageNum <= pdf.numPages; pageNum++) {
     const page = await pdf.getPage(pageNum);
     const textContent = await page.getTextContent();
-    const pageText = textContent.items.map((item: any) => item.str).join(' ');
-    fullText += pageText + '\n\n';
+
+    // Group text items by Y position to reconstruct lines.
+    // PDF coordinates are bottom-up so we sort descending.
+    const lineMap = new Map<number, string[]>();
+    for (const item of textContent.items as any[]) {
+      if (!item.str?.trim()) continue;
+      const y = Math.round(item.transform[5]);
+      if (!lineMap.has(y)) lineMap.set(y, []);
+      lineMap.get(y)!.push(item.str);
+    }
+
+    const sorted = [...lineMap.keys()].sort((a, b) => b - a);
+    const pageLines = sorted.map(y => lineMap.get(y)!.join(' ').trim()).filter(Boolean);
+    fullText += pageLines.join('\n') + '\n\n';
   }
-  
+
   return fullText;
 }
 

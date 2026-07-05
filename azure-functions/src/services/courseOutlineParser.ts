@@ -68,90 +68,114 @@ export class CourseOutlineParser {
     const assessments: ParsedAssessment[] = [];
     const lines = text.split('\n');
 
-    // Common assessment type patterns
-    const typePatterns = {
-      exam: /exam|test|quiz|final|midterm|assessment/i,
-      assignment: /assignment|homework|essay|paper|writing/i,
-      project: /project|group.*work|presentation/i,
-      practical: /practical|lab|experiment|hands-on/i,
-      participation: /participation|discussion|attendance|class.*work/i
+    const typePatterns: Record<string, RegExp> = {
+      exam:          /\b(exam|final|midterm|mid-term|test|quiz|assessment)\b/i,
+      assignment:    /\b(assignment|homework|essay|paper|writing|submission|task)\b/i,
+      project:       /\b(project|group.{0,10}work|presentation|report|portfolio)\b/i,
+      practical:     /\b(practical|prac|lab|experiment|tutorial)\b/i,
+      participation: /\b(participation|discussion|attendance|classwork|class.{0,5}work)\b/i,
     };
 
-    let currentAssessment: ParsedAssessment | null = null;
+    // Patterns that extract (name, weight%) from a line — ordered most-to-least specific
+    const weightPatterns = [
+      // "Assignment 1 - 20%"  or  "Assignment 1 – 20%"
+      /^[\d\.\-]*\s*(.+?)\s*[-–—]\s*(\d{1,3})\s*%/,
+      // "Assignment 1 = 20%"
+      /^[\d\.\-]*\s*(.+?)\s*=\s*(\d{1,3})\s*%/,
+      // "Assignment 1: 20%"
+      /^[\d\.\-]*\s*(.+?)\s*:\s*(\d{1,3})\s*%/,
+      // "Assignment 1 (20%)"
+      /^[\d\.\-]*\s*(.+?)\s*\((\d{1,3})\s*%\)/,
+      // "Assignment 1  20%"  (tab or multi-space as separator — common in tables)
+      /^[\d\.\-]*\s*(.+?)\s{2,}(\d{1,3})\s*%/,
+      // Line ends in weight: "20%  Assignment 1" reversed
+      /^(\d{1,3})\s*%\s+(.+)$/,
+    ];
 
-    for (let i = 0; i < lines.length; i++) {
-      const line = lines[i].trim();
+    // Section header detection — lines matching these signal we've entered an assessment section
+    const sectionHeader = /^\s*(assessment|evaluation|mark.{0,10}allocation|mark.{0,10}scheme|grading|coursework|assessment.{0,10}breakdown|assessment.{0,10}structure|assessment.{0,10}plan|assessment.{0,10}summary)\b/i;
+    // Once inside a section, stop at the next major section header
+    const stopHeader = /^\s*(learning.{0,10}outcome|course.{0,10}content|syllabus|schedule|timetable|prerequisite|contact|lecturer|textbook|reading)/i;
 
-      // Look for assessment items (e.g., "Midterm Exam - 20%")
-      const itemMatch = line.match(/^[\d\-\.]*\s*([^%\n]+?)(?:\s*[-–—]\s*)?(\d+)%/i);
-      if (itemMatch) {
-        if (currentAssessment) {
-          assessments.push(currentAssessment);
+    let inSection = false;
+    let sectionlessAttempt = false;
+
+    const tryExtract = (line: string, i: number) => {
+      const trimmed = line.trim();
+      if (!trimmed || trimmed.length > 120) return;
+
+      for (const pat of weightPatterns) {
+        const m = trimmed.match(pat);
+        if (!m) continue;
+
+        let name: string, weightStr: string;
+        // Reversed pattern (weight first)
+        if (pat === weightPatterns[5]) {
+          weightStr = m[1]; name = m[2];
+        } else {
+          name = m[1]; weightStr = m[2];
         }
 
-        const name = itemMatch[1].trim();
-        const weight = parseInt(itemMatch[2]);
+        name = name.replace(/^[\d\.\-\*•]+\s*/, '').trim();
+        const weight = parseInt(weightStr);
 
-        // Determine type
+        if (!name || name.length < 2 || weight < 1 || weight > 100) return;
+        // Skip if name is clearly not an assessment (e.g. a year number)
+        if (/^\d{4}$/.test(name)) return;
+
         let type = 'other';
         for (const [typeKey, pattern] of Object.entries(typePatterns)) {
-          if (pattern.test(name)) {
-            type = typeKey;
-            break;
-          }
+          if (pattern.test(name)) { type = typeKey; break; }
         }
 
-        currentAssessment = {
-          name,
-          type,
-          weight,
-          description: undefined
-        };
+        const assessment: ParsedAssessment = { name, type, weight };
 
-        // Try to extract due date from next line
-        if (i + 1 < lines.length) {
-          const nextLine = lines[i + 1].toLowerCase();
-          const dateMatch = nextLine.match(/(?:due|deadline)[\s:]*([^,\n]+)/i);
-          if (dateMatch) {
-            currentAssessment.dueDate = dateMatch[1].trim();
-          }
+        // Look for due date on same or next line
+        const dueSources = [trimmed, lines[i + 1] || ''];
+        for (const src of dueSources) {
+          const dm = src.match(/(?:due|deadline|date)[\s:]*([A-Za-z0-9 ,]+\d{4}|[A-Za-z]+ \d{1,2})/i);
+          if (dm) { assessment.dueDate = dm[1].trim(); break; }
         }
+
+        assessments.push(assessment);
+        return;
       }
+    };
+
+    // First pass: respect section headers
+    for (let i = 0; i < lines.length; i++) {
+      const line = lines[i];
+      if (sectionHeader.test(line)) { inSection = true; continue; }
+      if (inSection && stopHeader.test(line)) { inSection = false; continue; }
+      if (inSection) tryExtract(line, i);
     }
 
-    if (currentAssessment) {
-      assessments.push(currentAssessment);
+    // Second pass: if nothing found, scan whole document (no-header outlines)
+    if (assessments.length === 0) {
+      sectionlessAttempt = true;
+      for (let i = 0; i < lines.length; i++) tryExtract(lines[i], i);
     }
 
-    // Validate that weights sum to reasonable total
-    const totalWeight = assessments.reduce((sum, a) => sum + a.weight, 0);
-    if (totalWeight > 0 && totalWeight !== 100) {
-      // Normalize weights to sum to 100 using largest remainder method
-      // This avoids rounding errors that can cause sum to be 99 or 101
-      const normalizedWeights = assessments.map(a => ({
-        assessment: a,
-        exact: (a.weight / totalWeight) * 100,
-        rounded: Math.floor((a.weight / totalWeight) * 100)
-      }));
+    // Deduplicate by name
+    const seen = new Set<string>();
+    const unique = assessments.filter(a => {
+      const key = a.name.toLowerCase();
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
 
-      // Calculate how many points we need to distribute
-      let remainder = 100 - normalizedWeights.reduce((sum, w) => sum + w.rounded, 0);
-
-      // Sort by fractional part descending to distribute remainder fairly
-      normalizedWeights.sort((a, b) => (b.exact - b.rounded) - (a.exact - a.rounded));
-
-      // Distribute remainder points
-      for (let i = 0; remainder > 0; i++, remainder--) {
-        normalizedWeights[i % normalizedWeights.length].rounded++;
-      }
-
-      // Apply normalized weights back to assessments
-      normalizedWeights.forEach((w, idx) => {
-        assessments[idx].weight = w.rounded;
-      });
+    // Normalize weights to 100 if they're off (e.g. sum to 95 due to rounding)
+    const totalWeight = unique.reduce((s, a) => s + a.weight, 0);
+    if (unique.length > 0 && totalWeight > 0 && totalWeight !== 100) {
+      const norm = unique.map(a => ({ a, exact: (a.weight / totalWeight) * 100, rounded: Math.floor((a.weight / totalWeight) * 100) }));
+      let rem = 100 - norm.reduce((s, w) => s + w.rounded, 0);
+      norm.sort((a, b) => (b.exact - b.rounded) - (a.exact - a.rounded));
+      norm.forEach((w, idx) => { w.a.weight = w.rounded + (idx < rem ? 1 : 0); });
     }
 
-    return assessments;
+    void sectionlessAttempt; // suppress unused warning
+    return unique;
   }
 
   /**
