@@ -383,28 +383,44 @@ function UploadView({ onDone, prefill }: { onDone: () => void; prefill?: { unive
     try {
       const result = await uploadCourseOutline({
         content,
-        moduleName: moduleName.trim(),
+        moduleName: moduleName.trim() || 'Course',
+        courseCode: courseCode.trim() || undefined,
+        university: university.trim() || undefined,
         semester: semester.trim() || undefined,
         lecturerName: lecturerName.trim() || undefined,
         targetGrade: targetGrade ? Number(targetGrade) : undefined,
       });
 
       // Contribute to community library if user opted in
-      if (shareWithCommunity && university.trim()) {
-        try {
-          await contributeOutline({
-            university: university.trim(),
-            courseCode: (courseCode.trim() || moduleName.trim()).toUpperCase(),
-            courseName: result.courseName,
-            semester: semester.trim() || undefined,
-            content,
+      let sharedOk = false;
+      if (shareWithCommunity) {
+        if (!university.trim() || !courseCode.trim()) {
+          toast({
+            title: 'Not shared with community',
+            description: `Fill in ${!university.trim() ? 'university' : 'course code'} under "Review detected details" to share with other students.`,
           });
-        } catch { /* non-fatal */ }
+        } else {
+          try {
+            await contributeOutline({
+              university: university.trim(),
+              courseCode: courseCode.trim().toUpperCase(),
+              courseName: result.courseName,
+              semester: semester.trim() || undefined,
+              content,
+            });
+            sharedOk = true;
+          } catch (err) {
+            toast({
+              title: 'Could not share with community',
+              description: err instanceof Error ? err.message : 'Your course was imported but not added to the library.',
+            });
+          }
+        }
       }
 
       toast({
         title: `${result.courseName} imported`,
-        description: `${result.assessmentsCreated} assessment${result.assessmentsCreated !== 1 ? 's' : ''} detected${shareWithCommunity ? ' · shared with community' : ''}`,
+        description: `${result.assessmentsCreated} assessment${result.assessmentsCreated !== 1 ? 's' : ''} detected${sharedOk ? ' · shared with community' : ''}`,
       });
       onDone();
     } catch (err) {

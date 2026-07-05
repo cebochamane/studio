@@ -50,6 +50,8 @@ export interface CourseDetail {
 export interface UploadOutlinePayload {
   content: string;
   moduleName: string;
+  courseCode?: string;
+  university?: string;
   semester?: string;
   lecturerName?: string;
   credits?: number;
