@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '@/contexts/AuthContext';
 import { motion } from 'framer-motion';
+import { GraduationCap } from 'lucide-react';
 import { Logo } from '@/components/ui/Logo';
 
 const KNOWN_UNIVERSITIES: Record<string, { name: string; shortName: string }> = {
@@ -105,11 +106,8 @@ const UniversityEmailLogin = () => {
 
         {verificationSent ? (
           <div className="space-y-4 text-center">
-            <div className="text-5xl">
-              <svg className="w-12 h-12 mx-auto" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
-                <path d="M12 2L2 7l10 5 10-5-10-5z" />
-                <path d="M4 10v6a8 8 0 0 0 8 8 8 8 0 0 0 8-8v-6" />
-              </svg>
+            <div className="flex justify-center">
+              <GraduationCap className="w-14 h-14 text-foreground" strokeWidth={1.25} />
             </div>
             <h1 className="text-foreground" style={{ fontFamily: "'Lora', serif", fontSize: '28px', fontWeight: 500 }}>
               Verify your email
