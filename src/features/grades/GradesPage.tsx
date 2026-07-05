@@ -253,6 +253,78 @@ function CommunitySearchView({ onDone, onUploadInstead }: {
 
 // ── Upload flow ───────────────────────────────────────────────────────────────
 
+// ── Client-side field detection from outline text ─────────────────────────────
+
+const KNOWN_UNIS: Array<{ pattern: RegExp; name: string }> = [
+  { pattern: /university of cape town|\buct\b/i,               name: 'University of Cape Town' },
+  { pattern: /witwatersrand|\bwits\b/i,                        name: 'University of the Witwatersrand' },
+  { pattern: /stellenbosch/i,                                  name: 'Stellenbosch University' },
+  { pattern: /university of pretoria|\bup\b/i,                 name: 'University of Pretoria' },
+  { pattern: /kwazulu.natal|\bukzn\b/i,                        name: 'University of KwaZulu-Natal' },
+  { pattern: /nelson mandela|\bnmu\b/i,                        name: 'Nelson Mandela University' },
+  { pattern: /university of johannesburg|\buj\b/i,             name: 'University of Johannesburg' },
+  { pattern: /rhodes university/i,                             name: 'Rhodes University' },
+  { pattern: /north.west university|\bnwu\b/i,                 name: 'North-West University' },
+  { pattern: /university of south africa|\bunisa\b/i,          name: 'University of South Africa' },
+  { pattern: /western cape|\buwc\b/i,                          name: 'University of the Western Cape' },
+  { pattern: /cape peninsula|\bcput\b/i,                       name: 'Cape Peninsula University of Technology' },
+  { pattern: /tshwane|\btut\b/i,                               name: 'Tshwane University of Technology' },
+  { pattern: /durban.*technology|\bdut\b/i,                    name: 'Durban University of Technology' },
+  { pattern: /vaal.*technology|\bvut\b/i,                      name: 'Vaal University of Technology' },
+  { pattern: /university of zululand|\bunizulu\b/i,            name: 'University of Zululand' },
+  { pattern: /university of limpopo|\bul\b/i,                  name: 'University of Limpopo' },
+  { pattern: /university of fort hare|\bufh\b/i,               name: 'University of Fort Hare' },
+  { pattern: /university of venda|\buniven\b/i,                name: 'University of Venda' },
+  { pattern: /walter sisulu|\bwsu\b/i,                         name: 'Walter Sisulu University' },
+  { pattern: /mangosuthu|\bmut\b/i,                            name: 'Mangosuthu University of Technology' },
+  { pattern: /central university of technology|\bcut\b/i,      name: 'Central University of Technology' },
+  { pattern: /sefako makgatho|\bsmu\b/i,                       name: 'Sefako Makgatho Health Sciences University' },
+];
+
+function parseFieldsFromText(text: string): {
+  courseName: string;
+  courseCode: string;
+  lecturerName: string;
+  semester: string;
+  university: string;
+} {
+  const out = { courseName: '', courseCode: '', lecturerName: '', semester: '', university: '' };
+  const lines = text.split('\n').map(l => l.trim()).filter(Boolean);
+
+  // Course code — SA pattern: 2-4 letters + 3-4 digits + optional letter (e.g. CSC3002F, MATH1010)
+  const codeMatch = text.match(/\b([A-Z]{2,4}\s*\d{3,4}[A-Z]?)\b/);
+  if (codeMatch) out.courseCode = codeMatch[1].replace(/\s+/, '');
+
+  // Course name — look for explicit labels first, then fall back to first long non-code line
+  const nameLabel = text.match(/(?:course|module|subject|paper)\s*(?:name|title)?[\s:]+([^\n\r]{4,120})/i);
+  if (nameLabel) {
+    out.courseName = nameLabel[1].trim().replace(/\s*\([^)]*\)\s*$/, '').trim();
+  } else {
+    // First line that's reasonably long and isn't just a code or number
+    const candidate = lines.find(l => l.length > 8 && l.length < 100 && !/^\d+$/.test(l) && !/^[A-Z]{2,4}\d/.test(l));
+    if (candidate) out.courseName = candidate;
+  }
+
+  // Lecturer
+  const lecturerMatch = text.match(/(?:lecturer|instructor|coordinator|professor|convenor|dr\.?|prof\.?)[:\s]+([A-Z][^\n\r,]{2,60})/i);
+  if (lecturerMatch) out.lecturerName = lecturerMatch[1].trim();
+
+  // Semester — e.g. "Semester 1, 2026", "First Semester 2026", "S1 2026", "Sem 2"
+  const semMatch = text.match(/(?:semester|sem|term|s[12])\s*[:\s]?\s*([12](?:[,\s]+\d{4})?|(?:first|second|1st|2nd)(?:[,\s]+\d{4})?)/i);
+  if (semMatch) {
+    const raw = semMatch[0].trim();
+    const year = text.match(/20\d{2}/)?.[0];
+    out.semester = year && !raw.includes(year) ? `${raw}, ${year}` : raw;
+  }
+
+  // University — scan the whole text for known names
+  for (const { pattern, name } of KNOWN_UNIS) {
+    if (pattern.test(text)) { out.university = name; break; }
+  }
+
+  return out;
+}
+
 function UploadView({ onDone, prefill }: { onDone: () => void; prefill?: { university: string; courseCode: string } }) {
   const { user } = useAuth();
   const [step, setStep] = useState<'method' | 'fill'>(prefill ? 'fill' : 'method');
@@ -286,10 +358,13 @@ function UploadView({ onDone, prefill }: { onDone: () => void; prefill?: { unive
       if (!text.trim()) throw new Error('No text found in file');
       setContent(text);
       setSelectedFileName(file.name);
-      if (!moduleName) {
-        const nameWithoutExt = file.name.replace(/\.[^.]+$/, '').replace(/[-_]/g, ' ');
-        setModuleName(nameWithoutExt);
-      }
+      const detected = parseFieldsFromText(text);
+      if (detected.courseName) setModuleName(detected.courseName);
+      else if (!moduleName) setModuleName(file.name.replace(/\.[^.]+$/, '').replace(/[-_]/g, ' '));
+      if (detected.courseCode && !prefill?.courseCode) setCourseCode(detected.courseCode);
+      if (detected.lecturerName) setLecturerName(detected.lecturerName);
+      if (detected.semester) setSemester(detected.semester);
+      if (detected.university && !prefill?.university && !user?.university) setUniversity(detected.university);
       setStep('fill');
     } catch (err) {
       toast({
@@ -302,7 +377,7 @@ function UploadView({ onDone, prefill }: { onDone: () => void; prefill?: { unive
   };
 
   const submit = async () => {
-    if (!moduleName.trim() || !content.trim()) return;
+    if (!content.trim()) return;
     setSubmitting(true);
     try {
       const result = await uploadCourseOutline({
@@ -388,37 +463,56 @@ function UploadView({ onDone, prefill }: { onDone: () => void; prefill?: { unive
         </div>
       )}
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-        <div>
-          <label className="text-sm text-muted-foreground">Course name *</label>
-          <Input value={moduleName} onChange={e => setModuleName(e.target.value)} placeholder="e.g. Introduction to Calculus" />
-        </div>
-        <div>
-          <label className="text-sm text-muted-foreground">Course code (optional)</label>
-          <Input value={courseCode} onChange={e => setCourseCode(e.target.value)} placeholder="e.g. MTH1010" />
-        </div>
-      </div>
-
-      <div>
-        <label className="text-sm text-muted-foreground">University (optional)</label>
-        <Input value={university} onChange={e => setUniversity(e.target.value)} placeholder="e.g. University of Johannesburg" />
-      </div>
-
-      <div className="grid grid-cols-2 gap-3">
-        <div>
-          <label className="text-sm text-muted-foreground">Lecturer (optional)</label>
-          <Input value={lecturerName} onChange={e => setLecturerName(e.target.value)} placeholder="Dr. Smith" />
-        </div>
-        <div>
-          <label className="text-sm text-muted-foreground">Semester (optional)</label>
-          <Input value={semester} onChange={e => setSemester(e.target.value)} placeholder="Semester 1, 2026" />
+      {/* Target grade — only field user must set */}
+      <div className="rounded-xl border border-border bg-muted/30 px-4 py-4 space-y-1">
+        <label className="text-sm font-medium text-foreground">What's your target grade?</label>
+        <p className="text-xs text-muted-foreground mb-2">Everything else is detected from your document.</p>
+        <div className="flex items-center gap-2">
+          <Input
+            type="number"
+            value={targetGrade}
+            onChange={e => setTargetGrade(e.target.value)}
+            min={0} max={100}
+            placeholder="e.g. 65"
+            className="w-28"
+          />
+          <span className="text-sm text-muted-foreground">%</span>
         </div>
       </div>
 
-      <div>
-        <label className="text-sm text-muted-foreground">Target grade % (optional)</label>
-        <Input type="number" value={targetGrade} onChange={e => setTargetGrade(e.target.value)} min={0} max={100} placeholder="50" />
-      </div>
+      {/* Auto-detected fields — editable but not prominent */}
+      <details className="group">
+        <summary className="flex items-center gap-1.5 text-xs text-muted-foreground cursor-pointer hover:text-foreground transition-colors list-none select-none">
+          <span className="underline underline-offset-2">Review detected details</span>
+          <span className="text-muted-foreground/50 group-open:rotate-180 transition-transform">▾</span>
+        </summary>
+        <div className="mt-3 space-y-3">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label className="text-xs text-muted-foreground">Course name</label>
+              <Input value={moduleName} onChange={e => setModuleName(e.target.value)} placeholder="e.g. Introduction to Calculus" className="text-sm" />
+            </div>
+            <div>
+              <label className="text-xs text-muted-foreground">Course code</label>
+              <Input value={courseCode} onChange={e => setCourseCode(e.target.value)} placeholder="e.g. MTH1010" className="text-sm" />
+            </div>
+          </div>
+          <div>
+            <label className="text-xs text-muted-foreground">University</label>
+            <Input value={university} onChange={e => setUniversity(e.target.value)} placeholder="e.g. University of Johannesburg" className="text-sm" />
+          </div>
+          <div className="grid grid-cols-2 gap-3">
+            <div>
+              <label className="text-xs text-muted-foreground">Lecturer</label>
+              <Input value={lecturerName} onChange={e => setLecturerName(e.target.value)} placeholder="Dr. Smith" className="text-sm" />
+            </div>
+            <div>
+              <label className="text-xs text-muted-foreground">Semester</label>
+              <Input value={semester} onChange={e => setSemester(e.target.value)} placeholder="Semester 1, 2026" className="text-sm" />
+            </div>
+          </div>
+        </div>
+      </details>
 
       <div className="space-y-2">
         <label className="text-sm text-muted-foreground">Course outline / syllabus *</label>
