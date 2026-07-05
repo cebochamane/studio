@@ -231,12 +231,11 @@ async function recordMarkHandler(req: HttpRequest, ctx: InvocationContext): Prom
       .input('assessmentId', assessmentId)
       .input('userId', userId)
       .input('marksObtained', Number(score))
-      .input('maxMarks', Number(maxScore))
       .input('marksPercentage', percentage)
       .input('now', now)
       .query(`
-        INSERT INTO AssessmentMarks (id, courseId, assessmentId, userId, marksObtained, maxMarks, marksPercentage, createdAt, updatedAt)
-        VALUES (@id, @courseId, @assessmentId, @userId, @marksObtained, @maxMarks, @marksPercentage, @now, @now)
+        INSERT INTO AssessmentMarks (id, courseId, assessmentId, userId, marksObtained, marksPercentage, recordedAt, updatedAt)
+        VALUES (@id, @courseId, @assessmentId, @userId, @marksObtained, @marksPercentage, @now, @now)
       `);
 
     // Recalculate weighted currentAverage from all graded assessments and write it back
@@ -264,13 +263,7 @@ async function recordMarkHandler(req: HttpRequest, ctx: InvocationContext): Prom
     return { status: 200, jsonBody: { success: true } };
   } catch (err: any) {
     ctx.error('recordMark failed', err);
-    return { status: 500, jsonBody: {
-      success: false,
-      error: err?.message || String(err),
-      code: err?.code,
-      number: err?.number,
-      name: err?.name,
-    } };
+    return { status: 500, jsonBody: { success: false, error: 'Failed to save mark' } };
   }
 }
 
