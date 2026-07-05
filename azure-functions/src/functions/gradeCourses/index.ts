@@ -264,7 +264,13 @@ async function recordMarkHandler(req: HttpRequest, ctx: InvocationContext): Prom
     return { status: 200, jsonBody: { success: true } };
   } catch (err: any) {
     ctx.error('recordMark failed', err);
-    return { status: 500, jsonBody: { success: false, error: err?.message || 'Failed to save mark' } };
+    return { status: 500, jsonBody: {
+      success: false,
+      error: err?.message || String(err),
+      code: err?.code,
+      number: err?.number,
+      name: err?.name,
+    } };
   }
 }
 
