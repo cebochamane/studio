@@ -24,8 +24,8 @@
 
 import { app, HttpRequest, HttpResponseInit, InvocationContext } from '@azure/functions';
 import { v4 as uuidv4 } from 'uuid';
-import { getDatabase } from '../database';
-import { authenticateRequest } from '../../shared/auth';
+import { getDatabase } from '@shared/db';
+import { authenticateRequest } from '@shared/auth';
 import { CourseOutlineParser } from '../../services/courseOutlineParser';
 
 // ── Search ────────────────────────────────────────────────────────────────────
