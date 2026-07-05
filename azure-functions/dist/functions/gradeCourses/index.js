@@ -229,10 +229,27 @@ async function recordMarkHandler(req, ctx) {
         INSERT INTO AssessmentMarks (id, courseId, assessmentId, userId, marksObtained, maxMarks, marksPercentage, createdAt, updatedAt)
         VALUES (@id, @courseId, @assessmentId, @userId, @marksObtained, @maxMarks, @marksPercentage, @now, @now)
       `);
+        // Recalculate weighted currentAverage from all graded assessments and write it back
         await db.request()
             .input('courseId', courseId)
+            .input('userId', userId)
             .input('now', now)
-            .query('UPDATE Courses SET updatedAt = @now WHERE id = @courseId');
+            .query(`
+        UPDATE Courses
+        SET currentAverage = (
+          SELECT ISNULL(
+            SUM(am.marksPercentage * ca.weight / 100.0)
+              / NULLIF(SUM(ca.weight) / 100.0, 0),
+            0
+          )
+          FROM CourseAssessments ca
+          INNER JOIN AssessmentMarks am
+            ON ca.id = am.assessmentId AND am.userId = @userId
+          WHERE ca.courseId = @courseId
+        ),
+        updatedAt = @now
+        WHERE id = @courseId AND userId = @userId
+      `);
         return { status: 200, jsonBody: { success: true } };
     }
     catch (err) {
