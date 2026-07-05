@@ -254,7 +254,7 @@ async function recordMarkHandler(req, ctx) {
     }
     catch (err) {
         ctx.error('recordMark failed', err);
-        return { status: 500, jsonBody: { success: false, error: 'Failed to save mark' } };
+        return { status: 500, jsonBody: { success: false, error: err?.message || 'Failed to save mark' } };
     }
 }
 // ── Registrations ─────────────────────────────────────────────────────────────
