@@ -93,6 +93,9 @@ const Index = () => {
     <div className="min-h-screen bg-background grain">
       <Navbar />
 
+      {/* Crawler-readable brand name — hidden visually, indexed by Google */}
+      <h1 className="sr-only">Uhambo</h1>
+
       {/* ── HERO ──────────────────────────────────────────────────── */}
       <section className="relative flex flex-col justify-center py-12 sm:py-0 sm:min-h-[calc(100svh-58px)] px-4 sm:px-6 md:px-10 lg:px-14 border-b border-border overflow-hidden">
         {/* Top meta row */}
