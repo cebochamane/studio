@@ -3,9 +3,9 @@
 
 import { AzureFunction, Context, HttpRequest } from '@azure/functions';
 import { v4 as uuidv4 } from 'uuid';
-import { getDatabase } from '../../database';
+import { getDatabase } from '@shared/db';
 import { CreateAssessmentRequest, UpdateAssessmentRequest } from '../../types/grade';
-import { authenticateRequest } from '../../../shared/auth';
+import { authenticateRequest } from '@shared/auth';
 
 const assessmentFunction: AzureFunction = async (context: Context, req: HttpRequest): Promise<void> => {
   const method = req.method;

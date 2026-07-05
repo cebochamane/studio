@@ -2,9 +2,9 @@
 // Get comprehensive grade metrics and forecasting for courses
 
 import { HttpRequest } from '@azure/functions';
-import { getDatabase } from '../../database';
+import { getDatabase } from '@shared/db';
 import { GradeCalculationEngine } from '../../../services/gradeCalculationEngine';
-import { authenticateRequest } from '../../../shared/auth';
+import { authenticateRequest } from '@shared/auth';
 import { GradeAiEngineClient } from '../../../services/gradeAiEngineClient';
 import { envConfig } from '../../../shared/env';
 import { v4 as uuidv4 } from 'uuid';

@@ -2,8 +2,8 @@
 // GET /api/grades/courses/{courseId}/perception — 3-layer intelligence output
 
 import { app, HttpRequest, HttpResponseInit, InvocationContext } from '@azure/functions';
-import { getDatabase } from '../../database';
-import { authenticateRequest } from '../../../shared/auth';
+import { getDatabase } from '@shared/db';
+import { authenticateRequest } from '@shared/auth';
 import { GradeCalculationEngine } from '../../../services/gradeCalculationEngine';
 import { PerceptionEngine, PerceptionInput, PerceptionOutput } from '../../../services/perceptionEngine';
 import { Logger, handleError } from '@shared/errors';

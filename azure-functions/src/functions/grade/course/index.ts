@@ -3,10 +3,10 @@
 
 import { AzureFunction, Context, HttpRequest } from '@azure/functions';
 import { v4 as uuidv4 } from 'uuid';
-import { getDatabase } from '../../database';
+import { getDatabase } from '@shared/db';
 import { GradeCalculationEngine } from '../../../services/gradeCalculationEngine';
 import { Course, CreateCourseRequest, UpdateCourseRequest } from '../../types/grade';
-import { authenticateRequest } from '../../../shared/auth';
+import { authenticateRequest } from '@shared/auth';
 import { GradeAiEngineClient } from '../../../services/gradeAiEngineClient';
 
 const courseFunction: AzureFunction = async (context: Context, req: HttpRequest): Promise<void> => {

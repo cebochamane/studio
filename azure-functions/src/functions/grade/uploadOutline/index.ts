@@ -2,10 +2,10 @@
 // Handles file upload and parsing of course outlines
 
 import { HttpRequest } from '@azure/functions';
-import { getDatabase } from '../../database';
+import { getDatabase } from '@shared/db';
 import { CourseOutlineParser } from '../../../services/courseOutlineParser';
 import { BlobServiceClient } from '@azure/storage-blob';
-import { authenticateRequest } from '../../../shared/auth';
+import { authenticateRequest } from '@shared/auth';
 import { GradeAiEngineClient } from '../../../services/gradeAiEngineClient';
 import { envConfig } from '../../../shared/env';
 import { v4 as uuidv4 } from 'uuid';
