@@ -1,4 +1,5 @@
-import { useEffect, useRef, useState, useCallback } from 'react';
+import { useEffect, useRef, useState, useCallback, useMemo } from 'react';
+import gsap from 'gsap';
 import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -766,6 +767,140 @@ function CourseDetailView({ courseId, onBack }: { courseId: string; onBack: () =
   );
 }
 
+// ── Cycling grade ring ────────────────────────────────────────────────────────
+
+function GradesCycleRing({ courses, onSelect }: { courses: Course[]; onSelect: (id: string) => void }) {
+  const slides = useMemo(() => {
+    const valid = courses.filter(c => (c.currentAverage ?? 0) > 0);
+    const avg = valid.length > 0
+      ? valid.reduce((s, c) => s + (c.currentAverage ?? 0), 0) / valid.length
+      : null;
+    return [
+      {
+        key: 'avg',
+        label: 'Average',
+        sublabel: `${courses.length} subject${courses.length !== 1 ? 's' : ''}`,
+        current: avg,
+        target: 75,
+        courseId: null as string | null,
+      },
+      ...courses.map(c => ({
+        key: c.id,
+        label: c.code || c.name.split(' ').slice(0, 2).join(' '),
+        sublabel: c.name,
+        current: c.currentAverage ?? null,
+        target: Number(c.targetGrade) || 75,
+        courseId: c.id,
+      })),
+    ];
+  }, [courses]);
+
+  const [idx, setIdx] = useState(0);
+  const idxRef = useRef(0);
+  const wrapRef = useRef<HTMLDivElement>(null);
+  const slide = slides[idx];
+
+  const goTo = useCallback((next: number) => {
+    const el = wrapRef.current;
+    if (!el) { idxRef.current = next; setIdx(next); return; }
+    gsap.to(el, {
+      opacity: 0, y: -10, duration: 0.28, ease: 'power2.in',
+      onComplete: () => {
+        idxRef.current = next;
+        setIdx(next);
+        gsap.fromTo(el, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.38, ease: 'power2.out' });
+      },
+    });
+  }, []);
+
+  useEffect(() => {
+    const id = setInterval(() => {
+      goTo((idxRef.current + 1) % slides.length);
+    }, 3800);
+    return () => clearInterval(id);
+  }, [goTo, slides.length]);
+
+  const color = slide.current == null ? 'hsl(var(--muted-foreground))'
+    : slide.current >= 75 ? '#22c55e'
+    : slide.current >= 65 ? '#84cc16'
+    : slide.current >= 50 ? '#f59e0b'
+    : '#ef4444';
+
+  const SIZE = 200;
+  const TRACK = 12;
+  const R = (SIZE - TRACK) / 2;
+  const CIRC = 2 * Math.PI * R;
+  const pct = Math.min(slide.current ?? 0, 100);
+  const targetAngle = (slide.target / 100) * 2 * Math.PI - Math.PI / 2;
+  const tx = SIZE / 2 + R * Math.cos(targetAngle);
+  const ty = SIZE / 2 + R * Math.sin(targetAngle);
+
+  return (
+    <div className="flex flex-col items-center py-4 select-none">
+      <div ref={wrapRef}>
+        {/* Label above ring */}
+        <div className="text-center mb-3">
+          <p className="text-xs uppercase tracking-widest text-muted-foreground font-medium">{slide.label}</p>
+          {slide.key !== 'avg' && (
+            <p className="text-xs text-muted-foreground/60 truncate max-w-[180px] mx-auto">{slide.sublabel}</p>
+          )}
+        </div>
+
+        {/* Ring */}
+        <div
+          className="relative cursor-pointer"
+          style={{ width: SIZE, height: SIZE }}
+          onClick={() => slide.courseId ? onSelect(slide.courseId) : undefined}
+        >
+          <svg width={SIZE} height={SIZE}>
+            <circle cx={SIZE / 2} cy={SIZE / 2} r={R} fill="none"
+              stroke="hsl(var(--border))" strokeWidth={TRACK} />
+            <circle cx={SIZE / 2} cy={SIZE / 2} r={R} fill="none"
+              stroke={pct > 0 ? color : 'transparent'}
+              strokeWidth={TRACK}
+              strokeDasharray={CIRC}
+              strokeDashoffset={CIRC - (pct / 100) * CIRC}
+              strokeLinecap="round"
+              transform={`rotate(-90 ${SIZE / 2} ${SIZE / 2})`}
+              style={{ transition: 'stroke-dashoffset 0.7s cubic-bezier(.4,0,.2,1), stroke 0.4s ease' }}
+            />
+            <circle cx={tx} cy={ty} r={4}
+              fill="hsl(var(--background))" stroke="hsl(var(--foreground))" strokeWidth={2} />
+          </svg>
+          <div className="absolute inset-0 flex flex-col items-center justify-center pointer-events-none">
+            <span style={{ fontFamily: "'Geist', sans-serif", fontSize: '40px', fontWeight: 600, lineHeight: 1, color: slide.current != null ? color : 'hsl(var(--muted-foreground))' }}>
+              {slide.current != null ? slide.current.toFixed(1) : '—'}
+            </span>
+            {slide.current != null && (
+              <span className="text-muted-foreground" style={{ fontSize: '14px' }}>%</span>
+            )}
+            {slide.courseId && (
+              <span className="text-xs text-muted-foreground mt-1">tap to add marks</span>
+            )}
+          </div>
+        </div>
+      </div>
+
+      {/* Dot navigation */}
+      <div className="flex items-center gap-2 mt-4">
+        {slides.map((s, i) => (
+          <button
+            key={s.key}
+            onClick={() => goTo(i)}
+            className="transition-all duration-300"
+            style={{
+              width: i === idx ? 18 : 6,
+              height: 6,
+              borderRadius: 9999,
+              background: i === idx ? 'hsl(var(--foreground))' : 'hsl(var(--border))',
+            }}
+          />
+        ))}
+      </div>
+    </div>
+  );
+}
+
 // ── Course list ───────────────────────────────────────────────────────────────
 
 function CourseListView({ courses, onSelect, onImport }: {
@@ -775,33 +910,48 @@ function CourseListView({ courses, onSelect, onImport }: {
 }) {
   return (
     <div className="max-w-2xl">
-      <div className="flex items-center justify-between mb-5">
-        <h2 className="text-foreground font-medium">My courses</h2>
-        <Button variant="secondary" size="sm" onClick={onImport}>
-          + Import outline
-        </Button>
+      {/* Cycling ring */}
+      <GradesCycleRing courses={courses} onSelect={onSelect} />
+
+      <div className="flex items-center justify-between mt-6 mb-3">
+        <p className="text-xs uppercase tracking-widest text-muted-foreground font-medium">Subjects</p>
+        <Button variant="secondary" size="sm" onClick={onImport}>+ Import</Button>
       </div>
+
       <div className="space-y-2">
-        {courses.map(c => (
-          <button
-            key={c.id}
-            onClick={() => onSelect(c.id)}
-            className="w-full text-left px-5 py-4 rounded-xl border border-border hover:bg-muted/40 transition-colors flex items-center justify-between"
-          >
-            <div>
-              <p className="text-sm font-medium text-foreground">{c.name}</p>
-              <p className="text-xs text-muted-foreground mt-0.5">
-                {[c.lecturerName, c.semester].filter(Boolean).join(' · ')}
-              </p>
-            </div>
-            <div className="flex items-center gap-3">
-              {c.currentAverage != null && c.currentAverage > 0 && (
-                <span className="text-sm font-medium text-foreground">{Number(c.currentAverage).toFixed(1)}%</span>
-              )}
-              <ChevronRight className="w-4 h-4 text-muted-foreground" />
-            </div>
-          </button>
-        ))}
+        {courses.map(c => {
+          const avg = c.currentAverage != null && c.currentAverage > 0 ? c.currentAverage : null;
+          const color = avg == null ? undefined
+            : avg >= 75 ? '#22c55e'
+            : avg >= 65 ? '#84cc16'
+            : avg >= 50 ? '#f59e0b'
+            : '#ef4444';
+          return (
+            <button
+              key={c.id}
+              onClick={() => onSelect(c.id)}
+              className="w-full text-left px-5 py-4 rounded-xl border border-border hover:bg-muted/40 transition-colors flex items-center justify-between gap-3"
+            >
+              <div className="min-w-0">
+                <div className="flex items-center gap-2">
+                  {c.code && <span className="text-xs font-mono text-muted-foreground">{c.code}</span>}
+                  <p className="text-sm font-medium text-foreground truncate">{c.name}</p>
+                </div>
+                <p className="text-xs text-muted-foreground mt-0.5">
+                  {avg == null
+                    ? 'No marks yet — tap to add'
+                    : [c.lecturerName, c.semester].filter(Boolean).join(' · ')}
+                </p>
+              </div>
+              <div className="flex items-center gap-2 shrink-0">
+                {avg != null && (
+                  <span className="text-sm font-semibold" style={{ color }}>{avg.toFixed(1)}%</span>
+                )}
+                <ChevronRight className="w-4 h-4 text-muted-foreground" />
+              </div>
+            </button>
+          );
+        })}
       </div>
     </div>
   );
