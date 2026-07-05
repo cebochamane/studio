@@ -1,15 +1,16 @@
 // Perception Widget — 3-layer grade intelligence for dashboard
 // Shows descriptive metrics, interpretive narrative, and prescriptive actions
 
-import { useEffect, useState } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Card } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
-import { Brain, TrendingUp, TrendingDown, Minus, AlertCircle, Zap } from 'lucide-react';
+import { Brain, TrendingUp, TrendingDown, Minus, AlertCircle, Zap, PlusCircle } from 'lucide-react';
 import { apiGet } from '@/lib/api';
 import { listCourses } from './gradesApi';
 import GradeRing from './GradeRing';
+import QuickGradeEntry from './QuickGradeEntry';
 
 interface PerceptionAction {
   type: 'quiz' | 'revise_topic' | 'mock_exam' | 'study_session';
@@ -63,38 +64,42 @@ export default function PerceptionWidget({ courseId: propCourseId }: PerceptionW
   const [loading, setLoading] = useState(true);
   const [noCourses, setNoCourses] = useState(false);
   const [error, setError] = useState(false);
+  const [activeCourseId, setActiveCourseId] = useState<string | undefined>(propCourseId);
+  const [sheetOpen, setSheetOpen] = useState(false);
 
-  useEffect(() => {
-    const load = async () => {
-      try {
-        let courseId = propCourseId;
+  const load = useCallback(async () => {
+    setLoading(true);
+    try {
+      let courseId = propCourseId;
 
-        if (!courseId) {
-          const courses = await listCourses();
-          if (courses.length === 0) {
-            setNoCourses(true);
-            setLoading(false);
-            return;
-          }
-          courseId = courses[0].id;
+      if (!courseId) {
+        const courses = await listCourses();
+        if (courses.length === 0) {
+          setNoCourses(true);
+          setLoading(false);
+          return;
         }
-
-        const res = await apiGet<{ success: boolean; data: PerceptionData }>(
-          `grades/courses/${courseId}/perception`
-        );
-        if (res.success && res.data) {
-          setData(res.data as unknown as PerceptionData);
-        } else {
-          setError(true);
-        }
-      } catch {
-        setError(true);
-      } finally {
-        setLoading(false);
+        courseId = courses[0].id;
+        setActiveCourseId(courseId);
       }
-    };
-    void load();
+
+      const res = await apiGet<{ success: boolean; data: PerceptionData }>(
+        `grades/courses/${courseId}/perception`
+      );
+      if (res.success && res.data) {
+        setData(res.data as unknown as PerceptionData);
+        setError(false);
+      } else {
+        setError(true);
+      }
+    } catch {
+      setError(true);
+    } finally {
+      setLoading(false);
+    }
   }, [propCourseId]);
+
+  useEffect(() => { void load(); }, [load]);
 
   if (loading) {
     return (
@@ -111,9 +116,17 @@ export default function PerceptionWidget({ courseId: propCourseId }: PerceptionW
   if (noCourses || error || !data) {
     return (
       <Card className="p-5">
-        <div className="flex items-center gap-3 mb-3">
-          <Brain className="w-5 h-5 text-muted-foreground" />
-          <h3 className="font-semibold text-foreground">Grade Intelligence</h3>
+        <div className="flex items-center justify-between mb-3">
+          <div className="flex items-center gap-3">
+            <Brain className="w-5 h-5 text-muted-foreground" />
+            <h3 className="font-semibold text-foreground">Grade Intelligence</h3>
+          </div>
+          {!noCourses && (
+            <Button size="sm" variant="outline" className="gap-1.5 h-7 px-2.5 text-xs" onClick={() => setSheetOpen(true)}>
+              <PlusCircle className="w-3.5 h-3.5" />
+              Add grades
+            </Button>
+          )}
         </div>
         <div className="flex justify-center mb-3">
           <GradeRing current={null} projected={null} target={75} size={160} />
@@ -123,17 +136,18 @@ export default function PerceptionWidget({ courseId: propCourseId }: PerceptionW
             ? 'Import a course outline to start tracking your grades.'
             : 'Could not load grade data. Try refreshing.'}
         </p>
-        <div className="flex justify-center">
+        <div className="flex justify-center gap-2">
           {noCourses ? (
             <Button size="sm" variant="secondary" onClick={() => navigate('/study?tool=grades')}>
               Import course outline
             </Button>
           ) : (
-            <Button size="sm" variant="secondary" onClick={() => window.location.reload()}>
+            <Button size="sm" variant="secondary" onClick={() => void load()}>
               Retry
             </Button>
           )}
         </div>
+        <QuickGradeEntry open={sheetOpen} onClose={() => setSheetOpen(false)} onSaved={() => void load()} initialCourseId={activeCourseId} />
       </Card>
     );
   }
@@ -162,6 +176,10 @@ export default function PerceptionWidget({ courseId: propCourseId }: PerceptionW
           <Badge className={colors.badge}>
             {data.interpretive.riskLabel.replace('-', ' ').toUpperCase()}
           </Badge>
+          <Button size="sm" variant="outline" className="gap-1.5 h-7 px-2.5 text-xs" onClick={() => setSheetOpen(true)}>
+            <PlusCircle className="w-3.5 h-3.5" />
+            Add grades
+          </Button>
         </div>
       </div>
 
@@ -222,6 +240,13 @@ export default function PerceptionWidget({ courseId: propCourseId }: PerceptionW
           })}
         </div>
       )}
+
+      <QuickGradeEntry
+        open={sheetOpen}
+        onClose={() => setSheetOpen(false)}
+        onSaved={() => void load()}
+        initialCourseId={activeCourseId}
+      />
     </Card>
   );
 }
