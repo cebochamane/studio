@@ -1,21 +1,72 @@
+import { useMemo } from 'react';
 import Navbar from '@/components/Navbar';
 import DashboardBuilder from '@/components/DashboardBuilder';
 import { useAuth } from '@/contexts/AuthContext';
 import { motion } from 'framer-motion';
 
-function getTimeGreeting(name?: string): string {
+const GREETINGS = {
+  lateNight: [
+    'Late night grind',
+    'Late night session',
+    'Late night hustle',
+    'Up late cooking',
+    'Midnight run',
+    'Night owl mode',
+    'Burning the midnight oil',
+  ],
+  morning: [
+    'Morning grind',
+    'Morning run',
+    'Rise and grind',
+    'Morning session',
+    'Early bird hustle',
+    'Morning workout',
+    'Morning coffee run',
+  ],
+  afternoon: [
+    'Afternoon grind',
+    'Afternoon session',
+    'Midday hustle',
+    'Lunch break grind',
+    'Afternoon cooking session',
+    'Post-lunch grind',
+    'Afternoon workout',
+  ],
+  evening: [
+    'Evening grind',
+    'Evening session',
+    'Evening cooking session',
+    'Evening balling session',
+    'Evening run',
+    'Evening hustle',
+    'Evening workout',
+  ],
+  night: [
+    'Night grind',
+    'Night cooking session',
+    'Night balling session',
+    'Night hustle',
+    'Night session',
+    'Night run',
+    'Night workout',
+    'Night shift',
+  ],
+};
+
+function pickGreeting(): string {
   const hour = new Date().getHours();
-  const first = name?.split(' ')[0];
-  const suffix = first ? `, ${first}` : '';
-  if (hour < 5)  return `Up late${suffix}`;
-  if (hour < 12) return `Good morning${suffix}`;
-  if (hour < 17) return `Good afternoon${suffix}`;
-  if (hour < 21) return `Good evening${suffix}`;
-  return `Good night${suffix}`;
+  let pool: string[];
+  if (hour < 5)       pool = GREETINGS.lateNight;
+  else if (hour < 12) pool = GREETINGS.morning;
+  else if (hour < 17) pool = GREETINGS.afternoon;
+  else if (hour < 21) pool = GREETINGS.evening;
+  else                pool = GREETINGS.night;
+  return pool[Math.floor(Math.random() * pool.length)];
 }
 
 const Dashboard = () => {
   const { user } = useAuth();
+  const greeting = useMemo(() => pickGreeting(), []);
 
   return (
     <div className="h-[100dvh] flex flex-col overflow-hidden bg-background">
@@ -26,7 +77,7 @@ const Dashboard = () => {
           animate={{ opacity: 1, y: 0 }}
         >
           <h1 className="text-foreground mb-1 text-2xl sm:text-3xl" style={{ fontFamily: "'Lora', serif", fontWeight: 500 }}>
-            {getTimeGreeting(user?.name)}
+            {greeting}
           </h1>
           <p className="text-muted-foreground mb-8" style={{ fontSize: '16px' }}>
             {user?.educationLevel === 'high_school'
