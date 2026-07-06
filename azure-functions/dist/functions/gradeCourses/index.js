@@ -6,6 +6,7 @@ const db_1 = require("@shared/db");
 const auth_1 = require("@shared/auth");
 const courseOutlineParser_1 = require("../../services/courseOutlineParser");
 const gradeAiEngineClient_1 = require("../../services/gradeAiEngineClient");
+const claudeOutlineParser_1 = require("../../services/claudeOutlineParser");
 const gradeCalculationEngine_1 = require("../../services/gradeCalculationEngine");
 // ── List courses ──────────────────────────────────────────────────────────────
 async function listCoursesHandler(req, ctx) {
@@ -74,6 +75,20 @@ async function uploadOutlineHandler(req, ctx) {
                     weight: a.weighting,
                     dueDate: a.due_date,
                 })),
+            };
+        }
+        else if (claudeOutlineParser_1.ClaudeOutlineParser.isConfigured()) {
+            const claudeParsed = await claudeOutlineParser_1.ClaudeOutlineParser.parseOutline(body.content, {
+                moduleName: body.moduleName,
+                courseCode: body.courseCode,
+                semester: body.semester,
+                lecturerName: body.lecturerName,
+                credits: body.credits ? Number(body.credits) : undefined,
+            });
+            parsed = {
+                ...claudeParsed,
+                courseCode: claudeParsed.courseCode || body.courseCode || null,
+                targetGrade: body.targetGrade ? Number(body.targetGrade) : 50,
             };
         }
         else {

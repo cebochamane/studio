@@ -4,8 +4,8 @@ import { getDatabase } from '@shared/db';
 import { authenticateRequest } from '@shared/auth';
 import { CourseOutlineParser } from '../../services/courseOutlineParser';
 import { GradeAiEngineClient } from '../../services/gradeAiEngineClient';
+import { ClaudeOutlineParser } from '../../services/claudeOutlineParser';
 import { GradeCalculationEngine } from '../../services/gradeCalculationEngine';
-import { envConfig } from '../../shared/env';
 
 // ── List courses ──────────────────────────────────────────────────────────────
 
@@ -72,6 +72,19 @@ async function uploadOutlineHandler(req: HttpRequest, ctx: InvocationContext): P
         weight: a.weighting,
         dueDate: a.due_date,
       })),
+    };
+  } else if (ClaudeOutlineParser.isConfigured()) {
+    const claudeParsed = await ClaudeOutlineParser.parseOutline(body.content, {
+      moduleName: body.moduleName,
+      courseCode: body.courseCode,
+      semester: body.semester,
+      lecturerName: body.lecturerName,
+      credits: body.credits ? Number(body.credits) : undefined,
+    });
+    parsed = {
+      ...claudeParsed,
+      courseCode: claudeParsed.courseCode || body.courseCode || null,
+      targetGrade: body.targetGrade ? Number(body.targetGrade) : 50,
     };
   } else {
     parsed = CourseOutlineParser.parseText(body.content);
