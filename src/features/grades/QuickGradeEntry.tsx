@@ -251,7 +251,7 @@ export default function QuickGradeEntry({ open, onClose, onSaved, initialCourseI
               <SelectContent>
                 {courses.map(c => (
                   <SelectItem key={c.id} value={c.id}>
-                    {c.name}{c.code ? ` · ${c.code}` : ''}
+                    {c.name || c.code || 'Unnamed course'}{c.name && c.code ? ` · ${c.code}` : ''}{c.semester ? ` · ${c.semester}` : ''}
                   </SelectItem>
                 ))}
               </SelectContent>

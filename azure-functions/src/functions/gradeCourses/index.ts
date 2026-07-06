@@ -97,7 +97,7 @@ async function uploadOutlineHandler(req: HttpRequest, ctx: InvocationContext): P
     .input('userId', userId)
     .input('name', parsed.courseName)
     .input('code', parsed.courseCode || null)
-    .input('lecturerName', parsed.lecturer || null)
+    .input('lecturerName', (parsed.lecturer?.trim().length ?? 0) > 1 ? parsed.lecturer.trim() : null)
     .input('semester', parsed.semester)
     .input('year', parsed.year || now.getFullYear())
     .input('credits', parsed.credits || null)

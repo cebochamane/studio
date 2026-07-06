@@ -678,9 +678,9 @@ function CourseDetailView({ courseId, onBack }: { courseId: string; onBack: () =
 
       <div className="mb-6">
         <h2 className="text-foreground" style={{ fontFamily: "'Lora', serif", fontSize: '26px', fontWeight: 500 }}>
-          {course.name}
+          {course.name || course.code || 'Unnamed course'}
         </h2>
-        {course.lecturerName && <p className="text-sm text-muted-foreground">{course.lecturerName}</p>}
+        {(course.lecturerName?.trim().length ?? 0) > 1 && <p className="text-sm text-muted-foreground">{course.lecturerName}</p>}
         {course.semester && <p className="text-xs text-muted-foreground">{course.semester}</p>}
       </div>
 
@@ -950,13 +950,13 @@ function CourseListView({ courses, onSelect, onImport }: {
             >
               <div className="min-w-0">
                 <div className="flex items-center gap-2">
-                  {c.code && <span className="text-xs font-mono text-muted-foreground">{c.code}</span>}
-                  <p className="text-sm font-medium text-foreground truncate">{c.name}</p>
+                  {c.code && c.name && <span className="text-xs font-mono text-muted-foreground">{c.code}</span>}
+                  <p className="text-sm font-medium text-foreground truncate">{c.name || c.code || 'Unnamed course'}</p>
                 </div>
                 <p className="text-xs text-muted-foreground mt-0.5">
                   {avg == null
                     ? 'No marks yet — tap to add'
-                    : [c.lecturerName, c.semester].filter(Boolean).join(' · ')}
+                    : [(c.lecturerName?.trim().length ?? 0) > 1 ? c.lecturerName : null, c.semester].filter(Boolean).join(' · ')}
                 </p>
               </div>
               <div className="flex items-center gap-2 shrink-0">
