@@ -121,14 +121,15 @@ export default function QuickGradeEntry({ open, onClose, onSaved, initialCourseI
     setRows([]);
     getCourse(courseId).then(detail => {
       const breakdown = detail.grades?.assessmentBreakdown ?? [];
-      const markMap = new Map(breakdown.map(b => [b.id, b]));
+      // Engine returns assessmentId (not id) — handle both field names
+      const markMap = new Map(breakdown.map(b => [(b as any).assessmentId ?? b.id, b]));
       setRows(detail.assessments.map((a): ExistingRow => {
         const existing = markMap.get(a.id);
         return {
           kind: 'existing',
           assessment: { ...a, assessmentType: normaliseType(a.assessmentType) },
           score: existing?.marksObtained != null ? String(existing.marksObtained) : '',
-          maxScore: existing?.marksObtained != null ? '100' : '',
+          maxScore: '100',
           dirty: false,
         };
       }));
@@ -204,6 +205,7 @@ export default function QuickGradeEntry({ open, onClose, onSaved, initialCourseI
 
       const total = dirtyExisting.length + validNew.length;
       toast({ title: 'Marks saved', description: `${total} mark${total > 1 ? 's' : ''} updated.` });
+      loadedFor.current = ''; // allow re-fetch on next open so saved marks show
       onSaved?.();
       onClose();
     } catch {
