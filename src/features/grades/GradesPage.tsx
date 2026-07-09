@@ -5,7 +5,7 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { toast } from '@/hooks/use-toast';
-import { Upload, FileText, ChevronLeft, ChevronRight, Search, Users } from 'lucide-react';
+import { Upload, FileText, ChevronLeft, ChevronRight, Search, Users, Trash2 } from 'lucide-react';
 import { extractPdfText, extractDocxText } from '@/features/sources/sourcesApi';
 import { popEvents } from '@/lib/popEvents';
 import { useAuth } from '@/contexts/AuthContext';
@@ -17,6 +17,7 @@ import {
   uploadCourseOutline,
   getCourse,
   recordMark,
+  deleteCourse,
   searchSharedOutlines,
   useSharedOutline,
   contributeOutline,
@@ -590,6 +591,8 @@ function CourseDetailView({ courseId, onBack }: { courseId: string; onBack: () =
   const [loading, setLoading] = useState(true);
   const [draftScores, setDraftScores] = useState<Record<string, string>>({});
   const [saving, setSaving] = useState<string | null>(null);
+  const [confirmDelete, setConfirmDelete] = useState(false);
+  const [deleting, setDeleting] = useState(false);
 
   const GRADE_MESSAGES_IMPROVING = [
     "Your average is climbing. Keep stacking those marks.",
@@ -662,6 +665,19 @@ function CourseDetailView({ courseId, onBack }: { courseId: string; onBack: () =
     }
   };
 
+  const handleDelete = async () => {
+    setDeleting(true);
+    try {
+      await deleteCourse(courseId);
+      toast({ title: 'Course removed' });
+      onBack();
+    } catch (err) {
+      toast({ title: 'Failed to delete', description: err instanceof Error ? err.message : 'Try again', variant: 'destructive' });
+      setDeleting(false);
+      setConfirmDelete(false);
+    }
+  };
+
   if (loading) return <p className="text-muted-foreground text-sm">Loading…</p>;
   if (!detail) return null;
 
@@ -672,9 +688,24 @@ function CourseDetailView({ courseId, onBack }: { courseId: string; onBack: () =
 
   return (
     <div className="max-w-3xl">
-      <button onClick={onBack} className="flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground transition-colors mb-5">
-        <ChevronLeft className="w-4 h-4" /> All courses
-      </button>
+      <div className="flex items-center justify-between mb-5">
+        <button onClick={onBack} className="flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground transition-colors">
+          <ChevronLeft className="w-4 h-4" /> All courses
+        </button>
+        {confirmDelete ? (
+          <div className="flex items-center gap-2">
+            <span className="text-xs text-muted-foreground">Remove this course?</span>
+            <Button variant="destructive" size="sm" onClick={() => void handleDelete()} disabled={deleting}>
+              {deleting ? 'Removing…' : 'Yes, remove'}
+            </Button>
+            <Button variant="ghost" size="sm" onClick={() => setConfirmDelete(false)} disabled={deleting}>Cancel</Button>
+          </div>
+        ) : (
+          <Button variant="outline" size="sm" onClick={() => setConfirmDelete(true)} className="gap-1.5 text-muted-foreground hover:text-destructive hover:border-destructive">
+            <Trash2 className="w-3.5 h-3.5" /> Remove
+          </Button>
+        )}
+      </div>
 
       <div className="mb-6">
         <h2 className="text-foreground" style={{ fontFamily: "'Lora', serif", fontSize: '26px', fontWeight: 500 }}>
@@ -779,6 +810,7 @@ function CourseDetailView({ courseId, onBack }: { courseId: string; onBack: () =
           </table>
         </div>
       </Card>
+
     </div>
   );
 }

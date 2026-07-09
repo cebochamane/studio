@@ -5,6 +5,7 @@ import { factcheckPodcastScript } from '@shared/claude';
 import { synthesizeMultiHostToAudio } from '@shared/tts';
 import { uploadToContainer } from '@shared/blob';
 import { envConfig } from '@shared/env';
+import { DocumentType, buildPodcastSystemPrompt } from '../../services/documentTypeDetector';
 
 // ── Types ─────────────────────────────────────────────────────────────────────
 
@@ -25,9 +26,11 @@ interface PodcastJobRow {
 }
 
 interface Checkpoint {
-  ingest?: string;     // concatenated source text
-  draft?: string;      // two-host script from Azure OpenAI
-  factcheck?: string;  // fact-checked script from Claude
+  ingest?: string;
+  draft?: string;
+  factcheck?: string;
+  educationLevel?: string | null;
+  documentTypes?: string[];
 }
 
 interface VoiceConfig {
@@ -39,6 +42,7 @@ interface SourceRow {
   id: string;
   title: string;
   content: string;
+  documentType?: string | null;
 }
 
 // ── Checkpoint helpers ─────────────────────────────────────────────────────────
@@ -193,7 +197,7 @@ export async function processPodcastQueueHandler(
       sourceIds.forEach((id, i) => { params[`sid${i}`] = id; });
 
       const sources = await queryDb<SourceRow>(
-        `SELECT id, title, content FROM Sources
+        `SELECT id, title, content, documentType FROM Sources
          WHERE userId = @userId AND id IN (${placeholders}) AND content IS NOT NULL`,
         params
       );
@@ -202,16 +206,25 @@ export async function processPodcastQueueHandler(
         throw new Error('No readable source content found');
       }
 
-      // Concatenate sources with clear section headers so the script generator
-      // knows which material came from where
       sourceText = sources
         .map(s => `## ${s.title}\n\n${s.content}`)
         .join('\n\n---\n\n');
 
+      // Capture document types and user education level for prompt customisation
+      checkpoint.documentTypes = sources
+        .map(s => s.documentType)
+        .filter((t): t is string => !!t);
+
+      const userRow = await queryOneDb<{ educationLevel: string | null }>(
+        'SELECT educationLevel FROM Users WHERE id = @userId',
+        { userId }
+      );
+      checkpoint.educationLevel = userRow?.educationLevel ?? null;
+
     } catch (error) {
       Logger.error(context, `[${jobId}] ingest failed`, error);
       await markFailed(jobId, 'ingest', error);
-      throw error; // Let Azure retry; next attempt exits via status='failed' guard
+      throw error;
     }
 
     checkpoint.ingest = sourceText;
@@ -249,16 +262,13 @@ export async function processPodcastQueueHandler(
 
       const client = new OpenAIClient(endpoint, new AzureKeyCredential(key));
 
+      const systemPrompt = buildPodcastSystemPrompt(
+        checkpoint.educationLevel ?? null,
+        (checkpoint.documentTypes ?? []) as DocumentType[]
+      );
+
       const response = await client.getChatCompletions(deployment, [
-        {
-          role: 'system',
-          content: `You write engaging two-host educational podcast scripts.
-Format every line as either "[Host]: <dialogue>" or "[Guest]: <dialogue>".
-No other format is allowed — every spoken line must begin with [Host]: or [Guest]:.
-Write a natural back-and-forth conversation covering the key topics from the source material.
-The podcast should be approximately 10-15 minutes when read aloud at a natural pace.
-Include an introduction, deep coverage of the main topics, and a closing summary.`,
-        },
+        { role: 'system', content: systemPrompt },
         {
           role: 'user',
           content: `Write a two-host educational podcast based on this material:\n\n${checkpoint.ingest!.slice(0, 80000)}`,

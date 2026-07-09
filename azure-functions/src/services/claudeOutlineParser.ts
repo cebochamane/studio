@@ -40,21 +40,25 @@ export class ClaudeOutlineParser {
 COURSE OUTLINE TEXT:
 ${text.slice(0, 12000)}
 
-USER-PROVIDED HINTS (trust these over the document when they conflict):
+USER-PROVIDED HINTS (use as a tiebreaker only — the document takes priority):
 - Course code: ${hints.courseCode || 'not provided'}
 - Semester: ${hints.semester || 'not provided'}
 - Lecturer name: ${hints.lecturerName || 'not provided'}
 
 INSTRUCTIONS:
-1. Extract the full course name (e.g. "Networks and Operating Systems", NOT the code).
+1. Extract the full course name from the document title or heading (e.g. "Networks and Operating Systems"). Do NOT use prerequisite subjects or recommended subjects mentioned in the body as the course name.
 2. Extract the course code (e.g. "CSC3002F").
 3. Extract the main lecturer / course convener name in clean format (e.g. "Patrick Marais"). Omit titles like "Prof", "Dr", "A/Prof". Do NOT return a single character or punctuation.
 4. Extract semester ("Semester 1" or "Semester 2") and the year as an integer.
-5. Extract ALL graded assessments with their % weights. Rules:
-   - Weights must sum to approximately 100%.
-   - DO NOT include lecture slots, tutorial sessions, venue names, timetable entries, or policy items as assessments.
-   - If a component (e.g. "Practical work: 30%") has named sub-items with their own weights listed, include the sub-items instead of the parent.
-   - If sub-item weights are not listed, include just the parent component.
+5. Extract ALL graded assessments with their FINAL GRADE % weights. CRITICAL rules:
+   - The final weights you extract MUST sum to approximately 100%. If they don't, you have found the wrong section — keep looking.
+   - Look for a section titled "Course Requirements", "Assessment Structure", "Mark Breakdown", "Weighting", or similar — this is where the real final grade weights are stated.
+   - DO NOT confuse pass thresholds / sub-minima (e.g. "45% subminimum", "need 50% to pass") with assessment weights.
+   - DO NOT confuse late submission penalties (e.g. "10% penalty") with assessment weights.
+   - DO NOT confuse DP requirements with assessment weights.
+   - DO NOT extract values from practical schedule tables — a "Prac %" or "Mark" column in a schedule shows relative weight within a component, NOT the final grade contribution. Only use the summary line (e.g. "Practical work: 30%") for the final weight.
+   - DO NOT include lecture slots, tutorial times, venues, or policy items as assessments.
+   - If a top-level component (e.g. "Practical work: 30%") has named sub-groups with their own explicitly stated FINAL GRADE % (not schedule-table relative weights), include the sub-groups. Otherwise include just the parent component.
    - Assessment types must be one of: "assignment", "quiz", "test", "exam", "practical", "project", "other".
    - For due dates use ISO format YYYY-MM-DD only when a specific calendar date is given; otherwise omit.
 

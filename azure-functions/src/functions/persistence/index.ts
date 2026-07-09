@@ -408,8 +408,8 @@ async function upsertLeaderboard(leagueId: string, entries: Array<{ userId: stri
   }
 }
 
-async function listAllPlayers(): Promise<Array<{ id: string; name: string; email: string; xp: number; streak: number }>> {
-  const users = await queryDb<{ id: string; firstName: string; lastName: string; email: string }>('SELECT id, firstName, lastName, email FROM Users WHERE isActive = 1 ORDER BY createdAt ASC');
+async function listAllPlayers(): Promise<Array<{ id: string; name: string; email: string; xp: number; streak: number; educationLevel: string | null; gradeLevel: number | null }>> {
+  const users = await queryDb<{ id: string; firstName: string; lastName: string; email: string; educationLevel: string | null; gradeLevel: number | null }>('SELECT id, firstName, lastName, email, educationLevel, gradeLevel FROM Users WHERE isActive = 1 ORDER BY createdAt ASC');
   const states = await queryDb<{ userId: string; xp: number; streak: number }>('SELECT userId, xp, streak FROM UserGamificationState');
   const stateMap = new Map(states.map(row => [row.userId, row]));
 
@@ -420,7 +420,9 @@ async function listAllPlayers(): Promise<Array<{ id: string; name: string; email
       name: `${user.firstName} ${user.lastName}`.trim(),
       email: user.email,
       xp: state?.xp ?? 0,
-      streak: state?.streak ?? 0
+      streak: state?.streak ?? 0,
+      educationLevel: user.educationLevel ?? null,
+      gradeLevel: user.gradeLevel ?? null,
     };
   });
 }
@@ -435,8 +437,12 @@ async function getLeagueSnapshot(currentUserId: string): Promise<any> {
     { userId: currentUserId }
   );
 
+  const currentEducationLevel = currentUserInfo?.educationLevel ?? null;
+
+  // Global leaderboard: only players with the same education level
+  const peersGlobal = allPlayers.filter(p => p.educationLevel === currentEducationLevel);
   const globalLeagueId = await ensureGlobalLeague();
-  const globalRows = [...allPlayers]
+  const globalRows = [...peersGlobal]
     .sort((a, b) => (b.xp !== a.xp ? b.xp - a.xp : b.streak - a.streak))
     .map((player, index) => ({
       userId: player.id,
@@ -447,16 +453,11 @@ async function getLeagueSnapshot(currentUserId: string): Promise<any> {
     }));
   await upsertLeaderboard(globalLeagueId, globalRows);
 
+  // Provincial leaderboard: same education level, same province
   let provincialRows: Array<{ userId: string; username: string; xp: number; streak: number; rank: number }> = [];
   if (profile.province) {
     const provincialLeagueId = await ensureProvinceLeague(profile.province);
-    provincialRows = allPlayers
-      .filter(player => player.email || player.id)
-      .map(player => ({
-        ...player,
-        province: profile.province
-      }))
-      .filter(() => true)
+    provincialRows = [...peersGlobal]
       .sort((a, b) => (b.xp !== a.xp ? b.xp - a.xp : b.streak - a.streak))
       .map((player, index) => ({
         userId: player.id,
@@ -468,12 +469,12 @@ async function getLeagueSnapshot(currentUserId: string): Promise<any> {
     await upsertLeaderboard(provincialLeagueId, provincialRows);
   }
 
-  // High school grade-level league
+  // Grade-level leaderboard (high school only): same grade
   let gradeRows: Array<{ userId: string; username: string; xp: number; streak: number; rank: number }> = [];
   if (currentUserInfo?.educationLevel === 'high_school' && currentUserInfo.gradeLevel) {
     const gradeLeagueId = await ensureGradeLeague(currentUserInfo.gradeLevel, 'high_school');
-    // For now, include all players (filtering by education level is a future enhancement)
-    gradeRows = [...allPlayers]
+    gradeRows = allPlayers
+      .filter(p => p.educationLevel === 'high_school' && p.gradeLevel === currentUserInfo.gradeLevel)
       .sort((a, b) => (b.xp !== a.xp ? b.xp - a.xp : b.streak - a.streak))
       .map((player, index) => ({
         userId: player.id,

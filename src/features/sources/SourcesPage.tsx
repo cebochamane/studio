@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
-import { listSources, saveSource, deleteSource, StudySource, SourceType, extractPdfText } from './sourcesApi';
+import { listSources, saveSource, deleteSource, updateDocumentType, StudySource, SourceType, DocumentType, DOCUMENT_TYPE_LABELS, ALL_DOCUMENT_TYPES, extractPdfText } from './sourcesApi';
 import { autoGenerateFlashcards } from '@/features/flashcards/flashcardsApi';
 import { toast } from '@/hooks/use-toast';
 import { useAuth } from '@/contexts/AuthContext';
@@ -58,6 +58,7 @@ const SourcesPage = ({ embedded = false }: { embedded?: boolean }) => {
   const [saving, setSaving] = useState(false);
   const [extracting, setExtracting] = useState(false);
   const [generatingCards, setGeneratingCards] = useState(false);
+  const [editingDocType, setEditingDocType] = useState(false);
 
   const active = useMemo(() => sources.find(s => s.id === activeId) ?? null, [sources, activeId]);
 
@@ -81,6 +82,15 @@ const SourcesPage = ({ embedded = false }: { embedded?: boolean }) => {
     setMimeType(active.mimeType ?? '');
   }, [active]);
 
+  const isHighSchool = user?.educationLevel === 'high_school';
+  const isUniversity = user?.educationLevel === 'university';
+
+  const uploadHint = isHighSchool
+    ? 'Upload your CAPS document, learning programme, year plan, textbook chapter, or notes'
+    : isUniversity
+    ? 'Upload your course outline, study guide, lecture slides, textbook chapter, past exam paper, or notes'
+    : 'Upload your CAPS document, learning programme, course outline, study guide, lecture slides, textbook chapter, past exam paper, or notes';
+
   const reset = () => {
     setActiveId(null);
     setTitle('');
@@ -90,6 +100,7 @@ const SourcesPage = ({ embedded = false }: { embedded?: boolean }) => {
     setOriginalName('');
     setMimeType('');
     setFileLabel('');
+    setEditingDocType(false);
   };
 
   const handleFile = async (file: File) => {
@@ -157,6 +168,17 @@ const SourcesPage = ({ embedded = false }: { embedded?: boolean }) => {
     await deleteSource(activeId);
     setSources(prev => prev.filter(s => s.id !== activeId));
     reset();
+  };
+
+  const onChangeDocType = async (newType: DocumentType) => {
+    if (!active) return;
+    setEditingDocType(false);
+    try {
+      const updated = await updateDocumentType(active, newType);
+      setSources(prev => prev.map(s => s.id === updated.id ? updated : s));
+    } catch {
+      toast({ title: 'Failed to update document type', variant: 'destructive' });
+    }
   };
 
   const onGenerateCards = async () => {
@@ -255,12 +277,52 @@ const SourcesPage = ({ embedded = false }: { embedded?: boolean }) => {
                     }}
                   />
                   {fileLabel ? <p className="text-xs text-muted-foreground mt-1">Selected: {fileLabel}</p> : null}
+                  <p className="text-xs text-muted-foreground mt-1.5">{uploadHint}</p>
                 </div>
 
                 <div className="mt-4">
                   <label className="text-sm text-muted-foreground">Content / transcript</label>
-                  <Textarea value={content} onChange={(e) => setContent(e.target.value)} className="min-h-[240px]" placeholder="Paste extracted text, notes, transcript, or article content here..." />
+                  <Textarea
+                    value={content}
+                    onChange={(e) => setContent(e.target.value)}
+                    className="min-h-[240px]"
+                    placeholder={extracting ? 'Extracting…' : 'Paste extracted text, notes, transcript, or article content here...'}
+                  />
                 </div>
+
+                {active?.documentType && (
+                  <div className="mt-3 flex items-center gap-2 flex-wrap">
+                    {editingDocType ? (
+                      <>
+                        <span className="text-xs text-muted-foreground">Document type:</span>
+                        <select
+                          className="text-xs rounded border border-border bg-background px-2 py-1"
+                          defaultValue={active.documentType}
+                          onChange={(e) => void onChangeDocType(e.target.value as DocumentType)}
+                          onBlur={() => setEditingDocType(false)}
+                          autoFocus
+                        >
+                          {ALL_DOCUMENT_TYPES.map(t => (
+                            <option key={t} value={t}>{DOCUMENT_TYPE_LABELS[t]}</option>
+                          ))}
+                        </select>
+                      </>
+                    ) : (
+                      <>
+                        <span className="text-xs text-muted-foreground">Detected:</span>
+                        <span className="text-xs font-medium text-foreground border border-border rounded-full px-2.5 py-0.5">
+                          {DOCUMENT_TYPE_LABELS[active.documentType] ?? active.documentType}
+                        </span>
+                        <button
+                          onClick={() => setEditingDocType(true)}
+                          className="text-xs text-muted-foreground hover:text-foreground underline underline-offset-2"
+                        >
+                          Edit
+                        </button>
+                      </>
+                    )}
+                  </div>
+                )}
 
                 <div className="flex flex-col sm:flex-row gap-3 mt-5">
                   <Button onClick={onSave} disabled={!title.trim() || saving}>{saving ? 'Saving...' : 'Save source'}</Button>
@@ -274,12 +336,38 @@ const SourcesPage = ({ embedded = false }: { embedded?: boolean }) => {
               </TabsContent>
 
               <TabsContent value="help">
-                <div className="mt-4 space-y-3 text-sm text-muted-foreground">
-                  <p><span className="text-foreground font-medium">TXT</span>: fully extracted in browser.</p>
-                  <p><span className="text-foreground font-medium">PDF / DOCX</span>: upload the file and paste extracted text if browser extraction is not available yet.</p>
-                  <p><span className="text-foreground font-medium">URL</span>: store the article link and add the article text you want the assistant to use.</p>
-                  <p><span className="text-foreground font-medium">Transcript</span>: paste YouTube or lecture transcripts for direct search/chat grounding.</p>
-                  <p><span className="text-foreground font-medium">Audio</span>: store audio metadata now and add the transcript after processing.</p>
+                <div className="mt-4 space-y-4 text-sm text-muted-foreground">
+                  {(isHighSchool || !isUniversity) && (
+                    <div>
+                      <p className="text-foreground font-medium mb-1">High school documents</p>
+                      <ul className="space-y-1 list-disc list-inside">
+                        <li>CAPS document or DBE textbook chapter</li>
+                        <li>Learning programme or year plan (IEB/public)</li>
+                        <li>Teacher's term plan or scope and sequence</li>
+                        <li>Your own handwritten or typed notes per topic</li>
+                      </ul>
+                    </div>
+                  )}
+                  {(isUniversity || !isHighSchool) && (
+                    <div>
+                      <p className="text-foreground font-medium mb-1">University documents</p>
+                      <ul className="space-y-1 list-disc list-inside">
+                        <li>Course outline, module outline, or module descriptor</li>
+                        <li>Study guide or learning guide</li>
+                        <li>Lecture slides (PDF or exported PowerPoint)</li>
+                        <li>Prescribed textbook chapter</li>
+                        <li>Past exam papers</li>
+                        <li>Your own lecture notes</li>
+                      </ul>
+                    </div>
+                  )}
+                  <div className="pt-1 border-t border-border">
+                    <p className="text-foreground font-medium mb-1">File types</p>
+                    <p><span className="text-foreground">TXT</span> — extracted automatically in the browser.</p>
+                    <p><span className="text-foreground">PDF / DOCX</span> — upload the file; paste text manually if auto-extraction fails.</p>
+                    <p><span className="text-foreground">URL</span> — store the link and paste the article text you want to use.</p>
+                    <p><span className="text-foreground">Transcript</span> — paste a YouTube or lecture transcript for search and podcast grounding.</p>
+                  </div>
                 </div>
               </TabsContent>
             </Tabs>

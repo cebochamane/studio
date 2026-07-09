@@ -23,12 +23,27 @@ const QUEST_MESSAGES = [
 
 const pick = <T,>(arr: T[]): T => arr[Math.floor(Math.random() * arr.length)];
 
-const LEVELS = [
-  { level: 1, title: 'Explorer', xpRequired: 0 },
-  { level: 2, title: 'Learner', xpRequired: 500 },
-  { level: 3, title: 'Scholar', xpRequired: 1500 },
-  { level: 4, title: 'Achiever', xpRequired: 3000 },
-  { level: 5, title: 'Master', xpRequired: 5000 },
+export const LEVELS = [
+  { level: 1,  title: 'Seeker',      xpRequired: 0 },
+  { level: 2,  title: 'Ignited',     xpRequired: 200 },
+  { level: 3,  title: 'Rookie',      xpRequired: 600 },
+  { level: 4,  title: 'Hustler',     xpRequired: 1_400 },
+  { level: 5,  title: 'Contender',   xpRequired: 2_800 },
+  { level: 6,  title: 'Grinder',     xpRequired: 5_000 },
+  { level: 7,  title: 'Tactician',   xpRequired: 8_500 },
+  { level: 8,  title: 'Scholar',     xpRequired: 14_000 },
+  { level: 9,  title: 'Vanguard',    xpRequired: 22_000 },
+  { level: 10, title: 'Ace',         xpRequired: 34_000 },
+  { level: 11, title: 'Sage',        xpRequired: 50_000 },
+  { level: 12, title: 'Prodigy',     xpRequired: 72_000 },
+  { level: 13, title: 'Elite',       xpRequired: 103_000 },
+  { level: 14, title: 'Luminary',    xpRequired: 145_000 },
+  { level: 15, title: 'Champion',    xpRequired: 202_000 },
+  { level: 16, title: 'Legend',      xpRequired: 280_000 },
+  { level: 17, title: 'Titan',       xpRequired: 385_000 },
+  { level: 18, title: 'Virtuoso',    xpRequired: 525_000 },
+  { level: 19, title: 'Mastermind',  xpRequired: 710_000 },
+  { level: 20, title: 'Transcendent',xpRequired: 950_000 },
 ];
 
 interface Quest {
@@ -219,12 +234,34 @@ export const GameProvider = ({ children }: { children: ReactNode }) => {
     if (!hydratedRef.current) return;
     const newLevel = currentLevel.level;
     if (newLevel > prevLevelRef.current) {
+      const LEVEL_UP_MESSAGES: Record<number, string> = {
+        2:  "The spark is lit. Don't let it go out.",
+        3:  "You're officially in the game. Time to prove it.",
+        4:  "Hustle is a habit. You've got it.",
+        5:  "People are starting to notice. Keep going.",
+        6:  "This is where most people stop. You didn't.",
+        7:  "You're not just working hard — you're working smart.",
+        8:  "Deep knowledge is rare. You're building it.",
+        9:  "You're ahead of the pack. Stay hungry.",
+        10: "Top 10% mindset. This is what it looks like.",
+        11: "Wisdom can't be faked. You've earned this.",
+        12: "Prodigies aren't born — they show up every day. Like you.",
+        13: "Elite isn't a title. It's a standard you hold.",
+        14: "A luminary lights the way for others. Be that.",
+        15: "Champions don't wait for the right moment. They make it.",
+        16: "Legends leave a mark. You're carving yours.",
+        17: "Titan. Unmovable. Unstoppable. Undeniable.",
+        18: "Virtuosity is mastery that makes the impossible look easy.",
+        19: "You see the whole board. That's the Mastermind.",
+        20: "There are no words. You went all the way.",
+      };
+      const isHighMilestone = newLevel >= 10;
       popEvents.emit({
-        emoji: '🚀',
+        emoji: newLevel >= 15 ? '👑' : newLevel >= 10 ? '⚡' : '🚀',
         headline: `Level ${newLevel} — ${currentLevel.title}!`,
-        message: "You're levelling up for real. Keep stacking knowledge.",
-        color: '#f59e0b',
-        duration: 5000,
+        message: LEVEL_UP_MESSAGES[newLevel] ?? "Keep stacking. The top is worth it.",
+        color: newLevel >= 15 ? '#a855f7' : newLevel >= 10 ? '#f59e0b' : '#22c55e',
+        duration: isHighMilestone ? 7000 : 5000,
       });
     }
     prevLevelRef.current = newLevel;

@@ -31,13 +31,14 @@ export interface XpAward {
   badgesUnlocked: BadgeId[];
 }
 
-export type LeagueTier = 'Bronze League' | 'Silver League' | 'Gold League' | 'Elite League';
+export type LeagueTier = 'Bronze' | 'Silver' | 'Gold' | 'Platinum' | 'Elite';
 
 export function getLeagueTier(xp: number): LeagueTier {
-  if (xp >= 3000) return 'Elite League';
-  if (xp >= 1500) return 'Gold League';
-  if (xp >= 500) return 'Silver League';
-  return 'Bronze League';
+  if (xp >= 50_000)  return 'Elite';
+  if (xp >= 14_000)  return 'Platinum';
+  if (xp >= 5_000)   return 'Gold';
+  if (xp >= 1_400)   return 'Silver';
+  return 'Bronze';
 }
 
 /**

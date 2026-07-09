@@ -271,6 +271,32 @@ async function recordMarkHandler(req, ctx) {
         return { status: 500, jsonBody: { success: false, error: 'Failed to save mark' } };
     }
 }
+// ── Delete a course ───────────────────────────────────────────────────────────
+async function deleteCourseHandler(req, ctx) {
+    let userId;
+    try { userId = (0, auth_1.authenticateRequest)(req).userId; }
+    catch { return { status: 401, jsonBody: { error: 'Unauthorized' } }; }
+    try {
+        const courseId = req.params.courseId;
+        const db = await (0, db_1.getDatabase)();
+        const check = await db.request()
+            .input('courseId', courseId)
+            .input('userId', userId)
+            .query('SELECT id FROM Courses WHERE id = @courseId AND userId = @userId');
+        if (!check.recordset.length) {
+            return { status: 404, jsonBody: { error: 'Course not found' } };
+        }
+        await db.request().input('courseId', courseId).query('DELETE FROM AssessmentMarks WHERE courseId = @courseId');
+        await db.request().input('courseId', courseId).query('DELETE FROM CourseAssessments WHERE courseId = @courseId');
+        await db.request().input('courseId', courseId).query('DELETE FROM CourseOutlines WHERE courseId = @courseId');
+        await db.request().input('courseId', courseId).query('DELETE FROM Courses WHERE id = @courseId');
+        return { status: 200, jsonBody: { success: true } };
+    }
+    catch (err) {
+        ctx.error('deleteCourse failed', err);
+        return { status: 500, jsonBody: { success: false, error: 'Failed to delete course' } };
+    }
+}
 // ── Add a new assessment to an existing course ────────────────────────────────
 async function addAssessmentHandler(req, ctx) {
     let userId;
@@ -335,5 +361,11 @@ functions_1.app.http('gradeCourseAddAssessment', {
     authLevel: 'anonymous',
     handler: addAssessmentHandler,
     route: 'grades/courses/{courseId}/assessments',
+});
+functions_1.app.http('gradeCourseDelete', {
+    methods: ['DELETE'],
+    authLevel: 'anonymous',
+    handler: deleteCourseHandler,
+    route: 'grades/courses/{courseId}',
 });
 //# sourceMappingURL=index.js.map

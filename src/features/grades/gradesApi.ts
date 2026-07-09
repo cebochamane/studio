@@ -1,4 +1,4 @@
-import { apiGet, apiPost } from '@/lib/api';
+import { apiGet, apiPost, apiDelete } from '@/lib/api';
 
 export interface Course {
   id: string;
@@ -85,6 +85,11 @@ export async function getCourse(courseId: string): Promise<CourseDetail> {
 export async function recordMark(courseId: string, assessmentId: string, score: number, maxScore = 100): Promise<void> {
   const res = await apiPost(`grades/courses/${courseId}/assessments/${assessmentId}/mark`, { score, maxScore });
   if (!res.success) throw new Error(res.error || 'Failed to save mark');
+}
+
+export async function deleteCourse(courseId: string): Promise<void> {
+  const res = await apiDelete(`grades/courses/${courseId}`, {});
+  if (!res.success) throw new Error(res.error || 'Failed to delete course');
 }
 
 export async function addAssessment(courseId: string, params: {

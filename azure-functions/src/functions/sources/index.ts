@@ -4,6 +4,7 @@ import { authenticateRequest } from '@shared/auth';
 import { Logger, handleError, ValidationError } from '@shared/errors';
 import { executeDb, queryDb, queryOneDb } from '@shared/db';
 import { indexLectureTranscript } from '@shared/search';
+import { detectDocumentType } from '../../services/documentTypeDetector';
 
 interface SourceRequest {
   id?: string;
@@ -14,6 +15,7 @@ interface SourceRequest {
   originalName?: string;
   mimeType?: string;
   transcript?: string;
+  documentType?: string;
 }
 
 interface SourceRecord {
@@ -26,16 +28,16 @@ interface SourceRecord {
   originalName?: string;
   mimeType?: string;
   transcript?: string;
+  documentType?: string;
   createdAt: string;
   updatedAt: string;
 }
 
+const SOURCE_COLUMNS = `id, userId, title, sourceType, content, url, originalName, mimeType, transcript, documentType, createdAt, updatedAt`;
+
 async function listSources(userId: string): Promise<SourceRecord[]> {
   return queryDb<SourceRecord>(
-    `SELECT id, userId, title, sourceType, content, url, originalName, mimeType, transcript, createdAt, updatedAt
-     FROM Sources
-     WHERE userId = @userId
-     ORDER BY updatedAt DESC`,
+    `SELECT ${SOURCE_COLUMNS} FROM Sources WHERE userId = @userId ORDER BY updatedAt DESC`,
     { userId }
   );
 }
@@ -46,69 +48,53 @@ async function saveSource(userId: string, body: SourceRequest): Promise<SourceRe
 
   const now = new Date().toISOString();
   const id = body.id || uuidv4();
-  const existing = await queryOneDb<SourceRecord>('SELECT id FROM Sources WHERE id = @id AND userId = @userId', {
-    id,
-    userId
-  });
+  const existing = await queryOneDb<SourceRecord>('SELECT id, documentType FROM Sources WHERE id = @id AND userId = @userId', { id, userId });
 
   const content = (body.content || body.transcript || '').trim();
   const transcript = (body.transcript || body.content || '').trim();
+  // Respect an explicit documentType from the request; otherwise keep existing (on update) or leave null (on insert, will auto-detect below)
+  const explicitType = body.documentType ?? null;
 
   if (existing) {
     await executeDb(
       `UPDATE Sources
        SET title = @title, sourceType = @sourceType, content = @content, url = @url, originalName = @originalName,
-           mimeType = @mimeType, transcript = @transcript, updatedAt = @updatedAt
+           mimeType = @mimeType, transcript = @transcript,
+           documentType = COALESCE(@documentType, documentType),
+           updatedAt = @updatedAt
        WHERE id = @id AND userId = @userId`,
-      {
-        id,
-        userId,
-        title: body.title.trim(),
-        sourceType: body.sourceType,
-        content,
-        url: body.url || null,
-        originalName: body.originalName || null,
-        mimeType: body.mimeType || null,
-        transcript,
-        updatedAt: now
-      }
+      { id, userId, title: body.title.trim(), sourceType: body.sourceType, content, url: body.url || null,
+        originalName: body.originalName || null, mimeType: body.mimeType || null, transcript,
+        documentType: explicitType, updatedAt: now }
     );
   } else {
     await executeDb(
-      `INSERT INTO Sources (id, userId, title, sourceType, content, url, originalName, mimeType, transcript, createdAt, updatedAt)
-       VALUES (@id, @userId, @title, @sourceType, @content, @url, @originalName, @mimeType, @transcript, @createdAt, @updatedAt)`,
-      {
-        id,
-        userId,
-        title: body.title.trim(),
-        sourceType: body.sourceType,
-        content,
-        url: body.url || null,
-        originalName: body.originalName || null,
-        mimeType: body.mimeType || null,
-        transcript,
-        createdAt: now,
-        updatedAt: now
-      }
+      `INSERT INTO Sources (id, userId, title, sourceType, content, url, originalName, mimeType, transcript, documentType, createdAt, updatedAt)
+       VALUES (@id, @userId, @title, @sourceType, @content, @url, @originalName, @mimeType, @transcript, @documentType, @createdAt, @updatedAt)`,
+      { id, userId, title: body.title.trim(), sourceType: body.sourceType, content, url: body.url || null,
+        originalName: body.originalName || null, mimeType: body.mimeType || null, transcript,
+        documentType: explicitType, createdAt: now, updatedAt: now }
     );
   }
 
-  const saved = await queryOneDb<SourceRecord>('SELECT * FROM Sources WHERE id = @id AND userId = @userId', {
-    id,
-    userId
-  });
-
+  let saved = await queryOneDb<SourceRecord>(`SELECT ${SOURCE_COLUMNS} FROM Sources WHERE id = @id AND userId = @userId`, { id, userId });
   if (!saved) throw new ValidationError('Failed to save source');
+
+  // Auto-detect document type if not already set and content is present
+  if (!saved.documentType && saved.content) {
+    const detected = detectDocumentType(saved.content);
+    if (detected !== 'unknown') {
+      await executeDb(
+        'UPDATE Sources SET documentType = @documentType WHERE id = @id AND userId = @userId',
+        { id, userId, documentType: detected }
+      );
+      saved = { ...saved, documentType: detected };
+    }
+  }
 
   try {
     if (saved.content) {
-      await indexLectureTranscript({
-        lectureId: saved.id,
-        userId,
-        title: saved.title,
-        transcript: saved.content,
-        sourceType: saved.sourceType
-      });
+      await indexLectureTranscript({ lectureId: saved.id, userId, title: saved.title, transcript: saved.content, sourceType: saved.sourceType });
     }
   } catch {
     // Search indexing is best-effort
@@ -122,12 +108,8 @@ async function deleteSource(userId: string, body: { id?: string }): Promise<void
   await executeDb('DELETE FROM Sources WHERE id = @id AND userId = @userId', { id: body.id, userId });
 }
 
-async function sourcesHandler(
-  request: HttpRequest,
-  context: InvocationContext
-): Promise<HttpResponseInit> {
+async function sourcesHandler(request: HttpRequest, context: InvocationContext): Promise<HttpResponseInit> {
   Logger.info(context, `sources - ${request.method}`);
-
   try {
     const auth = authenticateRequest(request);
     const userId = auth.userId;

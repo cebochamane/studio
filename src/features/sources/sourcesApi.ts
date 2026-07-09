@@ -2,6 +2,34 @@ import { apiDelete, apiGet, apiPost } from '@/lib/api';
 
 export type SourceType = 'note' | 'pdf' | 'docx' | 'txt' | 'url' | 'transcript' | 'audio';
 
+export type DocumentType =
+  | 'caps_document'
+  | 'learning_programme'
+  | 'course_outline'
+  | 'lecture_slides'
+  | 'study_notes'
+  | 'textbook_chapter'
+  | 'past_exam_paper'
+  | 'study_guide'
+  | 'unknown';
+
+export const DOCUMENT_TYPE_LABELS: Record<DocumentType, string> = {
+  caps_document:      'CAPS Document',
+  learning_programme: 'Learning Programme / Year Plan',
+  course_outline:     'Course Outline',
+  lecture_slides:     'Lecture Slides',
+  study_notes:        'Study Notes',
+  textbook_chapter:   'Textbook Chapter',
+  past_exam_paper:    'Past Exam Paper',
+  study_guide:        'Study Guide',
+  unknown:            'Unknown',
+};
+
+export const ALL_DOCUMENT_TYPES: DocumentType[] = [
+  'caps_document', 'learning_programme', 'course_outline', 'lecture_slides',
+  'study_notes', 'textbook_chapter', 'past_exam_paper', 'study_guide',
+];
+
 export interface StudySource {
   id: string;
   title: string;
@@ -11,6 +39,7 @@ export interface StudySource {
   originalName?: string;
   mimeType?: string;
   transcript?: string;
+  documentType?: DocumentType;
   createdAt: string;
   updatedAt: string;
 }
@@ -41,6 +70,10 @@ export async function saveSource(source: Partial<StudySource> & { title: string;
 
 export async function deleteSource(id: string): Promise<void> {
   await apiDelete('sources', { id });
+}
+
+export async function updateDocumentType(source: StudySource, documentType: DocumentType): Promise<StudySource> {
+  return saveSource({ ...source, documentType });
 }
 
 /**

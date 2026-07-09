@@ -15,7 +15,8 @@ const getYearOptions = (studyField: string) => {
   return years;
 };
 
-const challengeOptions = ['Procrastination', 'Understanding lectures', 'Exam preparation', 'Time management', 'Note taking'];
+const challengeOptionsHighSchool = ['Procrastination', 'Understanding class content', 'Exam preparation', 'Time management', 'Note taking'];
+const challengeOptionsUniversity = ['Procrastination', 'Understanding lectures', 'Exam preparation', 'Time management', 'Note taking'];
 
 type EducationLevel = '' | 'high_school' | 'university';
 
@@ -164,7 +165,7 @@ const Onboarding = () => {
                     <School className="w-6 h-6 flex-shrink-0" />
                     <div>
                       <p className="font-medium text-foreground">High School</p>
-                      <p className="text-sm text-muted-foreground">Grade 10, 11, or 12</p>
+                      <p className="text-sm text-muted-foreground">Grade 8 to 12</p>
                     </div>
                   </button>
                   <button
@@ -192,7 +193,7 @@ const Onboarding = () => {
                   What grade are you in?
                 </h1>
                 <div className="space-y-3">
-                  {['10', '11', '12'].map(g => (
+                  {['8', '9', '10', '11', '12'].map(g => (
                     <button
                       key={g}
                       onClick={() => setAnswers({ ...answers, gradeLevel: g })}
@@ -276,7 +277,7 @@ const Onboarding = () => {
                   What is your biggest study challenge?
                 </h1>
                 <div className="space-y-3">
-                  {challengeOptions.map(opt => (
+                  {(isHighSchool ? challengeOptionsHighSchool : challengeOptionsUniversity).map(opt => (
                     <button
                       key={opt}
                       onClick={() => setAnswers({ ...answers, studyChallenge: opt })}

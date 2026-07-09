@@ -5,6 +5,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Separator } from '@/components/ui/separator';
 import { useEffect, useState } from 'react';
 import { getLeagueSnapshot, saveLeagueProfile, LeagueSnapshotRow } from '@/features/persistence/persistenceApi';
+import { useAuth } from '@/contexts/AuthContext';
 
 const BADGE_LABELS: Record<string, string> = {
   first_win: 'First Win',
@@ -71,13 +72,17 @@ function LeaderboardTable({ rows }: { rows: LeagueSnapshotRow[] }) {
   );
 }
 
-export default function LeagueDashboard({ currentUserId, currentUserName, currentUserXp }: {
+export default function LeagueDashboard({ currentUserId, currentUserName, currentUserXp, onCreateGroupClick, onJoinGroupClick }: {
   currentUserId: string;
   currentUserName: string;
   currentUserXp: number;
   onCreateGroupClick?: () => void;
   onJoinGroupClick?: () => void;
 }) {
+  const { user } = useAuth();
+  const isHighSchool = user?.educationLevel === 'high_school';
+  const gradeLevel = user?.gradeLevel;
+
   const [snapshot, setSnapshot] = useState<Awaited<ReturnType<typeof getLeagueSnapshot>>>(null);
   const [savingProvince, setSavingProvince] = useState(false);
 
@@ -93,6 +98,7 @@ export default function LeagueDashboard({ currentUserId, currentUserName, curren
   const leagueProfile = snapshot?.profile ?? { userId: currentUserId, province: null };
   const globalRows = snapshot?.globalRows ?? [];
   const provincialRows = snapshot?.provincialRows ?? [];
+  const gradeRows = snapshot?.gradeRows ?? [];
   const groupLeaderboards = snapshot?.groupLeaderboards ?? [];
   const gamification = { loginStreak: snapshot?.currentUser.streak ?? 0, badges: [] as string[] };
 
@@ -132,12 +138,8 @@ export default function LeagueDashboard({ currentUserId, currentUserName, curren
             )}
           </div>
           <div className="flex flex-col sm:flex-row gap-3">
-            <Button onClick={() => onCreateGroupClick?.()}>
-              Create Study Group
-            </Button>
-            <Button variant="secondary" onClick={() => onJoinGroupClick?.()}>
-              Join via Invite Code
-            </Button>
+            <Button onClick={() => onCreateGroupClick?.()}>Create Study Group</Button>
+            <Button variant="secondary" onClick={() => onJoinGroupClick?.()}>Join via Invite Code</Button>
           </div>
         </div>
       </Card>
@@ -163,14 +165,19 @@ export default function LeagueDashboard({ currentUserId, currentUserName, curren
       <Card className="p-5">
         <Tabs defaultValue="global">
           <TabsList>
-            <TabsTrigger value="global">Global</TabsTrigger>
+            <TabsTrigger value="global">{isHighSchool ? ‘National’ : ‘Global’}</TabsTrigger>
             <TabsTrigger value="provincial">Provincial</TabsTrigger>
+            {isHighSchool && <TabsTrigger value="grade">Grade {gradeLevel}</TabsTrigger>}
             <TabsTrigger value="groups">Groups</TabsTrigger>
           </TabsList>
 
           <TabsContent value="global">
             <div className="mt-4">
-              <LeaderboardTable rows={globalRows} />
+              {globalRows.length === 0 ? (
+                <p className="text-sm text-muted-foreground">No {isHighSchool ? ‘high school’ : ‘university’} students on the leaderboard yet.</p>
+              ) : (
+                <LeaderboardTable rows={globalRows} />
+              )}
             </div>
           </TabsContent>
 
@@ -179,12 +186,24 @@ export default function LeagueDashboard({ currentUserId, currentUserName, curren
               {!leagueProfile.province ? (
                 <p className="text-sm text-muted-foreground">Select a province above to view the provincial leaderboard.</p>
               ) : provincialRows.length === 0 ? (
-                <p className="text-sm text-muted-foreground">No users found in {leagueProfile.province} yet on this device.</p>
+                <p className="text-sm text-muted-foreground">No {isHighSchool ? ‘high school’ : ‘university’} students found in {leagueProfile.province} yet.</p>
               ) : (
                 <LeaderboardTable rows={provincialRows} />
               )}
             </div>
           </TabsContent>
+
+          {isHighSchool && (
+            <TabsContent value="grade">
+              <div className="mt-4">
+                {gradeRows.length === 0 ? (
+                  <p className="text-sm text-muted-foreground">No other Grade {gradeLevel} students on the leaderboard yet.</p>
+                ) : (
+                  <LeaderboardTable rows={gradeRows} />
+                )}
+              </div>
+            </TabsContent>
+          )}
 
           <TabsContent value="groups">
             <div className="mt-4 space-y-6">

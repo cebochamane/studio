@@ -319,7 +319,7 @@ const Profile = () => {
                     <input
                       value={editData.gradeLevel}
                       onChange={(e) => setEditData({ ...editData, gradeLevel: e.target.value })}
-                      placeholder="Grade level (10, 11, 12)"
+                      placeholder="Grade level (8–12)"
                       type="number"
                       min="8"
                       max="12"

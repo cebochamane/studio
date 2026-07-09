@@ -75,6 +75,7 @@ export interface LeagueSnapshot {
   currentUser: { id: string; name: string; email: string; xp: number; streak: number };
   globalRows: LeagueSnapshotRow[];
   provincialRows: LeagueSnapshotRow[];
+  gradeRows?: LeagueSnapshotRow[];
   groupLeaderboards: Array<{ id: string; name: string; inviteCode: string; rows: LeagueSnapshotRow[] }>;
   provinces: string[];
   movement?: LeagueMovement;
