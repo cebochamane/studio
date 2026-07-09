@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import Navbar from '@/components/Navbar';
 import { useLectures } from '@/hooks/useLectures';
+import { useAuth } from '@/contexts/AuthContext';
 import { toast } from '@/hooks/use-toast';
 import { generatePodcast, listUserPodcasts, Podcast } from './podcastsApi';
 import { popEvents } from '@/lib/popEvents';
@@ -93,7 +94,7 @@ function ReadyView({ podcast, onAnother }: { podcast: Podcast; onAnother: () => 
           onEnded={() => {
             popEvents.emit({
               emoji: '🎯',
-              headline: 'Lecture finished!',
+              headline: 'Podcast finished!',
               message: "You've listened — now test your retention. Generate a mock exam while it's still fresh.",
               color: '#f59e0b',
               duration: 7000,
@@ -162,6 +163,8 @@ function PastPodcasts({ podcasts }: { podcasts: Podcast[] }) {
 // ── Main page ─────────────────────────────────────────────────────────────────
 
 const PodcastStudioPage = () => {
+  const { user } = useAuth();
+  const isHighSchool = user?.educationLevel === 'high_school';
   const { lectures } = useLectures();
   const [selectedId, setSelectedId] = useState('');
   const [generating, setGenerating] = useState(false);
@@ -185,7 +188,7 @@ const PodcastStudioPage = () => {
     if (!selectedLecture) return;
     const transcript = selectedLecture.transcript || selectedLecture.summary || '';
     if (!transcript.trim()) {
-      toast({ title: 'No transcript yet', description: 'Wait for the lecture to finish processing.' });
+      toast({ title: 'No transcript yet', description: `Wait for the ${isHighSchool ? 'recording' : 'lecture'} to finish processing.` });
       return;
     }
     setGenerating(true);
@@ -225,7 +228,7 @@ const PodcastStudioPage = () => {
             Podcast Hub
           </h1>
           <p className="text-muted-foreground mt-1 text-sm">
-            Pick a lecture and we'll turn it into an educational two-host podcast.
+            Pick a {isHighSchool ? 'recording' : 'lecture'} and we'll turn it into an educational two-host podcast.
           </p>
         </div>
 
@@ -241,7 +244,7 @@ const PodcastStudioPage = () => {
             {lectures.length === 0 ? (
               <div className="rounded-xl border border-border px-5 py-8 text-center">
                 <p className="text-sm text-muted-foreground">
-                  No lectures yet — upload study materials first.
+                  {isHighSchool ? 'No recordings yet' : 'No lectures yet'} — upload study materials first.
                 </p>
               </div>
             ) : (

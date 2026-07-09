@@ -54,7 +54,7 @@ const features = [
   { num: '03', Icon: Brain,    title: 'AI Study Chat',    desc: 'Ask questions grounded in your own uploaded notes and sources. Your tutor that knows your exact material.' },
   { num: '04', Icon: BookOpen, title: 'Mock Tests',       desc: 'AI generates MCQ, short answer, and essay questions from your notes. Practice under exam conditions until you\'re confident.' },
   { num: '05', Icon: TrendingUp, title: 'XP & Leveling', desc: 'Earn experience points, level up, and unlock titles. Your progress is visible, measurable, and rewarding.' },
-  { num: '06', Icon: Mic,      title: 'Podcast Studio',   desc: 'Turn your lecture notes into spoken recaps. Listen while commuting — revision happens everywhere.' },
+  { num: '06', Icon: Mic,      title: 'Podcast Studio',   desc: 'Turn your notes into spoken recaps. Listen while commuting — revision happens everywhere.' },
 ];
 
 const tickerItems = [

@@ -15,7 +15,7 @@ const SOURCE_TYPES: { value: SourceType; label: string; description: string }[] 
   { value: 'pdf', label: 'PDF', description: 'PDF file or pasted extraction' },
   { value: 'docx', label: 'DOCX', description: 'Word document or pasted extraction' },
   { value: 'url', label: 'URL', description: 'Website or article link' },
-  { value: 'transcript', label: 'Transcript', description: 'YouTube or lecture transcript' },
+  { value: 'transcript', label: 'Transcript', description: 'YouTube or audio transcript' },
   { value: 'audio', label: 'Audio', description: 'Audio file with transcript notes' },
 ];
 
@@ -366,7 +366,7 @@ const SourcesPage = ({ embedded = false }: { embedded?: boolean }) => {
                     <p><span className="text-foreground">TXT</span> — extracted automatically in the browser.</p>
                     <p><span className="text-foreground">PDF / DOCX</span> — upload the file; paste text manually if auto-extraction fails.</p>
                     <p><span className="text-foreground">URL</span> — store the link and paste the article text you want to use.</p>
-                    <p><span className="text-foreground">Transcript</span> — paste a YouTube or lecture transcript for search and podcast grounding.</p>
+                    <p><span className="text-foreground">Transcript</span> — paste a YouTube or {isHighSchool ? 'class' : 'lecture'} transcript for search and podcast grounding.</p>
                   </div>
                 </div>
               </TabsContent>

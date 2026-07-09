@@ -68,7 +68,7 @@ export const useRecorder = () => {
       setIsPaused(false);
       startTimer();
     } catch (err) {
-      setError('Microphone access denied. Please allow microphone access to record lectures.');
+      setError('Microphone access denied. Please allow microphone access to record audio.');
     }
   }, [recordingTime]);
 

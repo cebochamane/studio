@@ -12,6 +12,11 @@ import { useGame } from '@/contexts/GameContext';
 import { awardXpEvent } from '@/features/gamification/leaderboardService';
 
 const TAGS: NoteTag[] = ['exam', 'lecture', 'summary'];
+const TAG_LABELS = (isHighSchool: boolean): Record<NoteTag, string> => ({
+  exam: 'exam',
+  lecture: isHighSchool ? 'class' : 'lecture',
+  summary: 'summary',
+});
 
 function newId() {
   return crypto.randomUUID?.() ?? `note_${Date.now()}_${Math.random().toString(16).slice(2)}`;
@@ -19,6 +24,8 @@ function newId() {
 
 const NotesPage = ({ embedded = false }: { embedded?: boolean }) => {
   const { user } = useAuth();
+  const isHighSchool = user?.educationLevel === 'high_school';
+  const tagLabel = TAG_LABELS(isHighSchool);
   const { xp, addXP } = useGame();
   const [refreshKey, setRefreshKey] = useState(0);
   const [notes, setNotes] = useState<Note[]>([]);
@@ -96,7 +103,7 @@ const NotesPage = ({ embedded = false }: { embedded?: boolean }) => {
         <div className="flex items-start justify-between gap-4 mb-4">
           <div>
             <h1 className="text-foreground" style={{ fontFamily: "'Lora', serif", fontSize: '32px', fontWeight: 500 }}>Notes Hub</h1>
-            <p className="text-muted-foreground">Store lecture notes in your account, organise by subject, and tag them for quick revision.</p>
+            <p className="text-muted-foreground">Store {isHighSchool ? 'class' : 'lecture'} notes in your account, organise by subject, and tag them for quick revision.</p>
           </div>
           <Button variant="secondary" onClick={resetForm}>New Note</Button>
         </div>
@@ -122,7 +129,7 @@ const NotesPage = ({ embedded = false }: { embedded?: boolean }) => {
                     </div>
                     <div className="flex flex-wrap gap-1 mt-1">
                       {n.tags.map(t => (
-                        <Badge key={t} variant="secondary">{t}</Badge>
+                        <Badge key={t} variant="secondary">{tagLabel[t]}</Badge>
                       ))}
                     </div>
                   </button>
@@ -161,7 +168,7 @@ const NotesPage = ({ embedded = false }: { embedded?: boolean }) => {
                         onClick={() => toggleTag(t)}
                         className="h-8"
                       >
-                        {t}
+                        {tagLabel[t]}
                       </Button>
                     ))}
                   </div>
@@ -172,7 +179,7 @@ const NotesPage = ({ embedded = false }: { embedded?: boolean }) => {
                   <Textarea
                     value={content}
                     onChange={(e) => setContent(e.target.value)}
-                    placeholder="Paste lecture notes here..."
+                    placeholder={isHighSchool ? 'Paste class notes here...' : 'Paste lecture notes here...'}
                     className={embedded ? 'flex-1 min-h-0 resize-none mt-1' : 'min-h-[220px]'}
                   />
                 </div>
@@ -189,7 +196,7 @@ const NotesPage = ({ embedded = false }: { embedded?: boolean }) => {
 
               <TabsContent value="help">
                 <div className="mt-4 space-y-3 text-sm text-muted-foreground">
-                  <p><span className="text-foreground font-medium">Lecture</span>: paste raw lecture notes.</p>
+                  <p><span className="text-foreground font-medium">{isHighSchool ? 'Class' : 'Lecture'}</span>: paste raw {isHighSchool ? 'class' : 'lecture'} notes.</p>
                   <p><span className="text-foreground font-medium">Summary</span>: rewrite in your own words for fast review.</p>
                   <p><span className="text-foreground font-medium">Exam</span>: store worked examples, past paper notes, and common mistakes.</p>
                 </div>

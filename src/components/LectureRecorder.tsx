@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { useRecorder } from '@/hooks/useRecorder';
 import { useLectures } from '@/hooks/useLectures';
+import { useAuth } from '@/contexts/AuthContext';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Mic, Square, Pause, Play, Save, Trash2, AlertCircle } from 'lucide-react';
 import { toast } from '@/hooks/use-toast';
@@ -12,6 +13,8 @@ const formatTime = (s: number) => {
 };
 
 const LectureRecorder = () => {
+  const { user } = useAuth();
+  const isHighSchool = user?.educationLevel === 'high_school';
   const {
     isRecording, isPaused, recordingTime, recording, error,
     startRecording, stopRecording, pauseRecording, resumeRecording, discardRecording,
@@ -25,7 +28,7 @@ const LectureRecorder = () => {
   const handleSave = async () => {
     if (!recording) return;
     if (!title.trim()) {
-      toast({ title: 'Please enter a lecture title', variant: 'destructive' });
+      toast({ title: isHighSchool ? 'Please enter a recording title' : 'Please enter a lecture title', variant: 'destructive' });
       return;
     }
 
@@ -42,7 +45,7 @@ const LectureRecorder = () => {
         toast({ title: 'Upload failed. Please try again.', variant: 'destructive' });
       });
 
-      toast({ title: 'Lecture uploaded. Processing started.' });
+      toast({ title: isHighSchool ? 'Recording uploaded. Processing started.' : 'Lecture uploaded. Processing started.' });
       setTitle('');
       setCourse('');
       discardRecording();
@@ -54,7 +57,7 @@ const LectureRecorder = () => {
   return (
     <div className="bg-card border border-border rounded-2xl p-6">
       <div className="text-foreground mb-4" style={{ fontFamily: "'Lora', serif", fontSize: '20px', fontWeight: 500 }}>
-        Lecture Recorder
+        {isHighSchool ? 'Class Recorder' : 'Lecture Recorder'}
       </div>
 
       {error && (
@@ -144,14 +147,14 @@ const LectureRecorder = () => {
 
             <input
               type="text"
-              placeholder="Lecture title *"
+              placeholder={isHighSchool ? 'Recording title *' : 'Lecture title *'}
               value={title}
               onChange={(e) => setTitle(e.target.value)}
               className="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
             />
             <input
               type="text"
-              placeholder="Course (optional)"
+              placeholder={isHighSchool ? 'Subject (optional)' : 'Course (optional)'}
               value={course}
               onChange={(e) => setCourse(e.target.value)}
               className="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
@@ -166,7 +169,7 @@ const LectureRecorder = () => {
                 className="bg-primary text-primary-foreground px-6 py-3 rounded-full flex items-center gap-2 hover:opacity-80 transition-opacity disabled:opacity-50"
               >
                 <Save className="w-4 h-4" />
-                {saving ? 'Saving...' : 'Save Lecture'}
+                {saving ? 'Saving...' : isHighSchool ? 'Save Recording' : 'Save Lecture'}
               </motion.button>
               <motion.button
                 whileHover={{ scale: 1.05 }}

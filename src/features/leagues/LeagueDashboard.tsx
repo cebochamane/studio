@@ -165,7 +165,7 @@ export default function LeagueDashboard({ currentUserId, currentUserName, curren
       <Card className="p-5">
         <Tabs defaultValue="global">
           <TabsList>
-            <TabsTrigger value="global">{isHighSchool ? ‘National’ : ‘Global’}</TabsTrigger>
+            <TabsTrigger value="global">{isHighSchool ? 'National' : 'Global'}</TabsTrigger>
             <TabsTrigger value="provincial">Provincial</TabsTrigger>
             {isHighSchool && <TabsTrigger value="grade">Grade {gradeLevel}</TabsTrigger>}
             <TabsTrigger value="groups">Groups</TabsTrigger>
@@ -174,7 +174,7 @@ export default function LeagueDashboard({ currentUserId, currentUserName, curren
           <TabsContent value="global">
             <div className="mt-4">
               {globalRows.length === 0 ? (
-                <p className="text-sm text-muted-foreground">No {isHighSchool ? ‘high school’ : ‘university’} students on the leaderboard yet.</p>
+                <p className="text-sm text-muted-foreground">No {isHighSchool ? 'high school' : 'university'} students on the leaderboard yet.</p>
               ) : (
                 <LeaderboardTable rows={globalRows} />
               )}
@@ -186,7 +186,7 @@ export default function LeagueDashboard({ currentUserId, currentUserName, curren
               {!leagueProfile.province ? (
                 <p className="text-sm text-muted-foreground">Select a province above to view the provincial leaderboard.</p>
               ) : provincialRows.length === 0 ? (
-                <p className="text-sm text-muted-foreground">No {isHighSchool ? ‘high school’ : ‘university’} students found in {leagueProfile.province} yet.</p>
+                <p className="text-sm text-muted-foreground">No {isHighSchool ? 'high school' : 'university'} students found in {leagueProfile.province} yet.</p>
               ) : (
                 <LeaderboardTable rows={provincialRows} />
               )}
@@ -208,7 +208,7 @@ export default function LeagueDashboard({ currentUserId, currentUserName, curren
           <TabsContent value="groups">
             <div className="mt-4 space-y-6">
               {groupLeaderboards.length === 0 ? (
-                <p className="text-sm text-muted-foreground">You haven’t joined any groups yet.</p>
+                <p className="text-sm text-muted-foreground">You haven't joined any groups yet.</p>
               ) : (
                 groupLeaderboards.map(g => (
                   <div key={g.id}>

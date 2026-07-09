@@ -104,7 +104,7 @@ const QuizPage = () => {
           <Card className="p-8 text-center">
             <p className="text-muted-foreground">No quizzes available yet.</p>
             <p className="text-sm text-muted-foreground mt-2">
-              Generate quizzes from your course content to test your knowledge.
+              Generate quizzes from your study material to test your knowledge.
             </p>
           </Card>
         </div>

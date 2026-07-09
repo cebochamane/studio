@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { useLectures, Lecture } from '@/hooks/useLectures';
+import { useAuth } from '@/contexts/AuthContext';
 import TranscriptViewer from '@/components/TranscriptViewer';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Play, Trash2, FileText, BookOpen } from 'lucide-react';
@@ -12,6 +13,8 @@ const formatDuration = (s: number) => {
 };
 
 const LectureList = () => {
+  const { user } = useAuth();
+  const isHighSchool = user?.educationLevel === 'high_school';
   const { lectures, deleteLecture } = useLectures();
   const [playing, setPlaying] = useState<string | null>(null);
   const [viewingTranscript, setViewingTranscript] = useState<Lecture | null>(null);
@@ -30,12 +33,12 @@ const LectureList = () => {
     return (
       <div className="bg-card border border-border rounded-2xl p-6">
         <div className="text-foreground mb-4" style={{ fontFamily: "'Lora', serif", fontSize: '20px', fontWeight: 500 }}>
-          Lecture Library
+          {isHighSchool ? 'Class Recordings' : 'Lecture Library'}
         </div>
         <div className="flex flex-col items-center py-8 text-muted-foreground">
           <BookOpen className="w-10 h-10 mb-3 opacity-40" />
-          <p className="text-sm">No lectures recorded yet</p>
-          <p className="text-xs mt-1">Use the recorder to capture your first lecture</p>
+          <p className="text-sm">{isHighSchool ? 'No recordings yet' : 'No lectures recorded yet'}</p>
+          <p className="text-xs mt-1">{isHighSchool ? 'Use the recorder to capture your first class' : 'Use the recorder to capture your first lecture'}</p>
         </div>
       </div>
     );
@@ -44,7 +47,7 @@ const LectureList = () => {
   return (
     <div className="bg-card border border-border rounded-2xl p-6">
       <div className="text-foreground mb-4" style={{ fontFamily: "'Lora', serif", fontSize: '20px', fontWeight: 500 }}>
-        Lecture Library
+        {isHighSchool ? 'Class Recordings' : 'Lecture Library'}
       </div>
       <div className="space-y-3">
         <AnimatePresence>

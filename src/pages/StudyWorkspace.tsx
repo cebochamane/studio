@@ -42,7 +42,7 @@ const TOOLS: { id: Tool; label: string; Icon: React.ElementType; desc: string }[
   { id: 'sources',    label: 'Sources',        Icon: ScanSearch,        desc: 'PDFs, links, transcripts'     },
   { id: 'flashcards', label: 'Flashcards',     Icon: BookOpen,          desc: 'Spaced repetition review'     },
   { id: 'mock-tests', label: 'Mock Tests',     Icon: Presentation,      desc: 'AI-generated practice tests'  },
-  { id: 'podcasts',   label: 'Podcast Studio', Icon: Podcast,           desc: 'Turn lectures into audio'     },
+  { id: 'podcasts',   label: 'Podcast Studio', Icon: Podcast,           desc: 'Turn your notes into audio'   },
   { id: 'grades',     label: 'Grades',         Icon: BarChart2,         desc: 'Track marks and forecast grade'},
 ];
 

@@ -94,7 +94,7 @@ const generateDailyQuests = (): Quest[] => [
   { id: 'q1', title: 'Study for 25 minutes', xpReward: 25, completed: false },
   { id: 'q2', title: "Review yesterday's notes", xpReward: 25, completed: false },
   { id: 'q3', title: "Plan tomorrow's study session", xpReward: 25, completed: false },
-  { id: 'q4', title: 'Summarize one lecture', xpReward: 25, completed: false },
+  { id: 'q4', title: 'Summarize one topic', xpReward: 25, completed: false },
 ];
 
 const defaultState: GameState = {

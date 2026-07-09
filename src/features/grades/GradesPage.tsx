@@ -106,6 +106,7 @@ function CommunitySearchView({ onDone, onUploadInstead }: {
   onUploadInstead: (prefill: { university: string; courseCode: string }) => void;
 }) {
   const { user } = useAuth();
+  const isHighSchool = user?.educationLevel === 'high_school';
   const [university, setUniversity] = useState(user?.university || '');
   const [courseCode, setCourseCode] = useState('');
   const [uniSuggestions, setUniSuggestions] = useState<string[]>([]);
@@ -162,7 +163,7 @@ function CommunitySearchView({ onDone, onUploadInstead }: {
       });
       onDone();
     } catch (err) {
-      toast({ title: 'Failed to add course', description: err instanceof Error ? err.message : 'Try again', variant: 'destructive' });
+      toast({ title: `Failed to add ${isHighSchool ? 'subject' : 'course'}`, description: err instanceof Error ? err.message : 'Try again', variant: 'destructive' });
     } finally {
       setAdding(null);
     }
@@ -171,22 +172,22 @@ function CommunitySearchView({ onDone, onUploadInstead }: {
   return (
     <div className="max-w-xl space-y-5">
       <div>
-        <h2 className="text-foreground font-medium text-lg mb-1">Find your course</h2>
-        <p className="text-sm text-muted-foreground">Search the community library — if your course is already there, add it in one click.</p>
+        <h2 className="text-foreground font-medium text-lg mb-1">{isHighSchool ? 'Find your subject' : 'Find your course'}</h2>
+        <p className="text-sm text-muted-foreground">{isHighSchool ? 'Search the community library — if your subject plan is already there, add it in one click.' : 'Search the community library — if your course is already there, add it in one click.'}</p>
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
         <AutocompleteInput
-          label="University"
-          placeholder="e.g. University of Johannesburg"
+          label={isHighSchool ? 'School' : 'University'}
+          placeholder={isHighSchool ? 'e.g. Westville High School' : 'e.g. University of Johannesburg'}
           value={university}
           onChange={v => { setUniversity(v); fetchUniSuggestions(v); }}
           suggestions={uniSuggestions}
           onSelectSuggestion={v => { setUniversity(v); setUniSuggestions([]); }}
         />
         <AutocompleteInput
-          label="Course code or name"
-          placeholder="e.g. CSC1010"
+          label={isHighSchool ? 'Subject name' : 'Course code or name'}
+          placeholder={isHighSchool ? 'e.g. Physical Sciences' : 'e.g. CSC1010'}
           value={courseCode}
           onChange={v => { setCourseCode(v); fetchCodeSuggestions(v, university); }}
           suggestions={codeSuggestions}
@@ -329,6 +330,7 @@ function parseFieldsFromText(text: string): {
 
 function UploadView({ onDone, prefill }: { onDone: () => void; prefill?: { university: string; courseCode: string } }) {
   const { user } = useAuth();
+  const isHighSchool = user?.educationLevel === 'high_school';
   const [step, setStep] = useState<'method' | 'fill'>(prefill ? 'fill' : 'method');
   const [content, setContent] = useState('');
   const [selectedFileName, setSelectedFileName] = useState('');
@@ -434,9 +436,9 @@ function UploadView({ onDone, prefill }: { onDone: () => void; prefill?: { unive
   if (step === 'method') {
     return (
       <div className="max-w-xl space-y-4">
-        <h2 className="text-foreground font-medium">Import course outline</h2>
+        <h2 className="text-foreground font-medium">{isHighSchool ? 'Add subject plan' : 'Import course outline'}</h2>
         <p className="text-sm text-muted-foreground">
-          Paste or upload your course outline and we'll extract assessments, weights, and due dates automatically.
+          Paste or upload your {isHighSchool ? 'subject plan or year plan' : 'course outline'} and we'll extract assessments, weights, and due dates automatically.
         </p>
 
         <button
@@ -507,33 +509,33 @@ function UploadView({ onDone, prefill }: { onDone: () => void; prefill?: { unive
         <div className="mt-3 space-y-3">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <div>
-              <label className="text-xs text-muted-foreground">Course name</label>
-              <Input value={moduleName} onChange={e => setModuleName(e.target.value)} placeholder="e.g. Introduction to Calculus" className="text-sm" />
+              <label className="text-xs text-muted-foreground">{isHighSchool ? 'Subject name' : 'Course name'}</label>
+              <Input value={moduleName} onChange={e => setModuleName(e.target.value)} placeholder={isHighSchool ? 'e.g. Physical Sciences' : 'e.g. Introduction to Calculus'} className="text-sm" />
             </div>
             <div>
-              <label className="text-xs text-muted-foreground">Course code</label>
-              <Input value={courseCode} onChange={e => setCourseCode(e.target.value)} placeholder="e.g. MTH1010" className="text-sm" />
+              <label className="text-xs text-muted-foreground">{isHighSchool ? 'Subject code' : 'Course code'}</label>
+              <Input value={courseCode} onChange={e => setCourseCode(e.target.value)} placeholder={isHighSchool ? 'e.g. PHSC' : 'e.g. MTH1010'} className="text-sm" />
             </div>
           </div>
           <div>
-            <label className="text-xs text-muted-foreground">University</label>
-            <Input value={university} onChange={e => setUniversity(e.target.value)} placeholder="e.g. University of Johannesburg" className="text-sm" />
+            <label className="text-xs text-muted-foreground">{isHighSchool ? 'School' : 'University'}</label>
+            <Input value={university} onChange={e => setUniversity(e.target.value)} placeholder={isHighSchool ? 'e.g. Westville High School' : 'e.g. University of Johannesburg'} className="text-sm" />
           </div>
           <div className="grid grid-cols-2 gap-3">
             <div>
-              <label className="text-xs text-muted-foreground">Lecturer</label>
-              <Input value={lecturerName} onChange={e => setLecturerName(e.target.value)} placeholder="Dr. Smith" className="text-sm" />
+              <label className="text-xs text-muted-foreground">{isHighSchool ? 'Teacher' : 'Lecturer'}</label>
+              <Input value={lecturerName} onChange={e => setLecturerName(e.target.value)} placeholder={isHighSchool ? 'Ms. Dlamini' : 'Dr. Smith'} className="text-sm" />
             </div>
             <div>
-              <label className="text-xs text-muted-foreground">Semester</label>
-              <Input value={semester} onChange={e => setSemester(e.target.value)} placeholder="Semester 1, 2026" className="text-sm" />
+              <label className="text-xs text-muted-foreground">{isHighSchool ? 'Term' : 'Semester'}</label>
+              <Input value={semester} onChange={e => setSemester(e.target.value)} placeholder={isHighSchool ? 'Term 1, 2026' : 'Semester 1, 2026'} className="text-sm" />
             </div>
           </div>
         </div>
       </details>
 
       <div className="space-y-2">
-        <label className="text-sm text-muted-foreground">Course outline / syllabus *</label>
+        <label className="text-sm text-muted-foreground">{isHighSchool ? 'Subject plan / syllabus *' : 'Course outline / syllabus *'}</label>
         <label className="flex items-center justify-center gap-2 w-full px-4 py-3 rounded-xl border border-dashed border-border hover:bg-muted/40 transition-colors cursor-pointer text-sm text-muted-foreground hover:text-foreground">
           <Upload className="w-4 h-4 shrink-0" />
           {selectedFileName ? (
@@ -551,7 +553,7 @@ function UploadView({ onDone, prefill }: { onDone: () => void; prefill?: { unive
         <Textarea
           value={content}
           onChange={e => setContent(e.target.value)}
-          placeholder="Paste your course outline here. Include assessment names, weights, and due dates…"
+          placeholder={isHighSchool ? 'Paste your subject plan here. Include assessment names, weights, and due dates…' : 'Paste your course outline here. Include assessment names, weights, and due dates…'}
           className="min-h-[160px] font-mono text-xs"
         />
       </div>
@@ -577,7 +579,7 @@ function UploadView({ onDone, prefill }: { onDone: () => void; prefill?: { unive
         disabled={!moduleName.trim() || !content.trim() || submitting}
         className="w-full rounded-full"
       >
-        {submitting ? 'Importing…' : 'Import course'}
+        {submitting ? 'Importing…' : isHighSchool ? 'Add subject' : 'Import course'}
       </Button>
     </div>
   );
@@ -587,6 +589,8 @@ function UploadView({ onDone, prefill }: { onDone: () => void; prefill?: { unive
 // ── Course detail ─────────────────────────────────────────────────────────────
 
 function CourseDetailView({ courseId, onBack }: { courseId: string; onBack: () => void }) {
+  const { user } = useAuth();
+  const isHighSchool = user?.educationLevel === 'high_school';
   const [detail, setDetail] = useState<CourseDetail | null>(null);
   const [loading, setLoading] = useState(true);
   const [draftScores, setDraftScores] = useState<Record<string, string>>({});
@@ -624,7 +628,7 @@ function CourseDetailView({ courseId, onBack }: { courseId: string; onBack: () =
       setDetail(d);
       return d;
     } catch (err) {
-      toast({ title: 'Failed to load course', description: err instanceof Error ? err.message : 'Try again', variant: 'destructive' });
+      toast({ title: `Failed to load ${isHighSchool ? 'subject' : 'course'}`, description: err instanceof Error ? err.message : 'Try again', variant: 'destructive' });
       return null;
     } finally {
       setLoading(false);
@@ -690,11 +694,11 @@ function CourseDetailView({ courseId, onBack }: { courseId: string; onBack: () =
     <div className="max-w-3xl">
       <div className="flex items-center justify-between mb-5">
         <button onClick={onBack} className="flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground transition-colors">
-          <ChevronLeft className="w-4 h-4" /> All courses
+          <ChevronLeft className="w-4 h-4" /> All {isHighSchool ? 'subjects' : 'courses'}
         </button>
         {confirmDelete ? (
           <div className="flex items-center gap-2">
-            <span className="text-xs text-muted-foreground">Remove this course?</span>
+            <span className="text-xs text-muted-foreground">Remove this {isHighSchool ? 'subject' : 'course'}?</span>
             <Button variant="destructive" size="sm" onClick={() => void handleDelete()} disabled={deleting}>
               {deleting ? 'Removing…' : 'Yes, remove'}
             </Button>
@@ -709,7 +713,7 @@ function CourseDetailView({ courseId, onBack }: { courseId: string; onBack: () =
 
       <div className="mb-6">
         <h2 className="text-foreground" style={{ fontFamily: "'Lora', serif", fontSize: '26px', fontWeight: 500 }}>
-          {course.name || course.code || 'Unnamed course'}
+          {course.name || course.code || (isHighSchool ? 'Unnamed subject' : 'Unnamed course')}
         </h2>
         {(course.lecturerName?.trim().length ?? 0) > 1 && <p className="text-sm text-muted-foreground">{course.lecturerName}</p>}
         {course.semester && <p className="text-xs text-muted-foreground">{course.semester}</p>}
@@ -956,6 +960,8 @@ function CourseListView({ courses, onSelect, onImport }: {
   onSelect: (id: string) => void;
   onImport: () => void;
 }) {
+  const { user } = useAuth();
+  const isHighSchool = user?.educationLevel === 'high_school';
   return (
     <div className="max-w-2xl">
       {/* Cycling ring */}
@@ -983,7 +989,7 @@ function CourseListView({ courses, onSelect, onImport }: {
               <div className="min-w-0">
                 <div className="flex items-center gap-2">
                   {c.code && c.name && <span className="text-xs font-mono text-muted-foreground">{c.code}</span>}
-                  <p className="text-sm font-medium text-foreground truncate">{c.name || c.code || 'Unnamed course'}</p>
+                  <p className="text-sm font-medium text-foreground truncate">{c.name || c.code || (isHighSchool ? 'Unnamed subject' : 'Unnamed course')}</p>
                 </div>
                 <p className="text-xs text-muted-foreground mt-0.5">
                   {avg == null
@@ -1008,6 +1014,8 @@ function CourseListView({ courses, onSelect, onImport }: {
 // ── Main page ─────────────────────────────────────────────────────────────────
 
 const GradesPage = ({ embedded = false }: { embedded?: boolean }) => {
+  const { user } = useAuth();
+  const isHighSchool = user?.educationLevel === 'high_school';
   const [courses, setCourses] = useState<Course[]>([]);
   const [loading, setLoading] = useState(true);
   const [view, setView] = useState<'list' | 'search' | 'upload' | 'detail'>('list');
@@ -1020,7 +1028,7 @@ const GradesPage = ({ embedded = false }: { embedded?: boolean }) => {
       const data = await listCourses();
       setCourses(data);
     } catch (err) {
-      toast({ title: 'Could not load courses', description: err instanceof Error ? err.message : 'Try refreshing', variant: 'destructive' });
+      toast({ title: 'Could not load grades data', description: err instanceof Error ? err.message : 'Try refreshing', variant: 'destructive' });
     } finally {
       setLoading(false);
     }
@@ -1029,8 +1037,11 @@ const GradesPage = ({ embedded = false }: { embedded?: boolean }) => {
   useEffect(() => { void loadCourses(); }, []);
 
   const goToCourse = (id: string) => { setSelectedCourseId(id); setView('detail'); };
-  const goToSearch = () => { setUploadPrefill(undefined); setView('search'); };
   const goToUpload = (prefill?: { university: string; courseCode: string }) => { setUploadPrefill(prefill); setView('upload'); };
+  // HS students skip the community search (uni-focused) and go straight to upload
+  const goToSearch = () => {
+    if (isHighSchool) { goToUpload(); } else { setUploadPrefill(undefined); setView('search'); }
+  };
   const goToList = () => { setView('list'); setSelectedCourseId(null); setUploadPrefill(undefined); void loadCourses(); };
 
   const wrapClass = embedded ? 'h-full flex flex-col' : 'bg-background';
@@ -1058,7 +1069,7 @@ const GradesPage = ({ embedded = false }: { embedded?: boolean }) => {
               )}
               {view === 'list' && (
                 <Button variant="secondary" size="sm" onClick={goToSearch} className="gap-1">
-                  + Import course
+                  {isHighSchool ? '+ Add subject' : '+ Import course'}
                 </Button>
               )}
             </div>
