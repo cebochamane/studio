@@ -70,8 +70,8 @@ async function loginHandler(
       };
     }
 
-    // Apply rate limiting
-    const clientIp = request.headers.get('x-forwarded-for') || 'unknown';
+    // Apply rate limiting — prefer x-ms-client-ip (set by Azure, not forgeable by clients)
+    const clientIp = request.headers.get('x-ms-client-ip') || request.headers.get('x-forwarded-for') || 'unknown';
     try {
       rateLimitMiddleware(undefined, clientIp, '/api/login');
     } catch (rateLimitError) {

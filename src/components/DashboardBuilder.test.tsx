@@ -27,8 +27,15 @@ vi.mock('@/contexts/AuthContext', () => ({
 }));
 
 vi.mock('@/contexts/GameContext', () => ({
+  LEVELS: [
+    { level: 1, title: 'Seeker',    xpRequired: 0 },
+    { level: 2, title: 'Ignited',   xpRequired: 200 },
+    { level: 3, title: 'Rookie',    xpRequired: 600 },
+    { level: 4, title: 'Hustler',   xpRequired: 1400 },
+    { level: 5, title: 'Scholar',   xpRequired: 2000 },
+  ],
   useGame: () => ({
-    level: { level: 4, title: 'Explorer' },
+    level: { level: 4, title: 'Hustler' },
     xp: 1250,
     streak: 6,
     nextLevel: { level: 5, title: 'Scholar', xpRequired: 2000 },
@@ -78,15 +85,18 @@ describe('DashboardBuilder', () => {
     fireEvent.click(screen.getByRole('button', { name: /Customize layout/i }));
     expect(screen.getByText(/Available widgets to add/i)).toBeInTheDocument();
 
-    fireEvent.click(screen.getAllByRole('button', { name: /Add/i })[0]);
-    expect(screen.getByRole('button', { name: 'Start' })).toBeInTheDocument();
+    // Focus Timer is the second available widget (aps_tracker is first in widgetOrder)
+    fireEvent.click(screen.getAllByRole('button', { name: /Add/i })[1]);
+    // Widget is added — its Remove button appears in the layout header
+    expect(screen.getByLabelText('Remove Focus Timer')).toBeInTheDocument();
   });
 
   it('persists layout changes to localStorage', async () => {
     render(<DashboardBuilder />);
 
     fireEvent.click(screen.getByRole('button', { name: /Customize layout/i }));
-    fireEvent.click(screen.getAllByRole('button', { name: /Add/i })[0]);
+    // Focus Timer is the second available widget (aps_tracker is first in widgetOrder)
+    fireEvent.click(screen.getAllByRole('button', { name: /Add/i })[1]);
     // Confirm the focus widget was added to the layout UI
     expect(screen.getByLabelText('Remove Focus Timer')).toBeInTheDocument();
   });

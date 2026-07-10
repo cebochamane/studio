@@ -26,9 +26,9 @@ export class StorageService {
 
   constructor(config?: Partial<StorageServiceConfig>) {
     this.config = {
-      connectionString: config?.connectionString || import.meta.env.VITE_AZURE_STORAGE_CONNECTION_STRING || '',
+      connectionString: config?.connectionString || '',
       accountName: config?.accountName || import.meta.env.VITE_AZURE_STORAGE_ACCOUNT_NAME || '',
-      accountKey: config?.accountKey || import.meta.env.VITE_AZURE_STORAGE_ACCOUNT_KEY || '',
+      accountKey: config?.accountKey || '',
       sasToken: config?.sasToken || import.meta.env.VITE_AZURE_STORAGE_SAS_TOKEN || '',
     };
   }

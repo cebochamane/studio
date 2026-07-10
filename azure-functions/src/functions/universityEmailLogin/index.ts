@@ -4,6 +4,7 @@
  */
 
 import { app, HttpRequest, HttpResponseInit, InvocationContext } from '@azure/functions';
+import * as nodeCrypto from 'crypto';
 import { queryOneDb, executeDb } from '@shared/db';
 import { Logger, handleError, ValidationError } from '@shared/errors';
 import { initializeSentry, captureMessage } from '@shared/monitoring';
@@ -11,6 +12,7 @@ import { initializeSentry, captureMessage } from '@shared/monitoring';
 const sgMail = require('@sendgrid/mail') as typeof import('@sendgrid/mail');
 import { withRetry } from '@shared/retry';
 import { withDatabaseTimeout } from '@shared/timeout';
+import { checkRateLimitAsync, RATE_LIMITS } from '@shared/rateLimiter';
 import { v4 as uuidv4 } from 'uuid';
 
 interface UniversityEmailLoginRequest {
@@ -79,6 +81,8 @@ async function universityEmailLoginHandler(
   initializeSentry();
 
   try {
+    // Rate limit: 5 code sends per email per 15 min to prevent email bombing
+    const clientIp = request.headers.get('x-ms-client-ip') || request.headers.get('x-forwarded-for') || 'unknown';
     const body = (await request.json()) as UniversityEmailLoginRequest;
     const { email, domain, firstName: bodyFirstName, lastName: bodyLastName } = body;
 
@@ -86,6 +90,12 @@ async function universityEmailLoginHandler(
     if (!email || !domain) {
       throw new ValidationError('email and domain are required');
     }
+
+    await checkRateLimitAsync(undefined, `uni-email-send:${email}:${clientIp}`, {
+      ...RATE_LIMITS.LOGIN,
+      maxRequests: 5,
+      windowMs: 15 * 60 * 1000,
+    });
 
     if (!isSupportedDomain(domain)) {
       throw new ValidationError('Please use a South African university email address (.ac.za)');
@@ -148,8 +158,8 @@ async function universityEmailLoginHandler(
       throw new ValidationError('Unable to resolve user for verification');
     }
 
-    // Generate 6-digit verification code
-    const verificationCode = Math.floor(100000 + Math.random() * 900000).toString();
+    // Generate 6-digit verification code using CSPRNG
+    const verificationCode = nodeCrypto.randomInt(100000, 1000000).toString();
     const codeExpiry = new Date(Date.now() + 10 * 60 * 1000).toISOString(); // 10 minutes
 
     // Store verification code

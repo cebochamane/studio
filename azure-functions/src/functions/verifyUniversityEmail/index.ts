@@ -4,13 +4,14 @@
  */
 
 import { app, HttpRequest, HttpResponseInit, InvocationContext } from '@azure/functions';
-import * as jwt from 'jsonwebtoken';
 import { queryOneDb, executeDb } from '@shared/db';
 import { Logger, handleError, ValidationError, UnauthorizedError } from '@shared/errors';
 import { envConfig } from '@shared/env';
 import { initializeSentry, captureMessage } from '@shared/monitoring';
 import { withRetry } from '@shared/retry';
 import { withDatabaseTimeout } from '@shared/timeout';
+import { checkRateLimitAsync, RATE_LIMITS } from '@shared/rateLimiter';
+import { issueTokenPair } from '@shared/tokenManager';
 import { v4 as uuidv4 } from 'uuid';
 
 interface VerifyUniversityEmailRequest {
@@ -57,6 +58,8 @@ async function verifyUniversityEmailHandler(
       };
     }
 
+    // Rate limit: 10 verify attempts per email per 15 min to prevent OTP brute force
+    const clientIp = request.headers.get('x-ms-client-ip') || request.headers.get('x-forwarded-for') || 'unknown';
     const body = (await request.json()) as VerifyUniversityEmailRequest;
     const { email, code } = body;
 
@@ -64,6 +67,12 @@ async function verifyUniversityEmailHandler(
     if (!email || !code) {
       throw new ValidationError('email and code are required');
     }
+
+    await checkRateLimitAsync(undefined, `uni-email-verify:${email}:${clientIp}`, {
+      ...RATE_LIMITS.LOGIN,
+      maxRequests: 10,
+      windowMs: 15 * 60 * 1000,
+    });
 
     if (!/^\d{6}$/.test(code)) {
       throw new ValidationError('Invalid verification code format');
@@ -125,22 +134,9 @@ async function verifyUniversityEmailHandler(
       { maxAttempts: 3 }
     );
 
-    // Generate JWT token
-    const jwtSecret = envConfig.get('jwtSecret');
-    if (!jwtSecret) {
-      throw new Error('JWT_SECRET not configured');
-    }
-
-    const expiresIn = 24 * 60 * 60; // 24 hours
-    const token = jwt.sign(
-      {
-        userId: user.id,
-        email: user.email,
-        type: 'access'
-      },
-      jwtSecret,
-      { expiresIn }
-    );
+    // Issue token pair (access + refresh) with JTI for blacklisting support
+    const deviceInfo = request.headers.get('user-agent') || undefined;
+    const { accessToken, refreshToken, expiresIn } = await issueTokenPair(user.id, user.email, deviceInfo);
 
     Logger.info(context, `University email verified for ${email}`);
     captureMessage(`University email verified: ${email}`, 'info');
@@ -154,7 +150,8 @@ async function verifyUniversityEmailHandler(
           email: user.email,
           firstName: user.firstName,
           lastName: user.lastName,
-          token,
+          token: accessToken,
+          refreshToken,
           expiresIn
         }
       } as VerifyUniversityEmailResponse
